@@ -8,19 +8,17 @@ import {
   Alexandria,
   Caveat,
   Cormorant_Garamond,
-  Manrope,
   Outfit,
   Plus_Jakarta_Sans,
 } from "next/font/google";
 import { ULAS_CONFIG } from "@/data/ulasConfig";
 import "./globals.css";
 
-const outfit = Outfit({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800", "900"], variable: "--font-outfit", display: "swap" });
-const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800"], variable: "--font-jakarta", display: "swap" });
-const alexandria = Alexandria({ subsets: ["arabic", "latin"], weight: ["400", "500", "600", "700", "800", "900"], variable: "--font-alexandria", display: "swap" });
-const caveat = Caveat({ subsets: ["latin"], weight: ["600", "700"], variable: "--font-caveat", display: "swap" });
-const cormorant = Cormorant_Garamond({ subsets: ["latin"], weight: ["400", "500", "600"], style: ["normal", "italic"], variable: "--font-cormorant", display: "swap" });
-const manrope = Manrope({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-manrope", display: "swap" });
+const outfit = Outfit({ subsets: ["latin", "latin-ext"], weight: ["400", "500", "600", "700", "800", "900"], variable: "--font-outfit", display: "swap" });
+const jakarta = Plus_Jakarta_Sans({ subsets: ["latin", "latin-ext"], weight: ["400", "500", "600", "700", "800"], variable: "--font-jakarta", display: "swap" });
+const alexandria = Alexandria({ subsets: ["arabic", "latin", "latin-ext"], weight: ["400", "500", "600", "700", "800", "900"], variable: "--font-alexandria", display: "swap" });
+const caveat = Caveat({ subsets: ["latin", "latin-ext"], weight: ["600", "700"], variable: "--font-caveat", display: "swap" });
+const cormorant = Cormorant_Garamond({ subsets: ["latin", "latin-ext"], weight: ["400", "500", "600"], style: ["normal", "italic"], variable: "--font-cormorant", display: "swap" });
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.ulasbalikcilik.com";
 
@@ -28,7 +26,7 @@ export const metadata = {
   metadataBase: new URL(siteUrl),
   title: "Ulaş Balıkçılık | Cihangir & Maslak 1453 Balık Restoranı",
   description:
-    "Ulaş Balıkçılık — Cihangir (Beyoğlu) ve Maslak 1453 (Sarıyer) şubelerimizde günlük taze Karadeniz balıkları, ızgaralar, tavalar, zengin deniz mezeleri ve sıcak helva. Dijital menümüzü keşfedin.",
+    "Ulaş Balıkçılık, Cihangir (Beyoğlu) ve Maslak 1453 (Sarıyer) şubelerinde günlük taze Karadeniz balıkları, ızgaralar, tavalar, deniz mezeleri ve sıcak helva sunar. Menü ve fiyatlar sitede yayınlanır.",
   keywords: [
     "Ulaş Balıkçılık",
     "Ulaş Balık",
@@ -277,7 +275,7 @@ export default async function RootLayout({ children }) {
       lang={locale}
       dir={dir}
       suppressHydrationWarning
-      className={`h-full antialiased ${outfit.variable} ${jakarta.variable} ${alexandria.variable} ${caveat.variable} ${cormorant.variable} ${manrope.variable}`}
+      className={`h-full antialiased ${outfit.variable} ${jakarta.variable} ${alexandria.variable} ${caveat.variable} ${cormorant.variable}`}
       data-scroll-behavior="smooth"
     >
       <head>
@@ -304,7 +302,7 @@ export default async function RootLayout({ children }) {
         />
       </head>
       <body
-        className="min-h-full flex flex-col bg-[#F4F9FB] text-[#2E3B44] font-[var(--font-inter)]"
+        className="min-h-full flex flex-col bg-[#F4F9FB] text-[#2E3B44] font-[var(--font-jakarta)]"
         suppressHydrationWarning
       >
         <GoogleTagManager gtmId="GTM-PRHLP84Z" />

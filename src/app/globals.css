@@ -196,13 +196,6 @@ h1, h2, h3, h4, h5, h6 {
   border-radius: var(--radius-card);
 }
 
-/* Subtle fish scale / sea notebook background texture */
-.notebook-surface {
-  background-color: var(--bg-card);
-  background-image: radial-gradient(rgba(12, 150, 223, 0.05) 1px, transparent 1px);
-  background-size: 18px 18px;
-}
-
 /* Market awning subtle stripe border */
 .market-awning-bar {
   background: repeating-linear-gradient(
@@ -284,22 +277,14 @@ h1, h2, h3, h4, h5, h6 {
    ========================================================================== */
 
 .lux-serif { font-family: var(--font-cormorant), "Cormorant Garamond", Georgia, serif; font-weight: 500; }
-.lux-sans  { font-family: var(--font-manrope), "Manrope", system-ui, sans-serif; }
+.lux-sans  { font-family: var(--font-jakarta), "Plus Jakarta Sans", system-ui, sans-serif; }
 .lux-kicker {
-  font-family: var(--font-manrope), "Manrope", system-ui, sans-serif;
+  font-family: var(--font-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.28em;
   text-transform: uppercase;
 }
-
-.lux-reveal {
-  opacity: 0;
-  transform: translateY(12px);
-  transition: opacity 800ms ease-out, transform 800ms ease-out;
-  transition-delay: var(--lux-delay, 0ms);
-}
-.lux-reveal.is-in { opacity: 1; transform: none; }
 
 .lux-link {
   background-image: linear-gradient(currentColor, currentColor);
@@ -310,12 +295,17 @@ h1, h2, h3, h4, h5, h6 {
 }
 .lux-link:hover { background-size: 100% 1px; }
 
-@keyframes luxCue {
-  0%, 100% { transform: scaleY(0.35); opacity: 0.4; transform-origin: top; }
-  50% { transform: scaleY(1); opacity: 0.9; transform-origin: top; }
+/* Luxury homepage — presentation standards (scoped to the luxury home root) */
+.luxury-home h1,
+.luxury-home h2,
+.luxury-home h3 {
+  text-wrap: balance;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
 }
-.lux-cue { animation: luxCue 3.2s ease-in-out infinite; }
-
-@media (prefers-reduced-motion: reduce) {
-  .lux-reveal { opacity: 1; transform: none; transition: none; }
+.luxury-home p { text-wrap: pretty; }
+.luxury-home a:focus-visible,
+.luxury-home button:focus-visible {
+  outline: 2px solid var(--brand-azure);
+  outline-offset: 3px;
 }
