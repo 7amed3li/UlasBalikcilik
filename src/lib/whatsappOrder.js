@@ -27,8 +27,11 @@ export function formatTRY(amount) {
   return tryFormatter.format(amount);
 }
 
+// Direct api.whatsapp.com endpoint: wa.me answers with an HTTP 302
+// redirect to this same endpoint, so linking here saves one full
+// network round trip on every order tap (measured, 2026-12-02).
 function waUrl(number, text) {
-  return `https://wa.me/${number}?text=${encodeURIComponent(text)}`;
+  return `https://api.whatsapp.com/send?phone=${number}&text=${encodeURIComponent(text)}`;
 }
 
 // The order message is ALWAYS fully Turkish (owner ruling 2026-12-02:

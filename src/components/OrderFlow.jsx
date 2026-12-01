@@ -78,6 +78,54 @@ function captureAccuratePosition() {
   });
 }
 
+// Background position capture for the order's location opt-in.
+// Sending must NEVER wait for GPS (an accuracy-gated fix can take
+// 15 s+ indoors), so the capture starts when the opt-in is switched
+// on — not when the order button is tapped — and keeps the best fix
+// in a ref. It opens with a fast low-accuracy one-shot (Wi-Fi/cell,
+// usually 1–3 s, cached fixes up to 5 min old allowed) and, when
+// that fix is coarse, silently refines it in the background with
+// the accuracy-gated watcher above. At send time the cached fix is
+// attached if one is ready; otherwise the order goes out without
+// the pin — the written address is already in the message.
+function startPositionCapture(cacheRef, busyRef) {
+  if (busyRef.current || !("geolocation" in navigator)) return;
+  busyRef.current = true;
+  const storeFix = (fix) => {
+    if (
+      fix &&
+      (!cacheRef.current || fix.accuracy < cacheRef.current.accuracy)
+    ) {
+      cacheRef.current = fix;
+    }
+  };
+  try {
+    navigator.geolocation.getCurrentPosition(
+      (pos) => {
+        storeFix({
+          latitude: pos.coords.latitude,
+          longitude: pos.coords.longitude,
+          accuracy: pos.coords.accuracy,
+        });
+        if (pos.coords.accuracy > 100) {
+          captureAccuratePosition().then((fix) => {
+            if (fix) storeFix(fix);
+            busyRef.current = false;
+          });
+        } else {
+          busyRef.current = false;
+        }
+      },
+      () => {
+        busyRef.current = false;
+      },
+      { enableHighAccuracy: false, timeout: 8000, maximumAge: 300000 }
+    );
+  } catch {
+    busyRef.current = false;
+  }
+}
+
 // Turkish names of the site languages — the WhatsApp order message
 // carries exactly one marker of the customer's browsing language, as
 // its last line ("Dil: Arapça"), so the kitchen knows which language
@@ -170,9 +218,11 @@ export default function OrderFlow() {
   // "Add my location to the order" opt-in: OFF by default and never
   // persisted — sharing a live pin is a per-order consent.
   const [addLocation, setAddLocation] = useState(false);
-  // Spinner state for the WhatsApp CTA while it runs the position
-  // capture for the location opt-in (sending waits for the capture).
-  const [orderLocating, setOrderLocating] = useState(false);
+  // Background position cache for the location opt-in (see
+  // startPositionCapture): filled from the moment the opt-in is on,
+  // read — never awaited — at send time.
+  const positionCacheRef = useRef(null);
+  const capturingRef = useRef(false);
   const formSectionRef = useRef(null);
   const nameInputRef = useRef(null);
   const addressInputRef = useRef(null);
@@ -192,6 +242,14 @@ export default function OrderFlow() {
       }
     } catch {}
   }, []);
+
+  // Keep the background position capture warm while the drawer is
+  // open with the opt-in on (the toggle's onChange starts it too).
+  useEffect(() => {
+    if (isCartOpen && addLocation) {
+      startPositionCapture(positionCacheRef, capturingRef);
+    }
+  }, [isCartOpen, addLocation]);
 
   // Persist in the setter (same pattern as the payment method) so the
   // initial empty state can never overwrite a saved address on mount.
@@ -318,10 +376,6 @@ export default function OrderFlow() {
   };
 
   const handleOrderClick = (e) => {
-    if (orderLocating) {
-      e.preventDefault();
-      return;
-    }
     if (branchMissing || !addressComplete) {
       e.preventDefault();
       setOrderAttempted(true);
@@ -334,33 +388,22 @@ export default function OrderFlow() {
       items_count: cartCount,
       branch: orderBranch,
     });
-    // Location opt-in: sending waits for one accuracy-gated capture,
-    // then the message goes out with a Google Maps link appended. A
-    // blank tab is opened NOW, inside the tap gesture, so popup
-    // blockers don't eat it while the capture runs; it is pointed at
-    // the final URL once the fix resolves. A failed/denied capture
-    // sends the plain order instead — the pin is a bonus, never a
-    // blocker, and no error reaches the message.
+    // Location opt-in: the position was captured in the BACKGROUND
+    // when the opt-in was switched on, so sending never waits for
+    // GPS and never opens a blank tab. A cached fix is attached by
+    // navigating this tab straight to the with-location URL; with
+    // no fix ready, the anchor's default navigation sends the plain
+    // order immediately — the pin is a bonus, never a blocker.
     if (addLocation) {
-      e.preventDefault();
-      setOrderLocating(true);
-      const pendingTab = window.open("about:blank", "_blank");
-      captureAccuratePosition()
-        .then((fix) => {
-          const url =
-            (fix
-              ? buildWhatsAppOrderUrl({
-                  ...waOrderArgs,
-                  location: { lat: fix.latitude, lng: fix.longitude },
-                })
-              : null) || whatsappUrl;
-          if (pendingTab) {
-            pendingTab.location = url;
-          } else {
-            window.location.href = url;
-          }
-        })
-        .finally(() => setOrderLocating(false));
+      const fix = positionCacheRef.current;
+      if (fix) {
+        e.preventDefault();
+        const url = buildWhatsAppOrderUrl({
+          ...waOrderArgs,
+          location: { lat: fix.latitude, lng: fix.longitude },
+        });
+        window.location.href = url || whatsappUrl;
+      }
     }
   };
 
@@ -374,6 +417,9 @@ export default function OrderFlow() {
 
   return (
     <>
+      {/* Warm up the WhatsApp endpoint so the order tap skips the
+          DNS/TLS round trip (React hoists this to <head>). */}
+      <link rel="preconnect" href="https://api.whatsapp.com" />
       {/* ═══════════════════════════════════════════
           FLOATING BASKET PILL (Sepetim / سلتي)
           Always visible above the fixed bottom wave ribbon (`bottom-16`)
@@ -739,7 +785,12 @@ export default function OrderFlow() {
                     <input
                       type="checkbox"
                       checked={addLocation}
-                      onChange={(e) => setAddLocation(e.target.checked)}
+                      onChange={(e) => {
+                        setAddLocation(e.target.checked);
+                        if (e.target.checked) {
+                          startPositionCapture(positionCacheRef, capturingRef);
+                        }
+                      }}
                       className="w-4 h-4 accent-[#0C96DF]"
                     />
                     <CurrentLocation size={16} className="text-[#0C96DF] shrink-0" />
@@ -776,30 +827,23 @@ export default function OrderFlow() {
 
                 {/* WhatsApp Order Button — the label itself says what
                     is missing (branch / address) until the order is
-                    ready; while the location capture runs it shows
-                    the locating state instead. */}
+                    ready. Same-tab navigation on purpose: the tap
+                    hands off to the WhatsApp app, and a popup tab
+                    only adds a blank-tab wait. */}
                 <a
                   href={whatsappUrl || "#"}
-                  target="_blank"
-                  rel="noopener noreferrer"
                   onClick={handleOrderClick}
-                  aria-disabled={!whatsappUrl && !orderLocating}
+                  aria-disabled={!whatsappUrl}
                   className={`w-full py-3.5 px-4 rounded-xl font-extrabold text-sm tracking-wide flex items-center justify-center gap-2.5 transition-colors shadow-sm ${
-                    whatsappUrl || orderLocating
+                    whatsappUrl
                       ? "bg-[#25D366] hover:bg-[#1EB856] text-white"
                       : "bg-[#25D366]/50 text-white cursor-pointer"
                   }`}
                   style={{ fontFamily: "var(--font-cairo)" }}
                 >
-                  {orderLocating ? (
-                    <Loader2 size={20} className="animate-spin shrink-0" />
-                  ) : (
-                    <WhatsAppIcon size={20} />
-                  )}
+                  <WhatsAppIcon size={20} />
                   <span>
-                    {orderLocating
-                      ? ui.locating || "Konum alınıyor…"
-                      : branchMissing
+                    {branchMissing
                       ? ui.branchRequired || "Sipariş için önce şubenizi seçin"
                       : !addressComplete
                       ? ui.addAddressFirst || "Önce adres bilgilerinizi ekleyin"
