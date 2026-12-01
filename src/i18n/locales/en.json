@@ -141,7 +141,7 @@
   "showWaiter": "Show this list to the waiter to order",
   "estimatedTotal": "Estimated Total:",
   "orderOnline": "Order Online",
-  "orderUi":   {
+  "orderUi": {
     "pageTitle": "Online Order",
     "pageIntro": "Choose your branch, add your dishes, and send your order via WhatsApp.",
     "chooseBranch": "Choose Your Branch",
@@ -159,6 +159,9 @@
     "addLocation": "Add my location to the order",
     "locating": "Locating…",
     "sendWhatsApp": "Order via WhatsApp",
-    "addAddressFirst": "Add your address details first"
+    "addAddressFirst": "Add your address details first",
+    "useMyLocation": "Use My Location",
+    "locationFilled": "Address filled from your location — please check it",
+    "locationFailed": "Couldn't get your location — you can type the address"
   }
 }

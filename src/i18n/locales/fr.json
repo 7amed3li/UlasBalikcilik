@@ -141,7 +141,7 @@
   "showWaiter": "Présentez cette liste au serveur pour commander",
   "estimatedTotal": "Total Estimé :",
   "orderOnline": "Commander en ligne",
-  "orderUi":   {
+  "orderUi": {
     "pageTitle": "Commande en ligne",
     "pageIntro": "Choisissez votre succursale, ajoutez vos plats et envoyez votre commande via WhatsApp.",
     "chooseBranch": "Choisissez votre succursale",
@@ -159,6 +159,9 @@
     "addLocation": "Ajouter ma position à la commande",
     "locating": "Localisation…",
     "sendWhatsApp": "Commander via WhatsApp",
-    "addAddressFirst": "Ajoutez d'abord votre adresse"
+    "addAddressFirst": "Ajoutez d'abord votre adresse",
+    "useMyLocation": "Utiliser ma position",
+    "locationFilled": "Adresse remplie depuis votre position — veuillez la vérifier",
+    "locationFailed": "Position introuvable — saisissez l'adresse manuellement"
   }
 }

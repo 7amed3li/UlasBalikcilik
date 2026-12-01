@@ -205,6 +205,74 @@ export default function OrderFlow() {
     });
   };
 
+  // "Use my location" autofill states — same pattern as Kardeşler:
+  // a spinner while the fix + reverse geocode run, a quiet inline
+  // note afterwards ("filled" = check the prefilled address,
+  // "failed" = type it manually), and a "detected" ring on the
+  // address field the autofill wrote, cleared when the customer
+  // edits that field.
+  const [locating, setLocating] = useState(false);
+  const [locationNote, setLocationNote] = useState(null);
+  const [addressDetected, setAddressDetected] = useState(false);
+
+  // Manual edits go through here: any edit dismisses the location
+  // note, and editing the address field clears its detected ring —
+  // the customer has verified/replaced the value themselves. (The
+  // autofill calls setAddress directly, then sets note + ring.)
+  const editAddress = (patch) => {
+    setLocationNote(null);
+    if ("address" in patch) setAddressDetected(false);
+    setAddress(patch);
+  };
+
+  // "Use my location" autofill: one tap → accuracy-gated position
+  // (see captureAccuratePosition) → Nominatim reverse geocode in
+  // geocodejson format → compose the free-form address line
+  // (street + number, mahalle, ilçe, city). The composed line only
+  // fills an EMPTY address field — never overwrite typed text.
+  // Denial, timeout or a geocode error only shows the quiet note
+  // and leaves the form untouched.
+  const handleUseMyLocation = async () => {
+    if (locating) return;
+    setLocating(true);
+    setLocationNote(null);
+    const fix = await captureAccuratePosition();
+    if (!fix) {
+      setLocating(false);
+      setLocationNote("failed");
+      return;
+    }
+    try {
+      const res = await fetch(
+        `https://nominatim.openstreetmap.org/reverse?format=geocodejson&lat=${fix.latitude}&lon=${fix.longitude}&zoom=18`,
+        { headers: { "Accept-Language": "tr" } }
+      );
+      if (!res.ok) throw new Error("reverse geocode failed");
+      const data = await res.json();
+      const g = data?.features?.[0]?.properties?.geocoding || {};
+      const admin = g.admin || {};
+      const streetLine = [g.street, g.housenumber ? `No:${g.housenumber}` : ""]
+        .filter(Boolean)
+        .join(" ");
+      const mahalle = admin.level8 || g.district || g.suburb || g.neighbourhood || g.quarter || "";
+      const ilce = admin.level6 || g.city || g.county || "";
+      const city = g.state || admin.level4 || "";
+      const composed = [streetLine, mahalle, [ilce, city].filter(Boolean).join("/")]
+        .filter(Boolean)
+        .join(", ");
+      if (!composed) throw new Error("empty geocode result");
+      if (!address.address.trim()) {
+        setAddress({ address: composed });
+        setAddressDetected(true);
+        setLocationNote("filled");
+      }
+    } catch {
+      setLocationNote("failed");
+    } finally {
+      setLocating(false);
+    }
+  };
+
   const addressErrors = {
     name: !address.name.trim(),
     address: !address.address.trim(),
@@ -464,7 +532,7 @@ export default function OrderFlow() {
                     return (
                       <div
                         key={item.id}
-                        className="flex items-center gap-3 p-3 rounded-2xl bg-[#F4F9FB] border border-[#D6EBF5] shadow-2xs hover:border-[#90C6DF]/50 transition-colors"
+                        className="flex items-center gap-3 p-3 rounded-2xl bg-white border border-[#D6EBF5]"
                       >
                         {/* Dish Thumbnail / Category Plate */}
                         {image ? (
@@ -545,9 +613,14 @@ export default function OrderFlow() {
                 )}
               </div>
 
-              {/* Delivery Form (only meaningful with items in the cart) */}
+              {/* Delivery Form (only meaningful with items in the cart) —
+                  a white section card directly under the items, like
+                  Kardeşler: header, "Use my location" autofill, then
+                  the fields. The saved address loads prefilled, so a
+                  returning customer can send without touching it. */}
               {cart.length > 0 && (
-                <div ref={formSectionRef} className="px-3.5 sm:px-4 pb-4 space-y-3">
+                <div ref={formSectionRef} className="px-3.5 sm:px-4 pb-4">
+                  <div className="bg-white rounded-2xl border border-[#D6EBF5] p-3.5 space-y-3">
                   <p
                     className="text-xs font-black text-[#2E3B44] flex items-center gap-1.5"
                     style={{ fontFamily: "var(--font-cairo)" }}
@@ -555,6 +628,35 @@ export default function OrderFlow() {
                     <PiFishSimpleDuotone size={15} className="text-[#0C96DF]" />
                     {ui.deliveryTitle || "Teslimat Bilgileri"}
                   </p>
+
+                  {/* "Use my location" autofill — one tap fills the
+                      address field from the device position. */}
+                  <div>
+                    <button
+                      type="button"
+                      onClick={handleUseMyLocation}
+                      disabled={locating}
+                      className="w-full py-2.5 px-3 rounded-xl border border-[#0C96DF] text-[#0C96DF] text-xs font-extrabold flex items-center justify-center gap-1.5 bg-white hover:bg-[#E7F3F9] transition-colors cursor-pointer disabled:opacity-60"
+                      style={{ fontFamily: "var(--font-cairo)" }}
+                    >
+                      {locating ? (
+                        <Loader2 size={15} className="animate-spin shrink-0" />
+                      ) : (
+                        <CurrentLocation size={15} className="shrink-0" />
+                      )}
+                      {locating ? ui.locating || "Konum alınıyor…" : ui.useMyLocation || "Konumumu Kullan"}
+                    </button>
+                    {locationNote === "filled" && (
+                      <p className="mt-1.5 text-[11px] font-bold text-emerald-700">
+                        {ui.locationFilled || "Adres konumunuzdan dolduruldu — lütfen kontrol edin"}
+                      </p>
+                    )}
+                    {locationNote === "failed" && (
+                      <p className="mt-1.5 text-[11px] font-bold text-[#D15015]">
+                        {ui.locationFailed || "Konum alınamadı — adresi elle yazabilirsiniz"}
+                      </p>
+                    )}
+                  </div>
 
                   <div>
                     <label className="block text-[11px] font-bold text-[#53636E] mb-1">
@@ -564,7 +666,7 @@ export default function OrderFlow() {
                       ref={nameInputRef}
                       type="text"
                       value={address.name}
-                      onChange={(e) => setAddress({ name: e.target.value })}
+                      onChange={(e) => editAddress({ name: e.target.value })}
                       placeholder={ui.namePlaceholder || ""}
                       className={inputClass(orderAttempted && addressErrors.name)}
                     />
@@ -577,10 +679,12 @@ export default function OrderFlow() {
                     <textarea
                       ref={addressInputRef}
                       value={address.address}
-                      onChange={(e) => setAddress({ address: e.target.value })}
+                      onChange={(e) => editAddress({ address: e.target.value })}
                       placeholder={ui.addressPlaceholder || ""}
                       rows={3}
-                      className={`${inputClass(orderAttempted && addressErrors.address)} resize-none`}
+                      className={`${inputClass(orderAttempted && addressErrors.address)} resize-none ${
+                        addressDetected ? "ring-2 ring-[#0C96DF]/60 border-[#0C96DF]" : ""
+                      }`}
                     />
                   </div>
 
@@ -591,7 +695,7 @@ export default function OrderFlow() {
                     <input
                       type="text"
                       value={address.note}
-                      onChange={(e) => setAddress({ note: e.target.value })}
+                      onChange={(e) => editAddress({ note: e.target.value })}
                       placeholder={ui.notePlaceholder || ""}
                       className={inputClass(false)}
                     />
@@ -643,6 +747,7 @@ export default function OrderFlow() {
                       {ui.addLocation || "Konumumu siparişe ekle"}
                     </span>
                   </label>
+                  </div>
                 </div>
               )}
             </div>

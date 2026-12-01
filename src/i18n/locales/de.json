@@ -141,7 +141,7 @@
   "showWaiter": "Zeigen Sie diese Liste dem Kellner, um zu bestellen",
   "estimatedTotal": "Geschätzte Summe:",
   "orderOnline": "Online bestellen",
-  "orderUi":   {
+  "orderUi": {
     "pageTitle": "Online-Bestellung",
     "pageIntro": "Wählen Sie Ihre Filiale, fügen Sie Ihre Gerichte hinzu und senden Sie Ihre Bestellung per WhatsApp.",
     "chooseBranch": "Wählen Sie Ihre Filiale",
@@ -159,6 +159,9 @@
     "addLocation": "Meinen Standort zur Bestellung hinzufügen",
     "locating": "Standort wird ermittelt…",
     "sendWhatsApp": "Per WhatsApp bestellen",
-    "addAddressFirst": "Geben Sie zuerst Ihre Adresse ein"
+    "addAddressFirst": "Geben Sie zuerst Ihre Adresse ein",
+    "useMyLocation": "Meinen Standort verwenden",
+    "locationFilled": "Adresse aus Ihrem Standort ausgefüllt — bitte prüfen",
+    "locationFailed": "Standort nicht gefunden — Adresse bitte manuell eingeben"
   }
 }

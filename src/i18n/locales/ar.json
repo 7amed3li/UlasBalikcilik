@@ -141,7 +141,7 @@
   "showWaiter": "اعرض هذه القائمة للجرسون لإتمام طلبك",
   "estimatedTotal": "المجموع التقديري:",
   "orderOnline": "اطلب أونلاين",
-  "orderUi":   {
+  "orderUi": {
     "pageTitle": "الطلب أونلاين",
     "pageIntro": "اختر الفرع، أضف أطباقك، وأرسل طلبك عبر واتساب.",
     "chooseBranch": "اختر الفرع",
@@ -159,6 +159,9 @@
     "addLocation": "أضف موقعي إلى الطلب",
     "locating": "جارٍ تحديد الموقع…",
     "sendWhatsApp": "اطلب عبر واتساب",
-    "addAddressFirst": "أضف بيانات العنوان أولاً"
+    "addAddressFirst": "أضف بيانات العنوان أولاً",
+    "useMyLocation": "استخدم موقعي",
+    "locationFilled": "تمت تعبئة العنوان من موقعك — يرجى مراجعته",
+    "locationFailed": "تعذر تحديد موقعك — يمكنك كتابة العنوان يدويًا"
   }
 }

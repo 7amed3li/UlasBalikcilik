@@ -141,7 +141,7 @@
   "showWaiter": "Muestre esta lista al camarero para pedir",
   "estimatedTotal": "Total Estimado:",
   "orderOnline": "Pedir en línea",
-  "orderUi":   {
+  "orderUi": {
     "pageTitle": "Pedido en Línea",
     "pageIntro": "Elige tu sucursal, añade tus platos y envía tu pedido por WhatsApp.",
     "chooseBranch": "Elige tu sucursal",
@@ -159,6 +159,9 @@
     "addLocation": "Añadir mi ubicación al pedido",
     "locating": "Localizando…",
     "sendWhatsApp": "Pedir por WhatsApp",
-    "addAddressFirst": "Primero añade tu dirección"
+    "addAddressFirst": "Primero añade tu dirección",
+    "useMyLocation": "Usar mi ubicación",
+    "locationFilled": "Dirección completada desde tu ubicación — revísala",
+    "locationFailed": "No se pudo obtener tu ubicación — escribe la dirección manualmente"
   }
 }

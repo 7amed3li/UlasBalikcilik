@@ -141,7 +141,7 @@
   "showWaiter": "Mostra questa lista al cameriere per ordinare",
   "estimatedTotal": "Totale Stimato:",
   "orderOnline": "Ordina online",
-  "orderUi":   {
+  "orderUi": {
     "pageTitle": "Ordine Online",
     "pageIntro": "Scegli la filiale, aggiungi i tuoi piatti e invia l'ordine tramite WhatsApp.",
     "chooseBranch": "Scegli la tua filiale",
@@ -159,6 +159,9 @@
     "addLocation": "Aggiungi la mia posizione all'ordine",
     "locating": "Localizzazione…",
     "sendWhatsApp": "Ordina via WhatsApp",
-    "addAddressFirst": "Inserisci prima il tuo indirizzo"
+    "addAddressFirst": "Inserisci prima il tuo indirizzo",
+    "useMyLocation": "Usa la mia posizione",
+    "locationFilled": "Indirizzo compilato dalla tua posizione — controllalo",
+    "locationFailed": "Posizione non trovata — inserisci l'indirizzo manualmente"
   }
 }

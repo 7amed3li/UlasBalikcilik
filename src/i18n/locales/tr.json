@@ -141,7 +141,7 @@
   "showWaiter": "Siparişinizi vermek için bu listeyi garsona gösterin",
   "estimatedTotal": "Tahmini Toplam:",
   "orderOnline": "Online Sipariş",
-  "orderUi":   {
+  "orderUi": {
     "pageTitle": "Online Sipariş",
     "pageIntro": "Şubenizi seçin, yemeklerinizi ekleyin ve siparişinizi WhatsApp üzerinden gönderin.",
     "chooseBranch": "Şubenizi Seçin",
@@ -159,6 +159,9 @@
     "addLocation": "Konumumu siparişe ekle",
     "locating": "Konum alınıyor…",
     "sendWhatsApp": "WhatsApp ile Sipariş Ver",
-    "addAddressFirst": "Önce adres bilgilerinizi ekleyin"
+    "addAddressFirst": "Önce adres bilgilerinizi ekleyin",
+    "useMyLocation": "Konumumu Kullan",
+    "locationFilled": "Adres konumunuzdan dolduruldu — lütfen kontrol edin",
+    "locationFailed": "Konum alınamadı — adresi elle yazabilirsiniz"
   }
 }

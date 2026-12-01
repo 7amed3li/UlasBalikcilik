@@ -141,7 +141,7 @@
   "showWaiter": "点餐时请向服务员出示此清单",
   "estimatedTotal": "预估总计:",
   "orderOnline": "在线订餐",
-  "orderUi":   {
+  "orderUi": {
     "pageTitle": "在线订餐",
     "pageIntro": "选择分店，添加菜品，并通过 WhatsApp 发送您的订单。",
     "chooseBranch": "选择分店",
@@ -159,6 +159,9 @@
     "addLocation": "将我的位置添加到订单",
     "locating": "定位中…",
     "sendWhatsApp": "通过 WhatsApp 下单",
-    "addAddressFirst": "请先填写地址信息"
+    "addAddressFirst": "请先填写地址信息",
+    "useMyLocation": "使用我的位置",
+    "locationFilled": "已根据您的位置填写地址，请核对",
+    "locationFailed": "无法获取位置，请手动填写地址"
   }
 }
