@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { useAppContext } from "../context/AppContext";
 import { useMounted } from "../hooks/useMounted";
 import Image from "next/image";
@@ -10,13 +10,95 @@ import {
   TbPlus as Plus,
   TbMinus as Minus,
   TbTrash as Trash2,
-  TbPhoneCall as PhoneCall,
-  TbInfoCircle as Info,
   TbToolsKitchen2 as Utensils,
+  TbMapPin as MapPin,
+  TbCash as Cash,
+  TbCreditCard as CreditCard,
+  TbCurrentLocation as CurrentLocation,
+  TbLoader2 as Loader2,
+  TbAlertCircle as AlertCircle,
 } from "react-icons/tb";
 import { PiFishSimpleDuotone } from "react-icons/pi";
-import { ULAS_CONFIG } from "../data/ulasConfig";
+import WhatsAppIcon from "./WhatsAppIcon";
 import { CategoryIcon, FishLineArt } from "./BrandIcons";
+import { ORDER_ITEMS_BY_ID, getOrderItemName } from "../data/orderMenu";
+import { buildWhatsAppOrderUrl } from "../lib/whatsappOrder";
+import { menuTranslations } from "../i18n/translations";
+import { trackEvent } from "../lib/trackingUtils";
+
+// Accuracy-gated position capture for the "add my location" opt-in.
+// A one-shot getCurrentPosition without high accuracy is often a
+// Wi-Fi/cell position 100-500 m off. Instead we WATCH fixes with high
+// accuracy requested and no cached values, keep the best fix seen,
+// stop as soon as one is good enough (<= 30 m), and give up at 15 s
+// with the best fix seen. Resolves null when no fix arrives at all
+// (denied / unavailable) — callers treat that as "no location", never
+// as an error worth blocking the order on.
+function captureAccuratePosition() {
+  return new Promise((resolve) => {
+    if (!("geolocation" in navigator)) {
+      resolve(null);
+      return;
+    }
+    let best = null;
+    let settled = false;
+    let watchId = null;
+    const finish = (value) => {
+      if (settled) return;
+      settled = true;
+      if (watchId !== null) {
+        try {
+          navigator.geolocation.clearWatch(watchId);
+        } catch {}
+      }
+      resolve(value);
+    };
+    const startedAt = Date.now();
+    try {
+      watchId = navigator.geolocation.watchPosition(
+        (pos) => {
+          const fix = {
+            latitude: pos.coords.latitude,
+            longitude: pos.coords.longitude,
+            accuracy: pos.coords.accuracy,
+          };
+          if (!best || fix.accuracy < best.accuracy) best = fix;
+          if (fix.accuracy <= 30) finish(fix);
+          else if (Date.now() - startedAt >= 15000) finish(best);
+        },
+        () => finish(best),
+        { enableHighAccuracy: true, maximumAge: 0, timeout: 15000 }
+      );
+    } catch {
+      resolve(null);
+      return;
+    }
+    // Hard stop: some browsers never call back on a stalled watch.
+    setTimeout(() => finish(best), 15500);
+  });
+}
+
+// Turkish names of the site languages — the WhatsApp order message
+// carries exactly one marker of the customer's browsing language, as
+// its last line ("Dil: Arapça"), so the kitchen knows which language
+// the customer speaks (owner ruling 2026-12-02).
+const LANG_NAMES_TR = {
+  tr: "Türkçe",
+  en: "İngilizce",
+  ar: "Arapça",
+  fa: "Farsça",
+  fr: "Fransızca",
+  ru: "Rusça",
+  de: "Almanca",
+  it: "İtalyanca",
+  es: "İspanyolca",
+  zh: "Çince",
+};
+
+const BRANCHES = [
+  { id: "cihangir", label: "Cihangir" },
+  { id: "maslak", label: "Maslak 1453" },
+];
 
 export default function OrderFlow() {
   const {
@@ -36,19 +118,14 @@ export default function OrderFlow() {
     getCurrencySymbol,
     getLivePrice,
     pricesLoading,
+    orderBranch,
+    setOrderBranch,
   } = useAppContext();
 
   const symbol = getCurrencySymbol();
   const labels = t.orderFlow || {};
+  const ui = t.orderUi || {};
   const isRTL = lang === "ar" || lang === "fa";
-
-  const waiterText =
-    t.showWaiter ||
-    (lang === "ar"
-      ? "اعرض هذه السلة للنادل على الطاولة أو اتصل بالفرع للطلب"
-      : lang === "tr"
-      ? "Siparişinizi vermek için bu sepeti garsona gösterin veya şubeyi arayın"
-      : "Show this basket to the waiter at your table or call the branch");
 
   const listTitle =
     lang === "ar"
@@ -57,11 +134,175 @@ export default function OrderFlow() {
       ? "Sepetim / Listem"
       : t.myList || "My Basket";
 
+  // Payment method for delivery orders: "cash" (default) or "card",
+  // both paid at the door. Persisted next to the cart so the choice
+  // survives reloads, and read at order time into the WhatsApp
+  // message so the branch knows whether to send the card terminal.
+  const PAYMENT_STORAGE_KEY = "ulas_balik_payment_method";
+  const [paymentMethod, setPaymentMethodState] = useState("cash");
+  useEffect(() => {
+    try {
+      const saved = localStorage.getItem(PAYMENT_STORAGE_KEY);
+      if (saved === "cash" || saved === "card") {
+        requestAnimationFrame(() => setPaymentMethodState(saved));
+      }
+    } catch {}
+  }, []);
+  // Persist on change only (in the setter, not an effect) so the
+  // initial "cash" state can never overwrite a saved choice.
+  const setPaymentMethod = (value) => {
+    setPaymentMethodState(value);
+    try {
+      localStorage.setItem(PAYMENT_STORAGE_KEY, value);
+    } catch {}
+  };
+
+  // Delivery address (mandatory for WhatsApp orders): free-form —
+  // name, full address details, optional note. No district list and
+  // no minimum order (owner ruling 2026-12-02). The whole form is
+  // persisted next to the cart so returning customers are prefilled;
+  // every keystroke saves. No phone field: the order arrives from
+  // the customer's own WhatsApp, so the branch already has the number.
+  const ADDRESS_STORAGE_KEY = "ulas_balik_address";
+  const EMPTY_ADDRESS = { name: "", address: "", note: "" };
+  const [address, setAddressState] = useState(EMPTY_ADDRESS);
+  const [orderAttempted, setOrderAttempted] = useState(false);
+  // "Add my location to the order" opt-in: OFF by default and never
+  // persisted — sharing a live pin is a per-order consent.
+  const [addLocation, setAddLocation] = useState(false);
+  // Spinner state for the WhatsApp CTA while it runs the position
+  // capture for the location opt-in (sending waits for the capture).
+  const [orderLocating, setOrderLocating] = useState(false);
+  const formSectionRef = useRef(null);
+  const nameInputRef = useRef(null);
+  const addressInputRef = useRef(null);
+  const branchSectionRef = useRef(null);
+
+  useEffect(() => {
+    try {
+      const saved = JSON.parse(localStorage.getItem(ADDRESS_STORAGE_KEY) || "null");
+      if (saved && typeof saved === "object") {
+        requestAnimationFrame(() =>
+          setAddressState({
+            name: saved.name || "",
+            address: saved.address || "",
+            note: saved.note || "",
+          })
+        );
+      }
+    } catch {}
+  }, []);
+
+  // Persist in the setter (same pattern as the payment method) so the
+  // initial empty state can never overwrite a saved address on mount.
+  const setAddress = (patch) => {
+    setAddressState((prev) => {
+      const next = { ...prev, ...patch };
+      try {
+        localStorage.setItem(ADDRESS_STORAGE_KEY, JSON.stringify(next));
+      } catch {}
+      return next;
+    });
+  };
+
+  const addressErrors = {
+    name: !address.name.trim(),
+    address: !address.address.trim(),
+  };
+  const addressComplete = !addressErrors.name && !addressErrors.address;
+  const branchMissing = !orderBranch;
+
+  // WhatsApp checkout: structured, always-Turkish order message built
+  // from the cart with the order data's ₺ prices, routed to the
+  // chosen branch's WhatsApp number. Null while prices load, if the
+  // branch is unchosen, or if any price is unavailable — in those
+  // cases the button stays disabled instead of sending a broken order.
+  // The args are kept in one object so the location opt-in can rebuild
+  // the identical message with a maps link appended at send time.
+  const waOrderArgs = {
+    cart,
+    getItemName: (id) =>
+      ORDER_ITEMS_BY_ID[id]?.name.tr || menuTranslations["tr"]?.items?.[id]?.name || id,
+    getPrice: (item) => ORDER_ITEMS_BY_ID[item.id]?.price ?? getLivePrice(item),
+    branch: orderBranch,
+    paymentMethod,
+    delivery: {
+      name: address.name.trim(),
+      address: address.address.trim(),
+      note: address.note.trim(),
+    },
+    langLabel: LANG_NAMES_TR[lang] || lang,
+  };
+  const whatsappUrl = pricesLoading ? null : buildWhatsAppOrderUrl(waOrderArgs);
+
+  // A failed order attempt takes the customer to the problem: branch
+  // picker first (it sits above the form), then the first empty field.
+  const revealProblem = () => {
+    if (branchMissing) {
+      branchSectionRef.current?.scrollIntoView({ behavior: "smooth", block: "center" });
+      return;
+    }
+    formSectionRef.current?.scrollIntoView({ behavior: "smooth", block: "center" });
+    setTimeout(() => {
+      if (addressErrors.name) nameInputRef.current?.focus({ preventScroll: true });
+      else if (addressErrors.address) addressInputRef.current?.focus({ preventScroll: true });
+    }, 400);
+  };
+
+  const handleOrderClick = (e) => {
+    if (orderLocating) {
+      e.preventDefault();
+      return;
+    }
+    if (branchMissing || !addressComplete) {
+      e.preventDefault();
+      setOrderAttempted(true);
+      revealProblem();
+      return;
+    }
+    trackEvent("whatsapp_order_click", {
+      event_category: "order",
+      event_label: "cart_drawer_checkout",
+      items_count: cartCount,
+      branch: orderBranch,
+    });
+    // Location opt-in: sending waits for one accuracy-gated capture,
+    // then the message goes out with a Google Maps link appended. A
+    // blank tab is opened NOW, inside the tap gesture, so popup
+    // blockers don't eat it while the capture runs; it is pointed at
+    // the final URL once the fix resolves. A failed/denied capture
+    // sends the plain order instead — the pin is a bonus, never a
+    // blocker, and no error reaches the message.
+    if (addLocation) {
+      e.preventDefault();
+      setOrderLocating(true);
+      const pendingTab = window.open("about:blank", "_blank");
+      captureAccuratePosition()
+        .then((fix) => {
+          const url =
+            (fix
+              ? buildWhatsAppOrderUrl({
+                  ...waOrderArgs,
+                  location: { lat: fix.latitude, lng: fix.longitude },
+                })
+              : null) || whatsappUrl;
+          if (pendingTab) {
+            pendingTab.location = url;
+          } else {
+            window.location.href = url;
+          }
+        })
+        .finally(() => setOrderLocating(false));
+    }
+  };
+
+  const inputClass = (hasError) =>
+    `w-full rounded-xl border bg-white px-3.5 py-2.5 text-sm text-[#2E3B44] placeholder:text-[#53636E]/70 outline-none transition-colors focus:border-[#0C96DF] ${
+      hasError ? "border-[#D15015]" : "border-[#D6EBF5]"
+    }`;
+
   const isMounted = useMounted();
   if (!isMounted) return null;
-
-  const cihangirBranch = ULAS_CONFIG.branches.cihangir;
-  const maslakBranch = ULAS_CONFIG.branches.maslak;
 
   return (
     <>
@@ -74,12 +315,12 @@ export default function OrderFlow() {
           onClick={() => setIsCartOpen(true)}
           className={`fixed bottom-16 ${
             isRTL ? "left-4 sm:left-6" : "right-4 sm:right-6"
-          } z-[99990] flex items-center gap-2.5 bg-[#06384E] text-white ps-3 pe-4 py-2 rounded-2xl shadow-[0_10px_28px_rgba(8, 42, 58,0.45)] hover:scale-103 active:scale-95 transition-all duration-200 border-2 border-[#D6EBF5] cursor-pointer group ${
+          } z-[99990] flex items-center gap-2.5 bg-[#06384E] text-white ps-3 pe-4 py-2 rounded-2xl shadow-[0_10px_28px_rgba(8,42,58,0.45)] hover:scale-103 active:scale-95 transition-all duration-200 border-2 border-[#D6EBF5] cursor-pointer group ${
             cartPulse ? "animate-bounce" : ""
           }`}
           aria-label={listTitle}
         >
-          {/* Coral Icon Box with Count Badge */}
+          {/* Azure Icon Box with Count Badge */}
           <div className="relative w-9 h-9 rounded-xl bg-[#0C96DF] flex items-center justify-center text-white shadow-xs shrink-0 group-hover:bg-[#0C96DF] transition-colors">
             <ShoppingBag size={18} />
             <span className="absolute -top-1.5 -end-1.5 min-w-[19px] h-[19px] px-1 rounded-full bg-[#F4F9FB] text-[#2E3B44] text-[10px] font-black flex items-center justify-center border border-[#2E3B44] shadow-2xs">
@@ -152,123 +393,261 @@ export default function OrderFlow() {
               </button>
             </div>
 
-            {/* Waiter / Table Order Banner */}
-            <div className="bg-[#F4F9FB] border-b border-[#D6EBF5] px-4 py-2.5 flex items-center justify-center gap-2 text-center shrink-0">
-              <PiFishSimpleDuotone size={15} className="text-[#0C96DF] shrink-0" />
-              <p
-                className="font-extrabold text-xs text-[#2E3B44] leading-snug"
-                style={{ fontFamily: "var(--font-cairo)" }}
-              >
-                {waiterText}
-              </p>
-            </div>
-
-            {/* Basket Items List */}
-            <div className="flex-1 overflow-y-auto no-scrollbar px-3.5 sm:px-4 py-3.5 space-y-2.5">
-              {cart.length === 0 ? (
-                <div className="flex flex-col items-center justify-center py-16 text-center bg-[#F4F9FB] rounded-2xl border border-[#D6EBF5] p-6">
-                  <div className="w-16 h-16 rounded-full bg-[#E7F3F9] border border-[#D6EBF5] flex items-center justify-center mb-3">
-                    <Utensils size={26} className="text-[#0C96DF]" />
-                  </div>
-                  <p className="text-[#2E3B44] font-extrabold text-sm mb-1">
-                    {labels.empty || (lang === "ar" ? "سلتك فارغة حالياً" : "Sepetiniz şu an boş")}
-                  </p>
-                  <p className="text-xs text-[#53636E]">
-                    {lang === "ar"
-                      ? "أضف أطباقك المفضلة من القائمة باستخدام زر (+)"
-                      : "Menüden (+) butonuna dokunarak lezzetleri ekleyebilirsiniz."}
-                  </p>
+            {/* Scrollable Body: Branch → Items → Delivery Form */}
+            <div className="flex-1 overflow-y-auto no-scrollbar">
+              {/* Branch Selector — the customer chooses the branch
+                  first; the choice routes the WhatsApp order and can
+                  be changed any time before sending (the cart is
+                  never cleared by switching). */}
+              <div ref={branchSectionRef} className="px-3.5 sm:px-4 pt-3.5">
+                <p
+                  className="text-xs font-black text-[#2E3B44] mb-2 flex items-center gap-1.5"
+                  style={{ fontFamily: "var(--font-cairo)" }}
+                >
+                  <MapPin size={14} className="text-[#0C96DF]" />
+                  {ui.chooseBranch || "Şubenizi Seçin"}
+                </p>
+                <div className="grid grid-cols-2 gap-2">
+                  {BRANCHES.map((b) => {
+                    const selected = orderBranch === b.id;
+                    return (
+                      <button
+                        key={b.id}
+                        onClick={() => setOrderBranch(b.id)}
+                        aria-pressed={selected}
+                        className={`py-2.5 px-3 rounded-xl border text-sm font-extrabold transition-colors cursor-pointer ${
+                          selected
+                            ? "bg-[#0C96DF] border-[#0C96DF] text-white"
+                            : "bg-white border-[#D6EBF5] text-[#2E3B44] hover:border-[#0C96DF]"
+                        }`}
+                        style={{ fontFamily: "var(--font-cairo)" }}
+                      >
+                        {b.label}
+                      </button>
+                    );
+                  })}
                 </div>
-              ) : (
-                cart.map((item) => {
-                  const name =
-                    menuT?.items?.[item.id]?.name ||
-                    item?.name?.[lang] ||
-                    item?.name?.tr ||
-                    item.id;
-                  const price = getLivePrice(item);
-                  const itemSubtotal = price !== null ? price * item.qty : null;
+                {orderAttempted && branchMissing && (
+                  <p className="mt-2 text-[11px] font-bold text-[#D15015] flex items-center gap-1">
+                    <AlertCircle size={13} />
+                    {ui.branchRequired || "Sipariş için önce şubenizi seçin"}
+                  </p>
+                )}
+              </div>
 
-                  return (
-                    <div
-                      key={item.id}
-                      className="flex items-center gap-3 p-3 rounded-2xl bg-[#F4F9FB] border border-[#D6EBF5] shadow-2xs hover:border-[#90C6DF]/50 transition-colors"
-                    >
-                      {/* Ceramic Plate / Dish Thumbnail */}
-                      {item.image ? (
-                        <div className="w-13 h-13 rounded-xl overflow-hidden shrink-0 relative bg-white border border-[#D6EBF5]">
-                          <Image
-                            src={item.image}
-                            alt={name}
-                            fill
-                            style={{ objectFit: "cover" }}
-                            sizes="52px"
-                          />
-                        </div>
-                      ) : (
-                        <div className="w-13 h-13 rounded-xl bg-[#06384E] border border-[#D6EBF5] flex flex-col items-center justify-center shrink-0 text-[#F4F9FB]">
-                          <CategoryIcon
-                            id={item.category || "izgaralar"}
-                            size={22}
-                            className="text-[#F4F9FB]"
-                          />
-                        </div>
-                      )}
+              {/* Basket Items List */}
+              <div className="px-3.5 sm:px-4 py-3.5 space-y-2.5">
+                {cart.length === 0 ? (
+                  <div className="flex flex-col items-center justify-center py-16 text-center bg-[#F4F9FB] rounded-2xl border border-[#D6EBF5] p-6">
+                    <div className="w-16 h-16 rounded-full bg-[#E7F3F9] border border-[#D6EBF5] flex items-center justify-center mb-3">
+                      <Utensils size={26} className="text-[#0C96DF]" />
+                    </div>
+                    <p className="text-[#2E3B44] font-extrabold text-sm mb-1">
+                      {labels.empty || (lang === "ar" ? "سلتك فارغة حالياً" : "Sepetiniz şu an boş")}
+                    </p>
+                    <p className="text-xs text-[#53636E]">
+                      {lang === "ar"
+                        ? "أضف أطباقك المفضلة من القائمة باستخدام زر (+)"
+                        : "Menüden (+) butonuna dokunarak lezzetleri ekleyebilirsiniz."}
+                    </p>
+                  </div>
+                ) : (
+                  cart.map((item) => {
+                    const orderItem = ORDER_ITEMS_BY_ID[item.id];
+                    const name = orderItem
+                      ? getOrderItemName(orderItem, lang, menuTranslations[lang], menuTranslations.en)
+                      : menuT?.items?.[item.id]?.name || item.id;
+                    const unitPrice = orderItem ? orderItem.price : getLivePrice(item);
+                    const itemSubtotal = unitPrice != null ? unitPrice * item.qty : null;
+                    const image = orderItem?.image || item.image;
 
-                      {/* Dish Name & Sea-Glass Price Pill */}
-                      <div className="flex-1 min-w-0 text-start">
-                        <p
-                          className="text-sm font-black text-[#2E3B44] truncate"
-                          style={{ fontFamily: "var(--font-cairo)" }}
-                        >
-                          {name}
-                        </p>
+                    return (
+                      <div
+                        key={item.id}
+                        className="flex items-center gap-3 p-3 rounded-2xl bg-[#F4F9FB] border border-[#D6EBF5] shadow-2xs hover:border-[#90C6DF]/50 transition-colors"
+                      >
+                        {/* Dish Thumbnail / Category Plate */}
+                        {image ? (
+                          <div className="w-13 h-13 rounded-xl overflow-hidden shrink-0 relative bg-white border border-[#D6EBF5]">
+                            <Image
+                              src={image}
+                              alt={name}
+                              fill
+                              style={{ objectFit: "cover" }}
+                              sizes="52px"
+                            />
+                          </div>
+                        ) : (
+                          <div className="w-13 h-13 rounded-xl bg-[#06384E] border border-[#D6EBF5] flex flex-col items-center justify-center shrink-0 text-[#F4F9FB]">
+                            <CategoryIcon
+                              id={orderItem?.categoryId || item.category || "izgaralar"}
+                              size={22}
+                              className="text-[#F4F9FB]"
+                            />
+                          </div>
+                        )}
 
-                        <div className="mt-1 flex items-center gap-2">
-                          {pricesLoading && itemSubtotal == null ? (
-                            <span className="text-[11px] text-[#0C96DF] animate-pulse">...</span>
-                          ) : itemSubtotal == null ? (
-                            <span className="inline-flex px-2 py-0.5 rounded-md bg-[#D6EBF5] text-[#D15015] text-[11px] font-black">
-                              — {symbol}
-                            </span>
-                          ) : (
-                            <span
-                              className="inline-flex px-2.5 py-0.5 rounded-md bg-[#D6EBF5] text-[#D15015] text-xs font-black"
-                              style={{ fontFamily: "var(--font-inter)" }}
-                            >
-                              {convertPrice(itemSubtotal)} {symbol}
+                        {/* Dish Name, Portion & Price */}
+                        <div className="flex-1 min-w-0 text-start">
+                          <p
+                            className="text-sm font-black text-[#2E3B44] truncate"
+                            style={{ fontFamily: "var(--font-cairo)" }}
+                          >
+                            {name}
+                          </p>
+                          {orderItem?.portion && (
+                            <span className="text-[10px] font-semibold text-[#53636E]">
+                              {orderItem.portion}
                             </span>
                           )}
+
+                          <div className="mt-1 flex items-center gap-2">
+                            {pricesLoading && itemSubtotal == null ? (
+                              <span className="text-[11px] text-[#0C96DF] animate-pulse">...</span>
+                            ) : itemSubtotal == null ? (
+                              <span className="inline-flex px-2 py-0.5 rounded-md bg-[#D6EBF5] text-[#D15015] text-[11px] font-black">
+                                — {symbol}
+                              </span>
+                            ) : (
+                              <span
+                                className="inline-flex px-2.5 py-0.5 rounded-md bg-[#D6EBF5] text-[#D15015] text-xs font-black"
+                                style={{ fontFamily: "var(--font-inter)" }}
+                              >
+                                {convertPrice(itemSubtotal)} {symbol}
+                              </span>
+                            )}
+                          </div>
+                        </div>
+
+                        {/* Quantity Stepper (`- qty +`) */}
+                        <div className="flex items-center gap-1.5 shrink-0 bg-white rounded-xl p-1 border border-[#D6EBF5] shadow-2xs">
+                          <button
+                            onClick={() => removeFromCart(item.id)}
+                            className="w-7 h-7 rounded-lg bg-[#F4F9FB] flex items-center justify-center text-[#2E3B44] hover:bg-[#0C96DF] hover:text-white transition-colors cursor-pointer"
+                            aria-label="Decrease quantity"
+                          >
+                            {item.qty === 1 ? <Trash2 size={13} /> : <Minus size={13} />}
+                          </button>
+                          <span className="w-5 text-center text-xs font-black text-[#2E3B44]">
+                            {item.qty}
+                          </span>
+                          <button
+                            onClick={() => addToCart(orderItem || item)}
+                            className="w-7 h-7 rounded-lg bg-[#0C96DF] flex items-center justify-center text-white hover:bg-[#104760] transition-colors cursor-pointer"
+                            aria-label="Increase quantity"
+                          >
+                            <Plus size={13} />
+                          </button>
                         </div>
                       </div>
+                    );
+                  })
+                )}
+              </div>
 
-                      {/* Quantity Stepper (`- qty +`) */}
-                      <div className="flex items-center gap-1.5 shrink-0 bg-white rounded-xl p-1 border border-[#D6EBF5] shadow-2xs">
-                        <button
-                          onClick={() => removeFromCart(item.id)}
-                          className="w-7 h-7 rounded-lg bg-[#F4F9FB] flex items-center justify-center text-[#2E3B44] hover:bg-[#0C96DF] hover:text-white transition-colors cursor-pointer"
-                          aria-label="Decrease quantity"
-                        >
-                          {item.qty === 1 ? <Trash2 size={13} /> : <Minus size={13} />}
-                        </button>
-                        <span className="w-5 text-center text-xs font-black text-[#2E3B44]">
-                          {item.qty}
-                        </span>
-                        <button
-                          onClick={() => addToCart(item)}
-                          className="w-7 h-7 rounded-lg bg-[#0C96DF] flex items-center justify-center text-white hover:bg-[#104760] transition-colors cursor-pointer"
-                          aria-label="Increase quantity"
-                        >
-                          <Plus size={13} />
-                        </button>
-                      </div>
+              {/* Delivery Form (only meaningful with items in the cart) */}
+              {cart.length > 0 && (
+                <div ref={formSectionRef} className="px-3.5 sm:px-4 pb-4 space-y-3">
+                  <p
+                    className="text-xs font-black text-[#2E3B44] flex items-center gap-1.5"
+                    style={{ fontFamily: "var(--font-cairo)" }}
+                  >
+                    <PiFishSimpleDuotone size={15} className="text-[#0C96DF]" />
+                    {ui.deliveryTitle || "Teslimat Bilgileri"}
+                  </p>
+
+                  <div>
+                    <label className="block text-[11px] font-bold text-[#53636E] mb-1">
+                      {ui.nameLabel || "Adınız Soyadınız"}
+                    </label>
+                    <input
+                      ref={nameInputRef}
+                      type="text"
+                      value={address.name}
+                      onChange={(e) => setAddress({ name: e.target.value })}
+                      placeholder={ui.namePlaceholder || ""}
+                      className={inputClass(orderAttempted && addressErrors.name)}
+                    />
+                  </div>
+
+                  <div>
+                    <label className="block text-[11px] font-bold text-[#53636E] mb-1">
+                      {ui.addressLabel || "Teslimat Adresi"}
+                    </label>
+                    <textarea
+                      ref={addressInputRef}
+                      value={address.address}
+                      onChange={(e) => setAddress({ address: e.target.value })}
+                      placeholder={ui.addressPlaceholder || ""}
+                      rows={3}
+                      className={`${inputClass(orderAttempted && addressErrors.address)} resize-none`}
+                    />
+                  </div>
+
+                  <div>
+                    <label className="block text-[11px] font-bold text-[#53636E] mb-1">
+                      {ui.noteLabel || "Sipariş Notu (isteğe bağlı)"}
+                    </label>
+                    <input
+                      type="text"
+                      value={address.note}
+                      onChange={(e) => setAddress({ note: e.target.value })}
+                      placeholder={ui.notePlaceholder || ""}
+                      className={inputClass(false)}
+                    />
+                  </div>
+
+                  {/* Payment Method — both options are paid at the door */}
+                  <div>
+                    <label className="block text-[11px] font-bold text-[#53636E] mb-1">
+                      {ui.paymentLabel || "Ödeme Yöntemi"}
+                    </label>
+                    <div className="grid grid-cols-2 gap-2">
+                      <button
+                        onClick={() => setPaymentMethod("cash")}
+                        aria-pressed={paymentMethod === "cash"}
+                        className={`py-2.5 px-3 rounded-xl border text-xs font-extrabold flex items-center justify-center gap-1.5 transition-colors cursor-pointer ${
+                          paymentMethod === "cash"
+                            ? "bg-[#06384E] border-[#06384E] text-white"
+                            : "bg-white border-[#D6EBF5] text-[#2E3B44] hover:border-[#0C96DF]"
+                        }`}
+                      >
+                        <Cash size={15} />
+                        {ui.payCash || "Kapıda Nakit"}
+                      </button>
+                      <button
+                        onClick={() => setPaymentMethod("card")}
+                        aria-pressed={paymentMethod === "card"}
+                        className={`py-2.5 px-3 rounded-xl border text-xs font-extrabold flex items-center justify-center gap-1.5 transition-colors cursor-pointer ${
+                          paymentMethod === "card"
+                            ? "bg-[#06384E] border-[#06384E] text-white"
+                            : "bg-white border-[#D6EBF5] text-[#2E3B44] hover:border-[#0C96DF]"
+                        }`}
+                      >
+                        <CreditCard size={15} />
+                        {ui.payCard || "Kapıda Kart"}
+                      </button>
                     </div>
-                  );
-                })
+                  </div>
+
+                  {/* Location Opt-In */}
+                  <label className="flex items-center gap-2.5 p-3 rounded-xl bg-[#F4F9FB] border border-[#D6EBF5] cursor-pointer">
+                    <input
+                      type="checkbox"
+                      checked={addLocation}
+                      onChange={(e) => setAddLocation(e.target.checked)}
+                      className="w-4 h-4 accent-[#0C96DF]"
+                    />
+                    <CurrentLocation size={16} className="text-[#0C96DF] shrink-0" />
+                    <span className="text-xs font-bold text-[#2E3B44]">
+                      {ui.addLocation || "Konumumu siparişe ekle"}
+                    </span>
+                  </label>
+                </div>
               )}
             </div>
 
-            {/* Basket Footer — Total Summary & Branch Order Actions */}
+            {/* Basket Footer — Total & WhatsApp Order Action */}
             {cart.length > 0 && (
               <div className="px-4 py-4 border-t border-[#D6EBF5] bg-[#F4F9FB] space-y-2.5 shrink-0">
                 {/* Estimated Total Box */}
@@ -290,52 +669,38 @@ export default function OrderFlow() {
                   </span>
                 </div>
 
-                {/* Maslak 1453 Confirmed Phone Call Button */}
+                {/* WhatsApp Order Button — the label itself says what
+                    is missing (branch / address) until the order is
+                    ready; while the location capture runs it shows
+                    the locating state instead. */}
                 <a
-                  href={maslakBranch.phoneHref}
-                  className="w-full py-3 px-4 rounded-xl bg-[#0C96DF] hover:bg-[#104760] text-white font-extrabold text-xs sm:text-sm tracking-wide flex items-center justify-between transition-colors shadow-sm"
+                  href={whatsappUrl || "#"}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={handleOrderClick}
+                  aria-disabled={!whatsappUrl && !orderLocating}
+                  className={`w-full py-3.5 px-4 rounded-xl font-extrabold text-sm tracking-wide flex items-center justify-center gap-2.5 transition-colors shadow-sm ${
+                    whatsappUrl || orderLocating
+                      ? "bg-[#25D366] hover:bg-[#1EB856] text-white"
+                      : "bg-[#25D366]/50 text-white cursor-pointer"
+                  }`}
+                  style={{ fontFamily: "var(--font-cairo)" }}
                 >
-                  <span className="flex items-center gap-2">
-                    <PhoneCall size={16} />
-                    <span>Maslak 1453 Şube Sipariş</span>
-                  </span>
-                  <span className="font-mono text-xs bg-white/20 px-2.5 py-0.5 rounded-lg font-bold">
-                    {maslakBranch.confirmedPhone}
+                  {orderLocating ? (
+                    <Loader2 size={20} className="animate-spin shrink-0" />
+                  ) : (
+                    <WhatsAppIcon size={20} />
+                  )}
+                  <span>
+                    {orderLocating
+                      ? ui.locating || "Konum alınıyor…"
+                      : branchMissing
+                      ? ui.branchRequired || "Sipariş için önce şubenizi seçin"
+                      : !addressComplete
+                      ? ui.addAddressFirst || "Önce adres bilgilerinizi ekleyin"
+                      : ui.sendWhatsApp || "WhatsApp ile Sipariş Ver"}
                   </span>
                 </a>
-
-                {/* Cihangir Branch Phone Status */}
-                {cihangirBranch.phoneHref ? (
-                  <a
-                    href={cihangirBranch.phoneHref}
-                    className="w-full py-3 px-4 rounded-xl bg-[#0C96DF] hover:bg-[#06384E] text-white font-extrabold text-xs sm:text-sm tracking-wide flex items-center justify-between transition-colors shadow-sm"
-                  >
-                    <span className="flex items-center gap-2">
-                      <PhoneCall size={16} />
-                      <span>Cihangir Şube Sipariş</span>
-                    </span>
-                    <span className="font-mono text-xs bg-white/20 px-2.5 py-0.5 rounded-lg font-bold">
-                      {cihangirBranch.confirmedPhone}
-                    </span>
-                  </a>
-                ) : (
-                  <div className="p-2.5 rounded-xl bg-white border border-dashed border-[#90C6DF]/40 text-[11px] text-[#53636E] flex items-start gap-2 text-start">
-                    <Info size={14} className="text-[#0C96DF] shrink-0 mt-0.5" />
-                    <div className="leading-snug">
-                      <span className="font-bold text-[#2E3B44] block">
-                        {lang === "ar"
-                          ? "فرع جيهانغير (بانتظار تأكيد الرقم النهائي):"
-                          : lang === "tr"
-                          ? "Cihangir Şube (Numara Teyit Bekliyor):"
-                          : "Cihangir Branch (Phone Pending Confirmation):"}
-                      </span>
-                      <span>
-                        Google: {cihangirBranch.unconfirmedPhones.googleAndDelivery} • Instagram:{" "}
-                        {cihangirBranch.unconfirmedPhones.instagramBio}
-                      </span>
-                    </div>
-                  </div>
-                )}
 
                 {/* Clear Basket Action */}
                 <div className="flex items-center justify-between pt-1 px-1">

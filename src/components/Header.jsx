@@ -13,6 +13,7 @@ import {
   TbInfoCircle as Info,
   TbPhone as Phone,
   TbMapPin as MapPin,
+  TbShoppingBag as ShoppingBag,
 } from "react-icons/tb";
 
 export default function Header() {
@@ -33,6 +34,11 @@ export default function Header() {
       if (lang === "ar") return "قائمة الطعام";
       if (lang === "tr") return "Menü";
       return t.menu || "Menu";
+    }
+    if (key === "order") {
+      if (lang === "ar") return "اطلب أونلاين";
+      if (lang === "tr") return "Online Sipariş";
+      return t.orderOnline || "Order Online";
     }
     if (key === "about") {
       if (lang === "ar") return "من نحن";
@@ -188,6 +194,14 @@ export default function Header() {
                     >
                       <BookOpen size={18} weight="duotone" className="text-[#0C96DF]" />
                       <span style={{ fontFamily: "var(--font-cairo)" }}>{getNavLabel("menu")}</span>
+                    </Link>
+                    <Link
+                      href={`${prefix}/siparis`}
+                      onClick={() => setIsMenuOpen(false)}
+                      className="px-4 py-2.5 flex items-center gap-3 text-xs font-bold text-[#2E3B44] hover:bg-[#E7F3F9] transition-colors"
+                    >
+                      <ShoppingBag size={18} weight="duotone" className="text-[#0C96DF]" />
+                      <span style={{ fontFamily: "var(--font-cairo)" }}>{getNavLabel("order")}</span>
                     </Link>
                     <Link
                       href={`${prefix}/about`}

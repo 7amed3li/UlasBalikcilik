@@ -139,5 +139,26 @@
   "backToMenu": "Back to Menu",
   "myList": "My List",
   "showWaiter": "Show this list to the waiter to order",
-  "estimatedTotal": "Estimated Total:"
+  "estimatedTotal": "Estimated Total:",
+  "orderOnline": "Order Online",
+  "orderUi":   {
+    "pageTitle": "Online Order",
+    "pageIntro": "Choose your branch, add your dishes, and send your order via WhatsApp.",
+    "chooseBranch": "Choose Your Branch",
+    "branchRequired": "Please choose your branch first",
+    "deliveryTitle": "Delivery Details",
+    "nameLabel": "Full Name",
+    "namePlaceholder": "Your name",
+    "addressLabel": "Delivery Address",
+    "addressPlaceholder": "Neighbourhood, street, building no, floor, flat…",
+    "noteLabel": "Order Note (optional)",
+    "notePlaceholder": "Anything to add…",
+    "paymentLabel": "Payment Method",
+    "payCash": "Cash at the Door",
+    "payCard": "Card at the Door",
+    "addLocation": "Add my location to the order",
+    "locating": "Locating…",
+    "sendWhatsApp": "Order via WhatsApp",
+    "addAddressFirst": "Add your address details first"
+  }
 }

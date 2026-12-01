@@ -139,5 +139,26 @@
   "backToMenu": "Retour au Menu",
   "myList": "Ma Liste",
   "showWaiter": "Présentez cette liste au serveur pour commander",
-  "estimatedTotal": "Total Estimé :"
+  "estimatedTotal": "Total Estimé :",
+  "orderOnline": "Commander en ligne",
+  "orderUi":   {
+    "pageTitle": "Commande en ligne",
+    "pageIntro": "Choisissez votre succursale, ajoutez vos plats et envoyez votre commande via WhatsApp.",
+    "chooseBranch": "Choisissez votre succursale",
+    "branchRequired": "Veuillez d'abord choisir votre succursale",
+    "deliveryTitle": "Détails de livraison",
+    "nameLabel": "Nom complet",
+    "namePlaceholder": "Votre nom",
+    "addressLabel": "Adresse de livraison",
+    "addressPlaceholder": "Quartier, rue, n° de bâtiment, étage, appartement…",
+    "noteLabel": "Note de commande (facultatif)",
+    "notePlaceholder": "Quelque chose à ajouter…",
+    "paymentLabel": "Mode de paiement",
+    "payCash": "Espèces à la livraison",
+    "payCard": "Carte à la livraison",
+    "addLocation": "Ajouter ma position à la commande",
+    "locating": "Localisation…",
+    "sendWhatsApp": "Commander via WhatsApp",
+    "addAddressFirst": "Ajoutez d'abord votre adresse"
+  }
 }

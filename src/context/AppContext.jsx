@@ -23,6 +23,7 @@ const HARDCODED_FALLBACK = {
 
 const RATES_STORAGE_KEY = "app_last_rates";
 const CART_STORAGE_KEY = "ulas_balik_cart";
+const BRANCH_STORAGE_KEY = "ulas_balik_branch";
 const REFRESH_INTERVAL_MS = 5 * 60 * 1000; // Refresh every 5 minutes
 
 // Load the last successfully fetched rates from localStorage
@@ -72,6 +73,11 @@ export function AppProvider({ children }) {
   // CART STATE
   // ═══════════════════════════════════════════
   const [cart, setCart] = useState([]);
+  // Online-order branch: the customer chooses Cihangir or Maslak 1453
+  // first; the choice routes the WhatsApp order to that branch's own
+  // number. Persisted next to the cart. Changing the branch NEVER
+  // touches the cart (owner ruling 2026-12-02).
+  const [orderBranch, setOrderBranchState] = useState(null);
   const [isCartOpen, setIsCartOpen] = useState(false);
   const [cartPulse, setCartPulse] = useState(false);
   const [orderStatus, setOrderStatus] = useState("idle"); // "idle" | "sent"
@@ -127,6 +133,16 @@ export function AppProvider({ children }) {
       /* ignore parse errors */
     }
 
+    // Load the saved order branch (if the customer chose one before)
+    try {
+      const savedBranch = localStorage.getItem(BRANCH_STORAGE_KEY);
+      if (savedBranch === "cihangir" || savedBranch === "maslak") {
+        requestAnimationFrame(() => setOrderBranchState(savedBranch));
+      }
+    } catch (_) {
+      /* ignore parse errors */
+    }
+
     const lastKnown = getLastKnownRates();
     if (lastKnown) {
       requestAnimationFrame(() => {
@@ -169,6 +185,19 @@ export function AppProvider({ children }) {
     setLang(newLang);
     localStorage.setItem("app_lang", newLang);
   };
+
+  // Persist in the setter (not an effect) so the initial null state
+  // can never overwrite a saved branch before it loads. The cart is
+  // deliberately untouched here.
+  const setOrderBranch = useCallback((branch) => {
+    if (branch !== "cihangir" && branch !== "maslak") return;
+    setOrderBranchState(branch);
+    try {
+      localStorage.setItem(BRANCH_STORAGE_KEY, branch);
+    } catch (_) {
+      /* ignore storage errors */
+    }
+  }, []);
 
   const changeCurrency = (newCurrency) => {
     setCurrency(newCurrency);
@@ -340,6 +369,8 @@ export function AppProvider({ children }) {
     convertPrice,
     formatPrice,
     cart,
+    orderBranch,
+    setOrderBranch,
     isCartOpen,
     setIsCartOpen,
     cartCount,

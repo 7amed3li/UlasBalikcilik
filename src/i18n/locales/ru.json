@@ -139,5 +139,26 @@
   "backToMenu": "Назад в меню",
   "myList": "Мой заказ",
   "showWaiter": "Покажите этот список официанту для заказа",
-  "estimatedTotal": "Примерная сумма:"
+  "estimatedTotal": "Примерная сумма:",
+  "orderOnline": "Заказать онлайн",
+  "orderUi":   {
+    "pageTitle": "Онлайн-заказ",
+    "pageIntro": "Выберите филиал, добавьте блюда и отправьте заказ через WhatsApp.",
+    "chooseBranch": "Выберите филиал",
+    "branchRequired": "Сначала выберите филиал",
+    "deliveryTitle": "Данные доставки",
+    "nameLabel": "Имя и фамилия",
+    "namePlaceholder": "Ваше имя",
+    "addressLabel": "Адрес доставки",
+    "addressPlaceholder": "Район, улица, номер дома, этаж, квартира…",
+    "noteLabel": "Примечание к заказу (необязательно)",
+    "notePlaceholder": "Что-нибудь добавить…",
+    "paymentLabel": "Способ оплаты",
+    "payCash": "Наличные при получении",
+    "payCard": "Карта при получении",
+    "addLocation": "Добавить моё местоположение к заказу",
+    "locating": "Определение местоположения…",
+    "sendWhatsApp": "Заказать через WhatsApp",
+    "addAddressFirst": "Сначала укажите адрес"
+  }
 }

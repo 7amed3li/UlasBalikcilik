@@ -139,5 +139,26 @@
   "backToMenu": "العودة للمنيو",
   "myList": "قائمتي",
   "showWaiter": "اعرض هذه القائمة للجرسون لإتمام طلبك",
-  "estimatedTotal": "المجموع التقديري:"
+  "estimatedTotal": "المجموع التقديري:",
+  "orderOnline": "اطلب أونلاين",
+  "orderUi":   {
+    "pageTitle": "الطلب أونلاين",
+    "pageIntro": "اختر الفرع، أضف أطباقك، وأرسل طلبك عبر واتساب.",
+    "chooseBranch": "اختر الفرع",
+    "branchRequired": "يرجى اختيار الفرع أولاً",
+    "deliveryTitle": "بيانات التوصيل",
+    "nameLabel": "الاسم الكامل",
+    "namePlaceholder": "اكتب اسمك",
+    "addressLabel": "عنوان التوصيل",
+    "addressPlaceholder": "الحي، الشارع، رقم البناء، الطابق، الشقة…",
+    "noteLabel": "ملاحظة الطلب (اختياري)",
+    "notePlaceholder": "أي شيء تريد إضافته…",
+    "paymentLabel": "طريقة الدفع",
+    "payCash": "نقداً عند الباب",
+    "payCard": "بطاقة عند الباب",
+    "addLocation": "أضف موقعي إلى الطلب",
+    "locating": "جارٍ تحديد الموقع…",
+    "sendWhatsApp": "اطلب عبر واتساب",
+    "addAddressFirst": "أضف بيانات العنوان أولاً"
+  }
 }

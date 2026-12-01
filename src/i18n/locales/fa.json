@@ -139,5 +139,26 @@
   "backToMenu": "بازگشت به منو",
   "myList": "لیست من",
   "showWaiter": "برای ثبت سفارش این لیست را به گارسون نشان دهید",
-  "estimatedTotal": "مجموع تقریبی:"
+  "estimatedTotal": "مجموع تقریبی:",
+  "orderOnline": "سفارش آنلاین",
+  "orderUi":   {
+    "pageTitle": "سفارش آنلاین",
+    "pageIntro": "شعبه را انتخاب کنید، غذاها را اضافه کنید و سفارش را از طریق واتس‌اپ بفرستید.",
+    "chooseBranch": "شعبه را انتخاب کنید",
+    "branchRequired": "لطفاً ابتدا شعبه را انتخاب کنید",
+    "deliveryTitle": "اطلاعات تحویل",
+    "nameLabel": "نام و نام خانوادگی",
+    "namePlaceholder": "نام شما",
+    "addressLabel": "نشانی تحویل",
+    "addressPlaceholder": "محله، خیابان، شماره ساختمان، طبقه، واحد…",
+    "noteLabel": "یادداشت سفارش (اختیاری)",
+    "notePlaceholder": "موارد دیگر…",
+    "paymentLabel": "روش پرداخت",
+    "payCash": "نقدی هنگام تحویل",
+    "payCard": "کارت هنگام تحویل",
+    "addLocation": "موقعیت من را به سفارش اضافه کن",
+    "locating": "در حال یافتن موقعیت…",
+    "sendWhatsApp": "سفارش از طریق واتس‌اپ",
+    "addAddressFirst": "ابتدا اطلاعات نشانی را وارد کنید"
+  }
 }

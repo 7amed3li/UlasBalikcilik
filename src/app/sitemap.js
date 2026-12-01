@@ -19,6 +19,12 @@ export default async function sitemap() {
       priority: 0.95,
     },
     {
+      url: `${baseUrl}/siparis`,
+      lastModified: currentDate,
+      changeFrequency: "daily",
+      priority: 0.95,
+    },
+    {
       url: `${baseUrl}/about`,
       lastModified: currentDate,
       changeFrequency: "monthly",
@@ -44,6 +50,12 @@ export default async function sitemap() {
         },
         {
           url: `${baseUrl}/${loc}/menu`,
+          lastModified: currentDate,
+          changeFrequency: "daily",
+          priority: 0.9,
+        },
+        {
+          url: `${baseUrl}/${loc}/siparis`,
           lastModified: currentDate,
           changeFrequency: "daily",
           priority: 0.9,

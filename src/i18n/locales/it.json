@@ -139,5 +139,26 @@
   "backToMenu": "Torna al Menu",
   "myList": "La Mia Lista",
   "showWaiter": "Mostra questa lista al cameriere per ordinare",
-  "estimatedTotal": "Totale Stimato:"
+  "estimatedTotal": "Totale Stimato:",
+  "orderOnline": "Ordina online",
+  "orderUi":   {
+    "pageTitle": "Ordine Online",
+    "pageIntro": "Scegli la filiale, aggiungi i tuoi piatti e invia l'ordine tramite WhatsApp.",
+    "chooseBranch": "Scegli la tua filiale",
+    "branchRequired": "Scegli prima la tua filiale",
+    "deliveryTitle": "Dettagli di consegna",
+    "nameLabel": "Nome e cognome",
+    "namePlaceholder": "Il tuo nome",
+    "addressLabel": "Indirizzo di consegna",
+    "addressPlaceholder": "Quartiere, via, numero civico, piano, appartamento…",
+    "noteLabel": "Nota ordine (facoltativo)",
+    "notePlaceholder": "Qualcosa da aggiungere…",
+    "paymentLabel": "Metodo di pagamento",
+    "payCash": "Contanti alla consegna",
+    "payCard": "Carta alla consegna",
+    "addLocation": "Aggiungi la mia posizione all'ordine",
+    "locating": "Localizzazione…",
+    "sendWhatsApp": "Ordina via WhatsApp",
+    "addAddressFirst": "Inserisci prima il tuo indirizzo"
+  }
 }

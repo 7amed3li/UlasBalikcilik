@@ -139,5 +139,26 @@
   "backToMenu": "返回菜单",
   "myList": "我的点单",
   "showWaiter": "点餐时请向服务员出示此清单",
-  "estimatedTotal": "预估总计:"
+  "estimatedTotal": "预估总计:",
+  "orderOnline": "在线订餐",
+  "orderUi":   {
+    "pageTitle": "在线订餐",
+    "pageIntro": "选择分店，添加菜品，并通过 WhatsApp 发送您的订单。",
+    "chooseBranch": "选择分店",
+    "branchRequired": "请先选择分店",
+    "deliveryTitle": "配送信息",
+    "nameLabel": "姓名",
+    "namePlaceholder": "您的姓名",
+    "addressLabel": "配送地址",
+    "addressPlaceholder": "社区、街道、楼号、楼层、门牌…",
+    "noteLabel": "订单备注（可选）",
+    "notePlaceholder": "其他要求…",
+    "paymentLabel": "付款方式",
+    "payCash": "货到现金付款",
+    "payCard": "货到刷卡付款",
+    "addLocation": "将我的位置添加到订单",
+    "locating": "定位中…",
+    "sendWhatsApp": "通过 WhatsApp 下单",
+    "addAddressFirst": "请先填写地址信息"
+  }
 }

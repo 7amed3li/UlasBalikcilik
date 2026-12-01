@@ -139,5 +139,26 @@
   "backToMenu": "Menüye Dön",
   "myList": "Listem",
   "showWaiter": "Siparişinizi vermek için bu listeyi garsona gösterin",
-  "estimatedTotal": "Tahmini Toplam:"
+  "estimatedTotal": "Tahmini Toplam:",
+  "orderOnline": "Online Sipariş",
+  "orderUi":   {
+    "pageTitle": "Online Sipariş",
+    "pageIntro": "Şubenizi seçin, yemeklerinizi ekleyin ve siparişinizi WhatsApp üzerinden gönderin.",
+    "chooseBranch": "Şubenizi Seçin",
+    "branchRequired": "Sipariş için önce şubenizi seçin",
+    "deliveryTitle": "Teslimat Bilgileri",
+    "nameLabel": "Adınız Soyadınız",
+    "namePlaceholder": "Adınızı yazın",
+    "addressLabel": "Teslimat Adresi",
+    "addressPlaceholder": "Mahalle, sokak, bina no, kat, daire…",
+    "noteLabel": "Sipariş Notu (isteğe bağlı)",
+    "notePlaceholder": "Eklemek istedikleriniz…",
+    "paymentLabel": "Ödeme Yöntemi",
+    "payCash": "Kapıda Nakit",
+    "payCard": "Kapıda Kart",
+    "addLocation": "Konumumu siparişe ekle",
+    "locating": "Konum alınıyor…",
+    "sendWhatsApp": "WhatsApp ile Sipariş Ver",
+    "addAddressFirst": "Önce adres bilgilerinizi ekleyin"
+  }
 }

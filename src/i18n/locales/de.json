@@ -139,5 +139,26 @@
   "backToMenu": "Zurück zur Karte",
   "myList": "Meine Auswahl",
   "showWaiter": "Zeigen Sie diese Liste dem Kellner, um zu bestellen",
-  "estimatedTotal": "Geschätzte Summe:"
+  "estimatedTotal": "Geschätzte Summe:",
+  "orderOnline": "Online bestellen",
+  "orderUi":   {
+    "pageTitle": "Online-Bestellung",
+    "pageIntro": "Wählen Sie Ihre Filiale, fügen Sie Ihre Gerichte hinzu und senden Sie Ihre Bestellung per WhatsApp.",
+    "chooseBranch": "Wählen Sie Ihre Filiale",
+    "branchRequired": "Bitte wählen Sie zuerst Ihre Filiale",
+    "deliveryTitle": "Lieferdetails",
+    "nameLabel": "Vollständiger Name",
+    "namePlaceholder": "Ihr Name",
+    "addressLabel": "Lieferadresse",
+    "addressPlaceholder": "Stadtteil, Straße, Hausnummer, Etage, Wohnung…",
+    "noteLabel": "Bestellnotiz (optional)",
+    "notePlaceholder": "Etwas hinzufügen…",
+    "paymentLabel": "Zahlungsart",
+    "payCash": "Bar an der Tür",
+    "payCard": "Karte an der Tür",
+    "addLocation": "Meinen Standort zur Bestellung hinzufügen",
+    "locating": "Standort wird ermittelt…",
+    "sendWhatsApp": "Per WhatsApp bestellen",
+    "addAddressFirst": "Geben Sie zuerst Ihre Adresse ein"
+  }
 }

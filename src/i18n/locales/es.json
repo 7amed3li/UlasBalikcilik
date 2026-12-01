@@ -139,5 +139,26 @@
   "backToMenu": "Volver al Menú",
   "myList": "Mi Pedido",
   "showWaiter": "Muestre esta lista al camarero para pedir",
-  "estimatedTotal": "Total Estimado:"
+  "estimatedTotal": "Total Estimado:",
+  "orderOnline": "Pedir en línea",
+  "orderUi":   {
+    "pageTitle": "Pedido en Línea",
+    "pageIntro": "Elige tu sucursal, añade tus platos y envía tu pedido por WhatsApp.",
+    "chooseBranch": "Elige tu sucursal",
+    "branchRequired": "Primero elige tu sucursal",
+    "deliveryTitle": "Datos de entrega",
+    "nameLabel": "Nombre completo",
+    "namePlaceholder": "Tu nombre",
+    "addressLabel": "Dirección de entrega",
+    "addressPlaceholder": "Barrio, calle, número, piso, apartamento…",
+    "noteLabel": "Nota del pedido (opcional)",
+    "notePlaceholder": "Algo que añadir…",
+    "paymentLabel": "Método de pago",
+    "payCash": "Efectivo a la entrega",
+    "payCard": "Tarjeta a la entrega",
+    "addLocation": "Añadir mi ubicación al pedido",
+    "locating": "Localizando…",
+    "sendWhatsApp": "Pedir por WhatsApp",
+    "addAddressFirst": "Primero añade tu dirección"
+  }
 }

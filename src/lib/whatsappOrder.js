@@ -1,0 +1,113 @@
+// WhatsApp ordering helpers for Ulaş Balıkçılık.
+//
+// The customer chooses a branch first; the choice routes the order to
+// that branch's own WhatsApp number (owner ruling 2026-12-02):
+//   Cihangir    → 0532 452 74 30
+//   Maslak 1453 → +90 501 554 19 20
+export const BRANCH_WHATSAPP_NUMBERS = {
+  cihangir: "905324527430",
+  maslak: "905015541920",
+};
+
+// Branch names as they appear in the (always Turkish) order message.
+export const BRANCH_NAMES_TR = {
+  cihangir: "Cihangir",
+  maslak: "Maslak 1453",
+};
+
+const tryFormatter = new Intl.NumberFormat("tr-TR", {
+  style: "currency",
+  currency: "TRY",
+});
+
+// Prices in the WhatsApp message are always in ₺ (TRY) — the order
+// data (src/data/orderMenu.js) is TRY-denominated and the restaurant
+// settles in lira, regardless of the visitor's display currency.
+export function formatTRY(amount) {
+  return tryFormatter.format(amount);
+}
+
+function waUrl(number, text) {
+  return `https://wa.me/${number}?text=${encodeURIComponent(text)}`;
+}
+
+// The order message is ALWAYS fully Turkish (owner ruling 2026-12-02:
+// the message lands with the kitchen, whatever language the customer
+// browsed the site in) — Turkish dish names, Turkish labels, Turkish
+// payment line. The customer's on-screen UI stays in their language;
+// only this message is forced Turkish. As the very last line it
+// carries exactly one marker of the customer's browsing language:
+// "Dil: <Turkish name of that language>".
+const LABELS_TR = {
+  title: "Yeni Sipariş",
+  branch: "Şube",
+  total: "Toplam",
+  name: "İsim",
+  address: "Adres",
+  note: "Not",
+  payment: "Ödeme",
+  payCashAtDoor: "Kapıda Nakit Ödeme",
+  payCardAtDoor: "Kapıda Kart ile Ödeme",
+};
+
+// Cart checkout link: composes the structured Turkish order message
+// from the cart and routes it to the chosen branch's WhatsApp.
+// - cart: [{ id, qty }] from AppContext
+// - getItemName(id): the TURKISH dish name (orderMenu name.tr)
+// - getPrice(item): TRY unit price from the order data, or null
+// - branch: "cihangir" | "maslak" (required — no branch, no order)
+// - paymentMethod: "cash" | "card" (paid at the door)
+// - delivery: { name, address, note } from the cart's address form.
+//   The note line is emitted only when a note was given. No phone
+//   line is ever emitted: the message arrives from the customer's
+//   own WhatsApp, so the branch already sees the number.
+// - location (optional): { lat, lng } captured from the device when
+//   the customer opts in ("add my location to the order"). Appended
+//   as a Google Maps link with the fixed Turkish label "Konum".
+// - langLabel: Turkish name of the customer's UI language — appended
+//   as the very last line ("Dil: …").
+// Returns null when the cart is empty, the branch is missing, or any
+// price is unavailable, so the caller can hide/disable the button
+// instead of sending a broken order.
+export function buildWhatsAppOrderUrl({ cart, getItemName, getPrice, branch, paymentMethod, delivery, location, langLabel }) {
+  if (!Array.isArray(cart) || cart.length === 0) return null;
+  const number = BRANCH_WHATSAPP_NUMBERS[branch];
+  if (!number) return null;
+
+  const lines = [];
+  let grandTotal = 0;
+  for (const item of cart) {
+    const unitPrice = getPrice(item);
+    if (unitPrice == null) return null;
+    const lineTotal = unitPrice * item.qty;
+    grandTotal += lineTotal;
+    lines.push(`${item.qty} × ${getItemName(item.id)} — ${formatTRY(lineTotal)}`);
+  }
+
+  const contactLines = delivery
+    ? [
+        `${LABELS_TR.name}: ${delivery.name}`,
+        `${LABELS_TR.address}: ${delivery.address}`,
+        ...(delivery.note ? [`${LABELS_TR.note}: ${delivery.note}`] : []),
+      ]
+    : [`${LABELS_TR.name}:`, `${LABELS_TR.address}:`, `${LABELS_TR.note}:`];
+
+  const divider = "———————————";
+  const message = [
+    `*${LABELS_TR.title} — Ulaş Balıkçılık*`,
+    `${LABELS_TR.branch}: ${BRANCH_NAMES_TR[branch]}`,
+    divider,
+    ...lines,
+    divider,
+    `*${LABELS_TR.total}: ${formatTRY(grandTotal)}*`,
+    `${LABELS_TR.payment}: ${paymentMethod === "card" ? LABELS_TR.payCardAtDoor : LABELS_TR.payCashAtDoor}`,
+    "",
+    ...contactLines,
+    ...(location
+      ? [`Konum: https://www.google.com/maps?q=${location.lat.toFixed(6)},${location.lng.toFixed(6)}`]
+      : []),
+    ...(langLabel ? [`Dil: ${langLabel}`] : []),
+  ].join("\n");
+
+  return waUrl(number, message);
+}
