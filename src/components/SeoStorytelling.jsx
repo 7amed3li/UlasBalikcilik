@@ -136,7 +136,7 @@ export default function SeoStorytelling({ locale = 'en' }) {
                     t.storyText1
                   ) : (
                     <>
-                      <span className={`text-5xl font-black text-[#0C96DF] leading-none mt-1 float-left mr-3`} style={{ fontFamily: "var(--font-cairo)" }}>
+                      <span className={`text-5xl font-black text-[#53636E] leading-none mt-1 float-left mr-3`} style={{ fontFamily: "var(--font-cairo)" }}>
                         {t.storyText1.charAt(0)}
                       </span>
                       {t.storyText1.substring(1)}
