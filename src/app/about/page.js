@@ -144,15 +144,17 @@ export default function AboutPage() {
               className="bg-[#F4F9FB] border border-[#D6EBF5] rounded-2xl p-5 shadow-xs flex flex-col justify-between"
             >
               <div>
-                <div className="w-11 h-11 rounded-xl bg-[#06384E] text-white flex items-center justify-center mb-3.5 shadow-2xs">
-                  <CategoryIcon id={item.cat} size={24} className="text-white" />
+                <div className="flex items-center gap-3 mb-2">
+                  <div className="w-11 h-11 shrink-0 rounded-xl bg-[#06384E] text-white flex items-center justify-center shadow-2xs">
+                    <CategoryIcon id={item.cat} size={24} className="text-white" />
+                  </div>
+                  <h2
+                    className="text-base sm:text-lg font-black text-[#2E3B44]"
+                    style={{ fontFamily: "var(--font-cairo)" }}
+                  >
+                    {item.title}
+                  </h2>
                 </div>
-                <h2
-                  className="text-base sm:text-lg font-black text-[#2E3B44] mb-2"
-                  style={{ fontFamily: "var(--font-cairo)" }}
-                >
-                  {item.title}
-                </h2>
                 <p className="text-xs sm:text-sm text-[#53636E] leading-relaxed font-medium">
                   {item.desc}
                 </p>
@@ -186,8 +188,10 @@ export default function AboutPage() {
               const Icon = q.icon;
               return (
                 <div key={i} className="bg-white/75 rounded-xl p-4 border border-[#E7F3F9]">
-                  <Icon size={20} className="text-[#0C96DF] mb-2" />
-                  <h3 className="text-sm font-black text-[#2E3B44] mb-1">{q.title}</h3>
+                  <div className="flex items-center gap-2 mb-1">
+                    <Icon size={20} className="text-[#0C96DF] shrink-0" />
+                    <h3 className="text-sm font-black text-[#2E3B44]">{q.title}</h3>
+                  </div>
                   <p className="text-xs text-[#53636E] leading-relaxed">{q.desc}</p>
                 </div>
               );
