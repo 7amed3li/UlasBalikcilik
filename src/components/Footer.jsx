@@ -72,45 +72,54 @@ export default function Footer() {
       <footer className="relative bg-gradient-to-b from-[#06384E] to-[#082A3A] text-[#F4F9FB] pt-16 pb-32 sm:pb-24 px-5 sm:px-8 border-t border-white/10 select-none">
         <div className="max-w-5xl mx-auto">
           {/* Top Luxury Reservation & Back-to-Top Strip */}
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 pb-12 mb-12 border-b border-white/10 text-start">
-            <div>
-              <p className="lux-kicker text-[#90C6DF] mb-2">
+          <div className="pb-10 mb-10 border-b border-white/10 text-start">
+            <div className="flex items-center justify-between gap-4 mb-3">
+              <p className="lux-kicker text-[#90C6DF]">
                 {lang === "ar"
                   ? "أولاش باليكتشيليك • إسطنبول"
                   : lang === "en"
                   ? "Ulaş Balıkçılık • Istanbul"
                   : "Ulaş Balıkçılık • İstanbul"}
               </p>
-              <h2 className="lux-serif text-3xl sm:text-4xl text-white leading-tight">
+
+              <button
+                type="button"
+                onClick={scrollToTop}
+                aria-label="Back to top"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-white/15 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#D6EBF5]/80 hover:border-[#0C96DF] hover:text-white transition-colors duration-300 cursor-pointer shrink-0"
+              >
+                <ArrowUp size={12} />
+                <span className="hidden sm:inline">
+                  {lang === "ar" ? "الأعلى" : lang === "en" ? "Top" : "Yukarı"}
+                </span>
+              </button>
+            </div>
+
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+              <h2 className="lux-serif text-[clamp(1.75rem,5vw,2.5rem)] text-white leading-[1.15] text-balance max-w-lg">
                 {lang === "ar"
                   ? "احجز طاولتك لمائدة البحر الأسود"
                   : lang === "en"
                   ? "Reserve your table by the Black Sea catch"
                   : "Akşam sofranız için yerinizi ayırtın"}
               </h2>
-            </div>
 
-            <div className="flex items-center gap-3 shrink-0">
-              <button
-                type="button"
-                onClick={() => setResOpen(true)}
-                className="inline-flex items-center justify-center min-h-[44px] px-7 py-3 bg-[#EE7B3F] hover:bg-[#D15015] text-[#06384E] hover:text-white font-bold text-xs uppercase tracking-[0.2em] transition-colors duration-300 cursor-pointer"
-              >
-                {lang === "ar"
-                  ? "احجز طاولة"
-                  : lang === "en"
-                  ? "Reserve a Table"
-                  : "Rezervasyon Yap"}
-              </button>
-
-              <button
-                type="button"
-                onClick={scrollToTop}
-                aria-label="Back to top"
-                className="inline-flex items-center justify-center w-11 h-11 border border-white/20 text-[#D6EBF5] hover:border-[#0C96DF] hover:text-white transition-colors duration-300 cursor-pointer"
-              >
-                <ArrowUp size={16} />
-              </button>
+              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">
+                <button
+                  type="button"
+                  onClick={() => setResOpen(true)}
+                  className="inline-flex items-center justify-center gap-2 min-h-[46px] px-7 py-3 rounded-lg bg-[#EE7B3F] hover:bg-[#D15015] text-[#06384E] hover:text-white font-bold text-xs uppercase tracking-[0.2em] transition-colors duration-300 cursor-pointer shadow-sm"
+                >
+                  <span>
+                    {lang === "ar"
+                      ? "احجز طاولة"
+                      : lang === "en"
+                      ? "Reserve a Table"
+                      : "Rezervasyon Yap"}
+                  </span>
+                  <ArrowIcon size={14} />
+                </button>
+              </div>
             </div>
           </div>
 

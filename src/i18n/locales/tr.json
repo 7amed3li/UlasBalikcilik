@@ -29,8 +29,8 @@
   "spicy": "Acılı",
   "trending": "EN ÇOK SATAN",
   "signatureDishes": "Özel Seçimlerimiz",
-  "ourStoryTitle": "Ulaş Balıkçılık Lezzet Geleneği",
-  "ourStoryDesc": "Cihangir'in samimi sokaklarından Maslak 1453'teki yeni şubemize uzanan yolculuğumuzda, günlük taze deniz ürünlerini, Karadeniz hamsisini, ızgara ve tava balıkları özenle hazırlanan mezelerle buluşturuyoruz.",
+  "ourStoryTitle": "Biz Kimiz?",
+  "ourStoryDesc": "Denizin en tazesini, usta ellerde ve doğru pişirme teknikleriyle sofranıza getiriyoruz. Kalite ve lezzet anlayışımızla, keyifli anlarınızın bir parçası olmaktan mutluluk duyuyoruz.",
   "learnMoreAboutUs": "Hakkımızda Detaylı Bilgi",
   "googleScore": "Google Puanı",
   "openingHours": "Açık Saatler",
@@ -89,9 +89,9 @@
     "madeBy": "Tasarım ve Geliştirme:"
   },
   "aboutPage": {
-    "storyTitle": "Ulaş Balıkçılık: Denizden Sofraya Günlük Tazelik",
-    "storyP1": "Cihangir Kuloğlu Mahallesi Liva Sokak'ta samimi bir mahalle balıkçısı olarak başlayan Ulaş Balıkçılık, taze deniz ürünleri ve özenli pişirme teknikleriyle müdavimlerinin buluşma noktası haline gelmiştir.",
-    "storyP2": "Şimdi Cihangir şubemizin yanı sıra Ağaoğlu Maslak 1453'teki yeni şubemizde de aynı tazelik ve özenle misafirlerimizi ağırlıyoruz. Karadeniz hamsisinden ızgara levrek ve çipuraya, zengin mezelerden sıcak helvaya kadar gerçek balık lokantası deneyimi sunuyoruz.",
+    "storyTitle": "Biz Kimiz?",
+    "storyP1": "Denizin en tazesini, usta ellerde ve doğru pişirme teknikleriyle sofranıza getiriyoruz. Kalite ve lezzet anlayışımızla, keyifli anlarınızın bir parçası olmaktan mutluluk duyuyoruz.",
+    "storyP2": "Cihangir Kuloğlu Mahallesi Liva Sokak'taki köklü şubemizin yanı sıra Ağaoğlu Maslak 1453'teki yeni şubemizde de aynı tazelik ve özenle misafirlerimizi ağırlıyoruz. Karadeniz hamsisinden ızgara levrek ve çipuraya, zengin mezelerden sıcak helvaya kadar gerçek balık lokantası deneyimi sunuyoruz.",
     "contactTitle": "İletişim & Çalışma Saatleri",
     "address": "Cihangir: Kuloğlu, Liva Sk. No: 15/A, Beyoğlu • Maslak: Ağaoğlu Maslak 1453, Sarıyer",
     "orderLine": "Sipariş Hattı",
@@ -99,7 +99,8 @@
     "workHours": "Cihangir: Pzt–Cmt 11:00–02:00 | Pazar 13:00–02:00",
     "followUs": "Bizi Takip Edin",
     "whatsapp": "Telefonla Sipariş",
-    "findUs": "Bizi Bulun"
+    "findUs": "Bizi Bulun",
+    "storyEyebrow": "Hikayemiz & Mutfak Kültürümüz"
   },
   "contactPage": {
     "title": "İletişim",
@@ -163,5 +164,73 @@
     "useMyLocation": "Konumumu Kullan",
     "locationFilled": "Adres konumunuzdan dolduruldu — lütfen kontrol edin",
     "locationFailed": "Konum alınamadı — adresi elle yazabilirsiniz"
+  },
+  "home": {
+    "eyebrow": "Ulaş Balıkçılık · Cihangir ve Maslak 1453",
+    "titleLine1": "Karadeniz'in",
+    "titleLine2": "Bereketi Soframızda",
+    "ctaMenu": "Menüyü Keşfet",
+    "ctaReserve": "Rezervasyon Yap",
+    "manifestoMarker": "Biz Kimiz?",
+    "manifestoLead": "Denizin en tazesini, usta ellerde ve doğru pişirme teknikleriyle sofranıza getiriyoruz.",
+    "manifestoSub": "Kalite ve lezzet anlayışımızla, keyifli anlarınızın bir parçası olmaktan mutluluk duyuyoruz.",
+    "sigMarker": "01 / İmza Lezzetler",
+    "sigTitle": "İmza lezzetler",
+    "sigQuote": "Tezgâhta ne varsa, sofrada o var.",
+    "sigCountNote": "Menü, mevsimin avına göre her gün yeniden şekillenir. {cats} kategoride {items} çeşit.",
+    "sigAllMenu": "Tüm menü",
+    "sigLines": {
+      "levrek_izgara": "Kömür ateşinde derisi çıtır, içi sulu, bütün levrek.",
+      "hamsi_tava": "Mısır ununa bulanıp tavada çıtırdayan Karadeniz hamsisi.",
+      "kalamar_tava": "Altın sarısı çıtır kaplama, içi yumuşacık taze kalamar.",
+      "cipura_izgara": "Zeytinyağı ve deniz tuzuyla, ızgarada tam kıvamında.",
+      "fener_kavurma": "Sebze ve özel sosla sotelenir, güveçte sıcak servis edilir.",
+      "jumbo_karides": "Izgara ateşinde, sarımsak ve tereyağı dokunuşuyla.",
+      "midye_dolma": "Baharatlı iç pilavla doldurulur, limonla servis edilir; adet fiyatıdır."
+    },
+    "journeyMarker": "02 / Denizden Sofraya",
+    "journeyAria": "Denizden sofraya",
+    "chapters": [
+      {
+        "n": "01",
+        "title": "Deniz",
+        "text": "Karadeniz'in günlük avı, mevsiminde seçilir."
+      },
+      {
+        "n": "02",
+        "title": "Hal",
+        "text": "Şefimiz her gece 01.00'de halde balığı tek tek eliyle seçer."
+      },
+      {
+        "n": "03",
+        "title": "Sofra",
+        "text": "Tezgâhtan çıkıp aile masasına gelir."
+      }
+    ],
+    "mezeMarker": "03 / Meze",
+    "mezeTitle": "Soğuk başlangıçlar",
+    "mezeNote": "Porsiyonlar yaklaşık 200 gramdır. Midye Dolma adet fiyatı {price}.",
+    "branchesMarker": "04 / Şubelerimiz",
+    "branchesTitle": "Cihangir ve Maslak 1453",
+    "cihangirHours": "Pzt–Cmt 11:00–02:00, Paz 13:00–02:00",
+    "maslakBadge": "Yeni Şube",
+    "directions": "Yol Tarifi",
+    "factsMarker": "05 / Bilmeniz Gerekenler",
+    "factsTitle": "Bilmeniz gerekenler",
+    "factsRows": [
+      {
+        "label": "Alkolsüz",
+        "value": "Her iki şubede de içki servisi yok. Aile restoranıdır."
+      },
+      {
+        "label": "Fiyatlar",
+        "value": "Sitedeki fiyatlar, menüdeki fiyatlarla aynıdır."
+      },
+      {
+        "label": "Balık",
+        "value": "Günlük av mevsime göre değişir; menü her gün buna göre şekillenir."
+      }
+    ],
+    "reservationLabel": "Rezervasyon"
   }
 }

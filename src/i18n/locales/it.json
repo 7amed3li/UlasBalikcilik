@@ -39,8 +39,8 @@
   "reviewsCountText": "recensioni",
   "signatureDishes": "Scelte dello Chef",
   "storyBadge": "Pesce Fresco & Frutti di Mare • Cihangir & Maslak 1453",
-  "ourStoryTitle": "La Tradizione di Ulaş Balıkçılık",
-  "ourStoryDesc": "Pescato del giorno, alici del Mar Nero, pesce alla griglia e antipasti tradizionali a Cihangir e Maslak 1453.",
+  "ourStoryTitle": "Chi siamo?",
+  "ourStoryDesc": "Portiamo sulla vostra tavola il meglio e il più fresco del mare, preparato da mani esperte con le giuste tecniche di cottura. Con la nostra filosofia di qualità e gusto, siamo felici di essere parte dei vostri momenti più piacevoli.",
   "learnMoreAboutUs": "Scopri Di Più Su Di Noi",
   "dishesCountText": "Varietà di Piatti",
   "googleScore": "Punteggio Google",
@@ -90,9 +90,9 @@
     "madeBy": "Progettato e Sviluppato da"
   },
   "aboutPage": {
-    "storyTitle": "Ulaş Balıkçılık: Daily Fresh Catch from Sea to Table",
-    "storyP1": "Pescato del giorno, alici del Mar Nero, pesce alla griglia e antipasti tradizionali a Cihangir e Maslak 1453.",
-    "storyP2": "Alongside our Cihangir location, we now welcome guests at our new branch in Ağaoğlu Maslak 1453, offering everything from Black Sea anchovies and grilled sea bass to signature mezze and warm halva.",
+    "storyTitle": "Chi siamo?",
+    "storyP1": "Portiamo sulla vostra tavola il meglio e il più fresco del mare, preparato da mani esperte con le giuste tecniche di cottura. Con la nostra filosofia di qualità e gusto, siamo felici di essere parte dei vostri momenti più piacevoli.",
+    "storyP2": "Accanto alla nostra sede storica di Cihangir, ora accogliamo i nostri ospiti anche nella nuova sede di Ağaoğlu Maslak 1453, offrendo alici del Mar Nero, branzino e orata alla griglia, ricchi antipasti mezze e halva caldo al forno.",
     "contactTitle": "Contatti e Orari",
     "address": "Cihangir: Kuloğlu, Liva Sk. No: 15/A, Beyoğlu • Maslak: Ağaoğlu Maslak 1453, Sarıyer",
     "orderLine": "Linea Ordini",
@@ -100,7 +100,8 @@
     "workHours": "Cihangir: Mon–Sat 11:00–02:00 | Sunday 13:00–02:00",
     "followUs": "Seguici",
     "whatsapp": "Ordine telefonico",
-    "findUs": "Trovaci"
+    "findUs": "Trovaci",
+    "storyEyebrow": "La Nostra Storia & Cultura Gastronomica"
   },
   "contactPage": {
     "title": "Contatti",
@@ -163,5 +164,73 @@
     "useMyLocation": "Usa la mia posizione",
     "locationFilled": "Indirizzo compilato dalla tua posizione — controllalo",
     "locationFailed": "Posizione non trovata — inserisci l'indirizzo manualmente"
+  },
+  "home": {
+    "eyebrow": "Ulaş Balıkçılık · Cihangir e Maslak 1453",
+    "titleLine1": "La Ricchezza del Mar Nero",
+    "titleLine2": "Sulla Nostra Tavola",
+    "ctaMenu": "Scopri il Menu",
+    "ctaReserve": "Prenota un Tavolo",
+    "manifestoMarker": "Chi siamo?",
+    "manifestoLead": "Portiamo sulla vostra tavola il meglio e il più fresco del mare, preparato da mani esperte con le giuste tecniche di cottura.",
+    "manifestoSub": "Con la nostra filosofia di qualità e gusto, siamo felici di essere parte dei vostri momenti più piacevoli.",
+    "sigMarker": "01 / Piatti Firma",
+    "sigTitle": "Piatti firma",
+    "sigQuote": "Ciò che è fresco al banco arriva direttamente in tavola.",
+    "sigCountNote": "Il menu si rinnova ogni giorno secondo il pescato di stagione. {items} piatti in {cats} categorie.",
+    "sigAllMenu": "Tutto il menu",
+    "sigLines": {
+      "levrek_izgara": "Branzino intero alla brace — pelle croccante, polpa succosa.",
+      "hamsi_tava": "Alici del Mar Nero infarinate nel mais e fritte croccanti.",
+      "kalamar_tava": "Panatura dorata croccante, calamari freschi e teneri dentro.",
+      "cipura_izgara": "Con olio d'oliva e sale marino, grigliata al punto giusto.",
+      "fener_kavurma": "Rana pescatrice saltata con verdure e salsa della casa, servita calda.",
+      "jumbo_karides": "Gamberoni alla griglia con aglio e burro.",
+      "midye_dolma": "Cozze ripiene di riso speziato servite con limone; prezzo al pezzo."
+    },
+    "journeyMarker": "02 / Dal Mare alla Tavola",
+    "journeyAria": "Dal mare alla tavola",
+    "chapters": [
+      {
+        "n": "01",
+        "title": "Mare",
+        "text": "Il pescato quotidiano del Mar Nero, scelto di stagione."
+      },
+      {
+        "n": "02",
+        "title": "Mercato",
+        "text": "Il nostro chef sceglie a mano ogni pesce ogni notte alle 01:00."
+      },
+      {
+        "n": "03",
+        "title": "Tavola",
+        "text": "Dal banco del ghiaccio direttamente alla tavola di famiglia."
+      }
+    ],
+    "mezeMarker": "03 / Mezze",
+    "mezeTitle": "Antipasti freddi",
+    "mezeNote": "Le porzioni sono di circa 200 grammi. Cozza ripiena a {price} al pezzo.",
+    "branchesMarker": "04 / Le Nostre Sedi",
+    "branchesTitle": "Cihangir e Maslak 1453",
+    "cihangirHours": "Lun–Sab 11:00–02:00, Dom 13:00–02:00",
+    "maslakBadge": "Nuova Sede",
+    "directions": "Indicazioni",
+    "factsMarker": "05 / Da Sapere",
+    "factsTitle": "Informazioni utili",
+    "factsRows": [
+      {
+        "label": "Senza Alcol",
+        "value": "In entrambe le sedi non si servono alcolici. Ristorante per famiglie."
+      },
+      {
+        "label": "Prezzi",
+        "value": "I prezzi sul sito coincidono con quelli del menu al ristorante."
+      },
+      {
+        "label": "Pescato",
+        "value": "Il pescato varia con le stagioni; il menu si aggiorna ogni giorno."
+      }
+    ],
+    "reservationLabel": "Prenotazioni"
   }
 }

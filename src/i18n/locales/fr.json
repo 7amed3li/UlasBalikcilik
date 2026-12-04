@@ -77,9 +77,9 @@
     "paymentNote": "Nous acceptons les espèces, les cartes de crédit (Visa, Mastercard, Troy), İstanbulkart sans contact et toutes les cartes repas d'entreprise turques (MultiNet, Metropol, Setcard, Pluxee, Ticket)."
   },
   "aboutPage": {
-    "storyTitle": "Ulaş Balıkçılık: Daily Fresh Catch from Sea to Table",
-    "storyP1": "Poissons frais du jour, anchois de la mer Noire, grillades et mezzés maison dans nos succursales de Cihangir et Maslak 1453.",
-    "storyP2": "Alongside our Cihangir location, we now welcome guests at our new branch in Ağaoğlu Maslak 1453, offering everything from Black Sea anchovies and grilled sea bass to signature mezze and warm halva.",
+    "storyTitle": "Qui sommes-nous ?",
+    "storyP1": "Nous apportons le meilleur et le plus frais de la mer à votre table, préparé par des mains expertes avec les techniques de cuisson justes. Fidèles à notre exigence de qualité et de saveur, nous sommes heureux de partager vos moments de plaisir.",
+    "storyP2": "Aux côtés de notre adresse historique de Cihangir, nous accueillons désormais nos convives dans notre nouvelle succursale à Ağaoğlu Maslak 1453, avec anchois de la mer Noire, bar et dorade grillés, mezzés variés et halva chaud au four.",
     "contactTitle": "Contact & Horaires",
     "address": "Cihangir: Kuloğlu, Liva Sk. No: 15/A, Beyoğlu • Maslak: Ağaoğlu Maslak 1453, Sarıyer",
     "orderLine": "Ligne de commande",
@@ -87,7 +87,8 @@
     "workHours": "Cihangir: Mon–Sat 11:00–02:00 | Sunday 13:00–02:00",
     "followUs": "Suivez-nous",
     "whatsapp": "Commande par téléphone",
-    "findUs": "Trouvez-nous"
+    "findUs": "Trouvez-nous",
+    "storyEyebrow": "Notre Histoire & Culture Culinaire"
   },
   "contactPage": {
     "title": "Contact",
@@ -104,8 +105,8 @@
   "vegan": "Végétalien",
   "signatureDishes": "Sélections du Chef",
   "storyBadge": "Poissons & Fruits de Mer • Cihangir & Maslak 1453",
-  "ourStoryTitle": "La Tradition Ulaş Balıkçılık",
-  "ourStoryDesc": "Poissons frais du jour, anchois de la mer Noire, grillades et mezzés maison dans nos succursales de Cihangir et Maslak 1453.",
+  "ourStoryTitle": "Qui sommes-nous ?",
+  "ourStoryDesc": "Nous apportons le meilleur et le plus frais de la mer à votre table, préparé par des mains expertes avec les techniques de cuisson justes. Fidèles à notre exigence de qualité et de saveur, nous sommes heureux de partager vos moments de plaisir.",
   "learnMoreAboutUs": "En Savoir Plus Sur Nous",
   "dishesCountText": "Variétés de Plats",
   "googleScore": "Note Google",
@@ -163,5 +164,73 @@
     "useMyLocation": "Utiliser ma position",
     "locationFilled": "Adresse remplie depuis votre position — veuillez la vérifier",
     "locationFailed": "Position introuvable — saisissez l'adresse manuellement"
+  },
+  "home": {
+    "eyebrow": "Ulaş Balıkçılık · Cihangir & Maslak 1453",
+    "titleLine1": "Les Trésors de la Mer Noire",
+    "titleLine2": "À Notre Table",
+    "ctaMenu": "Découvrir le Menu",
+    "ctaReserve": "Réserver",
+    "manifestoMarker": "Qui sommes-nous ?",
+    "manifestoLead": "Nous apportons le meilleur et le plus frais de la mer à votre table, préparé par des mains expertes avec les techniques de cuisson justes.",
+    "manifestoSub": "Fidèles à notre exigence de qualité et de saveur, nous sommes heureux de partager vos moments de plaisir.",
+    "sigMarker": "01 / Plats Signatures",
+    "sigTitle": "Plats signatures",
+    "sigQuote": "Ce qui est frais sur l'étal est dans votre assiette.",
+    "sigCountNote": "La carte évolue chaque jour selon la pêche de saison. {items} plats en {cats} catégories.",
+    "sigAllMenu": "Tout le menu",
+    "sigLines": {
+      "levrek_izgara": "Bar entier grillé au charbon — peau croustillante, chair juteuse.",
+      "hamsi_tava": "Anchois de la mer Noire panés à la farine de maïs et frits croustillants.",
+      "kalamar_tava": "Enrobage doré croustillant, calamars frais et tendres à cœur.",
+      "cipura_izgara": "À l'huile d'olive et au sel marin, grillée à la perfection.",
+      "fener_kavurma": "Lotte sautée aux légumes et sauce maison, servie chaude.",
+      "jumbo_karides": "Gambas grillées au feu avec une touche d'ail et de beurre.",
+      "midye_dolma": "Moules farcies au riz épicé servies avec citron ; prix à l'unité."
+    },
+    "journeyMarker": "02 / De la Mer à la Table",
+    "journeyAria": "De la mer à la table",
+    "chapters": [
+      {
+        "n": "01",
+        "title": "La Mer",
+        "text": "La pêche du jour en mer Noire, choisie en pleine saison."
+      },
+      {
+        "n": "02",
+        "title": "La Criée",
+        "text": "Notre chef sélectionne chaque poisson à la main chaque nuit à 01h00."
+      },
+      {
+        "n": "03",
+        "title": "La Table",
+        "text": "De l'étal frais directement à la table familiale."
+      }
+    ],
+    "mezeMarker": "03 / Mezzé",
+    "mezeTitle": "Entrées froides",
+    "mezeNote": "Les portions font environ 200 grammes. Moule farcie à {price} pièce.",
+    "branchesMarker": "04 / Nos Adresses",
+    "branchesTitle": "Cihangir & Maslak 1453",
+    "cihangirHours": "Lun–Sam 11h00–02h00, Dim 13h00–02h00",
+    "maslakBadge": "Nouvelle Adresse",
+    "directions": "Itinéraire",
+    "factsMarker": "05 / À Savoir",
+    "factsTitle": "Bon à savoir",
+    "factsRows": [
+      {
+        "label": "Sans Alcool",
+        "value": "Aucune boisson alcoolisée n'est servie dans nos deux restaurants familiaux."
+      },
+      {
+        "label": "Tarifs",
+        "value": "Les prix affichés sur le site sont identiques à ceux de notre carte."
+      },
+      {
+        "label": "Pêche du Jour",
+        "value": "La pêche varie selon la saison ; notre carte s'adapte chaque jour."
+      }
+    ],
+    "reservationLabel": "Réservations"
   }
 }

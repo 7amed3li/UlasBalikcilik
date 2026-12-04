@@ -29,6 +29,7 @@ export default function AboutPage() {
   const cihangir = ULAS_CONFIG.branches.cihangir;
   const maslak = ULAS_CONFIG.branches.maslak;
   const prefix = lang === "tr" ? "" : `/${lang}`;
+  const totalDishes = menuData.reduce((sum, cat) => sum + cat.items.length, 0);
 
   const highlights = [
     {
@@ -131,7 +132,7 @@ export default function AboutPage() {
           </p>
 
           <p className="text-xs sm:text-sm text-[#E7F3F9]/90 max-w-2xl mx-auto leading-relaxed">
-            {content.storyP1 ||
+            {t.subtitle ||
               "Ulaş Balıkçılık olarak Cihangir ve Maslak 1453 şubelerimizde denizden sofraya günlük taze balık, ızgara, tava ve geleneksel mezelerimizi sunuyoruz."}
           </p>
         </section>
@@ -167,15 +168,15 @@ export default function AboutPage() {
         <section className="bg-[#F4F9FB] border border-[#D6EBF5] rounded-2xl p-6 sm:p-8 shadow-xs">
           <div className="flex items-center gap-2 text-[#0C96DF] text-xs font-extrabold uppercase tracking-wider mb-2">
             <PiFishSimpleDuotone size={16} />
-            <span>{lang === "ar" ? "قصتنا وتراثنا البحري" : "Hikayemiz & Mutfak Kültürümüz"}</span>
+            <span>{content.storyEyebrow || (lang === "ar" ? "قصتنا وتراثنا البحري" : "Hikayemiz & Mutfak Kültürümüz")}</span>
           </div>
           <h2
             className="text-xl sm:text-2xl font-black text-[#2E3B44] mb-3"
             style={{ fontFamily: "var(--font-cairo)" }}
           >
-            {content.storyTitle || "Ulaş Balıkçılık: Denizden Sofraya Günlük Tazelik"}
+            {content.storyTitle || "Biz Kimiz?"}
           </h2>
-          <p className="text-[#2E3B44] leading-relaxed mb-3.5 text-sm sm:text-base font-medium">
+          <p className="text-[#2E3B44] leading-relaxed mb-3.5 text-base sm:text-lg font-semibold">
             {content.storyP1}
           </p>
           <p className="text-[#53636E] leading-relaxed text-sm sm:text-base font-medium">
@@ -217,7 +218,7 @@ export default function AboutPage() {
               className="text-xl font-black text-[#2E3B44]"
               style={{ fontFamily: "var(--font-cairo)" }}
             >
-              {lang === "ar" ? "أقسام مطبخنا البحري (81 صنف)" : "Mutfak Kategorilerimiz (81 Çeşit)"}
+              {lang === "ar" ? `أقسام مطبخنا البحري (${totalDishes} صنف)` : `Mutfak Kategorilerimiz (${totalDishes} Çeşit)`}
             </h2>
             <Link
               href={`${prefix}/menu`}

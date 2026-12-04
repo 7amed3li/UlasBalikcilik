@@ -8,428 +8,565 @@
     "ekmek_arasi": "鲜鱼三明治",
     "tatlilar": "甜点",
     "icecekler": "饮品",
-    "kahvalti": "早餐"
+    "kahvalti": "早餐",
+    "pilav": "米饭"
   },
   "items": {
     "levrek_izgara": {
-      "name": "炭烤海鲈鱼 (Levrek Izgara)",
-      "desc": "精选新鲜海鲈鱼精心炭烤。"
+      "name": "Levrek Izgara",
+      "desc": "新鲜欧洲海鲈鱼，炭火精心烤制，外皮酥脆、鱼肉鲜嫩。"
     },
     "cipura_izgara": {
-      "name": "炭烤金头鲷 (Çipura Izgara)",
-      "desc": "新鲜金头鲷鱼炭火慢烤。"
+      "name": "Çipura Izgara",
+      "desc": "新鲜金头鲷，炭火精心烤制，鲜美多汁。"
     },
     "levrek_deniz_izgara": {
-      "name": "野生海鲈鱼炭烤 (Levrek Deniz)",
-      "desc": "野生海捕鲈鱼炭火烤制。"
+      "name": "Levrek Deniz Izgara",
+      "desc": "野生海捕海鲈鱼，炭火整条烤制，风味浓郁。"
     },
     "cipura_deniz_izgara": {
-      "name": "野生海鲷炭烤 (Çipura Deniz)",
-      "desc": "海捕金头鲷炭火烤制。"
+      "name": "Çipura Deniz Izgara",
+      "desc": "野生海捕金头鲷，炭火烤制，肉质紧实鲜甜。"
     },
     "levrek_sis_izgara": {
-      "name": "炭烤海鲈鱼串 (Levrek Şiş)",
-      "desc": "鲜嫩海鲈鱼块串烤。"
+      "name": "Levrek Şiş Izgara",
+      "desc": "无刺海鲈鱼块串烧，炭火烤制。"
     },
     "somon_dilim_izgara": {
-      "name": "炭烤三文鱼排 (Somon Dilim)",
-      "desc": "厚切三文鱼排炭火烤制。"
+      "name": "Somon Dilim Izgara",
+      "desc": "厚切三文鱼扒，炭火香烤，鲜嫩多汁。"
     },
     "somon_fileto_izgara": {
-      "name": "炭烤三文鱼柳 (Somon Fileto)",
-      "desc": "去骨三文鱼柳精心炭烤。"
+      "name": "Somon Fileto Izgara",
+      "desc": "无刺三文鱼柳，炭火煎烤。"
     },
     "somon_sis_izgara": {
-      "name": "炭烤三文鱼串 (Somon Şiş)",
-      "desc": "鲜嫩三文鱼块串烤。"
+      "name": "Somon Şiş Izgara",
+      "desc": "炭烤三文鱼串。"
     },
     "lufer_izgara": {
-      "name": "炭烤蓝鱼 (Lüfer Izgara)",
-      "desc": "博斯普鲁斯海峡特色鲜蓝鱼炭烤。"
+      "name": "Lüfer Izgara",
+      "desc": "伊斯坦布尔时令鲜烤扁鲹（蓝鱼），炭火现烤。"
     },
     "sari_kanat_izgara": {
-      "name": "炭烤黄鳍蓝鱼 (Sarı Kanat)",
-      "desc": "当季新鲜黄鳍蓝鱼炭火烤制。"
+      "name": "Sarı Kanat Izgara",
+      "desc": "新鲜幼龄蓝鱼整条炭烤，肉质细腻。"
     },
     "fener_sis_izgara": {
-      "name": "炭烤鮟鱇鱼串 (Fener Şiş)",
-      "desc": "紧实鮟鱇鱼肉块串烤。"
+      "name": "Fener Şiş Izgara",
+      "desc": "炭烤安康鱼（琵琶鱼）串，肉质紧实弹牙。"
     },
     "minekop_izgara": {
-      "name": "炭烤石首鱼 (Minekop Izgara)",
-      "desc": "新鲜石首鱼炭火烤制。"
+      "name": "Minekop Izgara",
+      "desc": "新鲜地中海石首鱼（敏鱼）炭火烤制。"
     },
     "citir_levrek": {
-      "name": "香脆海鲈鱼 (Çıtır Levrek)",
-      "desc": "外酥里嫩的香脆海鲈鱼。"
+      "name": "Çıtır Levrek",
+      "desc": "特制酥脆金黄海鲈鱼柳。"
     },
     "palamut_izgara": {
-      "name": "炭烤鲣鱼 (Palamut Izgara)",
-      "desc": "黑海当季新鲜鲣鱼炭烤。"
+      "name": "Palamut Izgara",
+      "desc": "当季黑海新鲜鲣鱼，炭火烤制。"
     },
     "sardalya_izgara": {
-      "name": "炭烤沙丁鱼 (Sardalya Izgara)",
-      "desc": "新鲜沙丁鱼炭火烤制。"
+      "name": "Sardalya Izgara",
+      "desc": "炭烤新鲜沙丁鱼。"
     },
     "uskumru_izgara": {
-      "name": "炭烤鲭鱼 (Uskumru Izgara)",
-      "desc": "鲜美鲭鱼炭火直烤。"
+      "name": "Uskumru Izgara",
+      "desc": "炭烤新鲜青花鱼（鲭鱼）。"
     },
     "alabalik_izgara": {
-      "name": "炭烤鳟鱼 (Alabalık Izgara)",
-      "desc": "新鲜鳟鱼炭火烤制。"
+      "name": "Alabalık Izgara",
+      "desc": "炭烤新鲜虹鳟鱼。"
     },
     "jumbo_karides": {
-      "name": "炭烤大明虾 (Jumbo Karides)",
-      "desc": "饱满鲜嫩的特大明虾炭烤。"
+      "name": "Jumbo Karides",
+      "desc": "炭烤新鲜特大号海虾（大明虾）。"
     },
     "hamsi_tava": {
-      "name": "香煎黑海凤尾鱼 (Hamsi Tava)",
-      "desc": "黑海新鲜凤尾鱼裹玉米粉香煎至金黄酥脆。"
+      "name": "Hamsi Tava",
+      "desc": "黑海新鲜鳀鱼（凤尾鱼），裹玉米粉香煎至金黄酥脆。"
     },
     "istavrit_tava": {
-      "name": "香炸竹荚鱼 (İstavrit Tava)",
-      "desc": "酥脆香煎新鲜竹荚鱼。"
+      "name": "İstavrit Tava",
+      "desc": "香煎新鲜竹荚鱼，外酥里嫩。"
     },
     "sardalya_tava": {
-      "name": "香煎沙丁鱼 (Sardalya Tava)",
-      "desc": "金黄香脆的煎沙丁鱼。"
+      "name": "Sardalya Tava",
+      "desc": "香煎新鲜沙丁鱼，色泽金黄。"
     },
     "mezgit_tava": {
-      "name": "香酥牙鳕 (Mezgit Tava)",
-      "desc": "外酥里嫩的香炸黑海牙鳕。"
+      "name": "Mezgit Tava",
+      "desc": "香煎新鲜牙鳕（白肉鱼），口感酥嫩无小刺。"
     },
     "tekir_tava": {
-      "name": "香煎条纹羊鱼 (Tekir Tava)",
-      "desc": "鲜美条纹红鲻鱼香煎。"
+      "name": "Tekir Tava",
+      "desc": "香煎新鲜条纹红鲻鱼，肉质甜美。"
     },
     "barbun_tava": {
-      "name": "香煎红鲻鱼 (Barbun Tava)",
-      "desc": "精选新鲜红鲻鱼香煎。"
+      "name": "Barbun Tava",
+      "desc": "经典香煎新鲜红鲻鱼。"
     },
     "alabalik_tava": {
-      "name": "香煎鳟鱼 (Alabalık Tava)",
-      "desc": "金黄酥香的平底锅煎鳟鱼。"
+      "name": "Alabalık Tava",
+      "desc": "香煎新鲜虹鳟鱼。"
     },
     "dil_tava": {
-      "name": "香煎龙利鱼 / 比目鱼 (Dil Tava)",
-      "desc": "去骨鲜嫩龙利鱼香煎。"
+      "name": "Dil Tava",
+      "desc": "香煎无刺新鲜龙利鱼（比目鱼）柳。"
     },
     "dil_sis_tava": {
-      "name": "香酥龙利鱼串 (Dil Şiş Tava)",
-      "desc": "金黄酥脆的龙利鱼串。"
+      "name": "Dil Şiş Tava",
+      "desc": "酥脆香煎龙利鱼串。"
     },
     "karides_tava": {
-      "name": "香煎鲜虾 (Karides Tava)",
-      "desc": "平底锅香煎鲜虾。"
+      "name": "Karides Tava",
+      "desc": "黄油蒜香煎新鲜海虾。"
     },
     "kalamar_tava": {
-      "name": "黄金炸鱿鱼圈 (Kalamar Tava)",
-      "desc": "金黄酥脆的炸鲜鱿鱼圈。"
+      "name": "Kalamar Tava",
+      "desc": "金黄酥脆炸新鲜鱿鱼圈，外酥里嫩。"
     },
     "palamut_tava": {
-      "name": "香煎鲣鱼 (Palamut Tava)",
-      "desc": "当季新鲜鲣鱼香煎。"
+      "name": "Palamut Tava",
+      "desc": "当季新鲜黑海鲣鱼香煎切片。"
     },
     "balik_kokorec": {
-      "name": "香辣铁板鱼肉粒 (Balık Kokoreç)",
-      "desc": "鲜鱼切丁配辣椒、番茄与特色香料铁板快炒。"
+      "name": "Balık Kokoreç",
+      "desc": "特制香料铁板碎鱼肉，配甜椒与番茄炒制（传统风味无内脏）。"
     },
     "zargana_tava": {
-      "name": "香煎颌针鱼 (Zargana Tava)",
-      "desc": "酥脆香煎新鲜颌针鱼。"
+      "name": "Zargana Tava",
+      "desc": "香煎新鲜黑海颌针鱼，肉质鲜甜。"
     },
     "balik_koftesi": {
-      "name": "手工鲜鱼饼 (Balık Köftesi)",
-      "desc": "特调香料制作的金黄香煎鱼饼。"
+      "name": "Balık Köftesi",
+      "desc": "特调香料鲜鱼丸（热食）。"
     },
     "okyanus_lokumu": {
-      "name": "海洋一口酥 (Okyanus Lokumu)",
-      "desc": "外酥内嫩的无刺鲜鱼块。"
+      "name": "Okyanus Lokumu",
+      "desc": "入口即化的无刺嫩滑白鱼块，轻炸至金黄。"
     },
     "fener_kavurma": {
-      "name": "特色铁板炒鮟鱇鱼 (Fener Kavurma)",
-      "desc": "鲜嫩鮟鱇鱼块铁板香炒。"
+      "name": "Fener Kavurma",
+      "desc": "蔬菜特调酱汁焖安康鱼，砂锅热腾上桌。"
     },
     "levrek_kavurma": {
-      "name": "铁板香炒海鲈鱼 (Levrek Kavurma)",
-      "desc": "海鲈鱼柳配秘制酱汁香炒。"
+      "name": "Levrek Kavurma",
+      "desc": "蔬菜特调酱汁焖海鲈鱼块。"
     },
     "hamsili_pilav": {
-      "name": "黑海凤尾鱼焖饭 (Hamsili Pilav)",
-      "desc": "黑海经典名菜，香料米饭包裹新鲜凤尾鱼烤制。"
+      "name": "Hamsili Pilav",
+      "desc": "黑海传统风味香料焖饭，外裹新鲜鳀鱼烤至金黄。"
     },
     "midye_tava": {
-      "name": "香酥炸青口贝 (Midye Tava)",
-      "desc": "金黄酥脆的炸贻贝。"
+      "name": "Midye Tava",
+      "desc": "酥脆炸青口贝（贻贝）配蒜香塔塔酱。"
     },
     "midye_dolma": {
-      "name": "香料米饭酿青口贝 (Midye Dolma)",
-      "desc": "伊斯坦布尔特色香料米饭酿贻贝（按只计价）。"
+      "name": "Midye Dolma",
+      "desc": "香料米饭酿青口贝，配鲜柠檬汁食用（按个计价）。"
     },
     "ahtapot_salatasi": {
-      "name": "地中海章鱼沙拉 (Ahtapot Salatası)",
-      "desc": "橄榄油与柠檬汁拌鲜嫩章鱼。"
+      "name": "Ahtapot Salatası",
+      "desc": "特级初榨橄榄油柠檬腌鲜章鱼沙拉。"
     },
     "deniz_urunleri_salatasi": {
-      "name": "什锦海鲜沙拉 (Deniz Ürünleri Salatası)",
-      "desc": "精选多款海鲜配柠檬橄榄油。"
+      "name": "Deniz Ürünleri Salatası",
+      "desc": "精选什锦海鲜冷盘沙拉。"
     },
     "isli_midye": {
-      "name": "烟熏青口贝 (İsli Midye)",
-      "desc": "风味独特的冷盘烟熏贻贝。"
+      "name": "İsli Midye",
+      "desc": "特制烟熏青口贝冷盘开胃菜。"
     },
     "lekarda": {
-      "name": "传统盐渍鲣鱼冷盘 (Lakerda)",
-      "desc": "伊斯坦布尔经典腌制鲣鱼片。"
+      "name": "Lakerda",
+      "desc": "伊斯坦布尔传统盐渍熟成鲣鱼片（Lakerda）。"
     },
     "ciroz": {
-      "name": "风干鲭鱼沙拉 (Çiroz)",
-      "desc": "传统风干鲭鱼配莳萝与橄榄油。"
+      "name": "Çiroz",
+      "desc": "传统风味风干鲭鱼沙拉配莳萝与橄榄油。"
     },
     "hamsi_soslu": {
-      "name": "秘制酱汁腌凤尾鱼 (Hamsi Soslu)",
-      "desc": "特调香草酱汁腌制凤尾鱼柳。"
+      "name": "Hamsi Soslu",
+      "desc": "特调香草醋渍黑海鳀鱼冷盘。"
     },
     "arnavut_cigeri": {
-      "name": "传统香炸嫩肝丁 (Arnavut Ciğeri)",
-      "desc": "配洋葱与香料的经典热前菜。"
+      "name": "Arnavut Ciğeri",
+      "desc": "传统阿尔巴尼亚风味嫩炸牛肝丁配漆树粉洋葱。"
     },
     "peynir_dolgulu_kirmizi_biber": {
-      "name": "奶酪酿红椒 (Peynir Dolgulu Biber)",
-      "desc": "香浓软酪填酿甜辣红椒。"
+      "name": "Peynir Dolgulu Kırmızı Biber",
+      "desc": "炭烤甜红椒酿特调奶油芝士。"
     },
     "saksuka_ulas": {
-      "name": "茄子番茄冷盘 (Şakşuka)",
-      "desc": "香煎茄子配蒜香番茄酱。"
+      "name": "Şakşuka",
+      "desc": "土耳其风味冷菜：蒜蓉番茄酱烩炸茄子与甜椒（不含鸡蛋）。"
     },
     "acili_ezme": {
-      "name": "香辣番茄蔬菜泥 (Acılı Ezme)",
-      "desc": "新鲜番茄、辣椒与石榴糖浆手工剁制。"
+      "name": "Acılı Ezme",
+      "desc": "土耳其香辣切碎番茄甜椒蘸酱（佐石榴糖浆）。"
     },
     "haydari": {
-      "name": "蒜香莳萝酸奶酱 (Haydari)",
-      "desc": "浓稠过滤酸奶配大蒜、薄荷与莳萝。"
+      "name": "Haydari",
+      "desc": "蒜香莳萝薄荷浓稠滤乳酪（Haydari）。"
     },
     "patlican_ezmesi": {
-      "name": "炭烤茄子泥 (Patlıcan Ezmesi)",
-      "desc": "烟熏炭烤茄子配特级初榨橄榄油。"
+      "name": "Patlıcan Ezmesi",
+      "desc": "炭烤烟熏蒜香茄子泥。"
     },
     "rus_salatasi": {
-      "name": "俄式蔬菜沙拉 (Rus Salatası)",
-      "desc": "胡萝卜、土豆、青豆配酸黄瓜蛋黄酱。"
+      "name": "Rus Salatası",
+      "desc": "经典俄式土豆沙拉配胡萝卜、青豆与酸黄瓜。"
     },
     "humus_ulas": {
-      "name": "鹰嘴豆泥 (Humus)",
-      "desc": "丝滑鹰嘴豆配芝麻酱与橄榄油。"
+      "name": "Humus",
+      "desc": "丝滑鹰嘴豆泥配芝麻酱、鲜柠檬与橄榄油。"
     },
     "havuc_tarator_ulas": {
-      "name": "胡萝卜酸奶沙拉 (Havuç Tarator)",
-      "desc": "橄榄油炒胡萝卜丝拌蒜香浓酸奶。"
+      "name": "Havuç Tarator",
+      "desc": "蒜香酸奶拌炒甜胡萝卜丝。"
     },
     "patates_ulas": {
-      "name": "黄金炸薯条 (Patates)",
-      "desc": "外酥内软的现炸薯条。"
+      "name": "Patates",
+      "desc": "金黄酥脆炸薯条。"
     },
     "sigara_boregi_ulas": {
-      "name": "香脆奶酪春卷 (Sigara Böreği)",
-      "desc": "土耳其传统脆皮奶酪卷。"
+      "name": "Sigara Böreği",
+      "desc": "酥脆奶酪卷饼（Sigara Böreği）。"
     },
     "balik_corbasi": {
-      "name": "鲜鱼浓汤 (Balık Çorbası)",
-      "desc": "每日鲜鱼高汤与蔬菜慢炖而成。"
+      "name": "Balık Çorbası",
+      "desc": "鲜鱼汤底配时蔬炖煮热鱼汤。"
     },
     "mercimek_corbasi": {
-      "name": "土耳其红扁豆汤 (Mercimek Çorbası)",
-      "desc": "经典顺滑的传统红扁豆浓汤。"
+      "name": "Mercimek Çorbası",
+      "desc": "传统土耳其红扁豆浓汤。"
     },
     "mevsim_salata": {
-      "name": "时令田园沙拉 (Mevsim Salata)",
-      "desc": "当季新鲜时蔬配柠檬橄榄油。"
+      "name": "Mevsim Salata",
+      "desc": "时令鲜蔬沙拉配橄榄油柠檬汁。"
     },
     "roka_salata": {
-      "name": "芝麻菜沙拉 (Roka Salata)",
-      "desc": "新鲜芝麻菜配番茄与特级初榨橄榄油。"
+      "name": "Roka Salata",
+      "desc": "新鲜芝麻菜番茄沙拉配橄榄油柠檬汁。"
     },
     "coban_salata_ulas": {
-      "name": "牧羊人沙拉 (Çoban Salata)",
-      "desc": "新鲜番茄、黄瓜、彩椒、洋葱与欧芹切丁。"
+      "name": "Çoban Salata",
+      "desc": "土耳其传统牧羊人沙拉（番茄、黄瓜、甜椒、洋葱与欧芹）。"
     },
     "ekmek_arasi_hamsi": {
-      "name": "黑海凤尾鱼三明治 (Ekmek Arası Hamsi)",
-      "desc": "现炸酥脆凤尾鱼配新鲜蔬菜夹面包。"
+      "name": "Ekmek Arası Hamsi",
+      "desc": "热烤脆皮面包夹黑海炸鳀鱼配时蔬与洋葱。"
     },
     "ekmek_arasi_uskumru": {
-      "name": "经典炭烤鲭鱼三明治 (Ekmek Arası Uskumru)",
-      "desc": "伊斯坦布尔经典炭烤鲭鱼配洋葱时蔬夹面包。"
+      "name": "Ekmek Arası Uskumru",
+      "desc": "伊斯坦布尔经典炭烤青花鱼三明治（Balık Ekmek）配时蔬与洋葱。"
     },
     "kabak_tatlisi": {
-      "name": "芝麻酱核桃蜜南瓜 (Kabak Tatlısı)",
-      "desc": "传统蜜制南瓜配香浓芝麻酱与碎核桃。"
+      "name": "Kabak Tatlısı",
+      "desc": "传统土耳其糖渍南瓜甜点配芝麻酱与核桃仁。"
     },
     "sicak_helva": {
-      "name": "烤箱热酥糖 (Sıcak Helva)",
-      "desc": "土耳其鱼餐厅经典餐后热烤芝麻酥糖。"
+      "name": "Sıcak Helva",
+      "desc": "鱼餐后经典热烤芝麻酥糖（Fırında Helva）。"
     },
     "irmik_tatlisi": {
-      "name": "传统粗粒小麦粉甜点 (İrmik Tatlısı)",
-      "desc": "口感细腻的经典土耳其甜品。"
+      "name": "İrmik Tatlısı",
+      "desc": "传统土耳其烤粗麦粉甜点。"
     },
     "su_ulas": {
-      "name": "Water",
-      "desc": "Bottled water"
+      "name": "Su",
+      "desc": "天然饮用水。"
     },
     "sade_soda": {
-      "name": "Sparkling Mineral Water (Soda)",
-      "desc": "Natural mineral water"
+      "name": "Sade Soda",
+      "desc": "天然含气矿泉水。"
     },
     "limonlu_soda": {
-      "name": "Lemon Soda",
-      "desc": "Lemon sparkling mineral water"
+      "name": "Limonlu Soda",
+      "desc": "柠檬味含气矿泉水。"
     },
     "salgam_ulas": {
-      "name": "Turnip Juice (Şalgam)",
-      "desc": "Traditional fermented purple carrot & turnip drink"
+      "name": "Şalgam",
+      "desc": "土耳其传统发酵紫胡萝卜萝卜汁（Şalgam）。"
     },
     "coco_cola": {
       "name": "Coca-Cola",
-      "desc": "Chilled soft drink"
+      "desc": "冰镇可口可乐（330毫升）。"
     },
     "coco_cola_zero": {
       "name": "Coca-Cola Zero",
-      "desc": "Zero sugar soft drink"
+      "desc": "零度无糖可口可乐（330毫升）。"
     },
     "coco_cola_light": {
       "name": "Coca-Cola Light",
-      "desc": "Diet soft drink"
+      "desc": "健怡可口可乐（330毫升）。"
     },
     "fanta_ulas": {
       "name": "Fanta",
-      "desc": "Orange soda"
+      "desc": "冰镇芬达橙味汽水。"
     },
     "sprite_ulas": {
       "name": "Sprite",
-      "desc": "Lemon-lime soda"
+      "desc": "冰镇雪碧柠檬味汽水。"
     },
     "pepsi": {
       "name": "Pepsi",
-      "desc": "Chilled cola"
+      "desc": "冰镇百事可乐。"
     },
     "pepsi_max": {
       "name": "Pepsi Max",
-      "desc": "Maximum taste, no sugar"
+      "desc": "极度无糖百事可乐。"
     },
     "yedigun": {
       "name": "Yedigün",
-      "desc": "Orange soft drink"
+      "desc": "土耳其风味冰镇橙味汽水。"
     },
     "cappy_meyve_suyu": {
-      "name": "Cappy Fruit Juice",
-      "desc": "Chilled fruit juice"
+      "name": "Cappy Meyve Suyu",
+      "desc": "冰镇缤纷果汁。"
     },
     "tropicana": {
-      "name": "Tropicana Juice",
-      "desc": "Fruit juice"
+      "name": "Tropicana",
+      "desc": "冰镇纯果乐果汁。"
     },
     "ice_tea_seftali": {
-      "name": "Peach Ice Tea",
-      "desc": "Chilled peach iced tea"
+      "name": "Ice Tea Şeftali",
+      "desc": "冰镇蜜桃冰红茶。"
     },
     "ice_tea_limon": {
-      "name": "Lemon Ice Tea",
-      "desc": "Chilled lemon iced tea"
+      "name": "Ice Tea Limon",
+      "desc": "冰镇柠檬冰红茶。"
     },
     "lipton": {
       "name": "Lipton Ice Tea",
-      "desc": "Iced tea"
+      "desc": "冰镇立顿冰茶。"
     },
     "coco_cola_1lt": {
-      "name": "Coca-Cola (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Coca-Cola (1 Lt.)",
+      "desc": "1升家庭分享装。"
     },
     "coco_cola_zero_1lt": {
-      "name": "Coca-Cola Zero (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Coca-Cola Zero (1 Lt.)",
+      "desc": "1升无糖分享装。"
     },
     "fanta_1lt": {
-      "name": "Fanta (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Fanta (1 Lt.)",
+      "desc": "1升分享装。"
     },
     "pepsi_1lt": {
-      "name": "Pepsi (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Pepsi (1 Lt.)",
+      "desc": "1升分享装。"
     },
     "pepsi_max_1lt": {
-      "name": "Pepsi Max (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Pepsi Max (1 Lt.)",
+      "desc": "1升无糖分享装。"
     },
     "yedigun_1lt": {
-      "name": "Yedigün (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Yedigün (1 Lt.)",
+      "desc": "1升分享装。"
     },
     "seven_up_1lt": {
-      "name": "7UP (1L)",
-      "desc": "1 Liter bottle"
+      "name": "7UP (1 Lt.)",
+      "desc": "1升分享装。"
     },
     "karides_sis": {
-      "name": "Grilled Shrimp Skewer",
-      "desc": "Fresh shrimp skewered and grilled to perfection."
+      "name": "Karides Şiş",
+      "desc": "炭烤新鲜海虾串。"
     },
     "kalkan_tava": {
-      "name": "Pan-Fried Turbot (Kalkan)",
-      "desc": "Seasonal Black Sea turbot pan-fried until crisp."
+      "name": "Kalkan Tava",
+      "desc": "黑海时令珍品大菱鲆（多宝鱼），香煎至外皮酥脆。"
     },
     "icli_kofte": {
-      "name": "Stuffed Bulgur Meatballs (İçli Köfte)",
-      "desc": "Crispy bulgur shell with savory seasoned filling."
+      "name": "İçli Köfte",
+      "desc": "酥脆麦仁丸子（İçli Köfte），内酿香辣碎牛肉与核桃。"
     },
     "pancar_salatasi": {
-      "name": "Beetroot Salad",
-      "desc": "Fresh roasted beetroot salad with greens and olive oil."
+      "name": "Pancar Salatası",
+      "desc": "鲜煮甜菜根时蔬沙拉配橄榄油。"
     },
     "nane_limonata": {
-      "name": "Mint Lemonade",
-      "desc": "House-made fresh lemonade with crushed mint leaves."
+      "name": "Nane Limonata",
+      "desc": "鲜榨薄荷柠檬水。"
     },
     "cilek_limonata": {
-      "name": "Strawberry Lemonade",
-      "desc": "Refreshing house lemonade blended with fresh strawberries."
+      "name": "Çilek Limonata",
+      "desc": "鲜榨草莓柠檬水。"
     },
     "iced_mocha": {
       "name": "Iced Mocha",
-      "desc": "Chilled espresso with milk and rich chocolate."
+      "desc": "冰摩卡咖啡。"
     },
     "iced_latte_americano": {
       "name": "Iced Latte & Iced Americano",
-      "desc": "Freshly brewed espresso served cold over ice."
+      "desc": "现萃冰拿铁或冰美式咖啡。"
     },
     "redbull_mojito_alkolsuz": {
-      "name": "Redbull Mojito (Non-Alcoholic)",
-      "desc": "Alcohol-free lime and mint mocktail with Red Bull."
+      "name": "Redbull Mojito (Alkolsüz)",
+      "desc": "无酒精青柠薄荷红牛特饮。"
     },
     "misket_limonlu_mojito_alkolsuz": {
-      "name": "Fresh Lime Mojito (Non-Alcoholic)",
-      "desc": "Alcohol-free sparkling mocktail with fresh lime and mint."
+      "name": "Taze Misket Limonlu Mojito (Alkolsüz)",
+      "desc": "无酒精鲜青柠薄荷气泡莫吉托。"
     },
     "caramel_vanilla_iced_latte": {
       "name": "Caramel & Vanilla Iced Latte",
-      "desc": "Chilled espresso with milk and caramel or vanilla."
+      "desc": "焦糖或香草冰拿铁。"
     },
     "cikolatali_milkshake": {
-      "name": "Chocolate Milkshake",
-      "desc": "Creamy chilled milkshake blended with rich chocolate."
+      "name": "Çikolatalı Milkshake",
+      "desc": "浓郁冰巧克力奶昔。"
     },
     "cilekli_milkshake": {
-      "name": "Strawberry Milkshake",
-      "desc": "Creamy chilled milkshake with sweet strawberry flavor."
+      "name": "Çilekli Milkshake",
+      "desc": "香甜冰草莓奶昔。"
     },
     "serpme_kahvalti_ulas": {
-      "name": "Traditional Turkish Spread Breakfast",
-      "desc": "Rich spread of cheeses, olives, warm pastries, and fresh tea."
+      "name": "土耳其丰盛早餐 (Serpme Kahvaltı)",
+      "desc": "精选奶酪、萨拉米、火腿、黑绿橄榄、烤哈罗米奶酪、蜂蜜、奶油凝脂、黄油、果酱、芝麻酱与葡萄糖浆、辣坚果酱、时蔬拼盘、薯条、炸面饼、奶酪卷、鸡蛋。"
     },
     "kahvalti_sogus_tabagi": {
-      "name": "Fresh Breakfast Crudités Plate",
-      "desc": "Fresh sliced tomatoes, cucumbers, and seasonal greens."
+      "name": "Kahvaltı Söğüş Tabağı",
+      "desc": "新鲜早餐番茄黄瓜时蔬拼盘。"
+    },
+    "karides_sogus": {
+      "name": "Karides Söğüş",
+      "desc": "橄榄油柠檬凉拌鲜虾。"
+    },
+    "coco_cola_sekersiz": {
+      "name": "Coca-Cola Şekersiz",
+      "desc": "无糖可口可乐（330毫升）。"
+    },
+    "coco_cola_light_1lt": {
+      "name": "Coca-Cola Light (1 Lt.)",
+      "desc": "1升健怡分享装。"
+    },
+    "coco_cola_sekersiz_1lt": {
+      "name": "Coca-Cola Şekersiz (1 Lt.)",
+      "desc": "1升无糖分享装。"
+    },
+    "sprite_1lt": {
+      "name": "Sprite (1 Lt.)",
+      "desc": "1升分享装。"
+    },
+    "coca_cola_firsati_cipura": {
+      "name": "Coca-Cola Fırsatı (Izgara Çipura)",
+      "desc": "超值套餐：炭烤金头鲷 + 可口可乐。"
+    },
+    "menu_1": {
+      "name": "Menü 1 (İstavrit Tava Menü)",
+      "desc": "经济套餐：香煎竹荚鱼配沙拉与饮品。"
+    },
+    "menu_2": {
+      "name": "Menü 2 (Hamsi Tava Menü)",
+      "desc": "经济套餐：香煎黑海鳀鱼配沙拉与饮品。"
+    },
+    "menu_4": {
+      "name": "Menü 4 (Izgara Levrek & Çorba)",
+      "desc": "超值套餐：炭烤海鲈鱼 + 热鱼汤。"
+    },
+    "menu_5": {
+      "name": "Menü 5 (Izgara Çipura & Çorba)",
+      "desc": "超值套餐：炭烤金头鲷 + 热鱼汤。"
+    },
+    "menu_6": {
+      "name": "Menü 6 (Izgara Levrek & Patates)",
+      "desc": "超值套餐：炭烤海鲈鱼 + 脆薯条。"
+    },
+    "menu_7": {
+      "name": "Menü 7 (Izgara Çipura & Patates)",
+      "desc": "超值套餐：炭烤金头鲷 + 脆薯条。"
+    },
+    "menu_8": {
+      "name": "Menü 8 (Deniz Levreği 700 gr & Kalamar)",
+      "desc": "盛宴套餐：700克野生海鲈鱼炭烤 + 香炸鱿鱼圈。"
+    },
+    "menu_9": {
+      "name": "Menü 9 (Deniz Çipurası 700 gr & Kalamar)",
+      "desc": "盛宴套餐：700克野生金头鲷炭烤 + 香炸鱿鱼圈。"
+    },
+    "menu_10": {
+      "name": "Menü 10 (Karides & Kalamar Menü)",
+      "desc": "海鲜双拼套餐：炭烤海虾 + 香炸鱿鱼圈。"
+    },
+    "menu_13": {
+      "name": "Menü 13 (Sarı Kanat Menü)",
+      "desc": "特色套餐：炭烤幼龄蓝鱼配时令配菜。"
+    },
+    "menu_14": {
+      "name": "Menü 14 (Çıtır Levrek Menü)",
+      "desc": "特色套餐：酥脆海鲈鱼柳配配菜。"
+    },
+    "tereyagli_pilav": {
+      "name": "黄油抓饭 (Tereyağlı Pilav)",
+      "desc": "传统土耳其黄油米饭配烤米形面（约 300 克）。"
+    },
+    "dondurmali_irmik_tatlisi": {
+      "name": "冰淇淋粗粒小麦粉甜点",
+      "desc": "传统土耳其热粗粒小麦粉甜点配香草冰淇淋与核桃（约 200 克）。"
+    },
+    "kahvalti_tabagi": {
+      "name": "经典早餐拼盘",
+      "desc": "传统单人土耳其早餐拼盘。"
+    },
+    "menemen": {
+      "name": "土耳其番茄炒蛋 (Menemen)",
+      "desc": "传统土耳其番茄青椒炒蛋。"
+    },
+    "omlet": {
+      "name": "煎蛋卷 (Omlet)",
+      "desc": "现做松软煎蛋卷。"
+    },
+    "pisi": {
+      "name": "土耳其炸面饼 (Pişi)",
+      "desc": "金黄蓬松的传统土耳其早餐炸面饼。"
+    },
+    "sigara_boregi_kahvalti": {
+      "name": "脆奶酪卷 (Sigara Böreği)",
+      "desc": "外酥里嫩的白奶酪炸春卷。"
+    },
+    "gozleme": {
+      "name": "土耳其馅饼 (Gözleme)",
+      "desc": "手工擀制铁板煎制土耳其馅饼。"
+    },
+    "patates_tava_kahvalti": {
+      "name": "炸薯条",
+      "desc": "金黄酥脆炸土豆。"
+    },
+    "hellim_peynir": {
+      "name": "烤哈罗米奶酪",
+      "desc": "铁板香烤金黄哈罗米奶酪片。"
+    },
+    "mihlama": {
+      "name": "黑海芝士玉米糊 (Mıhlama)",
+      "desc": "黑海风味黄油拉丝奶酪玉米糊。"
+    },
+    "peynir_tabagi": {
+      "name": "奶酪拼盘",
+      "desc": "精选传统土耳其奶酪拼盘。"
+    },
+    "haslanmis_yumurta": {
+      "name": "水煮蛋",
+      "desc": "新鲜水煮鸡蛋。"
+    },
+    "sucuklu_yumurta": {
+      "name": "土耳其香肠煎蛋",
+      "desc": "黄油煎蛋配香料土耳其香肠。"
+    },
+    "kavurmali_yumurta": {
+      "name": "炖牛肉煎蛋",
+      "desc": "嫩炖牛肉配黄油煎蛋。"
+    },
+    "peynirli_yumurta": {
+      "name": "芝士煎蛋",
+      "desc": "融化奶酪配热煎蛋。"
+    },
+    "sogus_tabagi_kahvalti": {
+      "name": "鲜蔬拼盘",
+      "desc": "新鲜切片番茄、黄瓜与时令蔬菜。"
     }
   }
 }

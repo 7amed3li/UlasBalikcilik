@@ -8,428 +8,565 @@
     "ekmek_arasi": "Sandwichs de Poisson",
     "tatlilar": "Desserts",
     "icecekler": "Boissons",
-    "kahvalti": "Petit-déjeuner"
+    "kahvalti": "Petit-déjeuner",
+    "pilav": "Riz"
   },
   "items": {
     "levrek_izgara": {
-      "name": "Bar Grillé (Levrek Izgara)",
-      "desc": "Bar frais soigneusement grillé."
+      "name": "Levrek Izgara",
+      "desc": "Bar (loup de mer) frais grillé au feu de bois, peau croustillante et chair tendre."
     },
     "cipura_izgara": {
-      "name": "Dorade Royale Grillée (Çipura)",
-      "desc": "Dorade fraîche préparée au gril."
+      "name": "Çipura Izgara",
+      "desc": "Dorade royale fraîche grillée à point."
     },
     "levrek_deniz_izgara": {
-      "name": "Bar de Mer Sauvage Grillé",
-      "desc": "Bar de mer grillé à la perfection."
+      "name": "Levrek Deniz Izgara",
+      "desc": "Bar sauvage de ligne grillé entier au charbon de bois."
     },
     "cipura_deniz_izgara": {
-      "name": "Dorade de Mer Sauvage Grillée",
-      "desc": "Dorade de mer préparée au gril."
+      "name": "Çipura Deniz Izgara",
+      "desc": "Dorade royale sauvage grillée au feu de bois."
     },
     "levrek_sis_izgara": {
-      "name": "Brochette de Bar Grillée",
-      "desc": "Brochette de filets de bar au gril."
+      "name": "Levrek Şiş Izgara",
+      "desc": "Brochettes de filet de bar sans arêtes, grillées au feu de bois."
     },
     "somon_dilim_izgara": {
-      "name": "Darne de Saumon Grillée",
-      "desc": "Tranche de saumon préparée au gril."
+      "name": "Somon Dilim Izgara",
+      "desc": "Darne de saumon épaisse grillée à la perfection."
     },
     "somon_fileto_izgara": {
-      "name": "Filet de Saumon Grillé",
-      "desc": "Filet de saumon sans arêtes au gril."
+      "name": "Somon Fileto Izgara",
+      "desc": "Pavé de saumon sans arêtes grillé."
     },
     "somon_sis_izgara": {
-      "name": "Brochette de Saumon Grillée",
-      "desc": "Cubes de saumon grillés en brochette."
+      "name": "Somon Şiş Izgara",
+      "desc": "Brochettes de saumon grillées."
     },
     "lufer_izgara": {
-      "name": "Tassergal Grillé (Lüfer)",
-      "desc": "Tassergal frais du Bosphore au gril."
+      "name": "Lüfer Izgara",
+      "desc": "Tassergal (poisson bleu du Bosphore) frais de saison grillé."
     },
     "sari_kanat_izgara": {
-      "name": "Sarıkanat Grillé",
-      "desc": "Poisson bleu Sarıkanat frais au gril."
+      "name": "Sarı Kanat Izgara",
+      "desc": "Jeune tassergal frais grillé entier."
     },
     "fener_sis_izgara": {
-      "name": "Brochette de Lotte Grillée",
-      "desc": "Morceaux de lotte grillés en brochette."
+      "name": "Fener Şiş Izgara",
+      "desc": "Brochettes de lotte (baudroie) ferme et savoureuse grillées."
     },
     "minekop_izgara": {
-      "name": "Ombrine Grillée (Minekop)",
-      "desc": "Ombrine fraîche préparée au gril."
+      "name": "Minekop Izgara",
+      "desc": "Ombrine côtière fraîche grillée au feu de bois."
     },
     "citir_levrek": {
-      "name": "Bar Croustillant (Çıtır Levrek)",
-      "desc": "Bar préparé avec une texture croustillante."
+      "name": "Çıtır Levrek",
+      "desc": "Filets de bar panés ultra-croustillants et dorés."
     },
     "palamut_izgara": {
-      "name": "Bonite Grillée (Palamut)",
-      "desc": "Bonite fraîche de la mer Noire au gril."
+      "name": "Palamut Izgara",
+      "desc": "Bonite fraîche de la mer Noire grillée en saison."
     },
     "sardalya_izgara": {
-      "name": "Sardines Grillées",
-      "desc": "Sardines fraîches préparées au gril."
+      "name": "Sardalya Izgara",
+      "desc": "Sardines fraîches grillées au feu de bois."
     },
     "uskumru_izgara": {
-      "name": "Maquereau Grillé (Uskumru)",
-      "desc": "Maquereau entier grillé."
+      "name": "Uskumru Izgara",
+      "desc": "Maquereau frais grillé au feu de bois."
     },
     "alabalik_izgara": {
-      "name": "Truite Grillée",
-      "desc": "Truite fraîche préparée au gril."
+      "name": "Alabalık Izgara",
+      "desc": "Truite fraîche grillée au feu de bois."
     },
     "jumbo_karides": {
-      "name": "Crevettes Jumbo Grillées",
-      "desc": "Grosses crevettes jumbo au gril."
+      "name": "Jumbo Karides",
+      "desc": "Gambas royales (crevettes géantes) grillées au feu de bois."
     },
     "hamsi_tava": {
-      "name": "Anchois de la Mer Noire Poêlés (Hamsi Tava)",
-      "desc": "Anchois frais dorés à la poêle."
+      "name": "Hamsi Tava",
+      "desc": "Anchois frais de la mer Noire enrobés de farine de maïs et poêlés croustillants."
     },
     "istavrit_tava": {
-      "name": "Chinchard Frit (İstavrit Tava)",
-      "desc": "Chinchard frais doré à la poêle."
+      "name": "İstavrit Tava",
+      "desc": "Chinchards frais poêlés et dorés."
     },
     "sardalya_tava": {
-      "name": "Sardines Poêlées",
+      "name": "Sardalya Tava",
       "desc": "Sardines fraîches dorées à la poêle."
     },
     "mezgit_tava": {
-      "name": "Merlan Frit (Mezgit Tava)",
-      "desc": "Merlan frais doré à la poêle."
+      "name": "Mezgit Tava",
+      "desc": "Merlan frais poêlé croustillant, chair blanche et fine."
     },
     "tekir_tava": {
-      "name": "Rouget de Roche Poêlé (Tekir)",
-      "desc": "Rouget frais doré à la poêle."
+      "name": "Tekir Tava",
+      "desc": "Rougets barbet frais délicatement poêlés."
     },
     "barbun_tava": {
-      "name": "Rouget Barbet Poêlé (Barbun)",
-      "desc": "Rouget barbet frais doré à la poêle."
+      "name": "Barbun Tava",
+      "desc": "Rougets de roche frais poêlés, un grand classique."
     },
     "alabalik_tava": {
-      "name": "Truite Poêlée",
+      "name": "Alabalık Tava",
       "desc": "Truite fraîche dorée à la poêle."
     },
     "dil_tava": {
-      "name": "Sole Poêlée (Dil Tava)",
-      "desc": "Sole fraîche dorée à la poêle."
+      "name": "Dil Tava",
+      "desc": "Filets de sole frais sans arêtes dorés à la poêle."
     },
     "dil_sis_tava": {
-      "name": "Brochette de Sole Poêlée",
-      "desc": "Brochette de sole dorée à la poêle."
+      "name": "Dil Şiş Tava",
+      "desc": "Brochettes croustillantes de sole dorées à la poêle."
     },
     "karides_tava": {
-      "name": "Crevettes Poêlées (Karides Tava)",
-      "desc": "Crevettes fraîches sautées à la poêle."
+      "name": "Karides Tava",
+      "desc": "Crevettes fraîches poêlées au beurre et à l'ail."
     },
     "kalamar_tava": {
-      "name": "Calamars Frits (Kalamar Tava)",
-      "desc": "Beignets de calamars dorés et croustillants."
+      "name": "Kalamar Tava",
+      "desc": "Anneaux de calamars frais frits et croustillants, tendres à cœur."
     },
     "palamut_tava": {
-      "name": "Bonite Poêlée (Palamut Tava)",
-      "desc": "Bonite fraîche dorée à la poêle."
+      "name": "Palamut Tava",
+      "desc": "Darnes de bonite fraîche de saison poêlées."
     },
     "balik_kokorec": {
-      "name": "Kokoreç de Poisson",
-      "desc": "Poisson émincé sauté aux poivrons, tomates et épices."
+      "name": "Balık Kokoreç",
+      "desc": "Émincé de poisson blanc saisi à la plancha avec poivrons, tomates et épices."
     },
     "zargana_tava": {
-      "name": "Orphie Poêlée (Zargana)",
-      "desc": "Orphie fraîche dorée à la poêle."
+      "name": "Zargana Tava",
+      "desc": "Orphie fraîche poêlée croustillante."
     },
     "balik_koftesi": {
-      "name": "Boulettes de Poisson (Balık Köftesi)",
-      "desc": "Croquettes de poisson maison dorées."
+      "name": "Balık Köftesi",
+      "desc": "Boulettes de poisson maison aux herbes servies chaudes."
     },
     "okyanus_lokumu": {
-      "name": "Délice de l'Océan (Okyanus Lokumu)",
-      "desc": "Bouchées de poisson tendres et croustillantes."
+      "name": "Okyanus Lokumu",
+      "desc": "Bouchées de poisson blanc fondant sans arêtes, légèrement dorées."
     },
     "fener_kavurma": {
-      "name": "Poêlée de Lotte (Fener Kavurma)",
-      "desc": "Lotte sautée à la turque."
+      "name": "Fener Kavurma",
+      "desc": "Lotte sautée aux légumes et sauce maison, servie brûlante en cassolette."
     },
     "levrek_kavurma": {
-      "name": "Poêlée de Bar (Levrek Kavurma)",
-      "desc": "Filets de bar sautés à la poêle."
+      "name": "Levrek Kavurma",
+      "desc": "Émincé de bar sauté aux légumes et sauce maison en cassolette."
     },
     "hamsili_pilav": {
-      "name": "Pilaf aux Anchois (Hamsili Pilav)",
-      "desc": "Riz parfumé de la mer Noire garni d'anchois frais."
+      "name": "Hamsili Pilav",
+      "desc": "Pilaf aux épices de la mer Noire enveloppé d'anchois frais et rôti au four."
     },
     "midye_tava": {
-      "name": "Moules Frites en Beignets (Midye Tava)",
-      "desc": "Moules croustillantes dorées."
+      "name": "Midye Tava",
+      "desc": "Moules frites en beignets croustillants, servies avec sauce tartare."
     },
     "midye_dolma": {
-      "name": "Moules Farcies (Midye Dolma)",
-      "desc": "Moule farcie au riz épicé (À l'unité)."
+      "name": "Midye Dolma",
+      "desc": "Moules farcies au riz épicé et citron frais (à la pièce)."
     },
     "ahtapot_salatasi": {
-      "name": "Salade de Poulpe",
-      "desc": "Poulpe tendre mariné à l'huile d'olive et au citron."
+      "name": "Ahtapot Salatası",
+      "desc": "Salade de poulpe frais marinée à l'huile d'olive et au citron."
     },
     "deniz_urunleri_salatasi": {
-      "name": "Salade de Fruits de Mer",
-      "desc": "Mélange de fruits de mer frais à l'huile d'olive."
+      "name": "Deniz Ürünleri Salatası",
+      "desc": "Salade fraîche de fruits de mer variés à l'huile d'olive."
     },
     "isli_midye": {
-      "name": "Moules Fumées (İsli Midye)",
-      "desc": "Mezzé de moules délicatement fumées."
+      "name": "İsli Midye",
+      "desc": "Moules fumées marinées en mezzé."
     },
     "lekarda": {
-      "name": "Lakerda (Bonite Marinée)",
-      "desc": "Spécialité stambouliote de bonite affinée."
+      "name": "Lakerda",
+      "desc": "Lakerda traditionnelle : bonite salée et affinée façon Istanbul."
     },
     "ciroz": {
-      "name": "Salade Çiroz (Maquereau Séché)",
-      "desc": "Mezzé traditionnel de maquereau mariné."
+      "name": "Çiroz",
+      "desc": "Çiroz : salade traditionnelle de maquereau séché à l'aneth et huile d'olive."
     },
     "hamsi_soslu": {
-      "name": "Anchois Marinés en Sauce",
-      "desc": "Filets d'anchois marinés aux herbes."
+      "name": "Hamsi Soslu",
+      "desc": "Filets d'anchois marinés dans une sauce maison aux herbes."
     },
     "arnavut_cigeri": {
-      "name": "Foie à l'Albanaise (Arnavut Ciğeri)",
-      "desc": "Dés de foie sautés aux épices."
+      "name": "Arnavut Ciğeri",
+      "desc": "Foie sauté en dés à l'albanaise, tendre et servi aux oignons au sumac."
     },
     "peynir_dolgulu_kirmizi_biber": {
-      "name": "Poivrons Rouges Farcis au Fromage",
-      "desc": "Poivrons doux farcis au fromage frais."
+      "name": "Peynir Dolgulu Kırmızı Biber",
+      "desc": "Poivrons rouges grillés farcis au fromage frais assaisonné."
     },
     "saksuka_ulas": {
-      "name": "Şakşuka (Aubergines à la Tomate)",
-      "desc": "Aubergines et poivrons en sauce tomate à l'ail."
+      "name": "Şakşuka",
+      "desc": "Şakşuka turque : aubergines et poivrons frits en sauce tomate à l'ail (mezzé sans œufs)."
     },
     "acili_ezme": {
-      "name": "Acılı Ezme (Tartinade Épicée)",
-      "desc": "concassé épicé de tomates fraîches et piments."
+      "name": "Acılı Ezme",
+      "desc": "Salsa turque pimentée aux tomates, poivrons, oignons et mélasse de grenade."
     },
     "haydari": {
       "name": "Haydari",
-      "desc": "Yaourt épais à l'ail, à l'aneth et à la menthe."
+      "desc": "Yaourt égoutté épais à l'ail, aneth, menthe et huile d'olive."
     },
     "patlican_ezmesi": {
-      "name": "Caviar d'Aubergines Grillées",
-      "desc": "Purée d'aubergines fumées à l'huile d'olive."
+      "name": "Patlıcan Ezmesi",
+      "desc": "Caviar d'aubergines fumées au feu de bois, ail et huile d'olive."
     },
     "rus_salatasi": {
-      "name": "Salade Russe (Macédoine)",
-      "desc": "Légumes en dés et cornichons en sauce crémeuse."
+      "name": "Rus Salatası",
+      "desc": "Salade Olivier classique aux pommes de terre, carottes, petits pois et cornichons."
     },
     "humus_ulas": {
-      "name": "Houmous",
-      "desc": "Purée onctueuse de pois chiches et tahini."
+      "name": "Humus",
+      "desc": "Houmous onctueux de pois chiches au tahini, citron et huile d'olive."
     },
     "havuc_tarator_ulas": {
-      "name": "Tarator de Carottes",
-      "desc": "Carottes sautées au yaourt à l'ail."
+      "name": "Havuç Tarator",
+      "desc": "Carottes poêlées mêlées au yaourt égoutté à l'ail."
     },
     "patates_ulas": {
-      "name": "Frites Dorées (Patates)",
-      "desc": "Pommes de terre frites croustillantes."
+      "name": "Patates",
+      "desc": "Frites dorées et croustillantes."
     },
     "sigara_boregi_ulas": {
-      "name": "Sigara Böreği (Rouleaux au Fromage)",
-      "desc": "Feuilletés croustillants roulés au fromage."
+      "name": "Sigara Böreği",
+      "desc": "Feuilletés croustillants roulés au fromage blanc."
     },
     "balik_corbasi": {
-      "name": "Soupe de Poisson (Balık Çorbası)",
-      "desc": "Soupe savoureuse au bouillon de poisson frais."
+      "name": "Balık Çorbası",
+      "desc": "Soupe de poisson chaude et réconfortante aux légumes."
     },
     "mercimek_corbasi": {
-      "name": "Soupe de Lentilles Corail",
-      "desc": "Velouté traditionnel turc aux lentilles rouges."
+      "name": "Mercimek Çorbası",
+      "desc": "Velouté traditionnel de lentilles corail turc."
     },
     "mevsim_salata": {
-      "name": "Salade de Saison",
-      "desc": "Verdure et légumes de saison à l'huile d'olive."
+      "name": "Mevsim Salata",
+      "desc": "Salade fraîche de saison, huile d'olive et citron."
     },
     "roka_salata": {
-      "name": "Salade de Roquette (Roka)",
-      "desc": "Roquette fraîche, tomates et huile d'olive."
+      "name": "Roka Salata",
+      "desc": "Salade de roquette fraîche aux tomates, huile d'olive et citron."
     },
     "coban_salata_ulas": {
-      "name": "Salade du Berger (Çoban Salata)",
-      "desc": "Tomates, concombres, poivrons, oignons et persil."
+      "name": "Çoban Salata",
+      "desc": "Salade du berger turque aux tomates, concombre, poivron, oignon et persil."
     },
     "ekmek_arasi_hamsi": {
-      "name": "Sandwich aux Anchois Frais",
-      "desc": "Anchois croustillants servis dans du pain frais."
+      "name": "Ekmek Arası Hamsi",
+      "desc": "Sandwich chaud aux anchois croustillants de la mer Noire, crudités et oignon."
     },
     "ekmek_arasi_uskumru": {
-      "name": "Sandwich au Maquereau Grillé",
-      "desc": "Le classique Balık Ekmek stambouliote au maquereau."
+      "name": "Ekmek Arası Uskumru",
+      "desc": "Balık Ekmek : sandwich chaud au maquereau grillé, crudités et oignon."
     },
     "kabak_tatlisi": {
-      "name": "Dessert au Potiron et Tahini (Kabak Tatlısı)",
-      "desc": "Potiron confit nappé de tahini et noix."
+      "name": "Kabak Tatlısı",
+      "desc": "Potiron confit traditionnel nappé de tahini et noix concassées."
     },
     "sicak_helva": {
-      "name": "Halva Chaud au Four (Sıcak Helva)",
-      "desc": "Halva au tahini servi chaud à la sortie du four."
+      "name": "Sıcak Helva",
+      "desc": "Halva au sésame gratinée au four et servie chaude après le poisson."
     },
     "irmik_tatlisi": {
-      "name": "Gâteau de Semoule (İrmik Tatlısı)",
-      "desc": "Dessert traditionnel turc à la semoule."
+      "name": "İrmik Tatlısı",
+      "desc": "Douceur traditionnelle turque à la semoule dorée."
     },
     "su_ulas": {
-      "name": "Water",
-      "desc": "Bottled water"
+      "name": "Su",
+      "desc": "Eau minérale plate."
     },
     "sade_soda": {
-      "name": "Sparkling Mineral Water (Soda)",
-      "desc": "Natural mineral water"
+      "name": "Sade Soda",
+      "desc": "Eau minérale naturelle gazeuse."
     },
     "limonlu_soda": {
-      "name": "Lemon Soda",
-      "desc": "Lemon sparkling mineral water"
+      "name": "Limonlu Soda",
+      "desc": "Eau minérale gazeuse aromatisée au citron."
     },
     "salgam_ulas": {
-      "name": "Turnip Juice (Şalgam)",
-      "desc": "Traditional fermented purple carrot & turnip drink"
+      "name": "Şalgam",
+      "desc": "Jus traditionnel turc fermenté de carottes violettes et navets."
     },
     "coco_cola": {
       "name": "Coca-Cola",
-      "desc": "Chilled soft drink"
+      "desc": "Coca-Cola frais (33 cl)."
     },
     "coco_cola_zero": {
       "name": "Coca-Cola Zero",
-      "desc": "Zero sugar soft drink"
+      "desc": "Coca-Cola Sans Sucres (33 cl)."
     },
     "coco_cola_light": {
       "name": "Coca-Cola Light",
-      "desc": "Diet soft drink"
+      "desc": "Coca-Cola Light (33 cl)."
     },
     "fanta_ulas": {
       "name": "Fanta",
-      "desc": "Orange soda"
+      "desc": "Soda à l'orange frais."
     },
     "sprite_ulas": {
       "name": "Sprite",
-      "desc": "Lemon-lime soda"
+      "desc": "Limonade citron-citron vert fraîche."
     },
     "pepsi": {
       "name": "Pepsi",
-      "desc": "Chilled cola"
+      "desc": "Pepsi frais."
     },
     "pepsi_max": {
       "name": "Pepsi Max",
-      "desc": "Maximum taste, no sugar"
+      "desc": "Pepsi Max sans sucres."
     },
     "yedigun": {
       "name": "Yedigün",
-      "desc": "Orange soft drink"
+      "desc": "Soda turc à l'orange frais."
     },
     "cappy_meyve_suyu": {
-      "name": "Cappy Fruit Juice",
-      "desc": "Chilled fruit juice"
+      "name": "Cappy Meyve Suyu",
+      "desc": "Jus de fruits frais (assortiment)."
     },
     "tropicana": {
-      "name": "Tropicana Juice",
-      "desc": "Fruit juice"
+      "name": "Tropicana",
+      "desc": "Jus de fruits Tropicana frais."
     },
     "ice_tea_seftali": {
-      "name": "Peach Ice Tea",
-      "desc": "Chilled peach iced tea"
+      "name": "Ice Tea Şeftali",
+      "desc": "Thé glacé à la pêche."
     },
     "ice_tea_limon": {
-      "name": "Lemon Ice Tea",
-      "desc": "Chilled lemon iced tea"
+      "name": "Ice Tea Limon",
+      "desc": "Thé glacé au citron."
     },
     "lipton": {
       "name": "Lipton Ice Tea",
-      "desc": "Iced tea"
+      "desc": "Thé glacé Lipton frais."
     },
     "coco_cola_1lt": {
-      "name": "Coca-Cola (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Coca-Cola (1 Lt.)",
+      "desc": "Bouteille de 1 litre à partager."
     },
     "coco_cola_zero_1lt": {
-      "name": "Coca-Cola Zero (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Coca-Cola Zero (1 Lt.)",
+      "desc": "Bouteille de 1 litre sans sucres."
     },
     "fanta_1lt": {
-      "name": "Fanta (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Fanta (1 Lt.)",
+      "desc": "Bouteille de 1 litre à partager."
     },
     "pepsi_1lt": {
-      "name": "Pepsi (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Pepsi (1 Lt.)",
+      "desc": "Bouteille de 1 litre à partager."
     },
     "pepsi_max_1lt": {
-      "name": "Pepsi Max (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Pepsi Max (1 Lt.)",
+      "desc": "Bouteille de 1 litre sans sucres."
     },
     "yedigun_1lt": {
-      "name": "Yedigün (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Yedigün (1 Lt.)",
+      "desc": "Bouteille de 1 litre à partager."
     },
     "seven_up_1lt": {
-      "name": "7UP (1L)",
-      "desc": "1 Liter bottle"
+      "name": "7UP (1 Lt.)",
+      "desc": "Bouteille de 1 litre à partager."
     },
     "karides_sis": {
-      "name": "Grilled Shrimp Skewer",
-      "desc": "Fresh shrimp skewered and grilled to perfection."
+      "name": "Karides Şiş",
+      "desc": "Brochettes de crevettes fraîches grillées au feu de bois."
     },
     "kalkan_tava": {
-      "name": "Pan-Fried Turbot (Kalkan)",
-      "desc": "Seasonal Black Sea turbot pan-fried until crisp."
+      "name": "Kalkan Tava",
+      "desc": "Turbot sauvage de la mer Noire poêlé croustillant en saison."
     },
     "icli_kofte": {
-      "name": "Stuffed Bulgur Meatballs (İçli Köfte)",
-      "desc": "Crispy bulgur shell with savory seasoned filling."
+      "name": "İçli Köfte",
+      "desc": "Kibbé croustillant de boulgour farci à la viande hachée et aux noix."
     },
     "pancar_salatasi": {
-      "name": "Beetroot Salad",
-      "desc": "Fresh roasted beetroot salad with greens and olive oil."
+      "name": "Pancar Salatası",
+      "desc": "Salade fraîche de betteraves fondantes, herbes et huile d'olive."
     },
     "nane_limonata": {
-      "name": "Mint Lemonade",
-      "desc": "House-made fresh lemonade with crushed mint leaves."
+      "name": "Nane Limonata",
+      "desc": "Citronnade maison fraîche aux feuilles de menthe."
     },
     "cilek_limonata": {
-      "name": "Strawberry Lemonade",
-      "desc": "Refreshing house lemonade blended with fresh strawberries."
+      "name": "Çilek Limonata",
+      "desc": "Citronnade maison rafraîchissante aux fraises fraîches."
     },
     "iced_mocha": {
       "name": "Iced Mocha",
-      "desc": "Chilled espresso with milk and rich chocolate."
+      "desc": "Expresso glacé au lait et chocolat fondant."
     },
     "iced_latte_americano": {
       "name": "Iced Latte & Iced Americano",
-      "desc": "Freshly brewed espresso served cold over ice."
+      "desc": "Café glacé fraîchement extrait (Latte ou Americano)."
     },
     "redbull_mojito_alkolsuz": {
-      "name": "Redbull Mojito (Non-Alcoholic)",
-      "desc": "Alcohol-free lime and mint mocktail with Red Bull."
+      "name": "Redbull Mojito (Alkolsüz)",
+      "desc": "Mocktail sans alcool au citron vert, menthe fraîche et Red Bull."
     },
     "misket_limonlu_mojito_alkolsuz": {
-      "name": "Fresh Lime Mojito (Non-Alcoholic)",
-      "desc": "Alcohol-free sparkling mocktail with fresh lime and mint."
+      "name": "Taze Misket Limonlu Mojito (Alkolsüz)",
+      "desc": "Virgin mojito sans alcool au citron vert et menthe fraîche."
     },
     "caramel_vanilla_iced_latte": {
       "name": "Caramel & Vanilla Iced Latte",
-      "desc": "Chilled espresso with milk and caramel or vanilla."
+      "desc": "Latte glacé au caramel ou à la vanille."
     },
     "cikolatali_milkshake": {
-      "name": "Chocolate Milkshake",
-      "desc": "Creamy chilled milkshake blended with rich chocolate."
+      "name": "Çikolatalı Milkshake",
+      "desc": "Milkshake crémeux au chocolat."
     },
     "cilekli_milkshake": {
-      "name": "Strawberry Milkshake",
-      "desc": "Creamy chilled milkshake with sweet strawberry flavor."
+      "name": "Çilekli Milkshake",
+      "desc": "Milkshake crémeux à la fraise."
     },
     "serpme_kahvalti_ulas": {
-      "name": "Traditional Turkish Spread Breakfast",
-      "desc": "Rich spread of cheeses, olives, warm pastries, and fresh tea."
+      "name": "Petit-Déjeuner Turc Complet (Serpme Kahvaltı)",
+      "desc": "Fromages variés, salami, jambon, olives noires et vertes, halloumi grillé, miel, kaymak, beurre, confitures, tahini & mélasse de raisin, acuka, crudités, frites, pişi, sigara böreği, œufs."
     },
     "kahvalti_sogus_tabagi": {
-      "name": "Fresh Breakfast Crudités Plate",
-      "desc": "Fresh sliced tomatoes, cucumbers, and seasonal greens."
+      "name": "Kahvaltı Söğüş Tabağı",
+      "desc": "Assiette matinale de tomates, concombres et herbes fraîches."
+    },
+    "karides_sogus": {
+      "name": "Karides Söğüş",
+      "desc": "Crevettes pochées froides à l'huile d'olive et au citron."
+    },
+    "coco_cola_sekersiz": {
+      "name": "Coca-Cola Şekersiz",
+      "desc": "Coca-Cola Sans Sucres (33 cl)."
+    },
+    "coco_cola_light_1lt": {
+      "name": "Coca-Cola Light (1 Lt.)",
+      "desc": "Bouteille de 1 litre light."
+    },
+    "coco_cola_sekersiz_1lt": {
+      "name": "Coca-Cola Şekersiz (1 Lt.)",
+      "desc": "Bouteille de 1 litre sans sucres."
+    },
+    "sprite_1lt": {
+      "name": "Sprite (1 Lt.)",
+      "desc": "Bouteille de 1 litre à partager."
+    },
+    "coca_cola_firsati_cipura": {
+      "name": "Coca-Cola Fırsatı (Izgara Çipura)",
+      "desc": "Menu duo : Dorade royale grillée + Coca-Cola."
+    },
+    "menu_1": {
+      "name": "Menü 1 (İstavrit Tava Menü)",
+      "desc": "Menu économique : Chinchards poêlés, salade et boisson."
+    },
+    "menu_2": {
+      "name": "Menü 2 (Hamsi Tava Menü)",
+      "desc": "Menu économique : Anchois croustillants de la mer Noire, salade et boisson."
+    },
+    "menu_4": {
+      "name": "Menü 4 (Izgara Levrek & Çorba)",
+      "desc": "Menu complet : Bar grillé + soupe de poisson chaude."
+    },
+    "menu_5": {
+      "name": "Menü 5 (Izgara Çipura & Çorba)",
+      "desc": "Menu complet : Dorade royale grillée + soupe de poisson chaude."
+    },
+    "menu_6": {
+      "name": "Menü 6 (Izgara Levrek & Patates)",
+      "desc": "Menu : Bar grillé + frites croustillantes."
+    },
+    "menu_7": {
+      "name": "Menü 7 (Izgara Çipura & Patates)",
+      "desc": "Menu : Dorade grillée + frites croustillantes."
+    },
+    "menu_8": {
+      "name": "Menü 8 (Deniz Levreği 700 gr & Kalamar)",
+      "desc": "Menu festin : Bar sauvage 700 g grillé + calamars frits."
+    },
+    "menu_9": {
+      "name": "Menü 9 (Deniz Çipurası 700 gr & Kalamar)",
+      "desc": "Menu festin : Dorade sauvage 700 g grillée + calamars frits."
+    },
+    "menu_10": {
+      "name": "Menü 10 (Karides & Kalamar Menü)",
+      "desc": "Duo marin : Crevettes grillées + calamars frits."
+    },
+    "menu_13": {
+      "name": "Menü 13 (Sarı Kanat Menü)",
+      "desc": "Menu spécial : Jeune tassergal grillé et accompagnements."
+    },
+    "menu_14": {
+      "name": "Menü 14 (Çıtır Levrek Menü)",
+      "desc": "Menu spécial : Filets de bar croustillants et accompagnements."
+    },
+    "tereyagli_pilav": {
+      "name": "Riz au Beurre (Tereyağlı Pilav)",
+      "desc": "Pilaf de riz turc traditionnel au beurre et vermicelles dorés (~300 g)."
+    },
+    "dondurmali_irmik_tatlisi": {
+      "name": "Dessert de Semoule avec Glace",
+      "desc": "Dessert turc chaud à la semoule servi avec glace vanille et noix (~200 g)."
+    },
+    "kahvalti_tabagi": {
+      "name": "Assiette Petit-Déjeuner",
+      "desc": "Assiette traditionnelle de petit-déjeuner turc."
+    },
+    "menemen": {
+      "name": "Menemen",
+      "desc": "Œufs brouillés turcs aux tomates et poivrons."
+    },
+    "omlet": {
+      "name": "Omelette",
+      "desc": "Omelette fraîchement préparée."
+    },
+    "pisi": {
+      "name": "Pişi (Beignet Salé Turc)",
+      "desc": "Beignet doré traditionnel du petit-déjeuner."
+    },
+    "sigara_boregi_kahvalti": {
+      "name": "Sigara Böreği",
+      "desc": "Feuilletés croustillants au fromage."
+    },
+    "gozleme": {
+      "name": "Gözleme",
+      "desc": "Crêpe salée turque garnie et cuite sur plaque."
+    },
+    "patates_tava_kahvalti": {
+      "name": "Pommes de Terre Frites",
+      "desc": "Pommes de terre frites dorées et croustillantes."
+    },
+    "hellim_peynir": {
+      "name": "Fromage Halloumi Grillé",
+      "desc": "Tranches d'halloumi dorées au grill."
+    },
+    "mihlama": {
+      "name": "Mıhlama",
+      "desc": "Spécialité de la mer Noire au fromage fondu, beurre et farine de maïs."
+    },
+    "peynir_tabagi": {
+      "name": "Assiette de Fromages",
+      "desc": "Assortiment de fromages traditionnels."
+    },
+    "haslanmis_yumurta": {
+      "name": "Œuf Dur / Coque",
+      "desc": "Œuf frais cuit à l'eau."
+    },
+    "sucuklu_yumurta": {
+      "name": "Œufs au Sucuk",
+      "desc": "Œufs poêlés au saucisson turc épicé."
+    },
+    "kavurmali_yumurta": {
+      "name": "Œufs au Kavurma",
+      "desc": "Œufs poêlés à la viande de bœuf mijotée."
+    },
+    "peynirli_yumurta": {
+      "name": "Œufs au Fromage",
+      "desc": "Œufs poêlés au fromage fondant."
+    },
+    "sogus_tabagi_kahvalti": {
+      "name": "Assiette de Crudités",
+      "desc": "Tomates fraîches, concombres et herbes de saison."
     }
   }
 }

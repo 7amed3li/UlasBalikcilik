@@ -179,8 +179,8 @@ export default function OrderFlow() {
     lang === "ar"
       ? "سلتي"
       : lang === "tr"
-      ? "Sepetim / Listem"
-      : t.myList || "My Basket";
+      ? "Sepetim"
+      : t.cart || "Basket";
 
   // Payment method for delivery orders: "cash" (default) or "card",
   // both paid at the door. Persisted next to the cart so the choice
@@ -349,7 +349,7 @@ export default function OrderFlow() {
     cart,
     getItemName: (id) =>
       ORDER_ITEMS_BY_ID[id]?.name.tr || menuTranslations["tr"]?.items?.[id]?.name || id,
-    getPrice: (item) => ORDER_ITEMS_BY_ID[item.id]?.price ?? getLivePrice(item),
+    getPrice: (item) => getLivePrice(ORDER_ITEMS_BY_ID[item.id] || item),
     branch: orderBranch,
     paymentMethod,
     delivery: {
@@ -424,7 +424,7 @@ export default function OrderFlow() {
           FLOATING BASKET PILL (Sepetim / سلتي)
           Always visible above the fixed bottom wave ribbon (`bottom-16`)
           ═══════════════════════════════════════════ */}
-      {!isCartOpen && (
+      {!isCartOpen && cartCount > 0 && (
         <button
           onClick={() => setIsCartOpen(true)}
           className={`fixed bottom-16 ${
@@ -571,7 +571,7 @@ export default function OrderFlow() {
                     const name = orderItem
                       ? getOrderItemName(orderItem, lang, menuTranslations[lang], menuTranslations.en)
                       : menuT?.items?.[item.id]?.name || item.id;
-                    const unitPrice = orderItem ? orderItem.price : getLivePrice(item);
+                    const unitPrice = getLivePrice(orderItem || item);
                     const itemSubtotal = unitPrice != null ? unitPrice * item.qty : null;
                     const image = orderItem?.image || item.image;
 

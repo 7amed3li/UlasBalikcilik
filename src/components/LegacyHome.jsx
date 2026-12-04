@@ -47,7 +47,7 @@ const FEATURED_DISH_IDS = [
 ];
 
 export default function Home() {
-  const { t, lang, convertPrice, getCurrencySymbol, addToCart, cart } = useAppContext();
+  const { t, lang, convertPrice, getLivePrice, getCurrencySymbol, addToCart, cart } = useAppContext();
   const prefix = lang === "tr" ? "" : `/${lang}`;
   const cihangir = ULAS_CONFIG.branches.cihangir;
   const maslak = ULAS_CONFIG.branches.maslak;
@@ -367,7 +367,7 @@ export default function Home() {
                       className="text-xs sm:text-sm font-black text-[#D15015]"
                       style={{ fontFamily: "var(--font-inter)" }}
                     >
-                      {renderPrice(item.price)}
+                      {renderPrice(getLivePrice(item))}
                     </span>
 
                     <button

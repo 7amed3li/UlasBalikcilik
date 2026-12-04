@@ -39,8 +39,8 @@
   "reviewsCountText": "reseñas",
   "signatureDishes": "Selección del Chef",
   "storyBadge": "Pescado Fresco y Mariscos • Cihangir y Maslak 1453",
-  "ourStoryTitle": "La Tradición de Ulaş Balıkçılık",
-  "ourStoryDesc": "Pescado fresco del día, anchoas del Mar Negro, mariscos y entrantes tradicionales en Cihangir y Maslak 1453.",
+  "ourStoryTitle": "¿Quiénes somos?",
+  "ourStoryDesc": "Llevamos lo más fresco del mar a su mesa, preparado por manos expertas y con las técnicas de cocción adecuadas. Con nuestra filosofía de calidad y sabor, nos alegra formar parte de sus momentos más agradables.",
   "learnMoreAboutUs": "Conoce Más Sobre Nosotros",
   "dishesCountText": "Variedades de Platos",
   "googleScore": "Puntuación de Google",
@@ -90,9 +90,9 @@
     "madeBy": "Diseñado y Desarrollado por"
   },
   "aboutPage": {
-    "storyTitle": "Ulaş Balıkçılık: Daily Fresh Catch from Sea to Table",
-    "storyP1": "Pescado fresco del día, anchoas del Mar Negro, mariscos y entrantes tradicionales en Cihangir y Maslak 1453.",
-    "storyP2": "Alongside our Cihangir location, we now welcome guests at our new branch in Ağaoğlu Maslak 1453, offering everything from Black Sea anchovies and grilled sea bass to signature mezze and warm halva.",
+    "storyTitle": "¿Quiénes somos?",
+    "storyP1": "Llevamos lo más fresco del mar a su mesa, preparado por manos expertas y con las técnicas de cocción adecuadas. Con nuestra filosofía de calidad y sabor, nos alegra formar parte de sus momentos más agradables.",
+    "storyP2": "Junto a nuestra sede tradicional en Cihangir, ahora damos la bienvenida a nuestros clientes en nuestra nueva sucursal de Ağaoğlu Maslak 1453, ofreciendo desde anchoas del Mar Negro y lubina a la parrilla hasta variados mezze y halva caliente al horno.",
     "contactTitle": "Contacto y Horario",
     "address": "Cihangir: Kuloğlu, Liva Sk. No: 15/A, Beyoğlu • Maslak: Ağaoğlu Maslak 1453, Sarıyer",
     "orderLine": "Línea de Pedidos",
@@ -100,7 +100,8 @@
     "workHours": "Cihangir: Mon–Sat 11:00–02:00 | Sunday 13:00–02:00",
     "followUs": "Síguenos",
     "whatsapp": "Pedido telefónico",
-    "findUs": "Encuéntranos"
+    "findUs": "Encuéntranos",
+    "storyEyebrow": "Nuestra Historia y Cultura Culinaria"
   },
   "contactPage": {
     "title": "Contacto",
@@ -163,5 +164,73 @@
     "useMyLocation": "Usar mi ubicación",
     "locationFilled": "Dirección completada desde tu ubicación — revísala",
     "locationFailed": "No se pudo obtener tu ubicación — escribe la dirección manualmente"
+  },
+  "home": {
+    "eyebrow": "Ulaş Balıkçılık · Cihangir y Maslak 1453",
+    "titleLine1": "La Riqueza del",
+    "titleLine2": "Mar Negro en tu Mesa",
+    "ctaMenu": "Explorar Menú",
+    "ctaReserve": "Reservar Mesa",
+    "manifestoMarker": "¿Quiénes somos?",
+    "manifestoLead": "Llevamos lo más fresco del mar a su mesa, preparado por manos expertas y con las técnicas de cocción adecuadas.",
+    "manifestoSub": "Con nuestra filosofía de calidad y sabor, nos alegra formar parte de sus momentos más agradables.",
+    "sigMarker": "01 / Platos Insignia",
+    "sigTitle": "Platos insignia",
+    "sigQuote": "Lo que hay fresco en el mostrador es lo que llega a tu mesa.",
+    "sigCountNote": "El menú se adapta cada día a la pesca de temporada. {items} platos en {cats} categorías.",
+    "sigAllMenu": "Ver todo el menú",
+    "sigLines": {
+      "levrek_izgara": "Lubina entera a la brasa — piel crujiente y carne jugosa.",
+      "hamsi_tava": "Anchoas del Mar Negro rebozadas en harina de maíz y fritas crujientes.",
+      "kalamar_tava": "Rebozado dorado crujiente y calamar fresco muy tierno por dentro.",
+      "cipura_izgara": "Con aceite de oliva y sal marina, asada en su punto.",
+      "fener_kavurma": "Rape salteado con verduras y salsa especial, servido caliente.",
+      "jumbo_karides": "Langostinos jumbo a la parrilla con toque de ajo y mantequilla.",
+      "midye_dolma": "Mejillones rellenos de arroz especiado con limón; precio por unidad."
+    },
+    "journeyMarker": "02 / Del Mar a la Mesa",
+    "journeyAria": "Del mar a la mesa",
+    "chapters": [
+      {
+        "n": "01",
+        "title": "Mar",
+        "text": "Captura diaria del Mar Negro, seleccionada en su temporada."
+      },
+      {
+        "n": "02",
+        "title": "Lonja",
+        "text": "Nuestro chef elige cada pescado a mano cada noche a la 01:00."
+      },
+      {
+        "n": "03",
+        "title": "Mesa",
+        "text": "Del mostrador directo a la mesa familiar."
+      }
+    ],
+    "mezeMarker": "03 / Mezze",
+    "mezeTitle": "Entrantes fríos",
+    "mezeNote": "Las raciones son de unos 200 gramos. Mejillones rellenos a {price} por unidad.",
+    "branchesMarker": "04 / Nuestras Sedes",
+    "branchesTitle": "Cihangir y Maslak 1453",
+    "cihangirHours": "Lun–Sáb 11:00–02:00, Dom 13:00–02:00",
+    "maslakBadge": "Nueva Sede",
+    "directions": "Cómo llegar",
+    "factsMarker": "05 / Información Útil",
+    "factsTitle": "Información útil",
+    "factsRows": [
+      {
+        "label": "Sin Alcohol",
+        "value": "No se sirven bebidas alcohólicas en ninguna sede. Restaurante familiar."
+      },
+      {
+        "label": "Precios",
+        "value": "Los precios de la web coinciden con los de la carta del restaurante."
+      },
+      {
+        "label": "Pesca",
+        "value": "La captura diaria varía según la temporada y el menú se actualiza cada día."
+      }
+    ],
+    "reservationLabel": "Reservas"
   }
 }

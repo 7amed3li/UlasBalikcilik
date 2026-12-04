@@ -15,8 +15,8 @@ export const menuData = [
       {
         "id": "levrek_izgara",
         "categoryId": "izgaralar",
-        "price": 600,
-        "image": "/images/ulas_photos/BA07-levrek-izgara.webp",
+        "price": 700,
+        "image": "/images/ulas_photos/levrek-izgara.webp",
         "tags": [
           "signature"
         ],
@@ -31,8 +31,8 @@ export const menuData = [
       {
         "id": "cipura_izgara",
         "categoryId": "izgaralar",
-        "price": 600,
-        "image": "/images/ulas_photos/KL17-cipura-izgara.webp",
+        "price": 700,
+        "image": "/images/ulas_photos/cipura-izgara.webp",
         "tags": [
           "signature"
         ],
@@ -47,8 +47,8 @@ export const menuData = [
       {
         "id": "levrek_deniz_izgara",
         "categoryId": "izgaralar",
-        "price": 990,
-        "image": "/images/menu_photos/izgara-bal-klar/izgara-bal-klar__izgara-deniz-levregi-700-gr__3535446.webp",
+        "price": 1100,
+        "image": "/images/ulas_photos/levrek-deniz-izgara.webp",
         "tags": [
           "signature"
         ],
@@ -63,8 +63,8 @@ export const menuData = [
       {
         "id": "cipura_deniz_izgara",
         "categoryId": "izgaralar",
-        "price": 990,
-        "image": "/images/menu_photos/izgara-bal-klar/izgara-bal-klar__izgara-deniz-cipuras-700-gr__3535445.webp",
+        "price": 1100,
+        "image": "/images/ulas_photos/cipura-deniz-izgara.webp",
         "tags": [
           "signature"
         ],
@@ -79,8 +79,8 @@ export const menuData = [
       {
         "id": "levrek_sis_izgara",
         "categoryId": "izgaralar",
-        "price": 625,
-        "image": "/images/menu_photos/izgara-bal-klar/izgara-bal-klar__izgara-levrek-sis__3535451.webp",
+        "price": 750,
+        "image": "/images/ulas_photos/levrek-sis-izgara.webp",
         "tags": [],
         "trending": false,
         "name": {
@@ -93,7 +93,7 @@ export const menuData = [
       {
         "id": "somon_dilim_izgara",
         "categoryId": "izgaralar",
-        "price": 625,
+        "price": 675,
         "image": "/images/ulas_photos/KL12-somon-dilim-izgara.webp",
         "tags": [],
         "trending": false,
@@ -107,7 +107,7 @@ export const menuData = [
       {
         "id": "somon_fileto_izgara",
         "categoryId": "izgaralar",
-        "price": 650,
+        "price": 700,
         "image": "/images/ulas_photos/KL07-somon-fileto-izgara.webp",
         "tags": [],
         "trending": false,
@@ -121,7 +121,7 @@ export const menuData = [
       {
         "id": "somon_sis_izgara",
         "categoryId": "izgaralar",
-        "price": 670,
+        "price": 725,
         "image": "/images/ulas_photos/KL34-somon-sis-izgara.webp",
         "tags": [],
         "trending": false,
@@ -136,7 +136,7 @@ export const menuData = [
         "id": "lufer_izgara",
         "categoryId": "izgaralar",
         "price": 1600,
-        "image": "/images/ulas_photos/BA02-lufer-izgara.webp",
+        "image": "/images/ulas_photos/lufer-izgara.webp",
         "tags": [
           "signature"
         ],
@@ -151,7 +151,7 @@ export const menuData = [
       {
         "id": "sari_kanat_izgara",
         "categoryId": "izgaralar",
-        "price": 1000,
+        "price": 1200,
         "image": "/images/ulas_photos/KL29-sari-kanat-izgara.webp",
         "tags": [
           "signature"
@@ -167,7 +167,7 @@ export const menuData = [
       {
         "id": "fener_sis_izgara",
         "categoryId": "izgaralar",
-        "price": 800,
+        "price": 900,
         "image": "/images/ulas_photos/KL35-fener-sis-izgara.webp",
         "tags": [],
         "trending": false,
@@ -182,7 +182,7 @@ export const menuData = [
         "id": "minekop_izgara",
         "categoryId": "izgaralar",
         "price": 750,
-        "image": null,
+        "image": "/images/ulas_photos/minekop-izgara.webp",
         "tags": [],
         "trending": false,
         "name": {
@@ -195,8 +195,8 @@ export const menuData = [
       {
         "id": "citir_levrek",
         "categoryId": "izgaralar",
-        "price": 650,
-        "image": "/images/menu_photos/tavada-bal-klar/tavada-bal-klar__c-t-r-levrek__67287747.webp",
+        "price": 750,
+        "image": "/images/ulas_photos/citir-levrek.webp",
         "tags": [],
         "trending": false,
         "name": {
@@ -209,7 +209,7 @@ export const menuData = [
       {
         "id": "palamut_izgara",
         "categoryId": "izgaralar",
-        "price": 800,
+        "price": 750,
         "image": "/images/ulas_photos/KL14-palamut-izgara.webp",
         "tags": [],
         "trending": false,
@@ -223,7 +223,7 @@ export const menuData = [
       {
         "id": "sardalya_izgara",
         "categoryId": "izgaralar",
-        "price": 500,
+        "price": 600,
         "image": "/images/ulas_photos/KL26-sardalya-izgara.webp",
         "tags": [],
         "trending": false,
@@ -237,7 +237,7 @@ export const menuData = [
       {
         "id": "uskumru_izgara",
         "categoryId": "izgaralar",
-        "price": 500,
+        "price": 600,
         "image": "/images/ulas_photos/KL13-uskumru-izgara.webp",
         "tags": [],
         "trending": false,
@@ -251,8 +251,8 @@ export const menuData = [
       {
         "id": "alabalik_izgara",
         "categoryId": "izgaralar",
-        "price": 550,
-        "image": null,
+        "price": 600,
+        "image": "/images/ulas_photos/alabalik-izgara.webp",
         "tags": [],
         "trending": false,
         "name": {
@@ -265,7 +265,7 @@ export const menuData = [
       {
         "id": "jumbo_karides",
         "categoryId": "izgaralar",
-        "price": 990,
+        "price": 1100,
         "image": "/images/ulas_photos/KL27-jumbo-karides.webp",
         "tags": [
           "signature"
@@ -303,7 +303,7 @@ export const menuData = [
       {
         "id": "hamsi_tava",
         "categoryId": "tavalar",
-        "price": 500,
+        "price": 600,
         "image": "/images/ulas_photos/KL20-hamsi-tava.webp",
         "tags": [
           "signature"
@@ -319,7 +319,7 @@ export const menuData = [
       {
         "id": "istavrit_tava",
         "categoryId": "tavalar",
-        "price": 500,
+        "price": 600,
         "image": "/images/ulas_photos/KL18-i-stavrit-tava.webp",
         "tags": [],
         "trending": false,
@@ -333,8 +333,8 @@ export const menuData = [
       {
         "id": "sardalya_tava",
         "categoryId": "tavalar",
-        "price": 500,
-        "image": null,
+        "price": 600,
+        "image": "/images/ulas_photos/sardalya-tava.webp",
         "tags": [],
         "trending": false,
         "name": {
@@ -347,8 +347,8 @@ export const menuData = [
       {
         "id": "mezgit_tava",
         "categoryId": "tavalar",
-        "price": 650,
-        "image": "/images/ulas_photos/KL09-mezgit-tava.webp",
+        "price": 750,
+        "image": "/images/ulas_photos/mezgit-tava.webp",
         "tags": [],
         "trending": false,
         "name": {
@@ -361,8 +361,8 @@ export const menuData = [
       {
         "id": "tekir_tava",
         "categoryId": "tavalar",
-        "price": 700,
-        "image": "/images/menu_photos/tavada-bal-klar/tavada-bal-klar__tekir-tava__3535432.webp",
+        "price": 800,
+        "image": "/images/ulas_photos/tekir-tava.webp",
         "tags": [],
         "trending": false,
         "name": {
@@ -375,8 +375,8 @@ export const menuData = [
       {
         "id": "barbun_tava",
         "categoryId": "tavalar",
-        "price": 800,
-        "image": "/images/menu_photos/tavada-bal-klar/tavada-bal-klar__barbun-tava__25438005.webp",
+        "price": 900,
+        "image": "/images/ulas_photos/barbun-tava.webp",
         "tags": [
           "signature"
         ],
@@ -391,8 +391,8 @@ export const menuData = [
       {
         "id": "alabalik_tava",
         "categoryId": "tavalar",
-        "price": 550,
-        "image": null,
+        "price": 600,
+        "image": "/images/ulas_photos/alabalik-tava.webp",
         "tags": [],
         "trending": false,
         "name": {
@@ -420,7 +420,7 @@ export const menuData = [
         "id": "dil_sis_tava",
         "categoryId": "tavalar",
         "price": 600,
-        "image": "/images/ulas_photos/KL15-dil-sis-tava.webp",
+        "image": "/images/ulas_photos/dil-sis-tava.webp",
         "tags": [],
         "trending": false,
         "name": {
@@ -433,8 +433,8 @@ export const menuData = [
       {
         "id": "karides_tava",
         "categoryId": "tavalar",
-        "price": 500,
-        "image": "/images/menu_photos/tavada-bal-klar/tavada-bal-klar__karides-tava__3535433.webp",
+        "price": 600,
+        "image": "/images/ulas_photos/karides-tava.webp",
         "tags": [],
         "trending": false,
         "name": {
@@ -447,8 +447,8 @@ export const menuData = [
       {
         "id": "kalamar_tava",
         "categoryId": "tavalar",
-        "price": 500,
-        "image": "/images/ulas_photos/KL32-kalamar-tava.webp",
+        "price": 600,
+        "image": "/images/ulas_photos/kalamar-tava.webp",
         "tags": [
           "signature"
         ],
@@ -463,8 +463,8 @@ export const menuData = [
       {
         "id": "palamut_tava",
         "categoryId": "tavalar",
-        "price": 800,
-        "image": "/images/ulas_photos/KL08-palamut-tava.webp",
+        "price": 750,
+        "image": "/images/ulas_photos/palamut-tava.webp",
         "tags": [],
         "trending": false,
         "name": {
@@ -477,7 +477,7 @@ export const menuData = [
       {
         "id": "balik_kokorec",
         "categoryId": "tavalar",
-        "price": 550,
+        "price": 600,
         "image": "/images/ulas_photos/KL37-balik-kokorec.webp",
         "tags": [
           "spicy"
@@ -493,8 +493,8 @@ export const menuData = [
       {
         "id": "zargana_tava",
         "categoryId": "tavalar",
-        "price": 550,
-        "image": "/images/menu_photos/tavada-bal-klar/tavada-bal-klar__zargana-tava__3535427.webp",
+        "price": 600,
+        "image": "/images/ulas_photos/zargana-tava.webp",
         "tags": [],
         "trending": false,
         "name": {
@@ -507,7 +507,7 @@ export const menuData = [
       {
         "id": "balik_koftesi",
         "categoryId": "tavalar",
-        "price": 500,
+        "price": 600,
         "image": "/images/ulas_photos/KL28-balik-koftesi.webp",
         "tags": [],
         "trending": false,
@@ -521,7 +521,7 @@ export const menuData = [
       {
         "id": "okyanus_lokumu",
         "categoryId": "tavalar",
-        "price": 500,
+        "price": 600,
         "image": "/images/ulas_photos/BA04-okyanus-lokumu.webp",
         "tags": [],
         "trending": false,
@@ -535,8 +535,8 @@ export const menuData = [
       {
         "id": "fener_kavurma",
         "categoryId": "tavalar",
-        "price": 850,
-        "image": "/images/ulas_photos/KL31-fener-kavurma.webp",
+        "price": 900,
+        "image": "/images/ulas_photos/fener-kavurma.webp",
         "tags": [
           "signature"
         ],
@@ -551,8 +551,8 @@ export const menuData = [
       {
         "id": "levrek_kavurma",
         "categoryId": "tavalar",
-        "price": 650,
-        "image": "/images/menu_photos/izgara-bal-klar/izgara-bal-klar__levrek-kavurma__3535440.webp",
+        "price": 750,
+        "image": "/images/ulas_photos/KL31-fener-kavurma.webp",
         "tags": [],
         "trending": false,
         "name": {
@@ -565,7 +565,7 @@ export const menuData = [
       {
         "id": "hamsili_pilav",
         "categoryId": "tavalar",
-        "price": 500,
+        "price": 700,
         "image": "/images/ulas_photos/BA11-hamsili-pilav.webp",
         "tags": [
           "signature"
@@ -581,8 +581,8 @@ export const menuData = [
       {
         "id": "midye_tava",
         "categoryId": "tavalar",
-        "price": 375,
-        "image": "/images/menu_photos/tavada-bal-klar/tavada-bal-klar__midye-tava-16-adet__78761868.webp",
+        "price": 500,
+        "image": "/images/ulas_photos/midye-tava.webp",
         "tags": [],
         "trending": false,
         "name": {
@@ -635,8 +635,8 @@ export const menuData = [
       {
         "id": "ahtapot_salatasi",
         "categoryId": "mezeler",
-        "price": 500,
-        "image": "/images/ulas_photos/KL48-ahtapot-salatasi.webp",
+        "price": 600,
+        "image": "/images/ulas_photos/ahtapot-salatasi.webp",
         "tags": [
           "signature"
         ],
@@ -651,8 +651,8 @@ export const menuData = [
       {
         "id": "deniz_urunleri_salatasi",
         "categoryId": "mezeler",
-        "price": 500,
-        "image": "/images/menu_photos/salatalar-mezeler/salatalar-mezeler__deniz-urunleri-salatas__3535481.webp",
+        "price": 600,
+        "image": "/images/ulas_photos/deniz-urunleri-salatasi.webp",
         "tags": [
           "signature"
         ],
@@ -667,7 +667,7 @@ export const menuData = [
       {
         "id": "isli_midye",
         "categoryId": "mezeler",
-        "price": 500,
+        "price": 600,
         "image": "/images/ulas_photos/KL46-i-sli-midye.webp",
         "tags": [],
         "trending": false,
@@ -681,8 +681,8 @@ export const menuData = [
       {
         "id": "lekarda",
         "categoryId": "mezeler",
-        "price": 500,
-        "image": "/images/ulas_photos/KL47-lakerda.webp",
+        "price": 550,
+        "image": "/images/ulas_photos/lekarda.webp",
         "tags": [
           "signature"
         ],
@@ -697,7 +697,7 @@ export const menuData = [
       {
         "id": "ciroz",
         "categoryId": "mezeler",
-        "price": 500,
+        "price": 550,
         "image": "/images/ulas_photos/KL44-ciroz.webp",
         "tags": [],
         "trending": false,
@@ -759,7 +759,7 @@ export const menuData = [
       {
         "id": "peynir_dolgulu_kirmizi_biber",
         "categoryId": "mezeler",
-        "price": 450,
+        "price": 500,
         "image": "/images/ulas_photos/KL45-peynir-dolgulu-kirmizi-biber.webp",
         "tags": [
           "vegetarian",
@@ -776,7 +776,7 @@ export const menuData = [
       {
         "id": "saksuka_ulas",
         "categoryId": "mezeler",
-        "price": 300,
+        "price": 350,
         "image": "/images/ulas_photos/KL05-saksuka.webp",
         "tags": [
           "vegetarian",
@@ -793,7 +793,7 @@ export const menuData = [
       {
         "id": "acili_ezme",
         "categoryId": "mezeler",
-        "price": 250,
+        "price": 300,
         "image": "/images/ulas_photos/KL02-acili-ezme.webp",
         "tags": [
           "vegetarian",
@@ -811,8 +811,8 @@ export const menuData = [
       {
         "id": "haydari",
         "categoryId": "mezeler",
-        "price": 250,
-        "image": "/images/menu_photos/salatalar-mezeler/salatalar-mezeler__haydari-200-gr__3535475.webp",
+        "price": 300,
+        "image": "/images/ulas_photos/haydari.webp",
         "tags": [
           "vegetarian"
         ],
@@ -827,8 +827,8 @@ export const menuData = [
       {
         "id": "patlican_ezmesi",
         "categoryId": "mezeler",
-        "price": 250,
-        "image": "/images/menu_photos/salatalar-mezeler/salatalar-mezeler__patl-can-ezmesi-200-gr__3535477.webp",
+        "price": 300,
+        "image": "/images/ulas_photos/patlican-ezmesi.webp",
         "tags": [
           "vegetarian",
           "vegan"
@@ -844,8 +844,8 @@ export const menuData = [
       {
         "id": "rus_salatasi",
         "categoryId": "mezeler",
-        "price": 250,
-        "image": "/images/ulas_photos/KL03-rus-salatasi.webp",
+        "price": 300,
+        "image": "/images/ulas_photos/rus-salatasi.webp",
         "tags": [
           "vegetarian"
         ],
@@ -860,7 +860,7 @@ export const menuData = [
       {
         "id": "humus_ulas",
         "categoryId": "mezeler",
-        "price": 250,
+        "price": 300,
         "image": "/images/ulas_photos/KL06-humus.webp",
         "tags": [
           "vegetarian",
@@ -877,7 +877,7 @@ export const menuData = [
       {
         "id": "havuc_tarator_ulas",
         "categoryId": "mezeler",
-        "price": 250,
+        "price": 300,
         "image": "/images/ulas_photos/KL01-havuc-tarator.webp",
         "tags": [
           "vegetarian"
@@ -893,7 +893,7 @@ export const menuData = [
       {
         "id": "patates_ulas",
         "categoryId": "mezeler",
-        "price": 200,
+        "price": 250,
         "image": "/images/ulas_photos/KL41-patates-kizartmasi.webp",
         "tags": [
           "vegetarian",
@@ -910,7 +910,7 @@ export const menuData = [
       {
         "id": "sigara_boregi_ulas",
         "categoryId": "mezeler",
-        "price": 200,
+        "price": 250,
         "image": "/images/ulas_photos/KL42-sigara-boregi.webp",
         "tags": [
           "vegetarian"
@@ -948,7 +948,7 @@ export const menuData = [
       {
         "id": "balik_corbasi",
         "categoryId": "corbalar",
-        "price": 250,
+        "price": 275,
         "image": "/images/ulas_photos/KL38-balik-corbasi.webp",
         "tags": [
           "signature"
@@ -964,7 +964,7 @@ export const menuData = [
       {
         "id": "mercimek_corbasi",
         "categoryId": "corbalar",
-        "price": 200,
+        "price": 250,
         "image": "/images/ulas_photos/KL39-mercimek-corbasi.webp",
         "tags": [
           "vegetarian",
@@ -989,7 +989,7 @@ export const menuData = [
       {
         "id": "mevsim_salata",
         "categoryId": "salatalar",
-        "price": 300,
+        "price": 350,
         "image": "/images/ulas_photos/KL11-mevsim-salata.webp",
         "tags": [
           "vegetarian",
@@ -1006,8 +1006,8 @@ export const menuData = [
       {
         "id": "roka_salata",
         "categoryId": "salatalar",
-        "price": 300,
-        "image": null,
+        "price": 350,
+        "image": "/images/ulas_photos/roka-salata.webp",
         "tags": [
           "vegetarian",
           "vegan"
@@ -1023,8 +1023,8 @@ export const menuData = [
       {
         "id": "coban_salata_ulas",
         "categoryId": "salatalar",
-        "price": 300,
-        "image": "/images/ulas_photos/KL36-coban-salata.webp",
+        "price": 350,
+        "image": "/images/ulas_photos/coban-salata.webp",
         "tags": [
           "vegetarian",
           "vegan"
@@ -1064,8 +1064,8 @@ export const menuData = [
       {
         "id": "ekmek_arasi_hamsi",
         "categoryId": "ekmek_arasi",
-        "price": 300,
-        "image": null,
+        "price": 350,
+        "image": "/images/ulas_photos/KL10-ekmek-arasi-uskumru.webp",
         "tags": [
           "signature"
         ],
@@ -1080,7 +1080,7 @@ export const menuData = [
       {
         "id": "ekmek_arasi_uskumru",
         "categoryId": "ekmek_arasi",
-        "price": 300,
+        "price": 350,
         "image": "/images/ulas_photos/KL10-ekmek-arasi-uskumru.webp",
         "tags": [],
         "trending": false,
@@ -1089,6 +1089,30 @@ export const menuData = [
         },
         "description": {
           "en": "Classic Istanbul grilled mackerel sandwich with greens and onion."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pilav",
+    "category": {
+      "en": "Rice"
+    },
+    "items": [
+      {
+        "id": "tereyagli_pilav",
+        "categoryId": "pilav",
+        "price": 350,
+        "image": "/images/ulas_photos/tereyagli-pilav.webp",
+        "tags": [
+          "vegetarian"
+        ],
+        "trending": false,
+        "name": {
+          "en": "Butter Rice (Tereyağlı Pilav)"
+        },
+        "description": {
+          "en": "Traditional Turkish buttered rice pilaf with toasted orzo (~300 g)."
         }
       }
     ]
@@ -1103,7 +1127,7 @@ export const menuData = [
         "id": "kabak_tatlisi",
         "categoryId": "tatlilar",
         "price": 250,
-        "image": "/images/menu_photos/tatl-lar/tatl-lar__kabak-tatl-s__3535484.webp",
+        "image": "/images/ulas_photos/kabak-tatlisi.webp",
         "tags": [
           "signature",
           "vegetarian",
@@ -1121,7 +1145,7 @@ export const menuData = [
         "id": "sicak_helva",
         "categoryId": "tatlilar",
         "price": 250,
-        "image": null,
+        "image": "/images/ulas_photos/sicak-helva.webp",
         "tags": [
           "signature",
           "vegetarian"
@@ -1138,7 +1162,7 @@ export const menuData = [
         "id": "irmik_tatlisi",
         "categoryId": "tatlilar",
         "price": 200,
-        "image": null,
+        "image": "/images/ulas_photos/irmik-tatlisi.webp",
         "tags": [
           "vegetarian"
         ],
@@ -1148,6 +1172,22 @@ export const menuData = [
         },
         "description": {
           "en": "Traditional Turkish warm semolina dessert."
+        }
+      },
+      {
+        "id": "dondurmali_irmik_tatlisi",
+        "categoryId": "tatlilar",
+        "price": 250,
+        "image": "/images/ulas_photos/dondurmali-irmik-tatlisi.webp",
+        "tags": [
+          "vegetarian"
+        ],
+        "trending": false,
+        "name": {
+          "en": "Semolina Dessert With Ice Cream (Dondurmalı İrmik Tatlısı)"
+        },
+        "description": {
+          "en": "Traditional Turkish warm semolina dessert served with vanilla ice cream and walnuts (~200 g)."
         }
       }
     ]
@@ -1955,30 +1995,251 @@ export const menuData = [
       {
         "id": "serpme_kahvalti_ulas",
         "categoryId": "kahvalti",
-        "price": null,
+        "price": 1750,
         "image": "/images/ulas_photos/KA01-serpme-kahvalti.webp",
         "tags": [
           "signature"
         ],
         "trending": false,
         "name": {
-          "en": "Traditional Turkish Spread Breakfast"
+          "en": "Turkish Breakfast Spread (Serpme Kahvaltı)"
         },
         "description": {
-          "en": "Rich spread of cheeses, olives, warm pastries, and fresh tea."
+          "en": "Assorted cheeses, salami, ham, black olives, green olives, grilled halloumi, honey, clotted cream, butter, assorted jams, tahini & grape molasses, acuka, fresh seasonal vegetables, French fries, pişi, crispy cheese rolls, eggs."
         }
       },
       {
-        "id": "kahvalti_sogus_tabagi",
+        "id": "kahvalti_tabagi",
         "categoryId": "kahvalti",
-        "price": null,
-        "image": "/images/ulas_photos/KA06-kahvalti-sogus-tabagi.webp",
+        "price": 750,
+        "image": null,
+        "tags": [],
+        "trending": false,
+        "name": {
+          "en": "Breakfast Plate (Kahvaltı Tabağı)"
+        },
+        "description": {
+          "en": "Traditional individual Turkish breakfast plate."
+        }
+      },
+      {
+        "id": "menemen",
+        "categoryId": "kahvalti",
+        "price": 300,
+        "image": null,
         "tags": [
           "vegetarian"
         ],
         "trending": false,
         "name": {
-          "en": "Fresh Breakfast Crudités Plate"
+          "en": "Menemen"
+        },
+        "description": {
+          "en": "Traditional Turkish scrambled eggs cooked with tomatoes and green peppers."
+        }
+      },
+      {
+        "id": "omlet",
+        "categoryId": "kahvalti",
+        "price": 300,
+        "image": null,
+        "tags": [
+          "vegetarian"
+        ],
+        "trending": false,
+        "name": {
+          "en": "Omelette (Omlet)"
+        },
+        "description": {
+          "en": "Freshly cooked fluffy omelette."
+        }
+      },
+      {
+        "id": "pisi",
+        "categoryId": "kahvalti",
+        "price": 250,
+        "image": null,
+        "tags": [
+          "vegetarian"
+        ],
+        "trending": false,
+        "name": {
+          "en": "Turkish Fried Dough (Pişi)"
+        },
+        "description": {
+          "en": "Golden puffy Turkish fried breakfast dough."
+        }
+      },
+      {
+        "id": "sigara_boregi_kahvalti",
+        "categoryId": "kahvalti",
+        "price": 250,
+        "image": null,
+        "tags": [
+          "vegetarian"
+        ],
+        "trending": false,
+        "name": {
+          "en": "Crispy Cheese Rolls (Sigara Böreği)"
+        },
+        "description": {
+          "en": "Crispy rolled phyllo pastry stuffed with white cheese."
+        }
+      },
+      {
+        "id": "gozleme",
+        "categoryId": "kahvalti",
+        "price": 300,
+        "image": null,
+        "tags": [
+          "vegetarian"
+        ],
+        "trending": false,
+        "name": {
+          "en": "Turkish Stuffed Flatbread (Gözleme)"
+        },
+        "description": {
+          "en": "Hand-rolled Turkish griddle-baked stuffed flatbread."
+        }
+      },
+      {
+        "id": "patates_tava_kahvalti",
+        "categoryId": "kahvalti",
+        "price": 250,
+        "image": null,
+        "tags": [
+          "vegetarian",
+          "vegan"
+        ],
+        "trending": false,
+        "name": {
+          "en": "Fried Potatoes (Patates Tava)"
+        },
+        "description": {
+          "en": "Crispy golden fried potato slices."
+        }
+      },
+      {
+        "id": "hellim_peynir",
+        "categoryId": "kahvalti",
+        "price": 300,
+        "image": null,
+        "tags": [
+          "vegetarian"
+        ],
+        "trending": false,
+        "name": {
+          "en": "Grilled Halloumi Cheese (Hellim Peynir)"
+        },
+        "description": {
+          "en": "Slices of Cyprus halloumi cheese grilled golden."
+        }
+      },
+      {
+        "id": "mihlama",
+        "categoryId": "kahvalti",
+        "price": 400,
+        "image": null,
+        "tags": [
+          "vegetarian",
+          "signature"
+        ],
+        "trending": false,
+        "name": {
+          "en": "Mıhlama"
+        },
+        "description": {
+          "en": "Black Sea specialty of melted Trabzon cheese, butter, and cornmeal."
+        }
+      },
+      {
+        "id": "peynir_tabagi",
+        "categoryId": "kahvalti",
+        "price": 350,
+        "image": null,
+        "tags": [
+          "vegetarian"
+        ],
+        "trending": false,
+        "name": {
+          "en": "Cheese Plate (Peynir Tabağı)"
+        },
+        "description": {
+          "en": "Assorted traditional Turkish breakfast cheeses."
+        }
+      },
+      {
+        "id": "haslanmis_yumurta",
+        "categoryId": "kahvalti",
+        "price": 50,
+        "image": null,
+        "tags": [
+          "vegetarian"
+        ],
+        "trending": false,
+        "name": {
+          "en": "Boiled Eggs (Haşlanmış Yumurta)"
+        },
+        "description": {
+          "en": "Fresh farm boiled egg."
+        }
+      },
+      {
+        "id": "sucuklu_yumurta",
+        "categoryId": "kahvalti",
+        "price": 300,
+        "image": null,
+        "tags": [],
+        "trending": false,
+        "name": {
+          "en": "Eggs with Turkish Sausage (Sucuklu Yumurta)"
+        },
+        "description": {
+          "en": "Pan-cooked eggs with spiced Turkish beef sucuk."
+        }
+      },
+      {
+        "id": "kavurmali_yumurta",
+        "categoryId": "kahvalti",
+        "price": 300,
+        "image": null,
+        "tags": [],
+        "trending": false,
+        "name": {
+          "en": "Eggs with Roasted Beef (Kavurmalı Yumurta)"
+        },
+        "description": {
+          "en": "Pan-cooked eggs with tender slow-roasted beef kavurma."
+        }
+      },
+      {
+        "id": "peynirli_yumurta",
+        "categoryId": "kahvalti",
+        "price": 300,
+        "image": null,
+        "tags": [
+          "vegetarian"
+        ],
+        "trending": false,
+        "name": {
+          "en": "Eggs with Cheese (Peynirli Yumurta)"
+        },
+        "description": {
+          "en": "Pan-cooked eggs with melted cheese."
+        }
+      },
+      {
+        "id": "sogus_tabagi_kahvalti",
+        "categoryId": "kahvalti",
+        "price": 150,
+        "image": null,
+        "tags": [
+          "vegetarian",
+          "vegan"
+        ],
+        "trending": false,
+        "name": {
+          "en": "Fresh Vegetable Plate (Söğüş Tabağı)"
         },
         "description": {
           "en": "Fresh sliced tomatoes, cucumbers, and seasonal greens."

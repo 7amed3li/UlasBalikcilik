@@ -4,6 +4,7 @@ import React, { createContext, useContext, useState, useEffect, useCallback, use
 import { translations, menuTranslations } from "../i18n/translations";
 import SaudiRiyalIcon from "../components/SaudiRiyalIcon";
 import { menuData } from "../data/menuData";
+import { ORDER_ITEMS_BY_ID } from "../data/orderMenu";
 import { ULAS_CONFIG } from "../data/ulasConfig";
 
 // Flat lookup for menuData items by id
@@ -110,8 +111,8 @@ export function AppProvider({ children }) {
     const initialLang = locales.includes(pathLocale)
       ? pathLocale
       : locales.includes(savedLang)
-      ? savedLang
-      : "tr";
+        ? savedLang
+        : "tr";
     localStorage.setItem("app_lang", initialLang);
     requestAnimationFrame(() => setLang(initialLang));
 
@@ -207,10 +208,16 @@ export function AppProvider({ children }) {
   const getLivePrice = useCallback(
     (item) => {
       if (!item) return null;
-      if (livePrices[item.id] !== undefined) return livePrices[item.id];
+      if (livePrices[item.id] !== undefined && livePrices[item.id] !== null) {
+        return livePrices[item.id];
+      }
+      const legacyId = item.legacyId || ORDER_ITEMS_BY_ID[item.id]?.legacyId;
+      if (legacyId && livePrices[legacyId] !== undefined && livePrices[legacyId] !== null) {
+        return livePrices[legacyId];
+      }
       if (item.price !== undefined && item.price !== null) return item.price;
-      const found = allMenuItems.find((m) => m.id === item.id);
-      return found?.price ?? null;
+      const found = allMenuItems.find((m) => m.id === item.id || (legacyId && m.id === legacyId));
+      return found?.price ?? ORDER_ITEMS_BY_ID[item.id]?.price ?? null;
     },
     [livePrices]
   );
@@ -270,7 +277,16 @@ export function AppProvider({ children }) {
         if (existing) {
           return prev.map((i) => (i.id === item.id ? { ...i, qty: i.qty + 1 } : i));
         }
-        return [...prev, { id: item.id, image: item.image, price: item.price, qty: 1 }];
+        return [
+          ...prev,
+          {
+            id: item.id,
+            legacyId: item.legacyId || ORDER_ITEMS_BY_ID[item.id]?.legacyId,
+            image: item.image,
+            price,
+            qty: 1,
+          },
+        ];
       });
 
       setCartPulse(true);

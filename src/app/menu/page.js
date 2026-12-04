@@ -336,7 +336,6 @@ export default function MenuPage() {
 
   const handleCategorySelect = (catId) => {
     setActiveCategory(catId);
-    setActiveFilter(null);
     scrollToMenu();
   };
 

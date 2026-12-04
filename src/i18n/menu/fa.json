@@ -8,428 +8,565 @@
     "ekmek_arasi": "ساندویچ ماهی",
     "tatlilar": "دسرها",
     "icecekler": "نوشیدنی‌ها",
-    "kahvalti": "صبحانه"
+    "kahvalti": "صبحانه",
+    "pilav": "پلو"
   },
   "items": {
     "levrek_izgara": {
-      "name": "ماهی سی‌باس کبابی (Levrek Izgara)",
-      "desc": "ماهی سی‌باس تازه کباب‌شده روی گریل."
+      "name": "Levrek Izgara",
+      "desc": "ماهی سی‌باس (قاروص) تازه کبابی روی ذغال با پوست برشته و گوشت آبدار."
     },
     "cipura_izgara": {
-      "name": "ماهی شانک کبابی (Çipura Izgara)",
-      "desc": "ماهی چوپرا تازه کباب‌شده روی گریل."
+      "name": "Çipura Izgara",
+      "desc": "ماهی دورادو (دنیس) تازه کبابی روی گریل با طعم اصیل دریا."
     },
     "levrek_deniz_izgara": {
-      "name": "سی‌باس دریایی کبابی",
-      "desc": "ماهی سی‌باس دریایی تازه روی گریل."
+      "name": "Levrek Deniz Izgara",
+      "desc": "ماهی سی‌باس وحشی دریای آزاد، کبابی کامل روی ذغال."
     },
     "cipura_deniz_izgara": {
-      "name": "چوپرا دریایی کبابی",
-      "desc": "ماهی چوپرا دریایی تازه روی گریل."
+      "name": "Çipura Deniz Izgara",
+      "desc": "ماهی دورادو وحشی دریای آزاد، کبابی روی آتش."
     },
     "levrek_sis_izgara": {
-      "name": "شیشلیک سی‌باس کبابی",
-      "desc": "فیله ماهی سی‌باس به سیخ کشیده روی گریل."
+      "name": "Levrek Şiş Izgara",
+      "desc": "کباب شیش فیله ماهی سی‌باس بدون تیغ روی ذغال."
     },
     "somon_dilim_izgara": {
-      "name": "استیک سالمون کبابی",
-      "desc": "برش ماهی سالمون تازه روی گریل."
+      "name": "Somon Dilim Izgara",
+      "desc": "استیک ضخیم ماهی سالمون کبابی روی گریل."
     },
     "somon_fileto_izgara": {
-      "name": "فیله سالمون کبابی",
-      "desc": "فیله بدون استخوان سالمون روی گریل."
+      "name": "Somon Fileto Izgara",
+      "desc": "فیله سالمون بدون تیغ کبابی."
     },
     "somon_sis_izgara": {
-      "name": "شیشلیک سالمون کبابی",
-      "desc": "تکه‌های سالمون به سیخ کشیده روی گریل."
+      "name": "Somon Şiş Izgara",
+      "desc": "شیش کباب ماهی سالمون روی ذغال."
     },
     "lufer_izgara": {
-      "name": "ماهی لوفر کبابی (Lüfer)",
-      "desc": "ماهی لوفر تازه فصل روی گریل."
+      "name": "Lüfer Izgara",
+      "desc": "ماهی فصلی لوفر (ماهی آبی بسفر) کبابی تازه روی ذغال."
     },
     "sari_kanat_izgara": {
-      "name": "ماهی ساری‌کانات کبابی",
-      "desc": "ماهی ساری‌کانات تازه روی گریل."
+      "name": "Sarı Kanat Izgara",
+      "desc": "ماهی ساری‌کانات تازه (لوفر جوان) کبابی کامل."
     },
     "fener_sis_izgara": {
-      "name": "شیشلیک ماهی فنر کبابی",
-      "desc": "تکه‌های ماهی فنر روی گریل."
+      "name": "Fener Şiş Izgara",
+      "desc": "شیش کباب ماهی راهب (مانک‌فیش) با بافت گوشتی روی ذغال."
     },
     "minekop_izgara": {
-      "name": "ماهی مینه‌کوپ کبابی",
-      "desc": "ماهی مینه‌کوپ تازه روی گریل."
+      "name": "Minekop Izgara",
+      "desc": "ماهی مینه‌کوپ تازه (گربه‌ماهی دریایی) کبابی روی ذغال."
     },
     "citir_levrek": {
-      "name": "سی‌باس سوخاری ترد (Çıtır Levrek)",
-      "desc": "ماهی سی‌باس با بافت ترد و طلایی."
+      "name": "Çıtır Levrek",
+      "desc": "فیله سی‌باس سوخاری طلایی و ترد."
     },
     "palamut_izgara": {
-      "name": "ماهی پالاموت کبابی",
-      "desc": "ماهی پالاموت تازه دریای سیاه روی گریل."
+      "name": "Palamut Izgara",
+      "desc": "ماهی پالاموت (بونیتو) تازه دریای سیاه کبابی فصلی."
     },
     "sardalya_izgara": {
-      "name": "ماهی ساردین کبابی",
-      "desc": "ساردین تازه کباب‌شده روی گریل."
+      "name": "Sardalya Izgara",
+      "desc": "ساردین تازه کبابی روی ذغال."
     },
     "uskumru_izgara": {
-      "name": "ماهی خال‌مخالی کبابی (Uskumru)",
-      "desc": "ماهی اسقومری تازه روی گریل."
+      "name": "Uskumru Izgara",
+      "desc": "ماهی ماکرل (اسقومری) تازه کبابی."
     },
     "alabalik_izgara": {
-      "name": "ماهی قزل‌آلا کبابی",
-      "desc": "قزل‌آلای تازه کباب‌شده روی گریل."
+      "name": "Alabalık Izgara",
+      "desc": "ماهی قزل‌آلا تازه کبابی روی ذغال."
     },
     "jumbo_karides": {
-      "name": "میگو جامبو کبابی",
-      "desc": "میگوی جامبو تازه روی گریل."
+      "name": "Jumbo Karides",
+      "desc": "میگوی شاه‌میگو (جامبو) تازه کبابی روی ذغال."
     },
     "hamsi_tava": {
-      "name": "ماهی هامسی سرخ‌شده (Hamsi Tava)",
-      "desc": "ماهی آنچوی تازه دریای سیاه سرخ‌شده در تابه."
+      "name": "Hamsi Tava",
+      "desc": "ماهی همسی (آنچوی) تازه دریای سیاه سرخ‌شده و ترد با آرد ذرت."
     },
     "istavrit_tava": {
-      "name": "ماهی ایستاوریت تابه‌ای",
-      "desc": "ماهی ایستاوریت تازه و برشته."
+      "name": "İstavrit Tava",
+      "desc": "ماهی استاوریت تازه سرخ‌شده و ترد."
     },
     "sardalya_tava": {
-      "name": "ساردین تابه‌ای",
-      "desc": "ماهی ساردین تازه سرخ‌شده در تابه."
+      "name": "Sardalya Tava",
+      "desc": "ساردین تازه سرخ‌شده در تابه."
     },
     "mezgit_tava": {
-      "name": "ماهی مزگیت تابه‌ای",
-      "desc": "ماهی مزگیت تازه سرخ‌شده."
+      "name": "Mezgit Tava",
+      "desc": "ماهی مزگیت (سفیدماهی وایتینگ) تازه سرخ‌شده و ترد."
     },
     "tekir_tava": {
-      "name": "ماهی تکیر تابه‌ای",
-      "desc": "ماهی تکیر تازه سرخ‌شده در تابه."
+      "name": "Tekir Tava",
+      "desc": "ماهی تکیر (سلطان ابراهیم / رد مالت) تازه سرخ‌شده."
     },
     "barbun_tava": {
-      "name": "ماهی باربون تابه‌ای",
-      "desc": "ماهی باربون تازه سرخ‌شده در تابه."
+      "name": "Barbun Tava",
+      "desc": "ماهی باربون (رد مالت اصیل) تازه سرخ‌شده."
     },
     "alabalik_tava": {
-      "name": "قزل‌آلا تابه‌ای",
-      "desc": "ماهی قزل‌آلای تازه سرخ‌شده در تابه."
+      "name": "Alabalık Tava",
+      "desc": "ماهی قزل‌آلا تازه سرخ‌شده در تابه."
     },
     "dil_tava": {
-      "name": "ماهی حلوا / زبان تابه‌ای",
-      "desc": "ماهی دیل تازه سرخ‌شده در تابه."
+      "name": "Dil Tava",
+      "desc": "فیله ماهی حلوا/کفشک (سول) تازه بدون تیغ سرخ‌شده."
     },
     "dil_sis_tava": {
-      "name": "شیشلیک ماهی دیل تابه‌ای",
-      "desc": "سیخ ماهی دیل سرخ‌شده و ترد."
+      "name": "Dil Şiş Tava",
+      "desc": "شیش ماهی سول (کفشک) ترد سرخ‌شده."
     },
     "karides_tava": {
-      "name": "میگو تابه‌ای (Karides Tava)",
+      "name": "Karides Tava",
       "desc": "میگوی تازه تفت‌داده‌شده در تابه."
     },
     "kalamar_tava": {
-      "name": "کالاماری سرخ‌شده (Kalamar Tava)",
-      "desc": "حلقه‌های کالاماری ترد و طلایی."
+      "name": "Kalamar Tava",
+      "desc": "حلقه‌های کالاماری تازه سرخ‌شده و ترد با پوشش طلایی."
     },
     "palamut_tava": {
-      "name": "ماهی پالاموت تابه‌ای",
-      "desc": "ماهی پالاموت تازه سرخ‌شده در تابه."
+      "name": "Palamut Tava",
+      "desc": "برش‌های ماهی پالاموت تازه فصلی سرخ‌شده."
     },
     "balik_kokorec": {
-      "name": "کوکورچ ماهی (Balık Kokoreç)",
-      "desc": "ماهی خردشده تفت‌داده‌شده با فلفل، گوجه و ادویه‌های مخصوص."
+      "name": "Balık Kokoreç",
+      "desc": "ماهی سفید خردشده تفت‌داده‌شده با فلفل، گوجه و ادویه مخصوص به سبک کوکورچ."
     },
     "zargana_tava": {
-      "name": "ماهی زارگانا تابه‌ای",
-      "desc": "ماهی سوزنی تازه سرخ‌شده در تابه."
+      "name": "Zargana Tava",
+      "desc": "ماهی زارگانا (سوزن‌ماهی دریای سیاه) تازه سرخ‌شده."
     },
     "balik_koftesi": {
-      "name": "کوفته ماهی (Balık Köftesi)",
-      "desc": "کتلت و کوفته ماهی تازه و خوش‌عطر."
+      "name": "Balık Köftesi",
+      "desc": "کوفته ماهی تازه ادویه‌دار خانگی (گرم سرو می‌شود)."
     },
     "okyanus_lokumu": {
-      "name": "لقمه اقیانوس (Okyanus Lokumu)",
-      "desc": "تکه‌های لطیف و ترد فیله ماهی."
+      "name": "Okyanus Lokumu",
+      "desc": "لقمه‌های فیله ماهی سفید نرم و بدون تیغ سرخ‌شده."
     },
     "fener_kavurma": {
-      "name": "فِنِر کاوورما (خوراک ماهی فنر)",
-      "desc": "ماهی فنر تفت‌داده‌شده با سبزیجات و سس ویژه."
+      "name": "Fener Kavurma",
+      "desc": "خوراک ماهی راهب تفت‌داده با سبزیجات و سس مخصوص در ظرف سفالی."
     },
     "levrek_kavurma": {
-      "name": "سی‌باس کاوورما",
-      "desc": "فیله سی‌باس تفت‌داده‌شده در تابه."
+      "name": "Levrek Kavurma",
+      "desc": "خوراک ماهی سی‌باس تفت‌داده با سبزیجات و سس مخصوص."
     },
     "hamsili_pilav": {
-      "name": "پلو با ماهی هامسی (Hamsili Pilav)",
-      "desc": "پلوی معطر دریای سیاه با پوشش ماهی هامسی تازه."
+      "name": "Hamsili Pilav",
+      "desc": "پلو ادویه‌دار سنتی دریای سیاه پیچیده‌شده در ماهی همسی تنوری."
     },
     "midye_tava": {
-      "name": "صدف سرخ‌شده (Midye Tava)",
-      "desc": "صدف‌های تازه سوخاری و ترد."
+      "name": "Midye Tava",
+      "desc": "صدف میدیه (بلح‌البحر) سرخ‌شده و ترد با سس سیر."
     },
     "midye_dolma": {
-      "name": "میدیه دولما (صدف شکم‌پر)",
-      "desc": "صدف تازه پرشده با برنج معطر و ادویه (هر عدد)."
+      "name": "Midye Dolma",
+      "desc": "دلمه صدف میدیه با برنج ادویه‌دار و لیموترش تازه (قیمت هر عدد)."
     },
     "ahtapot_salatasi": {
-      "name": "سالاد اختاپوس",
-      "desc": "اختاپوس تازه مرینیت‌شده با روغن زیتون و لیمو."
+      "name": "Ahtapot Salatası",
+      "desc": "سالاد اختاپوس تازه مرینت‌شده با روغن زیتون بکر و آبلیمو."
     },
     "deniz_urunleri_salatasi": {
-      "name": "سالاد غذاهای دریایی",
-      "desc": "ترکیبی از غذاهای دریایی تازه با سس لیمو و روغن زیتون."
+      "name": "Deniz Ürünleri Salatası",
+      "desc": "سالاد تازه غذاهای دریایی دست‌چین."
     },
     "isli_midye": {
-      "name": "صدف دودی (İsli Midye)",
-      "desc": "مزه صدف با عطر دودی ویژه."
+      "name": "İsli Midye",
+      "desc": "مزه صدف میدیه دودی با طعم اصیل."
     },
     "lekarda": {
-      "name": "لاکِردا (ماهی عمل‌آوری‌شده)",
-      "desc": "پیش‌غذای سنتی استانبول از ماهی پالاموت."
+      "name": "Lakerda",
+      "desc": "لاکِردا سنتی (ماهی پالاموت نمک‌سود و عمل‌آوری‌شده به روش استانبولی)."
     },
     "ciroz": {
-      "name": "سالاد چیروز (ماهی خشک‌شده)",
-      "desc": "مزه سنتی ماهی اسقومری با شوید و روغن زیتون."
+      "name": "Çiroz",
+      "desc": "چیروز: سالاد سنتی ماهی اسقومری خشک‌شده با شوید و روغن زیتون."
     },
     "hamsi_soslu": {
-      "name": "هامسی با سس مخصوص",
-      "desc": "فیله ماهی هامسی مرینیت‌شده در سس."
+      "name": "Hamsi Soslu",
+      "desc": "فیله ماهی همسی مرینت‌شده در سس مخصوص."
     },
     "arnavut_cigeri": {
-      "name": "جگر به سبک آلبانیایی (Arnavut Ciğeri)",
-      "desc": "جگر حبه‌ای سرخ‌شده ترد و لطیف."
+      "name": "Arnavut Ciğeri",
+      "desc": "جگر سرخ‌شده مکعبی به سبک آلبانیایی بسیار نرم با پیاز و سماق."
     },
     "peynir_dolgulu_kirmizi_biber": {
-      "name": "فلفل قرمز شکم‌پر با پنیر",
-      "desc": "فلفل قرمز پرشده با پنیر خامه‌ای ویژه."
+      "name": "Peynir Dolgulu Kırmızı Biber",
+      "desc": "فلفل دلمه‌ای قرمز کبابی پرشده با پنیر خامه‌ای مزه‌دار."
     },
     "saksuka_ulas": {
-      "name": "شاکشوکا (خوراک بادمجان)",
-      "desc": "بادمجان و فلفل سرخ‌شده با سس گوجه‌فرنگی و سیر."
+      "name": "Şakşuka",
+      "desc": "شکشوکای ترکی (مزه بادمجان و فلفل سرخ‌شده با سس گوجه و سیر — بدون تخم‌مرغ)."
     },
     "acili_ezme": {
-      "name": "آجیلی ازمه (ازمه تند)",
-      "desc": "پیش‌غذای تند از گوجه‌فرنگی، فلفل و رب انار."
+      "name": "Acılı Ezme",
+      "desc": "مزه تند ریزخردشده با گوجه، فلفل، پیاز و رب انار."
     },
     "haydari": {
-      "name": "هایداری (ماست چکیده و سبزیجات)",
-      "desc": "ماست چکیده با سیر، شوید، نعناع و روغن زیتون."
+      "name": "Haydari",
+      "desc": "ماست چکیده غلیظ با سیر، شوید، نعناع و روغن زیتون."
     },
     "patlican_ezmesi": {
-      "name": "پوره بادمجان کبابی",
-      "desc": "بادمجان کبابی با سیر و روغن زیتون."
+      "name": "Patlıcan Ezmesi",
+      "desc": "پوره بادمجان کبابی دودی با سیر و روغن زیتون."
     },
     "rus_salatasi": {
-      "name": "سالاد الویه / روسی",
-      "desc": "سبزیجات خردشده با خیارشور و سس خامه‌ای."
+      "name": "Rus Salatası",
+      "desc": "سالاد الویه کلاسیک با سیب‌زمینی، هویج، نخودفرنگی و خیارشور."
     },
     "humus_ulas": {
-      "name": "حمص (نخود و ارده)",
-      "desc": "پوره نخود با ارده، لیمو و روغن زیتون."
+      "name": "Humus",
+      "desc": "حمص کرمی نخود با ارده، لیموی تازه و روغن زیتون."
     },
     "havuc_tarator_ulas": {
-      "name": "تاراتور هویج",
-      "desc": "هویج تفت‌داده‌شده با ماست چکیده و سیر."
+      "name": "Havuç Tarator",
+      "desc": "هویج تفت‌داده با ماست چکیده و سیر."
     },
     "patates_ulas": {
-      "name": "سیب‌زمینی سرخ‌کرده",
+      "name": "Patates",
       "desc": "سیب‌زمینی سرخ‌شده طلایی و ترد."
     },
     "sigara_boregi_ulas": {
-      "name": "سیگارا بورک (رول پنیری)",
-      "desc": "رول‌های ترد خمیر یوفکا پرشده با پنیر."
+      "name": "Sigara Böreği",
+      "desc": "سیگارا بورک ترد پرشده با پنیر سفید."
     },
     "balik_corbasi": {
-      "name": "سوپ ماهی (Balık Çorbası)",
-      "desc": "سوپ گرم و مقوی از عصاره ماهی تازه و سبزیجات."
+      "name": "Balık Çorbası",
+      "desc": "سوپ ماهی گرم و مقوی با عصاره ماهی تازه و سبزیجات."
     },
     "mercimek_corbasi": {
-      "name": "سوپ عدس (مرجیمک)",
-      "desc": "سوپ سنتی دال عدس به سبک ترکی."
+      "name": "Mercimek Çorbası",
+      "desc": "سوپ عدس قرمز صاف‌شده سنتی ترکی."
     },
     "mevsim_salata": {
-      "name": "سالاد فصل (Mevsim Salata)",
-      "desc": "سبزیجات تازه فصل با روغن زیتون و آب‌لیمو."
+      "name": "Mevsim Salata",
+      "desc": "سالاد فصل تازه با روغن زیتون و آبلیمو."
     },
     "roka_salata": {
-      "name": "سالاد روکا (ترتیزک)",
-      "desc": "برگ‌های تازه روکا با گوجه‌فرنگی و روغن زیتون."
+      "name": "Roka Salata",
+      "desc": "سالاد روکا (منداب) تازه با گوجه، روغن زیتون و لیمو."
     },
     "coban_salata_ulas": {
-      "name": "سالاد چوپان (Çoban Salata)",
-      "desc": "گوجه‌فرنگی، خیار، فلفل، پیاز و جعفری تازه."
+      "name": "Çoban Salata",
+      "desc": "سالاد چوپان سنتی با گوجه، خیار، فلفل، پیاز و جعفری تازه."
     },
     "ekmek_arasi_hamsi": {
-      "name": "ساندویچ ماهی هامسی",
-      "desc": "ماهی هامسی تازه و ترد در نان با سبزیجات."
+      "name": "Ekmek Arası Hamsi",
+      "desc": "ساندویچ نان داغ ماهی همسی ترد با سبزی و پیاز."
     },
     "ekmek_arasi_uskumru": {
-      "name": "ساندویچ ماهی اسقومری کبابی",
-      "desc": "ماهی اسقومری کبابی در نان تازه با سبزیجات."
+      "name": "Ekmek Arası Uskumru",
+      "desc": "ساندویچ استانبولی ماهی اسقومری (ماکرل) کبابی در نان گرم با سبزی و پیاز."
     },
     "kabak_tatlisi": {
-      "name": "دسر کدو حلوایی با ارده (Kabak Tatlısı)",
-      "desc": "دسر سنتی کدو حلوایی با ارده و گردو."
+      "name": "Kabak Tatlısı",
+      "desc": "دسر سنتی کدو حلوایی کاراملی با ارده و گردو."
     },
     "sicak_helva": {
-      "name": "حلوای داغ تنوری (Sıcak Helva)",
-      "desc": "حلوای ارده گرم‌شده در فر، دسر کلاسیک پس از ماهی."
+      "name": "Sıcak Helva",
+      "desc": "حلوا ارده تنوری داغ در ظرف سفالی (پایان کلاسیک پس از ماهی)."
     },
     "irmik_tatlisi": {
-      "name": "دسر ایرمیک (حلوای سمولینا)",
-      "desc": "دسر سنتی ترکی تهیه شده از ایرمیک."
+      "name": "İrmik Tatlısı",
+      "desc": "حلوا سمولینای (ایرمیک) سنتی ترکی."
     },
     "su_ulas": {
-      "name": "Water",
-      "desc": "Bottled water"
+      "name": "Su",
+      "desc": "آب آشامیدنی معدنی."
     },
     "sade_soda": {
-      "name": "Sparkling Mineral Water (Soda)",
-      "desc": "Natural mineral water"
+      "name": "Sade Soda",
+      "desc": "آب معدنی گازدار طبیعی."
     },
     "limonlu_soda": {
-      "name": "Lemon Soda",
-      "desc": "Lemon sparkling mineral water"
+      "name": "Limonlu Soda",
+      "desc": "آب معدنی گازدار با طعم لیمو."
     },
     "salgam_ulas": {
-      "name": "Turnip Juice (Şalgam)",
-      "desc": "Traditional fermented purple carrot & turnip drink"
+      "name": "Şalgam",
+      "desc": "شربت سنتی شلغم ترکی (هویج بنفش و شلغم تخمیری)."
     },
     "coco_cola": {
       "name": "Coca-Cola",
-      "desc": "Chilled soft drink"
+      "desc": "کوکاکولای خنک (۳۳۰ میلی‌لیتر)."
     },
     "coco_cola_zero": {
       "name": "Coca-Cola Zero",
-      "desc": "Zero sugar soft drink"
+      "desc": "کوکاکولا زیرو بدون شکر (۳۳۰ میلی‌لیتر)."
     },
     "coco_cola_light": {
       "name": "Coca-Cola Light",
-      "desc": "Diet soft drink"
+      "desc": "کوکاکولا لایت (۳۳۰ میلی‌لیتر)."
     },
     "fanta_ulas": {
       "name": "Fanta",
-      "desc": "Orange soda"
+      "desc": "نوشابه پرتقالی خنک فانتا."
     },
     "sprite_ulas": {
       "name": "Sprite",
-      "desc": "Lemon-lime soda"
+      "desc": "نوشابه لیمویی خنک اسپرایت."
     },
     "pepsi": {
       "name": "Pepsi",
-      "desc": "Chilled cola"
+      "desc": "پپسی خنک."
     },
     "pepsi_max": {
       "name": "Pepsi Max",
-      "desc": "Maximum taste, no sugar"
+      "desc": "پپسی مکس بدون قند."
     },
     "yedigun": {
       "name": "Yedigün",
-      "desc": "Orange soft drink"
+      "desc": "نوشابه پرتقالی ترکی یدیگون."
     },
     "cappy_meyve_suyu": {
-      "name": "Cappy Fruit Juice",
-      "desc": "Chilled fruit juice"
+      "name": "Cappy Meyve Suyu",
+      "desc": "انواع آبمیوه خنک کپی."
     },
     "tropicana": {
-      "name": "Tropicana Juice",
-      "desc": "Fruit juice"
+      "name": "Tropicana",
+      "desc": "آبمیوه خنک تروپیکانا."
     },
     "ice_tea_seftali": {
-      "name": "Peach Ice Tea",
-      "desc": "Chilled peach iced tea"
+      "name": "Ice Tea Şeftali",
+      "desc": "آیس‌تی هلو خنک."
     },
     "ice_tea_limon": {
-      "name": "Lemon Ice Tea",
-      "desc": "Chilled lemon iced tea"
+      "name": "Ice Tea Limon",
+      "desc": "آیس‌تی لیمو خنک."
     },
     "lipton": {
       "name": "Lipton Ice Tea",
-      "desc": "Iced tea"
+      "desc": "آیس‌تی لیپتون."
     },
     "coco_cola_1lt": {
-      "name": "Coca-Cola (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Coca-Cola (1 Lt.)",
+      "desc": "بطری ۱ لیتری خانوادگی."
     },
     "coco_cola_zero_1lt": {
-      "name": "Coca-Cola Zero (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Coca-Cola Zero (1 Lt.)",
+      "desc": "بطری ۱ لیتری بدون قند."
     },
     "fanta_1lt": {
-      "name": "Fanta (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Fanta (1 Lt.)",
+      "desc": "بطری ۱ لیتری خانوادگی."
     },
     "pepsi_1lt": {
-      "name": "Pepsi (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Pepsi (1 Lt.)",
+      "desc": "بطری ۱ لیتری خانوادگی."
     },
     "pepsi_max_1lt": {
-      "name": "Pepsi Max (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Pepsi Max (1 Lt.)",
+      "desc": "بطری ۱ لیتری بدون قند."
     },
     "yedigun_1lt": {
-      "name": "Yedigün (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Yedigün (1 Lt.)",
+      "desc": "بطری ۱ لیتری خانوادگی."
     },
     "seven_up_1lt": {
-      "name": "7UP (1L)",
-      "desc": "1 Liter bottle"
+      "name": "7UP (1 Lt.)",
+      "desc": "بطری ۱ لیتری خانوادگی."
     },
     "karides_sis": {
-      "name": "Grilled Shrimp Skewer",
-      "desc": "Fresh shrimp skewered and grilled to perfection."
+      "name": "Karides Şiş",
+      "desc": "شیش کباب میگوی تازه روی ذغال."
     },
     "kalkan_tava": {
-      "name": "Pan-Fried Turbot (Kalkan)",
-      "desc": "Seasonal Black Sea turbot pan-fried until crisp."
+      "name": "Kalkan Tava",
+      "desc": "ماهی کالکان (سفره‌ماهی توربو دریای سیاه) تازه فصلی سرخ‌شده و ترد."
     },
     "icli_kofte": {
-      "name": "Stuffed Bulgur Meatballs (İçli Köfte)",
-      "desc": "Crispy bulgur shell with savory seasoned filling."
+      "name": "İçli Köfte",
+      "desc": "کُبه برغل ترد پرشده با گوشت چرخ‌کرده ادویه‌دار و گردو."
     },
     "pancar_salatasi": {
-      "name": "Beetroot Salad",
-      "desc": "Fresh roasted beetroot salad with greens and olive oil."
+      "name": "Pancar Salatası",
+      "desc": "سالاد تازه لبو (چغندر پخته) با سبزیجات و روغن زیتون."
     },
     "nane_limonata": {
-      "name": "Mint Lemonade",
-      "desc": "House-made fresh lemonade with crushed mint leaves."
+      "name": "Nane Limonata",
+      "desc": "لیموناد خانگی تازه با برگ نعناع."
     },
     "cilek_limonata": {
-      "name": "Strawberry Lemonade",
-      "desc": "Refreshing house lemonade blended with fresh strawberries."
+      "name": "Çilek Limonata",
+      "desc": "لیموناد خانگی خنک با پوره توت‌فرنگی تازه."
     },
     "iced_mocha": {
       "name": "Iced Mocha",
-      "desc": "Chilled espresso with milk and rich chocolate."
+      "desc": "آیس موکا با اسپرسو، شیر و شکلات."
     },
     "iced_latte_americano": {
       "name": "Iced Latte & Iced Americano",
-      "desc": "Freshly brewed espresso served cold over ice."
+      "desc": "آیس لاته یا آیس آمریکانوی تازه."
     },
     "redbull_mojito_alkolsuz": {
-      "name": "Redbull Mojito (Non-Alcoholic)",
-      "desc": "Alcohol-free lime and mint mocktail with Red Bull."
+      "name": "Redbull Mojito (Alkolsüz)",
+      "desc": "موهیتو ردبول (کاملاً بدون الکل) با لیموترش و نعناع."
     },
     "misket_limonlu_mojito_alkolsuz": {
-      "name": "Fresh Lime Mojito (Non-Alcoholic)",
-      "desc": "Alcohol-free sparkling mocktail with fresh lime and mint."
+      "name": "Taze Misket Limonlu Mojito (Alkolsüz)",
+      "desc": "موهیتو لیموترش تازه و نعناع (بدون الکل)."
     },
     "caramel_vanilla_iced_latte": {
       "name": "Caramel & Vanilla Iced Latte",
-      "desc": "Chilled espresso with milk and caramel or vanilla."
+      "desc": "آیس لاته کارامل یا وانیل."
     },
     "cikolatali_milkshake": {
-      "name": "Chocolate Milkshake",
-      "desc": "Creamy chilled milkshake blended with rich chocolate."
+      "name": "Çikolatalı Milkshake",
+      "desc": "میلک‌شیک خامه‌ای شکلاتی."
     },
     "cilekli_milkshake": {
-      "name": "Strawberry Milkshake",
-      "desc": "Creamy chilled milkshake with sweet strawberry flavor."
+      "name": "Çilekli Milkshake",
+      "desc": "میلک‌شیک خامه‌ای توت‌فرنگی."
     },
     "serpme_kahvalti_ulas": {
-      "name": "Traditional Turkish Spread Breakfast",
-      "desc": "Rich spread of cheeses, olives, warm pastries, and fresh tea."
+      "name": "صبحانه ترکی مفصل (Serpme Kahvaltı)",
+      "desc": "انواع پنیر، سالامی، ژامبون، زیتون سیاه و سبز، پنیر هالومی کبابی، عسل، سرشیر، کره، مربا، ارده و شیره انگور، آجوكا، بشقاب سبزیجات، سیب‌زمینی سرخ‌کرده، پیشی، سیگارا بورک و تخم‌مرغ."
     },
     "kahvalti_sogus_tabagi": {
-      "name": "Fresh Breakfast Crudités Plate",
-      "desc": "Fresh sliced tomatoes, cucumbers, and seasonal greens."
+      "name": "Kahvaltı Söğüş Tabağı",
+      "desc": "بشقاب سبزیجات تازه صبحانه (گوجه، خیار و سبزی معطر)."
+    },
+    "karides_sogus": {
+      "name": "Karides Söğüş",
+      "desc": "میگوی آب‌پز خنک با روغن زیتون و لیموی تازه."
+    },
+    "coco_cola_sekersiz": {
+      "name": "Coca-Cola Şekersiz",
+      "desc": "کوکاکولا بدون قند (۳۳۰ میلی‌لیتر)."
+    },
+    "coco_cola_light_1lt": {
+      "name": "Coca-Cola Light (1 Lt.)",
+      "desc": "بطری ۱ لیتری لایت."
+    },
+    "coco_cola_sekersiz_1lt": {
+      "name": "Coca-Cola Şekersiz (1 Lt.)",
+      "desc": "بطری ۱ لیتری بدون قند."
+    },
+    "sprite_1lt": {
+      "name": "Sprite (1 Lt.)",
+      "desc": "بطری ۱ لیتری خانوادگی."
+    },
+    "coca_cola_firsati_cipura": {
+      "name": "Coca-Cola Fırsatı (Izgara Çipura)",
+      "desc": "منوی ویژه: ماهی دورادو (دنیس) کبابی + کوکاکولا."
+    },
+    "menu_1": {
+      "name": "Menü 1 (İstavrit Tava Menü)",
+      "desc": "منوی اقتصادی: ماهی استاوریت سرخ‌شده با سالاد و نوشیدنی."
+    },
+    "menu_2": {
+      "name": "Menü 2 (Hamsi Tava Menü)",
+      "desc": "منوی اقتصادی: همسی سرخ‌شده دریای سیاه با سالاد و نوشیدنی."
+    },
+    "menu_4": {
+      "name": "Menü 4 (Izgara Levrek & Çorba)",
+      "desc": "منوی کامل: سی‌باس کبابی + سوپ ماهی داغ."
+    },
+    "menu_5": {
+      "name": "Menü 5 (Izgara Çipura & Çorba)",
+      "desc": "منوی کامل: ماهی دورادو کبابی + سوپ ماهی داغ."
+    },
+    "menu_6": {
+      "name": "Menü 6 (Izgara Levrek & Patates)",
+      "desc": "منو: سی‌باس کبابی + سیب‌زمینی سرخ‌شده ترد."
+    },
+    "menu_7": {
+      "name": "Menü 7 (Izgara Çipura & Patates)",
+      "desc": "منو: ماهی دورادو کبابی + سیب‌زمینی سرخ‌شده ترد."
+    },
+    "menu_8": {
+      "name": "Menü 8 (Deniz Levreği 700 gr & Kalamar)",
+      "desc": "منوی ضیافت: سی‌باس وحشی ۷۰۰ گرمی کبابی + کالاماری سرخ‌شده."
+    },
+    "menu_9": {
+      "name": "Menü 9 (Deniz Çipurası 700 gr & Kalamar)",
+      "desc": "منوی ضیافت: دورادو وحشی ۷۰۰ گرمی کبابی + کالاماری سرخ‌شده."
+    },
+    "menu_10": {
+      "name": "Menü 10 (Karides & Kalamar Menü)",
+      "desc": "دونفره دریایی: میگو کبابی + کالاماری ترد."
+    },
+    "menu_13": {
+      "name": "Menü 13 (Sarı Kanat Menü)",
+      "desc": "منوی ویژه: ماهی ساری‌کانات کبابی با مخلفات."
+    },
+    "menu_14": {
+      "name": "Menü 14 (Çıtır Levrek Menü)",
+      "desc": "منوی ویژه: سی‌باس ترد سوخاری با مخلفات."
+    },
+    "tereyagli_pilav": {
+      "name": "پلو کره‌ای (Tereyağlı Pilav)",
+      "desc": "پلو برنج سنتی ترکی با کره و رشته‌فرنگی بوداده (~300 گرم)."
+    },
+    "dondurmali_irmik_tatlisi": {
+      "name": "دسر سمولینا با بستنی (Dondurmalı İrmik Tatlısı)",
+      "desc": "دسر سنتی ترکی با آرد سمولینا، بستنی و گردو (~200 گرم)."
+    },
+    "kahvalti_tabagi": {
+      "name": "بشقاب صبحانه (Kahvaltı Tabağı)",
+      "desc": "بشقاب صبحانه سنتی ترکی."
+    },
+    "menemen": {
+      "name": "منمن (Menemen)",
+      "desc": "املت سنتی ترکی با گوجه فرنگی و فلفل سبز."
+    },
+    "omlet": {
+      "name": "املت ساده (Omlet)",
+      "desc": "املت تازه و گرم."
+    },
+    "pisi": {
+      "name": "پیشی (Pişi)",
+      "desc": "نان سرخ‌شده پفکی سنتی صبحانه."
+    },
+    "sigara_boregi_kahvalti": {
+      "name": "سیگارا بورک (Sigara Böreği)",
+      "desc": "بورک ترد با پنیر سفید."
+    },
+    "gozleme": {
+      "name": "گوزلمه (Gözleme)",
+      "desc": "نان سنتی شکم‌پر پخته‌شده روی ساج."
+    },
+    "patates_tava_kahvalti": {
+      "name": "سیب‌زمینی سرخ‌کرده (Patates Tava)",
+      "desc": "سیب‌زمینی سرخ‌شده طلایی و ترد."
+    },
+    "hellim_peynir": {
+      "name": "پنیر هالومی کبابی (Hellim Peynir)",
+      "desc": "برش‌های پنیر هالومی کبابی طلایی."
+    },
+    "mihlama": {
+      "name": "مهلاما (Mıhlama)",
+      "desc": "خوراک ویژه دریای سیاه با پنیر ذوب‌شده، کره و آرد ذرت."
+    },
+    "peynir_tabagi": {
+      "name": "بشقاب پنیر (Peynir Tabağı)",
+      "desc": "مجموعه‌ای از پنیرهای سنتی ترکی."
+    },
+    "haslanmis_yumurta": {
+      "name": "تخم‌مرغ آب‌پز (Haşlanmış Yumurta)",
+      "desc": "تخم‌مرغ آب‌پز تازه."
+    },
+    "sucuklu_yumurta": {
+      "name": "تخم‌مرغ با سوجوک (Sucuklu Yumurta)",
+      "desc": "نیمرو با سوجوک ترکی سرخ‌شده در کره."
+    },
+    "kavurmali_yumurta": {
+      "name": "تخم‌مرغ با قاورما (Kavurmalı Yumurta)",
+      "desc": "تخم‌مرغ با گوشت برشته قاورما."
+    },
+    "peynirli_yumurta": {
+      "name": "تخم‌مرغ پنیری (Peynirli Yumurta)",
+      "desc": "تخم‌مرغ گرم با پنیر آب‌شده."
+    },
+    "sogus_tabagi_kahvalti": {
+      "name": "بشقاب سبزیجات تازه (Söğüş Tabağı)",
+      "desc": "گوجه، خیار و سبزیجات تازه فصل."
     }
   }
 }

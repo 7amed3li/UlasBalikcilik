@@ -8,428 +8,565 @@
     "ekmek_arasi": "Балык-экмек",
     "tatlilar": "Десерты",
     "icecekler": "Напитки",
-    "kahvalti": "Завтрак"
+    "kahvalti": "Завтрак",
+    "pilav": "Рис"
   },
   "items": {
     "levrek_izgara": {
-      "name": "Сибас на гриле (Levrek Izgara)",
-      "desc": "Свежий сибас, приготовленный на гриле."
+      "name": "Levrek Izgara",
+      "desc": "Свежий сибас (лаврак), бережно приготовленный на углях до хрустящей корочки."
     },
     "cipura_izgara": {
-      "name": "Дорадо на гриле (Çipura Izgara)",
-      "desc": "Свежая дорадо, запеченная на гриле."
+      "name": "Çipura Izgara",
+      "desc": "Свежая дорадо (золотистый спар), приготовленная на гриле."
     },
     "levrek_deniz_izgara": {
-      "name": "Морской сибас на гриле",
-      "desc": "Дикий морской сибас на гриле."
+      "name": "Levrek Deniz Izgara",
+      "desc": "Дикий морской сибас, приготовленный целиком на углях."
     },
     "cipura_deniz_izgara": {
-      "name": "Морская дорадо на гриле",
-      "desc": "Дикая морская дорадо на гриле."
+      "name": "Çipura Deniz Izgara",
+      "desc": "Дикая морская дорадо, приготовленная на открытом огне."
     },
     "levrek_sis_izgara": {
-      "name": "Шашлычок из сибаса на гриле",
-      "desc": "Филе сибаса на шпажках на гриле."
+      "name": "Levrek Şiş Izgara",
+      "desc": "Шашлык из нежного филе сибаса без костей на углях."
     },
     "somon_dilim_izgara": {
-      "name": "Стейк лосося на гриле",
-      "desc": "Ломтик лосося, приготовленный на гриле."
+      "name": "Somon Dilim Izgara",
+      "desc": "Толстый стейк из лосося на гриле, сочный внутри."
     },
     "somon_fileto_izgara": {
-      "name": "Филе лосося на гриле",
-      "desc": "Нежное филе лосося на гриле."
+      "name": "Somon Fileto Izgara",
+      "desc": "Филе лосося без костей, приготовленное на гриле."
     },
     "somon_sis_izgara": {
-      "name": "Шашлычок из лосося на гриле",
-      "desc": "Кусочки лосося на шпажках на гриле."
+      "name": "Somon Şiş Izgara",
+      "desc": "Шашлык из свежего лосося на гриле."
     },
     "lufer_izgara": {
-      "name": "Луфарь на гриле (Lüfer)",
-      "desc": "Знаменитый черноморский луфарь на гриле."
+      "name": "Lüfer Izgara",
+      "desc": "Свежий сезонный черноморский луфарь на углях — гастрономическая гордость Стамбула."
     },
     "sari_kanat_izgara": {
-      "name": "Сарыканат на гриле",
-      "desc": "Свежий черноморский сарыканат на гриле."
+      "name": "Sarı Kanat Izgara",
+      "desc": "Свежий молодой луфарь (сарыканат), запечённый целиком на углях."
     },
     "fener_sis_izgara": {
-      "name": "Шашлычок из морского черта",
-      "desc": "Филе морского черта на шпажках на гриле."
+      "name": "Fener Şiş Izgara",
+      "desc": "Шашлык из плотного мясистого филе морского чёрта (удильщика) на углях."
     },
     "minekop_izgara": {
-      "name": "Минекоп (Умбрина) на гриле",
-      "desc": "Свежая умбрина, запеченная на гриле."
+      "name": "Minekop Izgara",
+      "desc": "Свежий черноморский горбыль, приготовленный на углях."
     },
     "citir_levrek": {
-      "name": "Хрустящий сибас (Çıtır Levrek)",
-      "desc": "Сибас с золотистой хрустящей корочкой."
+      "name": "Çıtır Levrek",
+      "desc": "Сибас в особой хрустящей золотистой панировке."
     },
     "palamut_izgara": {
-      "name": "Паламут (Пеламида) на гриле",
-      "desc": "Сезонная черноморская пеламида на гриле."
+      "name": "Palamut Izgara",
+      "desc": "Свежая сезонная черноморская пеламида на гриле."
     },
     "sardalya_izgara": {
-      "name": "Сардины на гриле",
-      "desc": "Свежие сардины, запеченные на гриле."
+      "name": "Sardalya Izgara",
+      "desc": "Свежие сардины, запечённые на углях."
     },
     "uskumru_izgara": {
-      "name": "Скумбрия на гриле",
-      "desc": "Ароматная скумбрия, приготовленная на гриле."
+      "name": "Uskumru Izgara",
+      "desc": "Свежая атлантическая скумбрия на гриле."
     },
     "alabalik_izgara": {
-      "name": "Форель на гриле",
-      "desc": "Свежая форель, запеченная на гриле."
+      "name": "Alabalık Izgara",
+      "desc": "Свежая радужная форель на углях."
     },
     "jumbo_karides": {
-      "name": "Королевские креветки (Джамбо)",
-      "desc": "Крупные креветки джамбо на гриле."
+      "name": "Jumbo Karides",
+      "desc": "Свежие королевские креветки (джамбо) на гриле."
     },
     "hamsi_tava": {
-      "name": "Хамса на сковороде (Hamsi Tava)",
-      "desc": "Свежая черноморская хамса, обжаренная до хрустящей корочки."
+      "name": "Hamsi Tava",
+      "desc": "Свежая черноморская хамса (анчоус), обжаренная в кукурузной муке до хрустящей корочки."
     },
     "istavrit_tava": {
-      "name": "Ставрида на сковороде (İstavrit)",
-      "desc": "Хрустящая жареная черноморская ставрида."
+      "name": "İstavrit Tava",
+      "desc": "Свежая черноморская ставрида, обжаренная до золотистой корочки."
     },
     "sardalya_tava": {
-      "name": "Сардины на сковороде",
-      "desc": "Свежие жареные сардины."
+      "name": "Sardalya Tava",
+      "desc": "Свежие сардины, обжаренные на сковороде до золотистого цвета."
     },
     "mezgit_tava": {
-      "name": "Мерланг на сковороде (Mezgit)",
-      "desc": "Нежный черноморский мерланг на сковороде."
+      "name": "Mezgit Tava",
+      "desc": "Свежий черноморский мерланг, обжаренный до хруста."
     },
     "tekir_tava": {
-      "name": "Барабулька (Текир) на сковороде",
-      "desc": "Свежая барабулька текир, обжаренная на сковороде."
+      "name": "Tekir Tava",
+      "desc": "Свежая черноморская султанка (барабулька), нежно обжаренная на сковороде."
     },
     "barbun_tava": {
-      "name": "Султанка (Барбун) на сковороде",
-      "desc": "Отборная черноморская барабулька-султанка."
+      "name": "Barbun Tava",
+      "desc": "Свежая красная барабулька (султанка), обжаренная на сковороде."
     },
     "alabalik_tava": {
-      "name": "Форель на сковороде",
+      "name": "Alabalık Tava",
       "desc": "Свежая форель, обжаренная на сковороде."
     },
     "dil_tava": {
-      "name": "Морской язык на сковороде (Dil Balığı)",
-      "desc": "Нежное филе морского языка на сковороде."
+      "name": "Dil Tava",
+      "desc": "Филе свежего морского языка без костей, обжаренное до золотистой корочки."
     },
     "dil_sis_tava": {
-      "name": "Шашлычок из морского языка на сковороде",
-      "desc": "Хрустящий морской язык на шпажках."
+      "name": "Dil Şiş Tava",
+      "desc": "Хрустящие шпажки из филе морского языка."
     },
     "karides_tava": {
-      "name": "Креветки на сковороде (Karides Tava)",
+      "name": "Karides Tava",
       "desc": "Свежие креветки, обжаренные на сковороде."
     },
     "kalamar_tava": {
-      "name": "Кальмары во фритюре (Kalamar Tava)",
-      "desc": "Золотистые хрустящие кольца кальмара."
+      "name": "Kalamar Tava",
+      "desc": "Свежие кольца кальмара в хрустящей золотистой панировке."
     },
     "palamut_tava": {
-      "name": "Паламут на сковороде",
-      "desc": "Черноморская пеламида, обжаренная на сковороде."
+      "name": "Palamut Tava",
+      "desc": "Свежая сезонная пеламида, обжаренная на сковороде."
     },
     "balik_kokorec": {
-      "name": "Рыбный кокореч (Balık Kokoreç)",
-      "desc": "Мелко рубленная рыба, обжаренная со специями, перцем и томатами."
+      "name": "Balık Kokoreç",
+      "desc": "Особое блюдо из рубленого рыбного филе, обжаренного с перцем, томатами и пряностями."
     },
     "zargana_tava": {
-      "name": "Сарган на сковороде (Zargana)",
-      "desc": "Свежий черноморский сарган на сковороде."
+      "name": "Zargana Tava",
+      "desc": "Свежий черноморский сарган, обжаренный до хруста."
     },
     "balik_koftesi": {
-      "name": "Рыбные котлеты (Balık Köftesi)",
-      "desc": "Нежные рыбные котлетки со специями."
+      "name": "Balık Köftesi",
+      "desc": "Фирменные горячие рыбные котлетки со специями."
     },
     "okyanus_lokumu": {
-      "name": "«Океанский лукум» (Okyanus Lokumu)",
-      "desc": "Нежные кусочки морского филе в хрустящей панировке."
+      "name": "Okyanus Lokumu",
+      "desc": "Нежнейшие кусочки белого филе без костей, обжаренные до золотистости."
     },
     "fener_kavurma": {
-      "name": "Жаркое из морского черта (Fener Kavurma)",
-      "desc": "Филе морского черта, обжаренное в соусе со специями."
+      "name": "Fener Kavurma",
+      "desc": "Морской чёрт, томлёный с овощами и фирменным соусом в глиняном горшочке."
     },
     "levrek_kavurma": {
-      "name": "Жаркое из сибаса (Levrek Kavurma)",
-      "desc": "Кусочки сибаса, обжаренные на сковороде."
+      "name": "Levrek Kavurma",
+      "desc": "Сибас, тушённый с овощами и фирменным соусом."
     },
     "hamsili_pilav": {
-      "name": "Плов с хамсой (Hamsili Pilav)",
-      "desc": "Черноморский пряный плов, запеченный со свежей хамсой."
+      "name": "Hamsili Pilav",
+      "desc": "Традиционный черноморский пряный плов, запечённый в духовке под корочкой из свежей хамсы."
     },
     "midye_tava": {
-      "name": "Мидии во фритюре (Midye Tava)",
-      "desc": "Хрустящие жареные мидии на шпажках."
+      "name": "Midye Tava",
+      "desc": "Хрустящие мидии в кляре, обжаренные до золотистой корочки."
     },
     "midye_dolma": {
-      "name": "Фаршированные мидии (Midye Dolma)",
-      "desc": "Свежие мидии с пряным рисом и лимоном (за шт.)."
+      "name": "Midye Dolma",
+      "desc": "Мидии, фаршированные пряным рисом, подаются с лимоном (за штуку)."
     },
     "ahtapot_salatasi": {
-      "name": "Салат из осьминога",
-      "desc": "Нежный осьминог в маринаде из оливкового масла и лимона."
+      "name": "Ahtapot Salatası",
+      "desc": "Салат из свежего осьминога с оливковым маслом и лимонным соком."
     },
     "deniz_urunleri_salatasi": {
-      "name": "Салат из морепродуктов",
-      "desc": "Ассорти морепродуктов с оливковым маслом и зеленью."
+      "name": "Deniz Ürünleri Salatası",
+      "desc": "Свежий салат из отборных морепродуктов."
     },
     "isli_midye": {
-      "name": "Копченые мидии (İsli Midye)",
-      "desc": "Ароматные подкопченные мидии мезе."
+      "name": "İsli Midye",
+      "desc": "Копчёные мидии с пряным маринадом."
     },
     "lekarda": {
-      "name": "Лакерда (Маринованная пеламида)",
-      "desc": "Традиционная стамбульская закуска из выдержанной рыбы."
+      "name": "Lakerda",
+      "desc": "Традиционная стамбульская лакерда из выдержанной малосольной пеламиды."
     },
     "ciroz": {
-      "name": "Чироз (Салат из вяленой скумбрии)",
-      "desc": "Традиционная рыбная закуска с укропом и маслом."
+      "name": "Çiroz",
+      "desc": "Чироз: традиционный салат из вяленой скумбрии с укропом и оливковым маслом."
     },
     "hamsi_soslu": {
-      "name": "Хамса в соусе (Hamsi Soslu)",
-      "desc": "Филе хамсы в пряном маринаде."
+      "name": "Hamsi Soslu",
+      "desc": "Маринованная черноморская хамса в пикантном фирменном соусе."
     },
     "arnavut_cigeri": {
-      "name": "Печень по-албански (Arnavut Ciğeri)",
-      "desc": "Нежные кубики печени со специями и луком."
+      "name": "Arnavut Ciğeri",
+      "desc": "Традиционная печень по-албански кубиками — нежная внутри, с луком и сумахом."
     },
     "peynir_dolgulu_kirmizi_biber": {
-      "name": "Красный перец, фаршированный сыром",
-      "desc": "Перчики с нежной сырной начинкой."
+      "name": "Peynir Dolgulu Kırmızı Biber",
+      "desc": "Печёный сладкий красный перец, фаршированный нежным сырным муссом."
     },
     "saksuka_ulas": {
-      "name": "Шакшука (Şakşuka)",
-      "desc": "Обжаренные баклажаны и перцы в томатно-чесночном соусе."
+      "name": "Şakşuka",
+      "desc": "Турецкая шакшука (холодная закуска из жареных баклажанов и перца в томатно-чесночном соусе, без яиц)."
     },
     "acili_ezme": {
-      "name": "Аджылы Эзме (Острая закуска)",
-      "desc": "Острая паста из свежих томатов, перца и зелени."
+      "name": "Acılı Ezme",
+      "desc": "Острая турецкая закуска из мелко рубленых томатов, перца, лука и гранатового соуса."
     },
     "haydari": {
-      "name": "Хайдари (Haydari)",
-      "desc": "Густой сцеженный йогурт с чесноком, мятой и укропом."
+      "name": "Haydari",
+      "desc": "Густой процеженный йогурт с чесноком, укропом, мятой и оливковым маслом."
     },
     "patlican_ezmesi": {
-      "name": "Пюре из печеных баклажанов",
-      "desc": "Ароматная закуска из запеченных на углях баклажанов."
+      "name": "Patlıcan Ezmesi",
+      "desc": "Нежная икра из печёных на углях баклажанов с чесноком и оливковым маслом."
     },
     "rus_salatasi": {
-      "name": "Русский салат (Оливье)",
-      "desc": "Классический овощной салат с солеными огурчиками."
+      "name": "Rus Salatası",
+      "desc": "Классический салат «Оливье» с картофелем, морковью, зелёным горошком и корнишонами."
     },
     "humus_ulas": {
-      "name": "Хумус (Humus)",
-      "desc": "Нежное пюре из нута с тахини и оливковым маслом."
+      "name": "Humus",
+      "desc": "Нежный хумус из нута с кунжутной пастой тахини, лимоном и оливковым маслом."
     },
     "havuc_tarator_ulas": {
-      "name": "Морковный таратор (Havuç Tarator)",
-      "desc": "Томленая морковь с густым чесночным йогуртом."
+      "name": "Havuç Tarator",
+      "desc": "Пассерованная сладкая морковь с густым йогуртом и чесноком."
     },
     "patates_ulas": {
-      "name": "Картофель фри (Patates)",
-      "desc": "Золотистый хрустящий картофель."
+      "name": "Patates",
+      "desc": "Хрустящий золотистый картофель фри."
     },
     "sigara_boregi_ulas": {
-      "name": "Сигара Бёрек (Трубочки с сыром)",
-      "desc": "Хрустящие рулетики из теста юфка с сыром."
+      "name": "Sigara Böreği",
+      "desc": "Хрустящие трубочки из теста юфка с начинкой из белого сыра."
     },
     "balik_corbasi": {
-      "name": "Рыбный суп (Balık Çorbası)",
-      "desc": "Наваристый суп из свежей рыбы с овощами."
+      "name": "Balık Çorbası",
+      "desc": "Наваристый горячий рыбный суп (уха) на свежем бульоне с овощами."
     },
     "mercimek_corbasi": {
-      "name": "Чечевичный суп (Mercimek Çorbası)",
+      "name": "Mercimek Çorbası",
       "desc": "Традиционный турецкий крем-суп из красной чечевицы."
     },
     "mevsim_salata": {
-      "name": "Сезонный салат (Mevsim Salata)",
-      "desc": "Свежая сезонная зелень и овощи с оливковым маслом."
+      "name": "Mevsim Salata",
+      "desc": "Свежий сезонный салат с оливковым маслом и лимонной заправкой."
     },
     "roka_salata": {
-      "name": "Салат с рукколой (Roka Salata)",
-      "desc": "Свежая руккола с томатами, лимоном и оливковым маслом."
+      "name": "Roka Salata",
+      "desc": "Салат из свежей рукколы с томатами, оливковым маслом и лимоном."
     },
     "coban_salata_ulas": {
-      "name": "Пастуший салат (Çoban Salata)",
-      "desc": "Свежие томаты, огурцы, перец, лук и петрушка."
+      "name": "Çoban Salata",
+      "desc": "Традиционный турецкий салат «Чобан» из томатов, огурцов, перца, лука и петрушки."
     },
     "ekmek_arasi_hamsi": {
-      "name": "Балык-экмек с хамсой",
-      "desc": "Хрустящая черноморская хамса в свежем хлебе с зеленью."
+      "name": "Ekmek Arası Hamsi",
+      "desc": "Свежая хрустящая хамса в тёплом хлебе с зеленью и луком (традиционный уличный хит Стамбула)."
     },
     "ekmek_arasi_uskumru": {
-      "name": "Балык-экмек со скумбрией",
-      "desc": "Филе скумбрии на гриле в хлебе с луком и зеленью."
+      "name": "Ekmek Arası Uskumru",
+      "desc": "Знаменитый стамбульский «Балык Экмек» — скумбрия на гриле в тёплом хлебе с зеленью и луком."
     },
     "kabak_tatlisi": {
-      "name": "Десерт из тыквы с тахини (Kabak Tatlısı)",
-      "desc": "Традиционная карамелизированная тыква с кунжутной пастой."
+      "name": "Kabak Tatlısı",
+      "desc": "Традиционная турецкая томлёная тыква с тахинной пастой и грецким орехом."
     },
     "sicak_helva": {
-      "name": "Горячая запеченная халва (Sıcak Helva)",
-      "desc": "Теплая тахинная халва из печи — классический десерт после рыбы."
+      "name": "Sıcak Helva",
+      "desc": "Традиционная тахинная халва, запечённая в печи до тёплой кремовой текстуры (классика после рыбы)."
     },
     "irmik_tatlisi": {
-      "name": "Манный десерт (İrmik Tatlısı)",
-      "desc": "Традиционный турецкий десерт из манной крупы."
+      "name": "İrmik Tatlısı",
+      "desc": "Традиционный турецкий десерт из обжаренной манной крупы (ирмик халвасы)."
     },
     "su_ulas": {
-      "name": "Water",
-      "desc": "Bottled water"
+      "name": "Su",
+      "desc": "Питьевая вода без газа."
     },
     "sade_soda": {
-      "name": "Sparkling Mineral Water (Soda)",
-      "desc": "Natural mineral water"
+      "name": "Sade Soda",
+      "desc": "Природная газированная минеральная вода."
     },
     "limonlu_soda": {
-      "name": "Lemon Soda",
-      "desc": "Lemon sparkling mineral water"
+      "name": "Limonlu Soda",
+      "desc": "Газированная минеральная вода со вкусом лимона."
     },
     "salgam_ulas": {
-      "name": "Turnip Juice (Şalgam)",
-      "desc": "Traditional fermented purple carrot & turnip drink"
+      "name": "Şalgam",
+      "desc": "Традиционный турецкий ферментированный напиток из фиолетовой моркови и репы."
     },
     "coco_cola": {
       "name": "Coca-Cola",
-      "desc": "Chilled soft drink"
+      "desc": "Охлаждённая Coca-Cola (0,33 л)."
     },
     "coco_cola_zero": {
       "name": "Coca-Cola Zero",
-      "desc": "Zero sugar soft drink"
+      "desc": "Coca-Cola без сахара (0,33 л)."
     },
     "coco_cola_light": {
       "name": "Coca-Cola Light",
-      "desc": "Diet soft drink"
+      "desc": "Coca-Cola Light (0,33 л)."
     },
     "fanta_ulas": {
       "name": "Fanta",
-      "desc": "Orange soda"
+      "desc": "Охлаждённая апельсиновая газировка Fanta."
     },
     "sprite_ulas": {
       "name": "Sprite",
-      "desc": "Lemon-lime soda"
+      "desc": "Охлаждённый газированный напиток со вкусом лимона и лайма."
     },
     "pepsi": {
       "name": "Pepsi",
-      "desc": "Chilled cola"
+      "desc": "Охлаждённая Pepsi."
     },
     "pepsi_max": {
       "name": "Pepsi Max",
-      "desc": "Maximum taste, no sugar"
+      "desc": "Pepsi Max без сахара."
     },
     "yedigun": {
       "name": "Yedigün",
-      "desc": "Orange soft drink"
+      "desc": "Турецкая апельсиновая газировка Yedigün."
     },
     "cappy_meyve_suyu": {
-      "name": "Cappy Fruit Juice",
-      "desc": "Chilled fruit juice"
+      "name": "Cappy Meyve Suyu",
+      "desc": "Охлаждённые фруктовые соки в ассортименте."
     },
     "tropicana": {
-      "name": "Tropicana Juice",
-      "desc": "Fruit juice"
+      "name": "Tropicana",
+      "desc": "Охлаждённый фруктовый сок Tropicana."
     },
     "ice_tea_seftali": {
-      "name": "Peach Ice Tea",
-      "desc": "Chilled peach iced tea"
+      "name": "Ice Tea Şeftali",
+      "desc": "Освежающий холодный чай со вкусом персика."
     },
     "ice_tea_limon": {
-      "name": "Lemon Ice Tea",
-      "desc": "Chilled lemon iced tea"
+      "name": "Ice Tea Limon",
+      "desc": "Освежающий холодный чай с лимоном."
     },
     "lipton": {
       "name": "Lipton Ice Tea",
-      "desc": "Iced tea"
+      "desc": "Холодный чай Lipton."
     },
     "coco_cola_1lt": {
-      "name": "Coca-Cola (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Coca-Cola (1 Lt.)",
+      "desc": "Семейная бутылка 1 литр."
     },
     "coco_cola_zero_1lt": {
-      "name": "Coca-Cola Zero (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Coca-Cola Zero (1 Lt.)",
+      "desc": "1 литр без сахара."
     },
     "fanta_1lt": {
-      "name": "Fanta (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Fanta (1 Lt.)",
+      "desc": "Бутылка 1 литр."
     },
     "pepsi_1lt": {
-      "name": "Pepsi (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Pepsi (1 Lt.)",
+      "desc": "Бутылка 1 литр."
     },
     "pepsi_max_1lt": {
-      "name": "Pepsi Max (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Pepsi Max (1 Lt.)",
+      "desc": "1 литр без сахара."
     },
     "yedigun_1lt": {
-      "name": "Yedigün (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Yedigün (1 Lt.)",
+      "desc": "Бутылка 1 литр."
     },
     "seven_up_1lt": {
-      "name": "7UP (1L)",
-      "desc": "1 Liter bottle"
+      "name": "7UP (1 Lt.)",
+      "desc": "Бутылка 1 литр."
     },
     "karides_sis": {
-      "name": "Grilled Shrimp Skewer",
-      "desc": "Fresh shrimp skewered and grilled to perfection."
+      "name": "Karides Şiş",
+      "desc": "Шашлык из свежих креветок на гриле."
     },
     "kalkan_tava": {
-      "name": "Pan-Fried Turbot (Kalkan)",
-      "desc": "Seasonal Black Sea turbot pan-fried until crisp."
+      "name": "Kalkan Tava",
+      "desc": "Черноморский калкан (царская камбала) — сезонный деликатес с хрустящей корочкой."
     },
     "icli_kofte": {
-      "name": "Stuffed Bulgur Meatballs (İçli Köfte)",
-      "desc": "Crispy bulgur shell with savory seasoned filling."
+      "name": "İçli Köfte",
+      "desc": "Хрустящие пирожковые крокеты из булгура с пряным мясным фаршем и орехами."
     },
     "pancar_salatasi": {
-      "name": "Beetroot Salad",
-      "desc": "Fresh roasted beetroot salad with greens and olive oil."
+      "name": "Pancar Salatası",
+      "desc": "Свежий салат из отварной свёклы с зеленью и оливковым маслом."
     },
     "nane_limonata": {
-      "name": "Mint Lemonade",
-      "desc": "House-made fresh lemonade with crushed mint leaves."
+      "name": "Nane Limonata",
+      "desc": "Домашний лимонад из свежевыжатых лимонов с мятой."
     },
     "cilek_limonata": {
-      "name": "Strawberry Lemonade",
-      "desc": "Refreshing house lemonade blended with fresh strawberries."
+      "name": "Çilek Limonata",
+      "desc": "Освежающий домашний лимонад со свежей клубникой."
     },
     "iced_mocha": {
       "name": "Iced Mocha",
-      "desc": "Chilled espresso with milk and rich chocolate."
+      "desc": "Холодный эспрессо с молоком и шоколадом (Айс Мокка)."
     },
     "iced_latte_americano": {
       "name": "Iced Latte & Iced Americano",
-      "desc": "Freshly brewed espresso served cold over ice."
+      "desc": "Свежесваренный холодный кофе (Айс Латте или Американо)."
     },
     "redbull_mojito_alkolsuz": {
-      "name": "Redbull Mojito (Non-Alcoholic)",
-      "desc": "Alcohol-free lime and mint mocktail with Red Bull."
+      "name": "Redbull Mojito (Alkolsüz)",
+      "desc": "Безалкогольный мохито с лаймом, мятой и Red Bull."
     },
     "misket_limonlu_mojito_alkolsuz": {
-      "name": "Fresh Lime Mojito (Non-Alcoholic)",
-      "desc": "Alcohol-free sparkling mocktail with fresh lime and mint."
+      "name": "Taze Misket Limonlu Mojito (Alkolsüz)",
+      "desc": "Безалкогольный газированный мохито со свежим лаймом и мятой."
     },
     "caramel_vanilla_iced_latte": {
       "name": "Caramel & Vanilla Iced Latte",
-      "desc": "Chilled espresso with milk and caramel or vanilla."
+      "desc": "Айс Латте с карамелью или ванилью."
     },
     "cikolatali_milkshake": {
-      "name": "Chocolate Milkshake",
-      "desc": "Creamy chilled milkshake blended with rich chocolate."
+      "name": "Çikolatalı Milkshake",
+      "desc": "Сливочный шоколадный милкшейк."
     },
     "cilekli_milkshake": {
-      "name": "Strawberry Milkshake",
-      "desc": "Creamy chilled milkshake with sweet strawberry flavor."
+      "name": "Çilekli Milkshake",
+      "desc": "Сливочный клубничный милкшейк."
     },
     "serpme_kahvalti_ulas": {
-      "name": "Traditional Turkish Spread Breakfast",
-      "desc": "Rich spread of cheeses, olives, warm pastries, and fresh tea."
+      "name": "Турецкий завтрак Серпме (Serpme Kahvaltı)",
+      "desc": "Ассорти сыров, салями, ветчина, черные и зеленые оливки, жареный халлуми, мед, каймак, масло, джемы, тахини и пекмез, аджука, свежие овощи, картофель фри, пиши, сигара бёрек, яйца."
     },
     "kahvalti_sogus_tabagi": {
-      "name": "Fresh Breakfast Crudités Plate",
-      "desc": "Fresh sliced tomatoes, cucumbers, and seasonal greens."
+      "name": "Kahvaltı Söğüş Tabağı",
+      "desc": "Тарелка свежих овощей к завтраку: томаты, огурцы и зелень."
+    },
+    "karides_sogus": {
+      "name": "Karides Söğüş",
+      "desc": "Охлаждённые отварные креветки с оливковым маслом и лимоном."
+    },
+    "coco_cola_sekersiz": {
+      "name": "Coca-Cola Şekersiz",
+      "desc": "Coca-Cola без сахара (0,33 л)."
+    },
+    "coco_cola_light_1lt": {
+      "name": "Coca-Cola Light (1 Lt.)",
+      "desc": "1 литр Light."
+    },
+    "coco_cola_sekersiz_1lt": {
+      "name": "Coca-Cola Şekersiz (1 Lt.)",
+      "desc": "1 литр без сахара."
+    },
+    "sprite_1lt": {
+      "name": "Sprite (1 Lt.)",
+      "desc": "Бутылка 1 литр."
+    },
+    "coca_cola_firsati_cipura": {
+      "name": "Coca-Cola Fırsatı (Izgara Çipura)",
+      "desc": "Выгодное комбо: дорадо на гриле + Coca-Cola."
+    },
+    "menu_1": {
+      "name": "Menü 1 (İstavrit Tava Menü)",
+      "desc": "Выгодный сет: жареная ставрида, салат и напиток."
+    },
+    "menu_2": {
+      "name": "Menü 2 (Hamsi Tava Menü)",
+      "desc": "Выгодный сет: хрустящая черноморская хамса, салат и напиток."
+    },
+    "menu_4": {
+      "name": "Menü 4 (Izgara Levrek & Çorba)",
+      "desc": "Сытный сет: сибас на гриле + горячий рыбный суп."
+    },
+    "menu_5": {
+      "name": "Menü 5 (Izgara Çipura & Çorba)",
+      "desc": "Сытный сет: дорадо на гриле + горячий рыбный суп."
+    },
+    "menu_6": {
+      "name": "Menü 6 (Izgara Levrek & Patates)",
+      "desc": "Сет: сибас на гриле + хрустящий картофель фри."
+    },
+    "menu_7": {
+      "name": "Menü 7 (Izgara Çipura & Patates)",
+      "desc": "Сет: дорадо на гриле + хрустящий картофель фри."
+    },
+    "menu_8": {
+      "name": "Menü 8 (Deniz Levreği 700 gr & Kalamar)",
+      "desc": "Праздничный сет: дикий сибас (700 г) на гриле + хрустящие кальмары."
+    },
+    "menu_9": {
+      "name": "Menü 9 (Deniz Çipurası 700 gr & Kalamar)",
+      "desc": "Праздничный сет: дикая дорадо (700 г) на гриле + хрустящие кальмары."
+    },
+    "menu_10": {
+      "name": "Menü 10 (Karides & Kalamar Menü)",
+      "desc": "Морской дуэт: креветки на гриле + хрустящие кальмары."
+    },
+    "menu_13": {
+      "name": "Menü 13 (Sarı Kanat Menü)",
+      "desc": "Спецсет: молодой луфарь на гриле с гарниром."
+    },
+    "menu_14": {
+      "name": "Menü 14 (Çıtır Levrek Menü)",
+      "desc": "Спецсет: хрустящий сибас с гарниром."
+    },
+    "tereyagli_pilav": {
+      "name": "Рис на сливочном масле (Tereyağlı Pilav)",
+      "desc": "Традиционный турецкий плов из риса на сливочном масле с орзо (~300 г)."
+    },
+    "dondurmali_irmik_tatlisi": {
+      "name": "Манный десерт с мороженым",
+      "desc": "Теплый турецкий манный десерт с мороженым и грецкими орехами (~200 г)."
+    },
+    "kahvalti_tabagi": {
+      "name": "Тарелка завтрака",
+      "desc": "Традиционный турецкий завтрак на одной тарелке."
+    },
+    "menemen": {
+      "name": "Менемен",
+      "desc": "Традиционная турецкая яичница с томатами и перцем."
+    },
+    "omlet": {
+      "name": "Омлет",
+      "desc": "Свежеприготовленный пышный омлет."
+    },
+    "pisi": {
+      "name": "Пиши (пышки)",
+      "desc": "Золотистое пышное жареное тесто к завтраку."
+    },
+    "sigara_boregi_kahvalti": {
+      "name": "Сигара бёрек",
+      "desc": "Хрустящие трубочки из теста фило с сыром."
+    },
+    "gozleme": {
+      "name": "Гёзлеме",
+      "desc": "Тонкая лепешка с начинкой на садже."
+    },
+    "patates_tava_kahvalti": {
+      "name": "Жареный картофель",
+      "desc": "Хрустящий золотистый жареный картофель."
+    },
+    "hellim_peynir": {
+      "name": "Жареный сыр халлуми",
+      "desc": "Ломтики сыра халлуми на гриле."
+    },
+    "mihlama": {
+      "name": "Мыхлама",
+      "desc": "Черноморское блюдо из тянущегося сыра, сливочного масла и кукурузной муки."
+    },
+    "peynir_tabagi": {
+      "name": "Сырная тарелка",
+      "desc": "Ассорти традиционных сыров."
+    },
+    "haslanmis_yumurta": {
+      "name": "Вареное яйцо",
+      "desc": "Свежее вареное яйцо."
+    },
+    "sucuklu_yumurta": {
+      "name": "Яичница с суджуком",
+      "desc": "Яичница на сковороде с пряной турецкой колбасой."
+    },
+    "kavurmali_yumurta": {
+      "name": "Яичница с кавурмой",
+      "desc": "Яичница с нежной тушеной говядиной."
+    },
+    "peynirli_yumurta": {
+      "name": "Яичница с сыром",
+      "desc": "Яичница с расплавленным сыром."
+    },
+    "sogus_tabagi_kahvalti": {
+      "name": "Овощная тарелка",
+      "desc": "Свежие томаты, огурцы и зелень."
     }
   }
 }

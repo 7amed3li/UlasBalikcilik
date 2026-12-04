@@ -9,7 +9,8 @@
     "tatlilar": "Tatlılar",
     "icecekler": "İçecekler",
     "ekonomik_menuler": "Ekonomik Menüler",
-    "kahvalti": "Kahvaltı"
+    "kahvalti": "Kahvaltı",
+    "pilav": "Pilav"
   },
   "items": {
     "levrek_izgara": {
@@ -181,8 +182,8 @@
       "desc": "Özel isli aromasıyla hazırlanmış midye mezesi."
     },
     "lekarda": {
-      "name": "Lakerda",
-      "desc": "Geleneksel usulde dinlendirilmiş torik/palamut lakerdası."
+      "name": "Lekarda",
+      "desc": "Geleneksel usulde dinlendirilmiş torik/palamut lakerdası (~250 g)."
     },
     "ciroz": {
       "name": "Çiroz",
@@ -294,15 +295,15 @@
     },
     "coco_cola": {
       "name": "Coca-Cola",
-      "desc": "Kutu soğuk içecek"
+      "desc": "Kutu soğuk içecek (33 cl)"
     },
     "coco_cola_zero": {
       "name": "Coca-Cola Zero",
-      "desc": "Şekersiz soğuk içecek"
+      "desc": "Şekersiz soğuk içecek (33 cl)"
     },
     "coco_cola_light": {
       "name": "Coca-Cola Light",
-      "desc": "Light soğuk içecek"
+      "desc": "Light soğuk içecek (33 cl)"
     },
     "fanta_ulas": {
       "name": "Fanta",
@@ -426,11 +427,147 @@
     },
     "serpme_kahvalti_ulas": {
       "name": "Serpme Kahvaltı",
-      "desc": "Zengin peynir çeşitleri, zeytin, sıcaklar ve taze demlenmiş çayla serpme kahvaltı."
+      "desc": "Peynir çeşitleri, salam, jambon, siyah zeytin, yeşil zeytin, ızgara hellim, bal, kaymak, tereyağı, reçel çeşitleri, tahin & pekmez, acuka, söğüş tabağı, patates kızartması, pişi, sigara böreği, yumurta."
     },
     "kahvalti_sogus_tabagi": {
       "name": "Kahvaltı Söğüş Tabağı",
       "desc": "Taze domates, salatalık ve mevsim yeşillikleri tabağı."
+    },
+    "karides_sogus": {
+      "name": "Karides Söğüş",
+      "desc": "Haşlanmış soğuk taze karides salatası, zeytinyağı ve limon ile."
+    },
+    "coco_cola_sekersiz": {
+      "name": "Coca-Cola Şekersiz",
+      "desc": "Şekersiz soğuk içecek (33 cl)"
+    },
+    "coco_cola_light_1lt": {
+      "name": "Coca-Cola Light (1 Lt.)",
+      "desc": "1 Litre light"
+    },
+    "coco_cola_sekersiz_1lt": {
+      "name": "Coca-Cola Şekersiz (1 Lt.)",
+      "desc": "1 Litre şekersiz"
+    },
+    "sprite_1lt": {
+      "name": "Sprite (1 Lt.)",
+      "desc": "1 Litre paylaşımlık boy"
+    },
+    "coca_cola_firsati_cipura": {
+      "name": "Coca-Cola Fırsatı (Izgara Çipura)",
+      "desc": "Izgara çipura ve Coca-Cola özel fırsat menüsü."
+    },
+    "menu_1": {
+      "name": "Menü 1 (İstavrit Tava Menü)",
+      "desc": "Taze istavrit tava, salata ve içecek eşliğinde ekonomik menü."
+    },
+    "menu_2": {
+      "name": "Menü 2 (Hamsi Tava Menü)",
+      "desc": "Karadeniz hamsi tava, salata ve içecek eşliğinde ekonomik menü."
+    },
+    "menu_4": {
+      "name": "Menü 4 (Izgara Levrek & Çorba)",
+      "desc": "Izgara levrek ve sıcak balık çorbası ile doyurucu menü."
+    },
+    "menu_5": {
+      "name": "Menü 5 (Izgara Çipura & Çorba)",
+      "desc": "Izgara çipura ve sıcak balık çorbası ile doyurucu menü."
+    },
+    "menu_6": {
+      "name": "Menü 6 (Izgara Levrek & Patates)",
+      "desc": "Izgara levrek ve çıtır patates kızartması menüsü."
+    },
+    "menu_7": {
+      "name": "Menü 7 (Izgara Çipura & Patates)",
+      "desc": "Izgara çipura ve çıtır patates kızartması menüsü."
+    },
+    "menu_8": {
+      "name": "Menü 8 (Deniz Levreği 700 gr & Kalamar)",
+      "desc": "700 gr deniz levreği ızgara ve çıtır kalamar tava ziyafet menüsü."
+    },
+    "menu_9": {
+      "name": "Menü 9 (Deniz Çipurası 700 gr & Kalamar)",
+      "desc": "700 gr deniz çipurası ızgara ve çıtır kalamar tava ziyafet menüsü."
+    },
+    "menu_10": {
+      "name": "Menü 10 (Karides & Kalamar Menü)",
+      "desc": "Izgara karides ve çıtır kalamar tava ikili lezzet menüsü."
+    },
+    "menu_13": {
+      "name": "Menü 13 (Sarı Kanat Menü)",
+      "desc": "Taze sarıkanat ızgara ve eşlikçileriyle özel menü."
+    },
+    "menu_14": {
+      "name": "Menü 14 (Çıtır Levrek Menü)",
+      "desc": "Özel çıtır levrek ve eşlikçileriyle özel menü."
+    },
+    "tereyagli_pilav": {
+      "name": "Tereyağlı Pilav",
+      "desc": "Şehriyeli tereyağlı pirinç pilavı (Porsiyon ~300 g)."
+    },
+    "dondurmali_irmik_tatlisi": {
+      "name": "Dondurmalı İrmik Tatlısı",
+      "desc": "Ceviz ve vanilyalı dondurma eşliğinde sunulan sıcak irmik tatlısı (~200 g)."
+    },
+    "kahvalti_tabagi": {
+      "name": "Kahvaltı Tabağı",
+      "desc": "Zengin içerikli tek kişilik geleneksel kahvaltı tabağı."
+    },
+    "menemen": {
+      "name": "Menemen",
+      "desc": "Taze domates ve yeşil biber ile hazırlanan sıcak menemen."
+    },
+    "omlet": {
+      "name": "Omlet",
+      "desc": "Taze yumurtayla hazırlanan sıcak omlet."
+    },
+    "pisi": {
+      "name": "Pişi",
+      "desc": "Sıcak ve puf puf kızarmış geleneksel kahvaltı pişisi."
+    },
+    "sigara_boregi_kahvalti": {
+      "name": "Sigara Böreği",
+      "desc": "Beyaz peynirli çıtır kızarmış sigara böreği."
+    },
+    "gozleme": {
+      "name": "Gözleme",
+      "desc": "Sac üzerinde taze pişirilmiş el açması gözleme."
+    },
+    "patates_tava_kahvalti": {
+      "name": "Patates Tava",
+      "desc": "Çıtır kızartılmış taze patates."
+    },
+    "hellim_peynir": {
+      "name": "Hellim Peynir",
+      "desc": "Izgarada kızartılmış sıcak hellim peyniri dilimleri."
+    },
+    "mihlama": {
+      "name": "Mıhlama",
+      "desc": "Karadeniz tereyağı, mısır unu ve uzayan Trabzon peyniriyle hazırlanan sıcak mıhlama."
+    },
+    "peynir_tabagi": {
+      "name": "Peynir Tabağı",
+      "desc": "Seçkin yöresel peynir çeşitlerinden oluşan kahvaltı tabağı."
+    },
+    "haslanmis_yumurta": {
+      "name": "Haşlanmış Yumurta",
+      "desc": "Taze haşlanmış yumurta."
+    },
+    "sucuklu_yumurta": {
+      "name": "Sucuklu Yumurta",
+      "desc": "Tereyağında kızartılmış dana sucuklu sıcak yumurta."
+    },
+    "kavurmali_yumurta": {
+      "name": "Kavurmalı Yumurta",
+      "desc": "Tereyağlı dana kavurma ile hazırlanan sıcak yumurta."
+    },
+    "peynirli_yumurta": {
+      "name": "Peynirli Yumurta",
+      "desc": "Erimiş peynir ile hazırlanan sıcak yumurta."
+    },
+    "sogus_tabagi_kahvalti": {
+      "name": "Söğüş Tabağı",
+      "desc": "Taze doğranmış domates, salatalık ve mevsim yeşillikleri tabağı."
     }
   }
 }

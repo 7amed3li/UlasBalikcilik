@@ -143,11 +143,15 @@ export async function POST(request) {
       console.error('History error:', historyError);
     }
 
-    // Invalidate cached prices
+    // Invalidate cached prices across the entire site
     revalidateTag('menu-prices', { expire: 0 });
+    revalidatePath('/');
+    revalidatePath('/[lang]', 'page');
     revalidatePath('/api/prices');
     revalidatePath('/menu');
     revalidatePath('/[lang]/menu', 'page');
+    revalidatePath('/siparis');
+    revalidatePath('/[lang]/siparis', 'page');
     revalidatePath('/dish/[id]', 'page');
     revalidatePath('/[lang]/dish/[id]', 'page');
 

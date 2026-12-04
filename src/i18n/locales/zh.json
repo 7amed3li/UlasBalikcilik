@@ -39,8 +39,8 @@
   "reviewsCountText": "条真实评价",
   "signatureDishes": "主厨精选推荐",
   "storyBadge": "新鲜海鲜餐厅 • Cihangir & Maslak 1453",
-  "ourStoryTitle": "Ulaş Balıkçılık 鲜鱼传统",
-  "ourStoryDesc": "在伊斯坦布尔 Cihangir 与 Maslak 1453 分店为您呈献每日新鲜捕捞的海鲜、黑海凤尾鱼与传统前菜。",
+  "ourStoryTitle": "我们是谁？",
+  "ourStoryDesc": "我们将最新鲜的海味经由匠心巧手与恰当的烹饪技艺呈献到您的餐桌。秉承对品质与风味的坚持，我们很高兴能成为您惬意时光的一部分。",
   "learnMoreAboutUs": "了解我们的故事",
   "dishesCountText": "丰富菜品",
   "googleScore": "谷歌高分好评",
@@ -90,9 +90,9 @@
     "madeBy": "网站设计与开发："
   },
   "aboutPage": {
-    "storyTitle": "Ulaş Balıkçılık: Daily Fresh Catch from Sea to Table",
-    "storyP1": "在伊斯坦布尔 Cihangir 与 Maslak 1453 分店为您呈献每日新鲜捕捞的海鲜、黑海凤尾鱼与传统前菜。",
-    "storyP2": "Alongside our Cihangir location, we now welcome guests at our new branch in Ağaoğlu Maslak 1453, offering everything from Black Sea anchovies and grilled sea bass to signature mezze and warm halva.",
+    "storyTitle": "我们是谁？",
+    "storyP1": "我们将最新鲜的海味经由匠心巧手与恰当的烹饪技艺呈献到您的餐桌。秉承对品质与风味的坚持，我们很高兴能成为您惬意时光的一部分。",
+    "storyP2": "除了位于 Cihangir 的经典门店外，我们如今也在 Ağaoğlu Maslak 1453 新店欢迎各位宾客，为您呈献黑海凤尾鱼、炭烤海鲈鱼与鲷鱼、丰富开胃前菜以及热烤哈瓦酥。",
     "contactTitle": "联系方式与营业时间",
     "address": "Cihangir: Kuloğlu, Liva Sk. No: 15/A, Beyoğlu • Maslak: Ağaoğlu Maslak 1453, Sarıyer",
     "orderLine": "订餐热线",
@@ -100,7 +100,8 @@
     "workHours": "Cihangir: Mon–Sat 11:00–02:00 | Sunday 13:00–02:00",
     "followUs": "关注我们",
     "whatsapp": "电话订购",
-    "findUs": "餐厅地址"
+    "findUs": "餐厅地址",
+    "storyEyebrow": "品牌故事与海洋美食文化"
   },
   "contactPage": {
     "title": "联系我们",
@@ -163,5 +164,73 @@
     "useMyLocation": "使用我的位置",
     "locationFilled": "已根据您的位置填写地址，请核对",
     "locationFailed": "无法获取位置，请手动填写地址"
+  },
+  "home": {
+    "eyebrow": "Ulaş Balıkçılık · Cihangir 与 Maslak 1453",
+    "titleLine1": "黑海的丰饶馈赠",
+    "titleLine2": "呈献于您的餐桌",
+    "ctaMenu": "探索菜单",
+    "ctaReserve": "预订餐位",
+    "manifestoMarker": "我们是谁？",
+    "manifestoLead": "我们将最新鲜的海味经由匠心巧手与恰当的烹饪技艺呈献到您的餐桌。",
+    "manifestoSub": "秉承对品质与风味的坚持，我们很高兴能成为您惬意时光的一部分。",
+    "sigMarker": "01 / 招牌菜品",
+    "sigTitle": "招牌美味",
+    "sigQuote": "冰台上有最新鲜的渔获，餐桌上就有最地道的美味。",
+    "sigCountNote": "菜单每日随当季渔获更新。共 {cats} 个分类、{items} 道菜品。",
+    "sigAllMenu": "查看完整菜单",
+    "sigLines": {
+      "levrek_izgara": "炭火整烤海鲈鱼——外皮酥脆，鱼肉鲜嫩多汁。",
+      "hamsi_tava": "黑海凤尾鱼裹玉米面香煎至金黄酥脆。",
+      "kalamar_tava": "外酥金黄、内里鲜嫩弹牙的新鲜炸鱿鱼圈。",
+      "cipura_izgara": "佐以橄榄油与海盐，炭烤至火候恰到好处。",
+      "fener_kavurma": "安康鱼配蔬菜与秘制酱汁快炒，滚烫上桌。",
+      "jumbo_karides": "炭烤大虾点缀蒜香与黄油。",
+      "midye_dolma": "香料米饭酿青口配柠檬；按只计价。"
+    },
+    "journeyMarker": "02 / 从海洋到餐桌",
+    "journeyAria": "从海洋到餐桌",
+    "chapters": [
+      {
+        "n": "01",
+        "title": "海洋",
+        "text": "精选黑海当季每日新鲜渔获。"
+      },
+      {
+        "n": "02",
+        "title": "鱼市",
+        "text": "主厨每晚凌晨 01:00 亲自在鱼市逐一挑选鲜鱼。"
+      },
+      {
+        "n": "03",
+        "title": "餐桌",
+        "text": "从冰鲜展示台直达温馨家庭餐桌。"
+      }
+    ],
+    "mezeMarker": "03 / 开胃冷菜",
+    "mezeTitle": "经典冷前菜",
+    "mezeNote": "每份约 200 克。酿青口单价 {price}/只。",
+    "branchesMarker": "04 / 我们的门店",
+    "branchesTitle": "Cihangir 与 Maslak 1453",
+    "cihangirHours": "周一至周六 11:00–02:00，周日 13:00–02:00",
+    "maslakBadge": "新开门店",
+    "directions": "路线导航",
+    "factsMarker": "05 / 用餐须知",
+    "factsTitle": "用餐须知",
+    "factsRows": [
+      {
+        "label": "无酒精",
+        "value": "两家门店均不提供酒精饮品，适合家庭聚餐。"
+      },
+      {
+        "label": "价格透明",
+        "value": "官网展示价格与店内菜单完全一致。"
+      },
+      {
+        "label": "每日鲜鱼",
+        "value": "每日渔获随季节变化，菜单每日随之更新。"
+      }
+    ],
+    "reservationLabel": "餐位预订"
   }
 }

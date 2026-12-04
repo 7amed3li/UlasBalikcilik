@@ -9,428 +9,565 @@
     "tatlilar": "Desserts",
     "icecekler": "Drinks",
     "ekonomik_menuler": "Combo Menus",
-    "kahvalti": "Breakfast"
+    "kahvalti": "Breakfast",
+    "pilav": "Rice"
   },
   "items": {
     "levrek_izgara": {
-      "name": "Grilled Sea Bass (Levrek)",
-      "desc": "Fresh sea bass grilled to perfection."
+      "name": "Levrek Izgara",
+      "desc": "Fresh European sea bass (branzino), charcoal-grilled with crisp skin and tender flesh."
     },
     "cipura_izgara": {
-      "name": "Grilled Sea Bream (Çipura)",
-      "desc": "Fresh gilt-head sea bream from the grill."
+      "name": "Çipura Izgara",
+      "desc": "Fresh gilt-head sea bream (dorade), grilled to perfection."
     },
     "levrek_deniz_izgara": {
-      "name": "Wild Sea Bass Grill (Deniz Levrek)",
-      "desc": "Wild-caught sea bass prepared on the grill."
+      "name": "Levrek Deniz Izgara",
+      "desc": "Wild-caught sea bass (branzino), whole-grilled over charcoal."
     },
     "cipura_deniz_izgara": {
-      "name": "Wild Sea Bream Grill (Deniz Çipura)",
-      "desc": "Wild-caught sea bream prepared on the grill."
+      "name": "Çipura Deniz Izgara",
+      "desc": "Wild-caught gilt-head sea bream (dorade), grilled over charcoal."
     },
     "levrek_sis_izgara": {
-      "name": "Sea Bass Skewer (Levrek Şiş)",
-      "desc": "Grilled sea bass fillets on skewers."
+      "name": "Levrek Şiş Izgara",
+      "desc": "Boneless sea bass (branzino) cubes skewered and charcoal-grilled."
     },
     "somon_dilim_izgara": {
-      "name": "Grilled Salmon Slice",
-      "desc": "Thick-cut salmon steak prepared on the grill."
+      "name": "Somon Dilim Izgara",
+      "desc": "Thick-cut salmon steak, grilled juicy over high heat."
     },
     "somon_fileto_izgara": {
-      "name": "Grilled Salmon Fillet",
-      "desc": "Boneless salmon fillet from the grill."
+      "name": "Somon Fileto Izgara",
+      "desc": "Boneless Atlantic salmon fillet, grilled golden."
     },
     "somon_sis_izgara": {
-      "name": "Grilled Salmon Skewer",
-      "desc": "Marinated salmon cubes grilled on skewers."
+      "name": "Somon Şiş Izgara",
+      "desc": "Charcoal-grilled Atlantic salmon skewers."
     },
     "lufer_izgara": {
-      "name": "Grilled Bluefish (Lüfer)",
-      "desc": "Prized Bosphorus bluefish prepared on the grill."
+      "name": "Lüfer Izgara",
+      "desc": "Seasonal Istanbul bluefish (pomatomus), charcoal-grilled fresh."
     },
     "sari_kanat_izgara": {
-      "name": "Grilled Yellowfin Bluefish (Sarıkanat)",
-      "desc": "Fresh Sarıkanat bluefish grilled whole."
+      "name": "Sarı Kanat Izgara",
+      "desc": "Fresh young bluefish (sarıkanat), grilled whole."
     },
     "fener_sis_izgara": {
-      "name": "Angler Fish Skewer (Fener Şiş)",
-      "desc": "Firm monkfish pieces grilled on skewers."
+      "name": "Fener Şiş Izgara",
+      "desc": "Firm, meaty monkfish (anglerfish) skewers grilled over charcoal."
     },
     "minekop_izgara": {
-      "name": "Grilled Umbrina (Minekop)",
-      "desc": "Fresh shi drum / umbrina fish from the grill."
+      "name": "Minekop Izgara",
+      "desc": "Fresh shi drum (Mediterranean croaker / umbrina) grilled over charcoal."
     },
     "citir_levrek": {
-      "name": "Crispy Sea Bass (Çıtır Levrek)",
-      "desc": "Sea bass prepared with a golden crispy finish."
+      "name": "Çıtır Levrek",
+      "desc": "Crispy golden-crusted sea bass (branzino) fillets."
     },
     "palamut_izgara": {
-      "name": "Grilled Bonito (Palamut)",
-      "desc": "Seasonal Black Sea bonito grilled fresh."
+      "name": "Palamut Izgara",
+      "desc": "Seasonal Black Sea Atlantic bonito, grilled fresh."
     },
     "sardalya_izgara": {
-      "name": "Grilled Sardines (Sardalya)",
-      "desc": "Fresh sardines grilled over open heat."
+      "name": "Sardalya Izgara",
+      "desc": "Fresh Mediterranean sardines grilled over charcoal."
     },
     "uskumru_izgara": {
-      "name": "Grilled Mackerel (Uskumru)",
-      "desc": "Whole mackerel grilled to a rich, savory finish."
+      "name": "Uskumru Izgara",
+      "desc": "Fresh Atlantic mackerel grilled to perfection."
     },
     "alabalik_izgara": {
-      "name": "Grilled Trout (Alabalık)",
-      "desc": "Fresh trout delicately grilled."
+      "name": "Alabalık Izgara",
+      "desc": "Fresh rainbow trout grilled over charcoal."
     },
     "jumbo_karides": {
-      "name": "Grilled Jumbo Shrimp",
-      "desc": "Succulent jumbo prawns from the grill."
+      "name": "Jumbo Karides",
+      "desc": "Fresh jumbo prawns (king shrimp) grilled over charcoal."
     },
     "hamsi_tava": {
-      "name": "Pan-Fried Black Sea Anchovy (Hamsi Tava)",
-      "desc": "Fresh Black Sea anchovies pan-fried crisp in cornmeal."
+      "name": "Hamsi Tava",
+      "desc": "Fresh Black Sea anchovies dusted in cornmeal and pan-fried crisp."
     },
     "istavrit_tava": {
-      "name": "Fried Horse Mackerel (İstavrit Tava)",
-      "desc": "Crispy pan-fried horse mackerel."
+      "name": "İstavrit Tava",
+      "desc": "Fresh horse mackerel (scad) pan-fried golden and crisp."
     },
     "sardalya_tava": {
-      "name": "Pan-Fried Sardines (Sardalya Tava)",
-      "desc": "Golden pan-fried fresh sardines."
+      "name": "Sardalya Tava",
+      "desc": "Fresh sardines pan-fried until golden brown."
     },
     "mezgit_tava": {
-      "name": "Pan-Fried Whiting / Haddock (Mezgit Tava)",
-      "desc": "Tender whiting fillets fried golden crisp."
+      "name": "Mezgit Tava",
+      "desc": "Fresh whiting (merlan) pan-fried light and crisp."
     },
     "tekir_tava": {
-      "name": "Pan-Fried Striped Mullet (Tekir Tava)",
-      "desc": "Delicate striped red mullet fried in the pan."
+      "name": "Tekir Tava",
+      "desc": "Fresh striped red mullet (surmullet), delicately pan-fried."
     },
     "barbun_tava": {
-      "name": "Pan-Fried Red Mullet (Barbun Tava)",
-      "desc": "Prized red mullet pan-fried to a crisp finish."
+      "name": "Barbun Tava",
+      "desc": "Fresh red mullet pan-fried crisp — an Aegean & Black Sea classic."
     },
     "alabalik_tava": {
-      "name": "Pan-Fried Trout (Alabalık Tava)",
-      "desc": "Fresh trout pan-fried with a golden crust."
+      "name": "Alabalık Tava",
+      "desc": "Fresh rainbow trout pan-fried golden."
     },
     "dil_tava": {
-      "name": "Pan-Fried Sole Fish (Dil Tava)",
-      "desc": "Tender boneless sole fish pan-fried."
+      "name": "Dil Tava",
+      "desc": "Boneless fresh Dover sole fillets pan-fried until golden."
     },
     "dil_sis_tava": {
-      "name": "Sole Fish Skewer Pan (Dil Şiş Tava)",
-      "desc": "Golden pan-fried sole fish skewers."
+      "name": "Dil Şiş Tava",
+      "desc": "Crispy pan-fried Dover sole skewers."
     },
     "karides_tava": {
-      "name": "Pan-Fried Shrimp (Karides Tava)",
-      "desc": "Sautéed fresh shrimp in the pan."
+      "name": "Karides Tava",
+      "desc": "Fresh shrimp sautéed in a sizzling pan with butter and garlic."
     },
     "kalamar_tava": {
-      "name": "Fried Calamari (Kalamar Tava)",
-      "desc": "Golden crispy fried squid rings."
+      "name": "Kalamar Tava",
+      "desc": "Golden crispy fried calamari rings, tender on the inside."
     },
     "palamut_tava": {
-      "name": "Pan-Fried Bonito (Palamut Tava)",
-      "desc": "Seasonal Black Sea bonito fried golden."
+      "name": "Palamut Tava",
+      "desc": "Seasonal fresh Atlantic bonito steaks, pan-fried crisp."
     },
     "balik_kokorec": {
-      "name": "Fish Kokoreç (Balık Kokoreç)",
-      "desc": "Finely diced fish sautéed with peppers, tomatoes, and spices."
+      "name": "Balık Kokoreç",
+      "desc": "Finely chopped white fish seared on the griddle with peppers, tomatoes, and aromatic spices."
     },
     "zargana_tava": {
-      "name": "Pan-Fried Garfish / Needlefish (Zargana)",
-      "desc": "Fresh garfish pan-fried crisp."
+      "name": "Zargana Tava",
+      "desc": "Fresh Black Sea garfish (needlefish), pan-fried crisp."
     },
     "balik_koftesi": {
-      "name": "Fish Meatballs (Balık Köftesi)",
-      "desc": "Savory seasoned fish patties pan-fried golden."
+      "name": "Balık Köftesi",
+      "desc": "House-spiced crispy fish cakes served hot."
     },
     "okyanus_lokumu": {
-      "name": "Ocean Delight (Okyanus Lokumu)",
-      "desc": "Bite-sized crispy ocean fish morsels."
+      "name": "Okyanus Lokumu",
+      "desc": "Melt-in-your-mouth tender boneless white fish bites, lightly fried."
     },
     "fener_kavurma": {
-      "name": "Sautéed Angler Fish (Fener Kavurma)",
-      "desc": "Monkfish sautéed in a rich pan roast."
+      "name": "Fener Kavurma",
+      "desc": "Monkfish sautéed with vegetables and house sauce, served sizzling in clay pot."
     },
     "levrek_kavurma": {
-      "name": "Sautéed Sea Bass (Levrek Kavurma)",
-      "desc": "Sea bass fillets roasted in the pan."
+      "name": "Levrek Kavurma",
+      "desc": "Sea bass (branzino) sautéed with vegetables and house sauce in clay pot."
     },
     "hamsili_pilav": {
-      "name": "Anchovy Rice Pilaf (Hamsili Pilav)",
-      "desc": "Black Sea specialty of aromatic spiced rice wrapped in fresh anchovies."
+      "name": "Hamsili Pilav",
+      "desc": "Traditional Black Sea spiced rice pilaf wrapped in fresh anchovies and baked golden."
     },
     "midye_tava": {
-      "name": "Fried Mussels (Midye Tava)",
-      "desc": "Crispy battered fried mussels."
+      "name": "Midye Tava",
+      "desc": "Crispy battered fried mussels served hot with garlic tarator sauce."
     },
     "midye_dolma": {
-      "name": "Stuffed Mussels (Midye Dolma)",
-      "desc": "Fresh mussel stuffed with spiced aromatic rice (Per piece)."
+      "name": "Midye Dolma",
+      "desc": "Fresh mussels stuffed with spiced aromatic rice, served with lemon (per piece)."
     },
     "ahtapot_salatasi": {
-      "name": "Octopus Salad (Ahtapot Salatası)",
-      "desc": "Tender octopus marinated in olive oil, lemon, and herbs."
+      "name": "Ahtapot Salatası",
+      "desc": "Fresh octopus salad marinated in extra-virgin olive oil and lemon."
     },
     "deniz_urunleri_salatasi": {
-      "name": "Seafood Salad",
-      "desc": "Mixed seafood salad dressed with olive oil and lemon."
+      "name": "Deniz Ürünleri Salatası",
+      "desc": "Chilled medley of fresh seafood marinated in lemon and olive oil."
     },
     "isli_midye": {
-      "name": "Smoked Mussels (İsli Midye)",
-      "desc": "Delicately smoked mussels served cold as a meze."
+      "name": "İsli Midye",
+      "desc": "Smoked mussels meze marinated in herbs and olive oil."
     },
     "lekarda": {
-      "name": "Lakerda (Cured Bonito)",
-      "desc": "Traditional Istanbul cured bonito slices."
+      "name": "Lakerda",
+      "desc": "Traditional Istanbul dry-cured Atlantic bonito (torik), silky and rich."
     },
     "ciroz": {
-      "name": "Dried Mackerel Salad (Çiroz)",
-      "desc": "Traditional cured mackerel meze with olive oil and dill."
+      "name": "Çiroz",
+      "desc": "Traditional sun-dried cured mackerel salad dressed with dill, vinegar, and olive oil."
     },
     "hamsi_soslu": {
-      "name": "Marinated Anchovies in Sauce (Hamsi Soslu)",
-      "desc": "Fresh anchovy fillets marinated in savory herbs and sauce."
+      "name": "Hamsi Soslu",
+      "desc": "Marinated Black Sea anchovy fillets in tangy herb dressing."
     },
     "arnavut_cigeri": {
-      "name": "Albanian-Style Fried Liver (Arnavut Ciğeri)",
-      "desc": "Tender cubed liver seasoned with sumac onions."
+      "name": "Arnavut Ciğeri",
+      "desc": "Traditional Albanian-style cubed fried beef liver, tender inside, with sumac onions."
     },
     "peynir_dolgulu_kirmizi_biber": {
-      "name": "Cheese-Filled Red Peppers",
-      "desc": "Sweet-spicy red peppers stuffed with creamy cheese."
+      "name": "Peynir Dolgulu Kırmızı Biber",
+      "desc": "Char-roasted sweet red peppers stuffed with seasoned creamy cheese."
     },
     "saksuka_ulas": {
       "name": "Şakşuka",
-      "desc": "Fried eggplant and peppers topped with rich garlic tomato sauce."
+      "desc": "Turkish-style fried eggplant and peppers simmered in garlic tomato sauce (meze, no eggs)."
     },
     "acili_ezme": {
-      "name": "Hot Spicy Tomato Dip (Acılı Ezme)",
-      "desc": "Finely chopped tomatoes, peppers, herbs, andchili."
+      "name": "Acılı Ezme",
+      "desc": "Finely minced spicy tomato, pepper, onion, and pomegranate molasses salsa."
     },
     "haydari": {
       "name": "Haydari",
-      "desc": "Thick strained yogurt with garlic, dill, mint, and olive oil."
+      "desc": "Thick strained yogurt dip with garlic, fresh dill, mint, and olive oil."
     },
     "patlican_ezmesi": {
-      "name": "Eggplant Dip (Patlıcan Ezmesi)",
-      "desc": "Smoky char-grilled eggplant purée with olive oil."
+      "name": "Patlıcan Ezmesi",
+      "desc": "Smoky char-roasted eggplant purée with garlic and extra-virgin olive oil."
     },
     "rus_salatasi": {
-      "name": "Russian Salad (Olivier)",
-      "desc": "Diced vegetables and pickles in a creamy dressing."
+      "name": "Rus Salatası",
+      "desc": "Classic Olivier potato salad with carrots, peas, and gherkins."
     },
     "humus_ulas": {
-      "name": "Hummus",
-      "desc": "Smooth chickpea and tahini purée with olive oil."
+      "name": "Humus",
+      "desc": "Silky chickpea hummus with tahini, fresh lemon, and olive oil."
     },
     "havuc_tarator_ulas": {
-      "name": "Carrot Tarator",
-      "desc": "Sautéed grated carrots blended with garlic yogurt."
+      "name": "Havuç Tarator",
+      "desc": "Sautéed sweet carrots folded into creamy garlic strained yogurt."
     },
     "patates_ulas": {
-      "name": "French Fries (Patates)",
-      "desc": "Crispy golden fried potatoes."
+      "name": "Patates",
+      "desc": "Crispy golden French fries."
     },
     "sigara_boregi_ulas": {
-      "name": "Cheese Pastry Rolls (Sigara Böreği)",
-      "desc": "Crispy rolled phyllo pastry stuffed with cheese."
+      "name": "Sigara Böreği",
+      "desc": "Crispy rolled filo pastry cigars filled with Turkish white cheese."
     },
     "balik_corbasi": {
-      "name": "Fish Soup (Balık Çorbası)",
-      "desc": "Rich, comforting soup crafted with fresh fish broth and vegetables."
+      "name": "Balık Çorbası",
+      "desc": "Rich, warming fish soup simmered with fresh fish stock and root vegetables."
     },
     "mercimek_corbasi": {
-      "name": "Lentil Soup (Mercimek Çorbası)",
-      "desc": "Classic Turkish red lentil soup."
+      "name": "Mercimek Çorbası",
+      "desc": "Traditional velvety Turkish red lentil soup."
     },
     "mevsim_salata": {
-      "name": "Seasonal Salad (Mevsim Salata)",
-      "desc": "Crisp seasonal greens with olive oil and lemon dressing."
+      "name": "Mevsim Salata",
+      "desc": "Crisp seasonal greens with olive oil and fresh lemon dressing."
     },
     "roka_salata": {
-      "name": "Arugula / Rocket Salad (Roka Salata)",
-      "desc": "Fresh rocket leaves with tomatoes, lemon, and olive oil."
+      "name": "Roka Salata",
+      "desc": "Peppery fresh arugula (rocket) salad with tomatoes, lemon, and olive oil."
     },
     "coban_salata_ulas": {
-      "name": "Shepherd's Salad (Çoban Salata)",
-      "desc": "Diced tomatoes, cucumbers, peppers, onions, and parsley."
+      "name": "Çoban Salata",
+      "desc": "Traditional shepherd's salad with diced tomatoes, cucumber, peppers, onion, and parsley."
     },
     "ekmek_arasi_hamsi": {
-      "name": "Anchovy Fish Sandwich (Ekmek Arası Hamsi)",
-      "desc": "Crispy fresh Black Sea anchovies in crusty bread with greens."
+      "name": "Ekmek Arası Hamsi",
+      "desc": "Crispy pan-fried Black Sea anchovies in warm crusty bread with greens and onion."
     },
     "ekmek_arasi_uskumru": {
-      "name": "Mackerel Fish Sandwich (Ekmek Arası Uskumru)",
-      "desc": "Classic Istanbul grilled mackerel sandwich with greens and onion."
+      "name": "Ekmek Arası Uskumru",
+      "desc": "Istanbul-style grilled mackerel sandwich (Balık Ekmek) in warm bread with fresh greens."
     },
     "kabak_tatlisi": {
-      "name": "Pumpkin Dessert (Kabak Tatlısı)",
-      "desc": "Candied pumpkin topped with tahini and walnuts."
+      "name": "Kabak Tatlısı",
+      "desc": "Slow-candied pumpkin dessert topped with rich tahini and crushed walnuts."
     },
     "sicak_helva": {
-      "name": "Hot Baked Halva (Sıcak Helva)",
-      "desc": "Warm oven-baked tahini halva, a classic after-fish dessert."
+      "name": "Sıcak Helva",
+      "desc": "Traditional baked tahini halva served bubbling hot in a clay dish after seafood."
     },
     "irmik_tatlisi": {
-      "name": "Semolina Dessert (İrmik Tatlısı)",
-      "desc": "Traditional Turkish warm semolina dessert."
+      "name": "İrmik Tatlısı",
+      "desc": "Warm Turkish roasted semolina halva."
     },
     "su_ulas": {
-      "name": "Water",
-      "desc": "Bottled water"
+      "name": "Su",
+      "desc": "Still spring water."
     },
     "sade_soda": {
-      "name": "Sparkling Mineral Water (Soda)",
-      "desc": "Natural mineral water"
+      "name": "Sade Soda",
+      "desc": "Natural sparkling mineral water."
     },
     "limonlu_soda": {
-      "name": "Lemon Soda",
-      "desc": "Lemon sparkling mineral water"
+      "name": "Limonlu Soda",
+      "desc": "Lemon-flavored sparkling mineral water."
     },
     "salgam_ulas": {
-      "name": "Turnip Juice (Şalgam)",
-      "desc": "Traditional fermented purple carrot & turnip drink"
+      "name": "Şalgam",
+      "desc": "Traditional Turkish fermented purple carrot & turnip juice — ideal with fish."
     },
     "coco_cola": {
       "name": "Coca-Cola",
-      "desc": "Chilled soft drink"
+      "desc": "Chilled Coca-Cola can (33 cl)."
     },
     "coco_cola_zero": {
       "name": "Coca-Cola Zero",
-      "desc": "Zero sugar soft drink"
+      "desc": "Zero-sugar Coca-Cola (33 cl)."
     },
     "coco_cola_light": {
       "name": "Coca-Cola Light",
-      "desc": "Diet soft drink"
+      "desc": "Coca-Cola Light (33 cl)."
     },
     "fanta_ulas": {
       "name": "Fanta",
-      "desc": "Orange soda"
+      "desc": "Chilled orange soda."
     },
     "sprite_ulas": {
       "name": "Sprite",
-      "desc": "Lemon-lime soda"
+      "desc": "Chilled lemon-lime soda."
     },
     "pepsi": {
       "name": "Pepsi",
-      "desc": "Chilled cola"
+      "desc": "Chilled Pepsi."
     },
     "pepsi_max": {
       "name": "Pepsi Max",
-      "desc": "Maximum taste, no sugar"
+      "desc": "Zero-sugar Pepsi Max."
     },
     "yedigun": {
       "name": "Yedigün",
-      "desc": "Orange soft drink"
+      "desc": "Chilled Turkish orange soda (Yedigün)."
     },
     "cappy_meyve_suyu": {
-      "name": "Cappy Fruit Juice",
-      "desc": "Chilled fruit juice"
+      "name": "Cappy Meyve Suyu",
+      "desc": "Chilled fruit juice selection."
     },
     "tropicana": {
-      "name": "Tropicana Juice",
-      "desc": "Fruit juice"
+      "name": "Tropicana",
+      "desc": "Chilled Tropicana fruit juice."
     },
     "ice_tea_seftali": {
-      "name": "Peach Ice Tea",
-      "desc": "Chilled peach iced tea"
+      "name": "Ice Tea Şeftali",
+      "desc": "Chilled peach iced tea."
     },
     "ice_tea_limon": {
-      "name": "Lemon Ice Tea",
-      "desc": "Chilled lemon iced tea"
+      "name": "Ice Tea Limon",
+      "desc": "Chilled lemon iced tea."
     },
     "lipton": {
       "name": "Lipton Ice Tea",
-      "desc": "Iced tea"
+      "desc": "Chilled Lipton iced tea."
     },
     "coco_cola_1lt": {
-      "name": "Coca-Cola (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Coca-Cola (1 Lt.)",
+      "desc": "1 Liter sharing bottle."
     },
     "coco_cola_zero_1lt": {
-      "name": "Coca-Cola Zero (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Coca-Cola Zero (1 Lt.)",
+      "desc": "1 Liter sugar-free bottle."
     },
     "fanta_1lt": {
-      "name": "Fanta (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Fanta (1 Lt.)",
+      "desc": "1 Liter sharing bottle."
     },
     "pepsi_1lt": {
-      "name": "Pepsi (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Pepsi (1 Lt.)",
+      "desc": "1 Liter sharing bottle."
     },
     "pepsi_max_1lt": {
-      "name": "Pepsi Max (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Pepsi Max (1 Lt.)",
+      "desc": "1 Liter sugar-free bottle."
     },
     "yedigun_1lt": {
-      "name": "Yedigün (1L)",
-      "desc": "1 Liter bottle"
+      "name": "Yedigün (1 Lt.)",
+      "desc": "1 Liter sharing bottle."
     },
     "seven_up_1lt": {
-      "name": "7UP (1L)",
-      "desc": "1 Liter bottle"
+      "name": "7UP (1 Lt.)",
+      "desc": "1 Liter sharing bottle."
     },
     "karides_sis": {
-      "name": "Grilled Shrimp Skewer",
-      "desc": "Fresh shrimp skewered and grilled to perfection."
+      "name": "Karides Şiş",
+      "desc": "Fresh prawns skewered and charcoal-grilled."
     },
     "kalkan_tava": {
-      "name": "Pan-Fried Turbot (Kalkan)",
-      "desc": "Seasonal Black Sea turbot pan-fried until crisp."
+      "name": "Kalkan Tava",
+      "desc": "Seasonal Black Sea turbot pan-fried crisp — a prized delicacy."
     },
     "icli_kofte": {
-      "name": "Stuffed Bulgur Meatballs (İçli Köfte)",
-      "desc": "Crispy bulgur shell with savory seasoned filling."
+      "name": "İçli Köfte",
+      "desc": "Crispy bulgur shell stuffed with savory spiced minced beef and walnuts (Kibbeh)."
     },
     "pancar_salatasi": {
-      "name": "Beetroot Salad",
-      "desc": "Fresh roasted beetroot salad with greens and olive oil."
+      "name": "Pancar Salatası",
+      "desc": "Fresh boiled beetroot salad with greens and olive oil."
     },
     "nane_limonata": {
-      "name": "Mint Lemonade",
+      "name": "Nane Limonata",
       "desc": "House-made fresh lemonade with crushed mint leaves."
     },
     "cilek_limonata": {
-      "name": "Strawberry Lemonade",
-      "desc": "Refreshing house lemonade blended with fresh strawberries."
+      "name": "Çilek Limonata",
+      "desc": "Refreshing house lemonade blended with fresh strawberry purée."
     },
     "iced_mocha": {
       "name": "Iced Mocha",
-      "desc": "Chilled espresso with milk and rich chocolate."
+      "desc": "Chilled espresso blended with milk and rich chocolate."
     },
     "iced_latte_americano": {
       "name": "Iced Latte & Iced Americano",
-      "desc": "Freshly brewed espresso served cold over ice."
+      "desc": "Freshly brewed espresso served chilled as Iced Latte or Americano."
     },
     "redbull_mojito_alkolsuz": {
-      "name": "Redbull Mojito (Non-Alcoholic)",
-      "desc": "Alcohol-free lime and mint mocktail with Red Bull."
+      "name": "Redbull Mojito (Alkolsüz)",
+      "desc": "100% alcohol-free lime & mint mocktail topped with Red Bull."
     },
     "misket_limonlu_mojito_alkolsuz": {
-      "name": "Fresh Lime Mojito (Non-Alcoholic)",
-      "desc": "Alcohol-free sparkling mocktail with fresh lime and mint."
+      "name": "Taze Misket Limonlu Mojito (Alkolsüz)",
+      "desc": "100% alcohol-free sparkling virgin mojito with fresh lime and mint."
     },
     "caramel_vanilla_iced_latte": {
       "name": "Caramel & Vanilla Iced Latte",
       "desc": "Chilled espresso with milk and caramel or vanilla."
     },
     "cikolatali_milkshake": {
-      "name": "Chocolate Milkshake",
-      "desc": "Creamy chilled milkshake blended with rich chocolate."
+      "name": "Çikolatalı Milkshake",
+      "desc": "Creamy chilled chocolate milkshake."
     },
     "cilekli_milkshake": {
-      "name": "Strawberry Milkshake",
-      "desc": "Creamy chilled milkshake with sweet strawberry flavor."
+      "name": "Çilekli Milkshake",
+      "desc": "Creamy chilled strawberry milkshake."
     },
     "serpme_kahvalti_ulas": {
-      "name": "Traditional Turkish Spread Breakfast",
-      "desc": "Rich spread of cheeses, olives, warm pastries, and fresh tea."
+      "name": "Turkish Breakfast Spread (Serpme Kahvaltı)",
+      "desc": "Assorted cheeses, salami, ham, black olives, green olives, grilled halloumi, honey, clotted cream, butter, assorted jams, tahini & grape molasses, acuka (spicy pepper and walnut spread), fresh seasonal vegetables, French fries, traditional fried dough (Pişi), crispy cheese rolls, eggs."
     },
     "kahvalti_sogus_tabagi": {
-      "name": "Fresh Breakfast Crudités Plate",
-      "desc": "Fresh sliced tomatoes, cucumbers, and seasonal greens."
+      "name": "Kahvaltı Söğüş Tabağı",
+      "desc": "Fresh sliced tomatoes, cucumbers, and seasonal greens breakfast plate."
+    },
+    "karides_sogus": {
+      "name": "Karides Söğüş",
+      "desc": "Chilled poached shrimp dressed with olive oil and fresh lemon."
+    },
+    "coco_cola_sekersiz": {
+      "name": "Coca-Cola Şekersiz",
+      "desc": "Sugar-free Coca-Cola (33 cl)."
+    },
+    "coco_cola_light_1lt": {
+      "name": "Coca-Cola Light (1 Lt.)",
+      "desc": "1 Liter light bottle."
+    },
+    "coco_cola_sekersiz_1lt": {
+      "name": "Coca-Cola Şekersiz (1 Lt.)",
+      "desc": "1 Liter sugar-free bottle."
+    },
+    "sprite_1lt": {
+      "name": "Sprite (1 Lt.)",
+      "desc": "1 Liter sharing bottle."
+    },
+    "coca_cola_firsati_cipura": {
+      "name": "Coca-Cola Fırsatı (Izgara Çipura)",
+      "desc": "Value combo: Grilled gilt-head sea bream (dorade) + Coca-Cola."
+    },
+    "menu_1": {
+      "name": "Menü 1 (İstavrit Tava Menü)",
+      "desc": "Value meal: Crispy pan-fried horse mackerel with salad and drink."
+    },
+    "menu_2": {
+      "name": "Menü 2 (Hamsi Tava Menü)",
+      "desc": "Value meal: Crispy Black Sea anchovies (hamsi) with salad and drink."
+    },
+    "menu_4": {
+      "name": "Menü 4 (Izgara Levrek & Çorba)",
+      "desc": "Hearty meal: Grilled European sea bass (branzino) + warm fish soup."
+    },
+    "menu_5": {
+      "name": "Menü 5 (Izgara Çipura & Çorba)",
+      "desc": "Hearty meal: Grilled sea bream (dorade) + warm fish soup."
+    },
+    "menu_6": {
+      "name": "Menü 6 (Izgara Levrek & Patates)",
+      "desc": "Meal deal: Grilled sea bass (branzino) + crispy French fries."
+    },
+    "menu_7": {
+      "name": "Menü 7 (Izgara Çipura & Patates)",
+      "desc": "Meal deal: Grilled sea bream (dorade) + crispy French fries."
+    },
+    "menu_8": {
+      "name": "Menü 8 (Deniz Levreği 700 gr & Kalamar)",
+      "desc": "Feast combo: 700g wild sea bass grill + crispy fried calamari."
+    },
+    "menu_9": {
+      "name": "Menü 9 (Deniz Çipurası 700 gr & Kalamar)",
+      "desc": "Feast combo: 700g wild sea bream grill + crispy fried calamari."
+    },
+    "menu_10": {
+      "name": "Menü 10 (Karides & Kalamar Menü)",
+      "desc": "Seafood duo: Grilled shrimp + crispy fried calamari."
+    },
+    "menu_13": {
+      "name": "Menü 13 (Sarı Kanat Menü)",
+      "desc": "Special meal: Grilled young bluefish (sarıkanat) with sides."
+    },
+    "menu_14": {
+      "name": "Menü 14 (Çıtır Levrek Menü)",
+      "desc": "Special meal: Crispy golden sea bass (branzino) with sides."
+    },
+    "tereyagli_pilav": {
+      "name": "Butter Rice (Tereyağlı Pilav)",
+      "desc": "Traditional Turkish buttered rice pilaf with toasted orzo (~300 g)."
+    },
+    "dondurmali_irmik_tatlisi": {
+      "name": "Semolina Dessert With Ice Cream",
+      "desc": "Warm Turkish semolina dessert served with ice cream and walnuts (~200 g)."
+    },
+    "kahvalti_tabagi": {
+      "name": "Breakfast Plate",
+      "desc": "Traditional individual Turkish breakfast plate."
+    },
+    "menemen": {
+      "name": "Menemen",
+      "desc": "Traditional Turkish scrambled eggs with tomatoes and peppers."
+    },
+    "omlet": {
+      "name": "Omelette",
+      "desc": "Freshly cooked fluffy omelette."
+    },
+    "pisi": {
+      "name": "Turkish Fried Dough (Pişi)",
+      "desc": "Golden puffy Turkish fried breakfast dough."
+    },
+    "sigara_boregi_kahvalti": {
+      "name": "Crispy Cheese Rolls (Sigara Böreği)",
+      "desc": "Crispy rolled phyllo pastry stuffed with cheese."
+    },
+    "gozleme": {
+      "name": "Turkish Stuffed Flatbread (Gözleme)",
+      "desc": "Hand-rolled griddle-baked stuffed flatbread."
+    },
+    "patates_tava_kahvalti": {
+      "name": "Fried Potatoes",
+      "desc": "Crispy golden fried potatoes."
+    },
+    "hellim_peynir": {
+      "name": "Grilled Halloumi Cheese",
+      "desc": "Grilled golden halloumi cheese slices."
+    },
+    "mihlama": {
+      "name": "Mıhlama",
+      "desc": "Black Sea melted cheese, butter, and cornmeal fondue."
+    },
+    "peynir_tabagi": {
+      "name": "Cheese Plate",
+      "desc": "Assorted traditional Turkish cheeses."
+    },
+    "haslanmis_yumurta": {
+      "name": "Boiled Eggs",
+      "desc": "Fresh boiled egg."
+    },
+    "sucuklu_yumurta": {
+      "name": "Eggs with Turkish Sausage",
+      "desc": "Pan-fried eggs with spiced Turkish sucuk."
+    },
+    "kavurmali_yumurta": {
+      "name": "Eggs with Roasted Beef",
+      "desc": "Pan-cooked eggs with tender roasted beef kavurma."
+    },
+    "peynirli_yumurta": {
+      "name": "Eggs with Cheese",
+      "desc": "Pan-cooked eggs with melted cheese."
+    },
+    "sogus_tabagi_kahvalti": {
+      "name": "Fresh Vegetable Plate",
+      "desc": "Fresh sliced tomatoes, cucumbers, and greens."
     }
   }
 }

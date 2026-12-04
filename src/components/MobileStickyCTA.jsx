@@ -10,7 +10,7 @@ import React from "react";
  */
 export default function MobileStickyCTA() {
   return (
-    <div className="fixed bottom-0 left-0 right-0 z-40 w-full pointer-events-none select-none">
+    <div className="fixed bottom-0 left-0 right-0 z-40 w-full pointer-events-none select-none md:hidden">
       <div className="max-w-5xl mx-auto w-full">
         {/* Smooth Asymmetric S-Curve Top Wave Edge */}
         <div className="relative w-full leading-none -mb-px">

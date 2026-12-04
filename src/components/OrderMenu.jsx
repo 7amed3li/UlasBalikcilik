@@ -34,6 +34,7 @@ export default function OrderMenu() {
     addToCart,
     removeFromCart,
     getItemQuantity,
+    getLivePrice,
     convertPrice,
     getCurrencySymbol,
     setIsCartOpen,
@@ -188,7 +189,7 @@ export default function OrderMenu() {
                         className="text-sm font-black text-[#D15015] whitespace-nowrap"
                         style={{ fontFamily: "var(--font-inter)", fontVariantNumeric: "tabular-nums" }}
                       >
-                        {convertPrice(item.price)} {symbol}
+                        {convertPrice(getLivePrice(item))} {symbol}
                       </span>
 
                       {qty === 0 ? (

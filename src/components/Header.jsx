@@ -115,7 +115,7 @@ export default function Header() {
       {/* Main Header Content */}
       <div className="relative max-w-5xl mx-auto px-3 sm:px-5 pt-2.5 pb-3">
         {/* Top Row: Official Ulaş Balık Logo (`/ulas-logo.webp`) + ULAŞ BALIKÇILIK | Controls */}
-        <div className="flex items-center justify-between gap-2 relative z-20">
+        <div className="flex items-center justify-between gap-2 relative z-40">
           {/* Official Restaurant Logo Icon + Brand Name */}
           <Link
             href={prefix || "/"}
@@ -281,7 +281,7 @@ export default function Header() {
       </div>
 
       {/* Transparent Bottom Wave Overhang */}
-      <div className="absolute left-0 right-0 top-full w-full overflow-hidden leading-none pointer-events-none z-30 -mt-px">
+      <div className="absolute left-0 right-0 top-full w-full overflow-hidden leading-none pointer-events-none z-10 -mt-px">
         <svg
           viewBox="0 0 1200 44"
           preserveAspectRatio="none"

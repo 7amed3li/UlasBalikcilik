@@ -39,8 +39,8 @@
   "reviewsCountText": "Bewertungen",
   "signatureDishes": "Empfehlungen des Küchenchefs",
   "storyBadge": "Frischer Fisch & Meeresfrüchte • Cihangir & Maslak 1453",
-  "ourStoryTitle": "Die Tradition von Ulaş Balıkçılık",
-  "ourStoryDesc": "Frischer Tagesfang, Schwarzmeer-Sardellen, gegrillter Fisch und hausgemachte Mezze in Cihangir und Maslak 1453.",
+  "ourStoryTitle": "Wer sind wir?",
+  "ourStoryDesc": "Wir bringen das Frischeste aus dem Meer, zubereitet von Meisterhänden und mit den richtigen Gartechniken, auf Ihren Tisch. Mit unserem Verständnis von Qualität und Geschmack freuen wir uns, Teil Ihrer genussvollen Momente zu sein.",
   "learnMoreAboutUs": "Erfahren Sie Mehr Über Uns",
   "dishesCountText": "Gerichtsvariationen",
   "googleScore": "Google-Bewertung",
@@ -90,9 +90,9 @@
     "madeBy": "Entworfen & Entwickelt von"
   },
   "aboutPage": {
-    "storyTitle": "Ulaş Balıkçılık: Daily Fresh Catch from Sea to Table",
-    "storyP1": "Frischer Tagesfang, Schwarzmeer-Sardellen, gegrillter Fisch und hausgemachte Mezze in Cihangir und Maslak 1453.",
-    "storyP2": "Alongside our Cihangir location, we now welcome guests at our new branch in Ağaoğlu Maslak 1453, offering everything from Black Sea anchovies and grilled sea bass to signature mezze and warm halva.",
+    "storyTitle": "Wer sind wir?",
+    "storyP1": "Wir bringen das Frischeste aus dem Meer, zubereitet von Meisterhänden und mit den richtigen Gartechniken, auf Ihren Tisch. Mit unserem Verständnis von Qualität und Geschmack freuen wir uns, Teil Ihrer genussvollen Momente zu sein.",
+    "storyP2": "Neben unserem Stammhaus in Cihangir begrüßen wir unsere Gäste nun auch in unserer neuen Filiale in Ağaoğlu Maslak 1453 – mit tagesfrischen Schwarzmeer-Sardellen, gegrilltem Wolfsbarsch und Dorade, vielfältigen Mezze und warmem Ofen-Helva.",
     "contactTitle": "Kontakt & Öffnungszeiten",
     "address": "Cihangir: Kuloğlu, Liva Sk. No: 15/A, Beyoğlu • Maslak: Ağaoğlu Maslak 1453, Sarıyer",
     "orderLine": "Bestellhotline",
@@ -100,7 +100,8 @@
     "workHours": "Cihangir: Mon–Sat 11:00–02:00 | Sunday 13:00–02:00",
     "followUs": "Folgen Sie Uns",
     "whatsapp": "Telefonische Bestellung",
-    "findUs": "Finden Sie Uns"
+    "findUs": "Finden Sie Uns",
+    "storyEyebrow": "Unsere Geschichte & Küchenkultur"
   },
   "contactPage": {
     "title": "Kontakt",
@@ -163,5 +164,73 @@
     "useMyLocation": "Meinen Standort verwenden",
     "locationFilled": "Adresse aus Ihrem Standort ausgefüllt — bitte prüfen",
     "locationFailed": "Standort nicht gefunden — Adresse bitte manuell eingeben"
+  },
+  "home": {
+    "eyebrow": "Ulaş Balıkçılık · Cihangir & Maslak 1453",
+    "titleLine1": "Der Reichtum des",
+    "titleLine2": "Schwarzen Meeres",
+    "ctaMenu": "Menü Entdecken",
+    "ctaReserve": "Tisch Reservieren",
+    "manifestoMarker": "Wer sind wir?",
+    "manifestoLead": "Wir bringen das Frischeste aus dem Meer, zubereitet von Meisterhänden und mit den richtigen Gartechniken, auf Ihren Tisch.",
+    "manifestoSub": "Mit unserem Verständnis von Qualität und Geschmack freuen wir uns, Teil Ihrer genussvollen Momente zu sein.",
+    "sigMarker": "01 / Spezialitäten",
+    "sigTitle": "Unsere Spezialitäten",
+    "sigQuote": "Was frisch an der Theke liegt, kommt auf Ihren Tisch.",
+    "sigCountNote": "Unsere Speisekarte passt sich täglich dem saisonalen Fang an. {items} Gerichte in {cats} Kategorien.",
+    "sigAllMenu": "Komplette Speisekarte",
+    "sigLines": {
+      "levrek_izgara": "Ganzer Wolfsbarsch vom Holzkohlegrill — knusprige Haut, saftiges Filet.",
+      "hamsi_tava": "Schwarzmeer-Sardellen im Maismehl knusprig ausgebacken.",
+      "kalamar_tava": "Goldbraun und knusprig paniert, innen zarter frischer Tintenfisch.",
+      "cipura_izgara": "Mit Olivenöl und Meersalz auf den Punkt gegrillt.",
+      "fener_kavurma": "Seeteufel mit Gemüse und Haussauce geschmort, heiß serviert.",
+      "jumbo_karides": "Gegrillte Riesengarnelen mit Knoblauch und Butter.",
+      "midye_dolma": "Mit gewürztem Reis gefüllte Miesmuscheln mit Zitrone; Preis pro Stück."
+    },
+    "journeyMarker": "02 / Vom Meer auf den Tisch",
+    "journeyAria": "Vom Meer auf den Tisch",
+    "chapters": [
+      {
+        "n": "01",
+        "title": "Meer",
+        "text": "Der tägliche Fang des Schwarzen Meeres, saisonal ausgewählt."
+      },
+      {
+        "n": "02",
+        "title": "Fischmarkt",
+        "text": "Unser Küchenchef wählt jeden Nacht um 01:00 Uhr jeden Fisch persönlich aus."
+      },
+      {
+        "n": "03",
+        "title": "Tafel",
+        "text": "Direkt von der Fischtheke auf Ihren Familientisch."
+      }
+    ],
+    "mezeMarker": "03 / Mezze",
+    "mezeTitle": "Kalte Vorspeisen",
+    "mezeNote": "Portionen wiegen ca. 200 Gramm. Gefüllte Muscheln kosten {price} pro Stück.",
+    "branchesMarker": "04 / Unsere Filialen",
+    "branchesTitle": "Cihangir & Maslak 1453",
+    "cihangirHours": "Mo–Sa 11:00–02:00, So 13:00–02:00",
+    "maslakBadge": "Neue Filiale",
+    "directions": "Route",
+    "factsMarker": "05 / Wissenswertes",
+    "factsTitle": "Wissenswertes",
+    "factsRows": [
+      {
+        "label": "Alkoholfrei",
+        "value": "In beiden Filialen wird kein Alkohol ausgeschenkt. Ein Familienrestaurant."
+      },
+      {
+        "label": "Preise",
+        "value": "Die Preise auf der Website entsprechen der Speisekarte vor Ort."
+      },
+      {
+        "label": "Tagesfang",
+        "value": "Der Fang wechselt je nach Saison; das Menü richtet sich täglich danach."
+      }
+    ],
+    "reservationLabel": "Reservierung"
   }
 }

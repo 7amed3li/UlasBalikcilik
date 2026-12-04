@@ -30,8 +30,8 @@
   "trending": "Most Loved by Our Guests",
   "signatureDishes": "Chef's Selections",
   "storyBadge": "Fresh Fish & Seafood • Cihangir & Maslak 1453",
-  "ourStoryTitle": "The Ulaş Balıkçılık Tradition",
-  "ourStoryDesc": "From the welcoming streets of Cihangir to our new branch at Maslak 1453, we serve daily fresh catch, Black Sea anchovies, grilled & pan-fried seafood, and traditional cold appetizers.",
+  "ourStoryTitle": "Who Are We?",
+  "ourStoryDesc": "We bring the freshest bounty of the sea to your table, crafted by master hands with the right cooking techniques. With our dedication to quality and flavor, we are delighted to be part of your joyful moments.",
   "learnMoreAboutUs": "Learn More About Us",
   "dishesCountText": "Dish Varieties",
   "googleScore": "Google Score",
@@ -89,9 +89,9 @@
     "madeBy": "Designed & Developed by"
   },
   "aboutPage": {
-    "storyTitle": "Ulaş Balıkçılık: Daily Fresh Catch from Sea to Table",
-    "storyP1": "Rooted in the vibrant neighborhood of Cihangir on Liva Street, Ulaş Balıkçılık is dedicated to serving honest, daily fresh fish and traditional seafood appetizers.",
-    "storyP2": "Alongside our Cihangir location, we now welcome guests at our new branch in Ağaoğlu Maslak 1453, offering everything from Black Sea anchovies and grilled sea bass to signature mezze and warm halva.",
+    "storyTitle": "Who Are We?",
+    "storyP1": "We bring the freshest bounty of the sea to your table, crafted by master hands with the right cooking techniques. With our dedication to quality and flavor, we are delighted to be part of your joyful moments.",
+    "storyP2": "Alongside our longstanding branch on Liva Street in Cihangir, we now welcome guests at our new location in Ağaoğlu Maslak 1453, offering everything from Black Sea anchovies and grilled sea bass to rich mezze and warm oven-baked halva.",
     "contactTitle": "Contact & Working Hours",
     "address": "Cihangir: Kuloğlu, Liva Sk. No: 15/A, Beyoğlu • Maslak: Ağaoğlu Maslak 1453, Sarıyer",
     "orderLine": "Order Line",
@@ -99,7 +99,8 @@
     "workHours": "Cihangir: Mon–Sat 11:00–02:00 | Sunday 13:00–02:00",
     "followUs": "Follow Us",
     "whatsapp": "Call to Order",
-    "findUs": "Find Us"
+    "findUs": "Find Us",
+    "storyEyebrow": "Our Story & Culinary Heritage"
   },
   "contactPage": {
     "title": "Contact",
@@ -163,5 +164,73 @@
     "useMyLocation": "Use My Location",
     "locationFilled": "Address filled from your location — please check it",
     "locationFailed": "Couldn't get your location — you can type the address"
+  },
+  "home": {
+    "eyebrow": "Ulaş Balıkçılık · Cihangir & Maslak 1453",
+    "titleLine1": "Bounty of the Black Sea",
+    "titleLine2": "At Our Table",
+    "ctaMenu": "Explore Menu",
+    "ctaReserve": "Book a Table",
+    "manifestoMarker": "Who Are We?",
+    "manifestoLead": "We bring the freshest bounty of the sea to your table, crafted by master hands with the right cooking techniques.",
+    "manifestoSub": "With our dedication to quality and flavor, we are delighted to be part of your joyful moments.",
+    "sigMarker": "01 / Signature Dishes",
+    "sigTitle": "Signature dishes",
+    "sigQuote": "What's fresh on the counter is what's on your table.",
+    "sigCountNote": "Our menu adapts daily to the seasonal catch. {items} dishes across {cats} categories.",
+    "sigAllMenu": "Full menu",
+    "sigLines": {
+      "levrek_izgara": "Whole sea bass over charcoal — crisp skin, tender juicy flesh.",
+      "hamsi_tava": "Black Sea anchovies dusted in cornmeal and pan-fried crisp.",
+      "kalamar_tava": "Golden crispy batter outside, tender fresh squid inside.",
+      "cipura_izgara": "Seasoned with olive oil and sea salt, grilled to perfection.",
+      "fener_kavurma": "Sautéed monkfish with vegetables and house sauce, served hot.",
+      "jumbo_karides": "Charcoal-grilled jumbo shrimp with garlic and butter.",
+      "midye_dolma": "Stuffed with spiced rice, served with fresh lemon; priced per piece."
+    },
+    "journeyMarker": "02 / Sea to Table",
+    "journeyAria": "From sea to table",
+    "chapters": [
+      {
+        "n": "01",
+        "title": "Sea",
+        "text": "The Black Sea's daily catch, chosen in season."
+      },
+      {
+        "n": "02",
+        "title": "Market",
+        "text": "Our chef hand-picks every fish at the market each night at 01:00."
+      },
+      {
+        "n": "03",
+        "title": "Table",
+        "text": "Straight from the ice counter to your family table."
+      }
+    ],
+    "mezeMarker": "03 / Mezze",
+    "mezeTitle": "Cold starters",
+    "mezeNote": "Portions are approximately 200 grams. Stuffed Mussels are {price} per piece.",
+    "branchesMarker": "04 / Our Branches",
+    "branchesTitle": "Cihangir & Maslak 1453",
+    "cihangirHours": "Mon–Sat 11:00–02:00, Sun 13:00–02:00",
+    "maslakBadge": "New Branch",
+    "directions": "Directions",
+    "factsMarker": "05 / Good to Know",
+    "factsTitle": "Good to know",
+    "factsRows": [
+      {
+        "label": "Alcohol-Free",
+        "value": "Neither branch serves alcohol. A welcoming family restaurant."
+      },
+      {
+        "label": "Pricing",
+        "value": "Menu prices on our website match our in-restaurant menu."
+      },
+      {
+        "label": "Daily Catch",
+        "value": "The catch changes with the seasons; our menu reflects what's freshest daily."
+      }
+    ],
+    "reservationLabel": "Reservations"
   }
 }

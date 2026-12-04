@@ -55,6 +55,8 @@ export function CategoryIcon({ id, categoryId, className = "text-current", size 
       return <TbSoup size={size} className={className} />;
     case "ekmek_arasi":
       return <TbBaguette size={size} className={className} />;
+    case "pilav":
+      return <TbBowlSpoon size={size} className={className} />;
     case "tatlilar":
       return <TbCake size={size} className={className} />;
     case "icecekler":
