@@ -10,6 +10,7 @@ import {
   TbAnchor as Anchor,
   TbBuildingSkyscraper as Building,
   TbCalendarCheck as CalendarCheck,
+  TbNavigation as Navigation,
 } from "react-icons/tb";
 import { useAppContext } from "@/context/AppContext";
 import RestaurantMap from "@/components/RestaurantMap";
@@ -18,7 +19,7 @@ import { ULAS_CONFIG } from "@/data/ulasConfig";
 
 const BRANCH_VISUALS = {
   cihangir: {
-    photo: "/images/ulas-hero-desktop-indoor.webp",
+    photo: "/images/ulas-cihangir-branch.webp",
     storyIcon: Anchor,
   },
   maslak: {
@@ -27,7 +28,7 @@ const BRANCH_VISUALS = {
   },
 };
 
-function BranchSection({ branchId, bp, lang, onReserve }) {
+function BranchSection({ branchId, bp, lang, directionsLabel, onReserve }) {
   const cfg = ULAS_CONFIG.branches[branchId];
   const visual = BRANCH_VISUALS[branchId];
   const hours =
@@ -37,7 +38,7 @@ function BranchSection({ branchId, bp, lang, onReserve }) {
   return (
     <section id={branchId} className="scroll-mt-28">
       <div className="rounded-3xl bg-white border border-[#D6EBF5] shadow-sm overflow-hidden">
-        <div className="relative w-full aspect-[16/8] sm:aspect-[16/6]">
+        <div className="relative w-full aspect-[16/10] sm:aspect-[16/6]">
           <Image
             src={visual.photo}
             alt={cfg.name[lang] || cfg.name.tr}
@@ -84,34 +85,43 @@ function BranchSection({ branchId, bp, lang, onReserve }) {
             ) : null}
           </div>
 
-          <RestaurantMap branch={branchId} heightClass="h-64 sm:h-80" className="mb-0" showDirectionsButton={true} />
+          <RestaurantMap branch={branchId} heightClass="h-64 sm:h-80" className="mb-0" showDirectionsButton={false} />
 
-          <div className="flex flex-col sm:flex-row gap-3">
-            <button
-              onClick={() => onReserve(branchId)}
-              className="flex-1 py-3.5 px-6 rounded-xl bg-[#0C96DF] hover:bg-[#06384E] text-white font-extrabold text-sm tracking-wide flex items-center justify-center gap-2 transition-colors shadow-sm"
-            >
-              <CalendarCheck size={19} />
-              <span>{bp.reserve}</span>
-            </button>
-            {cfg.phoneHref && (
-              <a
-                href={cfg.phoneHref}
-                className="flex-1 py-3.5 px-6 rounded-xl bg-white border-2 border-[#0C96DF] text-[#0C96DF] hover:bg-[#E7F3F9] font-extrabold text-sm tracking-wide flex items-center justify-center gap-2 transition-colors"
-              >
-                <Phone size={19} />
-                <span>{cfg.confirmedPhoneDisplay}</span>
-              </a>
-            )}
+          <div className="grid grid-cols-2 gap-3">
             <a
               href={mapsUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex-1 py-3.5 px-6 rounded-xl bg-[#06384E] hover:bg-[#0C96DF] text-white font-extrabold text-sm tracking-wide flex items-center justify-center gap-2 transition-colors"
+              className="py-3.5 px-4 rounded-xl bg-[#0C96DF] hover:bg-[#06384E] text-white font-extrabold text-sm tracking-wide flex items-center justify-center gap-2 transition-colors shadow-sm"
             >
-              <MapPin size={19} />
+              <Navigation size={18} />
+              <span>{directionsLabel}</span>
+            </a>
+            <button
+              onClick={() => onReserve(branchId)}
+              className="py-3.5 px-4 rounded-xl bg-[#06384E] hover:bg-[#0C96DF] text-white font-extrabold text-sm tracking-wide flex items-center justify-center gap-2 transition-colors shadow-sm"
+            >
+              <CalendarCheck size={18} />
+              <span>{bp.reserve}</span>
+            </button>
+            <a
+              href={mapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`py-3.5 px-4 rounded-xl bg-white border-2 border-[#0C96DF] text-[#0C96DF] hover:bg-[#E7F3F9] font-extrabold text-sm tracking-wide flex items-center justify-center gap-2 transition-colors ${cfg.phoneHref ? "" : "col-span-2"}`}
+            >
+              <MapPin size={18} />
               <span>Google Maps</span>
             </a>
+            {cfg.phoneHref && (
+              <a
+                href={cfg.phoneHref}
+                className="py-3.5 px-4 rounded-xl bg-white border-2 border-[#0C96DF] text-[#0C96DF] hover:bg-[#E7F3F9] font-extrabold text-sm tracking-wide flex items-center justify-center gap-2 transition-colors"
+              >
+                <Phone size={18} />
+                <span>{cfg.confirmedPhoneDisplay}</span>
+              </a>
+            )}
           </div>
         </div>
       </div>
@@ -135,7 +145,7 @@ export default function BranchesPage() {
 
   return (
     <main dir={isRtl ? "rtl" : "ltr"} className="bg-[#F4F9FB] min-h-screen">
-      <div className="max-w-6xl mx-auto px-5 sm:px-8 py-10 sm:py-14">
+      <div className="max-w-6xl mx-auto px-5 sm:px-8 pt-10 sm:pt-14 pb-28">
         {/* Header */}
         <div className="text-center mb-10">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-md bg-[#0C96DF]/15 border border-[#90C6DF]/30 text-[#0C96DF] text-xs font-bold uppercase tracking-wider mb-3">
@@ -191,8 +201,8 @@ export default function BranchesPage() {
 
         {/* Branches */}
         <div className="space-y-10">
-          <BranchSection branchId="cihangir" bp={bp} lang={lang} onReserve={openReserve} />
-          <BranchSection branchId="maslak" bp={bp} lang={lang} onReserve={openReserve} />
+          <BranchSection branchId="cihangir" bp={bp} lang={lang} directionsLabel={t?.directions || "Yol Tarifi"} onReserve={openReserve} />
+          <BranchSection branchId="maslak" bp={bp} lang={lang} directionsLabel={t?.directions || "Yol Tarifi"} onReserve={openReserve} />
         </div>
       </div>
 

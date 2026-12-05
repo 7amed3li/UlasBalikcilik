@@ -58,7 +58,7 @@ export const ULAS_CONFIG = {
       mapUrl:
         "https://www.google.com/maps/place/Cihangir+Ula%C5%9F+Bal%C4%B1k%C3%A7%C4%B1l%C4%B1k/@41.0329702,28.9823786,17z",
       googleMapsUrl:
-        "https://www.google.com/maps/place/Cihangir+Ula%C5%9F+Bal%C4%B1k%C3%A7%C4%B1l%C4%B1k/@41.0329702,28.9823786,17z",
+        "https://www.google.com/maps/search/?api=1&query=Ula%C5%9F+Bal%C4%B1k%C3%A7%C4%B1l%C4%B1k+Cihangir",
       mapEmbedUrl:
         "https://maps.google.com/maps?q=41.0329702,28.9823786&z=17&output=embed",
       rating: "4.8",
@@ -144,7 +144,21 @@ export const ULAS_CONFIG = {
       confirmedPhone: "0212 813 57 57",
       confirmedPhoneDisplay: "0212 813 57 57",
       phoneHref: "tel:+902128135757",
-      hours: null,
+      // Hours as published on the branch's Google listing (read 2026-12-06):
+      // open daily 09:00, closes 00:00 (matches the business-wide midnight
+      // closing Hamed confirmed). Owner can correct if they differ.
+      hours: {
+        tr: "Her gün: 09:00–00:00",
+        en: "Daily: 09:00–00:00",
+        ar: "يومياً: 09:00–00:00",
+        ru: "Ежедневно: 09:00–00:00",
+        fa: "هر روز: ۰۹:۰۰–۰۰:۰۰",
+        fr: "Tous les jours : 09h00–00h00",
+        de: "Täglich: 09:00–00:00",
+        it: "Ogni giorno: 09:00–00:00",
+        es: "Todos los días: 09:00–00:00",
+        zh: "每天 09:00–00:00",
+      },
       hoursNote: {
         tr: "Çalışma saatleri teyit bekliyor",
         en: "Working hours pending confirmation",
