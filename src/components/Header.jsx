@@ -201,14 +201,6 @@ export default function Header() {
                       <span style={{ fontFamily: "var(--font-cairo)" }}>{getNavLabel("menu")}</span>
                     </Link>
                     <Link
-                      href={`${prefix}/siparis`}
-                      onClick={() => setIsMenuOpen(false)}
-                      className="px-4 py-2.5 flex items-center gap-3 text-xs font-bold text-[#2E3B44] hover:bg-[#E7F3F9] transition-colors"
-                    >
-                      <ShoppingBag size={18} weight="duotone" className="text-[#0C96DF]" />
-                      <span style={{ fontFamily: "var(--font-cairo)" }}>{getNavLabel("order")}</span>
-                    </Link>
-                    <Link
                       href={`${prefix}/about`}
                       onClick={() => setIsMenuOpen(false)}
                       className="px-4 py-2.5 flex items-center gap-3 text-xs font-bold text-[#2E3B44] hover:bg-[#E7F3F9] transition-colors"
