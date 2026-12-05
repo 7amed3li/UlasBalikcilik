@@ -145,7 +145,7 @@ const kebabTranslations = {
     addressLabel: "آدرس",
     addressText: "استانبول، بی‌اوغلو، جیهانگیر، محله فیروزآغا، کوچه مسجد فیروزآغا پلاک 1A",
     hoursLabel: "ساعات کاری",
-    hoursText: "هر روز | ۰۹:۰۰ الی ۰۲:۰۰",
+    hoursText: "هر روز | ۰۹:۰۰ الی ۰۰:۰۰",
     reservationsLabel: "رزرو",
     reservationsText: "نیازی به رزرو نیست، همیشه خوش آمدید."
   },
