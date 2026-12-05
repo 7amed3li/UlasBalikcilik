@@ -17,7 +17,7 @@ const BRANCH_MAP_META = {
     short: "Cihangir",
     shortAr: "جيهانغير",
     address: "Kuloğlu, Liva Sk. No: 15/A, Beyoğlu",
-    tag: "2XMJ+5X Beyoğlu • Maslak 1453",
+    tag: "2XMJ+5X Beyoğlu",
   },
   maslak: {
     short: "Maslak 1453",
