@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import { useAppContext } from "@/context/AppContext";
 import {
   TbX as X,
@@ -177,11 +177,15 @@ const inputClass =
 const labelClass =
   "flex items-center gap-1.5 text-xs font-bold text-[#2E3B44] mb-1.5 uppercase tracking-wide";
 
-export default function ReservationModal({ isOpen, onClose }) {
+export default function ReservationModal({ isOpen, onClose, initialBranch = "cihangir" }) {
   const { lang, isRtl, t: appT } = useAppContext();
   const t = reservationTranslations[lang] || reservationTranslations.en;
 
-  const [branch, setBranch] = useState("cihangir");
+  const [branch, setBranch] = useState(initialBranch);
+
+  useEffect(() => {
+    if (isOpen) setBranch(initialBranch);
+  }, [isOpen, initialBranch]);
   const [name, setName] = useState("");
   const [date, setDate] = useState("");
   const [time, setTime] = useState("");

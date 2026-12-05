@@ -232,5 +232,17 @@
       }
     ],
     "reservationLabel": "餐位预订"
+  },
+  "branchesNav": "我们的分店",
+  "branchesPage": {
+    "title": "我们的分店",
+    "subtitle": "始于吉汉吉尔的餐桌，如今也在 Maslak 1453 摆开。",
+    "storyTitle": "两家分店，同一张餐桌",
+    "storyCihangirTitle": "吉汉吉尔 — 我们的第一家店",
+    "storyCihangir": "Ulaş Balıkçılık 的第一家店位于贝伊奥卢历史街区吉汉吉尔的 Liva 街。每天夜里，主厨亲自前往伊斯坦布尔鱼市挑选当日新鲜的黑海鱼；炭烤、香煎和冷热开胃菜都以同样的用心烹制。我们是一家无酒精的家庭餐厅，餐桌旁为每个人都留有座位。",
+    "storyMaslakTitle": "Maslak 1453 — 我们的新店",
+    "storyMaslak": "随着家庭壮大，我们在萨勒耶尔的 Ağaoğlu Maslak 1453 开了第二家店。规矩不变：每天新鲜鱼、同样的菜单、同样的用心。在 Maslak 1453，您能品尝到与吉汉吉尔餐桌相同的味道。",
+    "reserve": "预订餐位",
+    "googleReviews": "条 Google 评价"
   }
 }

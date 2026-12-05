@@ -135,6 +135,12 @@ export const ULAS_CONFIG = {
       },
       mapUrl: "https://yandex.com/maps/org/maslak_ulas_balikcilik/80591156850/",
       yandexMapsUrl: "https://yandex.com/maps/org/maslak_ulas_balikcilik/80591156850/",
+      googleMapsUrl:
+        "https://www.google.com/maps/search/?api=1&query=Ula%C5%9F+Bal%C4%B1k%C3%A7%C4%B1l%C4%B1k+Maslak+1453",
+      mapEmbedUrl:
+        "https://maps.google.com/maps?q=Ula%C5%9F%20Bal%C4%B1k%C3%A7%C4%B1l%C4%B1k%20Maslak%201453%2C%20A%C4%9Fao%C4%9Flu%20Maslak%201453%2C%20Sar%C4%B1yer%2F%C4%B0stanbul&z=16&output=embed",
+      rating: "4.9",
+      reviewsCount: "360",
       confirmedPhone: "0212 813 57 57",
       confirmedPhoneDisplay: "0212 813 57 57",
       phoneHref: "tel:+902128135757",

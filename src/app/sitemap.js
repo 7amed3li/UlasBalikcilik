@@ -36,6 +36,12 @@ export default async function sitemap() {
       changeFrequency: "monthly",
       priority: 0.85,
     },
+    {
+      url: `${baseUrl}/branches`,
+      lastModified: currentDate,
+      changeFrequency: "monthly",
+      priority: 0.85,
+    },
   ];
 
   locales
@@ -68,6 +74,12 @@ export default async function sitemap() {
         },
         {
           url: `${baseUrl}/${loc}/contact`,
+          lastModified: currentDate,
+          changeFrequency: "monthly",
+          priority: 0.8,
+        },
+        {
+          url: `${baseUrl}/${loc}/branches`,
           lastModified: currentDate,
           changeFrequency: "monthly",
           priority: 0.8,

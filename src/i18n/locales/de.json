@@ -232,5 +232,17 @@
       }
     ],
     "reservationLabel": "Reservierung"
+  },
+  "branchesNav": "Unsere Filialen",
+  "branchesPage": {
+    "title": "Unsere Filialen",
+    "subtitle": "Die Tafel, die in Cihangir begann, wird jetzt auch in Maslak 1453 gedeckt.",
+    "storyTitle": "Zwei Filialen, eine Tafel",
+    "storyCihangirTitle": "Cihangir — Unser erstes Zuhause",
+    "storyCihangir": "Das erste Zuhause von Ulaş Balıkçılık liegt in der Liva-Straße in Cihangir, dem historischen Viertel von Beyoğlu. Jede Nacht wählt unser Küchenchef den frischen Schwarzmeerfisch des Tages persönlich auf dem Istanbuler Fischmarkt aus; Grill- und Pfannengerichte sowie warme und kalte Mezze werden mit derselben Sorgfalt zubereitet. Wir sind ein alkoholfreies Familienrestaurant, und an unserer Tafel ist Platz für alle.",
+    "storyMaslakTitle": "Maslak 1453 — Unser neues Zuhause",
+    "storyMaslak": "Als unsere Familie wuchs, eröffneten wir unser zweites Zuhause im Ağaoğlu Maslak 1453 in Sarıyer. Die Regel bleibt gleich: jeden Tag frischer Fisch, dieselbe Speisekarte, dieselbe Sorgfalt. In Maslak 1453 finden Sie denselben Geschmack wie an der Tafel in Cihangir.",
+    "reserve": "Tisch reservieren",
+    "googleReviews": "Google-Bewertungen"
   }
 }

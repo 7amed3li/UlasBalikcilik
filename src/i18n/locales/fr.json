@@ -232,5 +232,17 @@
       }
     ],
     "reservationLabel": "Réservations"
+  },
+  "branchesNav": "Nos Adresses",
+  "branchesPage": {
+    "title": "Nos Adresses",
+    "subtitle": "La table née à Cihangir se dresse désormais aussi à Maslak 1453.",
+    "storyTitle": "Deux adresses, une même table",
+    "storyCihangirTitle": "Cihangir — Notre première maison",
+    "storyCihangir": "La première maison d'Ulaş Balıkçılık se trouve rue Liva, à Cihangir, quartier historique de Beyoğlu. Chaque nuit, notre chef choisit lui-même les poissons frais de la mer Noire au marché aux poissons d'Istanbul ; grillades, poêlées et mezzés chauds et froids sont préparés avec le même soin. Restaurant familial sans alcool, notre table a une place pour chacun.",
+    "storyMaslakTitle": "Maslak 1453 — Notre nouvelle maison",
+    "storyMaslak": "Quand la famille a grandi, nous avons ouvert notre deuxième maison à Ağaoğlu Maslak 1453, à Sarıyer. La règle reste la même : du poisson frais chaque jour, le même menu, le même soin. À Maslak 1453, vous retrouverez les saveurs de la table de Cihangir.",
+    "reserve": "Réserver une table",
+    "googleReviews": "avis Google"
   }
 }

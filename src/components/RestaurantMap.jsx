@@ -9,10 +9,29 @@ import {
 import { useAppContext } from "../context/AppContext";
 import { ULAS_CONFIG } from "../data/ulasConfig";
 
+// Per-branch display facts for the map box. The embed and the
+// open-in-Maps target both come from ULAS_CONFIG so each branch
+// points at its own listing.
+const BRANCH_MAP_META = {
+  cihangir: {
+    short: "Cihangir",
+    shortAr: "جيهانغير",
+    address: "Kuloğlu, Liva Sk. No: 15/A, Beyoğlu",
+    tag: "2XMJ+5X Beyoğlu • Maslak 1453",
+  },
+  maslak: {
+    short: "Maslak 1453",
+    shortAr: "مسلك 1453",
+    address: "Ağaoğlu Maslak 1453, Sarıyer",
+    tag: "Ağaoğlu Maslak 1453 • Sarıyer",
+  },
+};
+
 export default function RestaurantMap({
   heightClass = "h-48 sm:h-56",
   className = "mb-8",
   showDirectionsButton = false,
+  branch = "cihangir",
 }) {
   const { lang, language } = useAppContext();
   const currentLang = lang || language || "tr";
@@ -20,9 +39,10 @@ export default function RestaurantMap({
   const [iframeFailed, setIframeFailed] = useState(false);
   const mapRef = useRef(null);
 
-  const cihangir = ULAS_CONFIG.branches.cihangir;
-  const googleMapsUrl = cihangir.mapUrl;
-  const primaryEmbedUrl = cihangir.mapEmbedUrl;
+  const branchCfg = ULAS_CONFIG.branches[branch] || ULAS_CONFIG.branches.cihangir;
+  const meta = BRANCH_MAP_META[branch] || BRANCH_MAP_META.cihangir;
+  const googleMapsUrl = branchCfg.googleMapsUrl || branchCfg.mapUrl;
+  const primaryEmbedUrl = branchCfg.mapEmbedUrl;
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -59,28 +79,28 @@ export default function RestaurantMap({
   const labels = {
     tr: {
       openMaps: "Haritalar'da Aç",
-      restaurantName: "Ulaş Balıkçılık — Cihangir",
-      address: "Kuloğlu, Liva Sk. No: 15/A, Beyoğlu",
-      plusCode: "2XMJ+5X Beyoğlu • Maslak 1453",
-      getDirections: "Cihangir Şube Yol Tarifi",
+      restaurantName: `Ulaş Balıkçılık — ${meta.short}`,
+      address: meta.address,
+      plusCode: meta.tag,
+      getDirections: `${meta.short} Şube Yol Tarifi`,
       loading: "Harita Yükleniyor...",
       tapToOpen: "Haritayı açmak için dokunun",
     },
     en: {
       openMaps: "Open in Maps",
-      restaurantName: "Ulaş Balıkçılık — Cihangir",
-      address: "Kuloğlu, Liva Sk. No: 15/A, Beyoğlu",
-      plusCode: "2XMJ+5X Beyoğlu • Maslak 1453",
-      getDirections: "Directions to Cihangir Branch",
+      restaurantName: `Ulaş Balıkçılık — ${meta.short}`,
+      address: meta.address,
+      plusCode: meta.tag,
+      getDirections: `Directions to ${meta.short} Branch`,
       loading: "Loading Map...",
       tapToOpen: "Tap to open map",
     },
     ar: {
       openMaps: "افتح في الخرائط",
-      restaurantName: "Ulaş Balıkçılık — جيهانغير",
-      address: "Kuloğlu, Liva Sk. No: 15/A, Beyoğlu",
-      plusCode: "فرع جيهانغير • وفرع مسلك 1453",
-      getDirections: "الاتجاهات إلى فرع جيهانغير",
+      restaurantName: `Ulaş Balıkçılık — ${meta.shortAr}`,
+      address: meta.address,
+      plusCode: meta.tag,
+      getDirections: `الاتجاهات إلى فرع ${meta.shortAr}`,
       loading: "جاري تحميل الخريطة...",
       tapToOpen: "انقر لفتح الخريطة",
     },
@@ -90,13 +110,9 @@ export default function RestaurantMap({
 
   return (
     <div className={`w-full ${className}`}>
-      <a
-        href={googleMapsUrl}
-        target="_blank"
-        rel="noopener noreferrer"
+      <div
         ref={mapRef}
-        className={`block w-full ${heightClass} rounded-2xl relative bg-[#E7F3F9] overflow-hidden group cursor-pointer border border-[#D6EBF5] hover:border-[#0C96DF] transition-colors shadow-xs`}
-        aria-label="Google Maps Location for Ulaş Balıkçılık Cihangir"
+        className={`relative w-full ${heightClass} rounded-2xl bg-[#E7F3F9] overflow-hidden border border-[#D6EBF5] hover:border-[#0C96DF] transition-colors shadow-xs`}
       >
         {!isMapVisible ? (
           <div className="absolute inset-0 flex flex-col items-center justify-center text-[#0C96DF]">
@@ -110,7 +126,7 @@ export default function RestaurantMap({
             src={primaryEmbedUrl}
             loading="eager"
             referrerPolicy="no-referrer-when-downgrade"
-            title="Ulaş Balıkçılık Cihangir Konumu"
+            title={`Ulaş Balıkçılık ${meta.short} Konumu`}
             allow="geolocation"
             sandbox="allow-scripts allow-same-origin allow-popups"
             className="w-full h-full border-0 pointer-events-none"
@@ -145,7 +161,7 @@ export default function RestaurantMap({
         </div>
 
         {/* Top Floating Action: Open in Maps */}
-        <div className="absolute top-3 end-3 z-10">
+        <div className="absolute top-3 end-3 z-10 pointer-events-none">
           <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#F4F9FB] border border-[#D6EBF5] text-[#2E3B44] text-xs font-extrabold shadow-xs">
             <span>{currentLabels.openMaps}</span>
             <ExternalLink size={12} className="text-[#0C96DF]" />
@@ -153,13 +169,25 @@ export default function RestaurantMap({
         </div>
 
         {/* Bottom Floating Tag */}
-        <div className="absolute bottom-3 start-3 z-10">
+        <div className="absolute bottom-3 start-3 z-10 pointer-events-none">
           <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-[#F4F9FB] border border-[#D6EBF5] text-[#2E3B44] text-[11px] font-bold shadow-xs">
             <Navigation size={11} className="text-[#0C96DF]" />
             <span>{currentLabels.plusCode}</span>
           </div>
         </div>
-      </a>
+
+        {/* Tap layer: the whole box opens this branch in Google Maps.
+            Sits above the iframe so the tap can never be swallowed
+            by the embedded map (the old anchor-wrapped iframe lost
+            taps on mobile browsers). */}
+        <a
+          href={googleMapsUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="absolute inset-0 z-20 cursor-pointer"
+          aria-label={`Google Maps: Ulaş Balıkçılık ${meta.short}`}
+        />
+      </div>
 
       {showDirectionsButton && (
         <a

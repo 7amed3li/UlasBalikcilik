@@ -45,6 +45,11 @@ export default function Header() {
       if (lang === "tr") return "Hakkımızda";
       return t.about || "About Us";
     }
+    if (key === "branches") {
+      if (lang === "ar") return "فروعنا";
+      if (lang === "tr") return "Şubelerimiz";
+      return t.branchesNav || "Our Branches";
+    }
     if (key === "contact") {
       if (lang === "ar") return "الفروع والتواصل";
       if (lang === "tr") return "Şubeler & İletişim";
@@ -210,6 +215,14 @@ export default function Header() {
                     >
                       <Info size={18} weight="duotone" className="text-[#0C96DF]" />
                       <span style={{ fontFamily: "var(--font-cairo)" }}>{getNavLabel("about")}</span>
+                    </Link>
+                    <Link
+                      href={`${prefix}/branches`}
+                      onClick={() => setIsMenuOpen(false)}
+                      className="px-4 py-2.5 flex items-center gap-3 text-xs font-bold text-[#2E3B44] hover:bg-[#E7F3F9] transition-colors"
+                    >
+                      <MapPin size={18} weight="duotone" className="text-[#0C96DF]" />
+                      <span style={{ fontFamily: "var(--font-cairo)" }}>{getNavLabel("branches")}</span>
                     </Link>
                     <Link
                       href={`${prefix}/contact`}

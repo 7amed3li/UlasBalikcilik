@@ -232,5 +232,17 @@
       }
     ],
     "reservationLabel": "Rezervasyon"
+  },
+  "branchesNav": "Şubelerimiz",
+  "branchesPage": {
+    "title": "Şubelerimiz",
+    "subtitle": "Cihangir'de başlayan sofra, şimdi Maslak 1453'te de kuruluyor.",
+    "storyTitle": "İki Şube, Tek Sofra",
+    "storyCihangirTitle": "Cihangir — İlk Evimiz",
+    "storyCihangir": "Ulaş Balıkçılık'ın ilk evi, Beyoğlu'nun tarihi semti Cihangir'de, Liva Sokak'ta. Şefimiz her gece İstanbul balık halinden günün taze Karadeniz balıklarını bizzat seçer; ızgara ve tavalar, soğuk ve sıcak mezeler aynı özenle hazırlanır. Alkolsüz bir aile restoranıyız; soframızda herkese yer var.",
+    "storyMaslakTitle": "Maslak 1453 — Yeni Evimiz",
+    "storyMaslak": "Ailemiz büyüyünce ikinci evimizi Sarıyer'deki Ağaoğlu Maslak 1453'te açtık. Kural aynı: her gün taze balık, aynı menü, aynı özen. Maslak 1453 şubemizde de Cihangir'deki sofranın lezzetini bulursunuz.",
+    "reserve": "Rezervasyon Yap",
+    "googleReviews": "Google yorumu"
   }
 }
