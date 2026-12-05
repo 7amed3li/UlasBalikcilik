@@ -23,7 +23,7 @@ const BRANCH_VISUALS = {
     storyIcon: Anchor,
   },
   maslak: {
-    photo: "/images/ulas-maslak-menu-1.webp",
+    photo: "/images/ulas-maslak-branch.webp",
     storyIcon: Building,
   },
 };
