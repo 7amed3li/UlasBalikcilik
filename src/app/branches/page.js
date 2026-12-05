@@ -173,26 +173,22 @@ export default function BranchesPage() {
           </h2>
           <div className="grid md:grid-cols-2 gap-5">
             <article className="rounded-3xl bg-white border border-[#D6EBF5] shadow-sm p-6 sm:p-8">
-              <div className="w-12 h-12 rounded-2xl bg-[#0C96DF]/12 border border-[#90C6DF]/30 flex items-center justify-center mb-4">
-                <CihangirIcon size={24} className="text-[#0C96DF]" />
-              </div>
               <h3
-                className="text-xl font-black text-[#2E3B44] mb-2"
+                className="text-xl font-black text-[#2E3B44] mb-2 flex items-center gap-2.5"
                 style={{ fontFamily: "var(--font-cairo)" }}
               >
-                {bp.storyCihangirTitle}
+                <CihangirIcon size={24} className="text-[#0C96DF] shrink-0" />
+                <span>{bp.storyCihangirTitle}</span>
               </h3>
               <p className="text-sm leading-7 text-[#53636E]">{bp.storyCihangir}</p>
             </article>
             <article className="rounded-3xl bg-white border border-[#D6EBF5] shadow-sm p-6 sm:p-8">
-              <div className="w-12 h-12 rounded-2xl bg-[#0C96DF]/12 border border-[#90C6DF]/30 flex items-center justify-center mb-4">
-                <MaslakIcon size={24} className="text-[#0C96DF]" />
-              </div>
               <h3
-                className="text-xl font-black text-[#2E3B44] mb-2"
+                className="text-xl font-black text-[#2E3B44] mb-2 flex items-center gap-2.5"
                 style={{ fontFamily: "var(--font-cairo)" }}
               >
-                {bp.storyMaslakTitle}
+                <MaslakIcon size={24} className="text-[#0C96DF] shrink-0" />
+                <span>{bp.storyMaslakTitle}</span>
               </h3>
               <p className="text-sm leading-7 text-[#53636E]">{bp.storyMaslak}</p>
             </article>
