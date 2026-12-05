@@ -62,7 +62,7 @@ export const ULAS_CONFIG = {
       mapEmbedUrl:
         "https://maps.google.com/maps?q=41.0329702,28.9823786&z=17&output=embed",
       rating: "4.8",
-      reviewsCount: "558",
+      reviewsCount: "601",
       confirmedPhone: CIHANGIR_CONFIRMED_PHONE,
       confirmedPhoneDisplay: CIHANGIR_CONFIRMED_PHONE_DISPLAY,
       phoneHref: CIHANGIR_CONFIRMED_PHONE ? `tel:${CIHANGIR_CONFIRMED_PHONE}` : null,

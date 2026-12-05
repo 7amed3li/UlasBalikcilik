@@ -231,7 +231,7 @@ export default function ContactPage() {
               </div>
             </div>
             <a
-              href={ULAS_CONFIG.social.instagram}
+              href={ULAS_CONFIG.instagramUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="px-4 py-2.5 rounded-xl bg-[#06384E] hover:bg-[#0C96DF] text-white text-xs font-extrabold flex items-center gap-1.5 transition-colors"
