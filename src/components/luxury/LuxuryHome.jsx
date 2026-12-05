@@ -167,41 +167,34 @@ function Hero() {
       className="relative flex min-h-[85vh] md:min-h-[calc(100vh-110px)] items-end overflow-hidden"
       style={{ background: C.sea }}
     >
-      <div className="absolute inset-0">
-        <Image
-          src="/images/ulas-hero-mobile-indoor.webp"
-          alt="Ulaş Balıkçılık, ızgara levrek ve hamsi tava"
-          fill
-          priority
-          sizes="100vw"
-          className="md:hidden"
-          style={{ objectFit: "cover", objectPosition: "center top" }}
-        />
-        <Image
-          src="/images/ulas-hero-desktop-indoor.webp"
-          alt="Ulaş Balıkçılık, ızgara levrek ve hamsi tava"
-          fill
-          priority
-          sizes="100vw"
-          className="hidden md:block"
-          style={{ objectFit: "cover", objectPosition: "center" }}
+      <div className="absolute inset-0 overflow-hidden">
+        <video
+          src="/videos/emekten-sofraya.mp4"
+          poster="/videos/emekten-sofraya-poster.jpg"
+          autoPlay
+          loop
+          muted
+          playsInline
+          preload="auto"
+          aria-hidden="true"
+          className="h-full w-full object-cover object-center"
         />
       </div>
 
-      {/* Light top scrim so the food stays bright & visible, deeper lower scrim for crisp text contrast */}
+      {/* Balanced dark-sea scrim so the background video stays atmospheric while hero typography remains crisp */}
       <div
         className="absolute inset-0"
         style={{
           background:
-            "linear-gradient(180deg, rgba(6,56,78,0.12) 0%, rgba(6,56,78,0.28) 42%, rgba(6,56,78,0.82) 72%, rgba(8,42,58,0.94) 100%)",
+            "linear-gradient(180deg, rgba(6,56,78,0.38) 0%, rgba(6,56,78,0.52) 45%, rgba(6,56,78,0.86) 76%, rgba(8,42,58,0.96) 100%)",
         }}
       />
 
       <div className="relative z-10 mx-auto w-full max-w-6xl px-5 pt-44 pb-28 sm:px-6 md:pt-20 md:pb-20">
-        <p className="lux-sans mb-4 text-[11px] font-semibold uppercase tracking-[0.22em] md:mb-8" style={{ color: C.tint1 }}>
+        <p className="lux-sans mb-4 text-[11px] font-semibold uppercase tracking-[0.22em] drop-shadow-[0_1px_8px_rgba(0,0,0,0.5)] md:mb-8" style={{ color: C.tint1 }}>
           {h.eyebrow || "Ulaş Balıkçılık · Cihangir ve Maslak 1453"}
         </p>
-        <h1 className="lux-serif text-[clamp(2.6rem,11vw,8rem)] leading-[0.96] tracking-tight text-white drop-shadow-sm">
+        <h1 className="lux-serif text-[clamp(2.6rem,11vw,8rem)] leading-[0.96] tracking-tight text-white drop-shadow-[0_4px_24px_rgba(0,0,0,0.45)]">
           {h.titleLine1 || "Karadeniz'in"}
           <br />
           {h.titleLine2 || "Bereketi Soframızda"}
