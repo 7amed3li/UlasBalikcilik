@@ -5,18 +5,18 @@
 
 export const BREAKFAST_HOURS = {
   opens: "11:00",
-  closes: "02:00",
+  closes: "00:00",
   display: {
-    en: "Mon–Sat 11:00–02:00 • Sun 13:00–02:00",
-    tr: "Pzt–Cmt 11:00–02:00 • Pazar 13:00–02:00",
-    ar: "الاثنين–السبت 11:00–02:00 • الأحد 13:00–02:00",
-    ru: "Пн–Сб 11:00–02:00 • Вс 13:00–02:00",
+    en: "Mon–Sat 11:00–00:00 • Sun 13:00–00:00",
+    tr: "Pzt–Cmt 11:00–00:00 • Pazar 13:00–00:00",
+    ar: "الاثنين–السبت 11:00–00:00 • الأحد 13:00–00:00",
+    ru: "Пн–Сб 11:00–00:00 • Вс 13:00–00:00",
     fa: "دوشنبه تا شنبه ۱۱:۰۰–۰۲:۰۰ • یکشنبه ۱۳:۰۰–۰۲:۰۰",
-    fr: "Lun–Sam 11h00–02h00 • Dim 13h00–02h00",
-    de: "Mo–Sa 11:00–02:00 • So 13:00–02:00",
-    it: "Lun–Sab 11:00–02:00 • Dom 13:00–02:00",
-    es: "Lun–Sáb 11:00–02:00 • Dom 13:00–02:00",
-    zh: "周一至周六 11:00–02:00 • 周日 13:00–02:00",
+    fr: "Lun–Sam 11h00–00h00 • Dim 13h00–00h00",
+    de: "Mo–Sa 11:00–00:00 • So 13:00–00:00",
+    it: "Lun–Sab 11:00–00:00 • Dom 13:00–00:00",
+    es: "Lun–Sáb 11:00–00:00 • Dom 13:00–00:00",
+    zh: "周一至周六 11:00–00:00 • 周日 13:00–00:00",
   },
 };
 
@@ -40,7 +40,7 @@ export const RESTAURANT_INFO = {
   googleMapsPlaceId: "0x14cab9df517a6c03:0x98fabf0a208b9fa2",
   siteUrl: "https://www.ulasbalikcilik.com",
   instagram: "https://www.instagram.com/ulasbalik/",
-  generalHours: { opens: "11:00", closes: "02:00" },
+  generalHours: { opens: "11:00", closes: "00:00" },
 };
 
 export const BREAKFAST_DISH_IDS = {

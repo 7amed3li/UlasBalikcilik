@@ -33,7 +33,7 @@ const breakfastTranslations = {
     faq: [
       { q: "Do I need a reservation for breakfast?", a: "No reservation is needed! We have plenty of space in our quiet restaurant, so you can walk in anytime." },
       { q: "What is Serpme Kahvaltı and how many people is it for?", a: "Serpme Kahvaltı is a traditional Turkish breakfast spread with over 15 items including cheeses, olives, honey, clotted cream, eggs, jam varieties, simit, and more. Our Serpme is served for 2 people." },
-      { q: "What time is breakfast served?", a: "Breakfast is served daily from 09:00 AM to 01:00 PM. The full menu is available from 09:00 AM to 02:00 AM." },
+      { q: "What time is breakfast served?", a: "Breakfast is served daily from 09:00 AM to 01:00 PM. The full menu is available from 09:00 AM to 12:00 AM." },
       { q: "Are there vegetarian breakfast options?", a: "Yes! Menemen (traditional egg & pepper dish), Omlet, and Sahanda Yumurta (fried eggs in copper pan) are all vegetarian. Our Serpme Kahvaltı also includes many vegetarian items." },
       {
       q: `How do I get to the restaurant from Taksim, Galata, or Karaköy?`,
@@ -84,7 +84,7 @@ const breakfastTranslations = {
     faq: [
       { q: "Kahvaltı için rezervasyon gerekli mi?", a: "Hayır, rezervasyona gerek yoktur. Geniş ve sakin restoranımıza dilediğiniz zaman çat kapı gelebilirsiniz." },
       { q: "Serpme Kahvaltı nedir ve kaç kişiliktir?", a: "Serpme Kahvaltı, peynir, zeytin, bal-kaymak, reçel çeşitleri, yumurta, simit ve daha fazlasını içeren 15'ten fazla çeşitli geleneksel Türk kahvaltısıdır. Serpme kahvaltımız 2 kişiliktir." },
-      { q: "Kahvaltı hangi saatlerde servis ediliyor?", a: "Kahvaltı her gün 09:00 - 13:00 saatleri arasında servis edilmektedir. Ana menü 09:00 - 02:00 arasında mevcuttur." },
+      { q: "Kahvaltı hangi saatlerde servis ediliyor?", a: "Kahvaltı her gün 09:00 - 13:00 saatleri arasında servis edilmektedir. Ana menü 09:00 - 00:00 arasında mevcuttur." },
       { q: "Vejetaryen kahvaltı seçenekleri var mı?", a: "Evet! Menemen, Omlet ve Sahanda Yumurta vejetaryen seçeneklerimizdir. Serpme Kahvaltımızda da birçok vejetaryen ürün bulunmaktadır." },
       { q: "Taksim'den restorana nasıl gelinir?", a: "Cihangir, Beyoğlu'ndayız — Taksim Meydanı'ndan yaklaşık 10 dakikalık yürüme mesafesindeyiz. Sıraselviler Caddesi'nden aşağı inin, bizi Defterdar Yokuşu'nda bulacaksınız." },
       { q: "Kahvaltı fiyatları ne kadar?", a: "2 kişilik Serpme Kahvaltımız ve bireysel yumurta tabaklarımız ana menümüzle aynı fiyattadır. Tam fiyatlar için menümüzü inceleyebilirsiniz." },
@@ -126,7 +126,7 @@ const breakfastTranslations = {
     faq: [
       { q: "هل أحتاج حجز مسبق للإفطار؟", a: "لا، الحجز المسبق غير ضروري! المطعم هادئ ولدينا مساحة كافية، نرحب بزيارتكم في أي وقت." },
       { q: "ما هو سربمه كهفالتي وكم شخص يكفي؟", a: "سربمه كهفالتي هو إفطار تركي تقليدي يضم أكثر من 15 صنفاً منها الأجبان والزيتون والعسل والقشطة والبيض والمربيات والسميت وغيرها. إفطارنا يكفي لشخصين." },
-      { q: "ما أوقات تقديم الإفطار؟", a: "يُقدم الإفطار يومياً من الساعة 09:00 صباحاً حتى 01:00 ظهراً. القائمة الكاملة متوفرة من 09:00 صباحاً حتى 02:00 بعد منتصف الليل." },
+      { q: "ما أوقات تقديم الإفطار؟", a: "يُقدم الإفطار يومياً من الساعة 09:00 صباحاً حتى 01:00 ظهراً. القائمة الكاملة متوفرة من 09:00 صباحاً حتى 12:00 منتصف الليل." },
       { q: "هل تتوفر خيارات إفطار نباتية؟", a: "نعم! المنمنم (بيض بالطماطم والفلفل)، الأومليت، وساهاندا يومورتا (بيض مقلي في مقلاة نحاسية) جميعها خيارات نباتية. كما يحتوي إفطار سربمه كهفالتي على العديد من الأصناف النباتية." },
       {
       q: `كيف أصل للمطعم من تقسيم، غلاطة، أو كاراكوي؟`,
@@ -177,7 +177,7 @@ const breakfastTranslations = {
     faq: [
       { q: "Нужна ли бронь на завтрак?", a: "Нет, бронировать столик не обязательно. В нашем спокойном ресторане всегда найдется место, вы можете прийти в любое время." },
       { q: "Что такое Serpme Kahvaltı и на сколько человек?", a: "Serpme Kahvaltı — это традиционный турецкий завтрак с более чем 15 позициями: сыры, оливки, мёд, каймак, яйца, джемы, симит и многое другое. Наш Serpme рассчитан на 2 персоны." },
-      { q: "В какое время подаётся завтрак?", a: "Завтрак подаётся ежедневно с 09:00 до 13:00. Основное меню доступно с 09:00 до 02:00." },
+      { q: "В какое время подаётся завтрак?", a: "Завтрак подаётся ежедневно с 09:00 до 13:00. Основное меню доступно с 09:00 до 00:00." },
       { q: "Есть ли вегетарианские варианты завтрака?", a: "Да! Менемен, Омлет и Саханда Юмурта (яичница на медной сковороде) — вегетарианские. В Serpme Kahvaltı также много вегетарианских позиций." },
       {
       q: `Как добраться из Таксима, Галаты или Каракёя?`,
@@ -279,7 +279,7 @@ const breakfastTranslations = {
     faq: [
       { q: "Faut-il réserver pour le petit-déjeuner ?", a: "Non, aucune réservation n'est nécessaire. Notre restaurant est calme et spacieux, vous pouvez venir quand vous le souhaitez." },
       { q: "Qu'est-ce que le Serpme Kahvaltı et pour combien de personnes ?", a: "Le Serpme Kahvaltı est un petit-déjeuner turc traditionnel avec plus de 15 articles : fromages, olives, miel, kaymak, œufs, confitures, simit et plus. Notre Serpme est servi pour 2 personnes." },
-      { q: "À quelle heure est servi le petit-déjeuner ?", a: "Le petit-déjeuner est servi tous les jours de 09h00 à 13h00. Le menu complet est disponible de 09h00 à 02h00." },
+      { q: "À quelle heure est servi le petit-déjeuner ?", a: "Le petit-déjeuner est servi tous les jours de 09h00 à 13h00. Le menu complet est disponible de 09h00 à 00h00." },
       { q: "Y a-t-il des options végétariennes ?", a: "Oui ! Le Menemen, l'Omelette et le Sahanda Yumurta sont végétariens. Notre Serpme Kahvaltı comprend aussi de nombreux articles végétariens." },
       {
       q: `Comment venir depuis Taksim, Galata ou Karaköy ?`,
@@ -330,7 +330,7 @@ const breakfastTranslations = {
     faq: [
       { q: "Brauche ich eine Reservierung für das Frühstück?", a: "Nein, eine Reservierung ist nicht erforderlich. In unserem ruhigen Restaurant haben wir viel Platz, kommen Sie einfach vorbei." },
       { q: "Was ist Serpme Kahvaltı und für wie viele Personen?", a: "Serpme Kahvaltı ist ein traditionelles türkisches Frühstück mit über 15 Artikeln: Käse, Oliven, Honig, Kaymak, Eier, Marmeladen, Simit und mehr. Unser Serpme wird für 2 Personen serviert." },
-      { q: "Wann wird das Frühstück serviert?", a: "Das Frühstück wird täglich von 09:00 bis 13:00 Uhr serviert. Die Hauptkarte ist von 09:00 bis 02:00 Uhr verfügbar." },
+      { q: "Wann wird das Frühstück serviert?", a: "Das Frühstück wird täglich von 09:00 bis 13:00 Uhr serviert. Die Hauptkarte ist von 09:00 bis 00:00 Uhr verfügbar." },
       { q: "Gibt es vegetarische Frühstücksoptionen?", a: "Ja! Menemen, Omelett und Sahanda Yumurta sind vegetarisch. Unser Serpme Kahvaltı enthält auch viele vegetarische Artikel." },
       {
       q: `Wie komme ich von Taksim, Galata oder Karaköy zum Restaurant?`,
@@ -381,7 +381,7 @@ const breakfastTranslations = {
     faq: [
       { q: "Devo prenotare per la colazione?", a: "No, la prenotazione non è necessaria. Il nostro ristorante è tranquillo e spazioso, siete i benvenuti in qualsiasi momento." },
       { q: "Cos'è il Serpme Kahvaltı e per quante persone?", a: "Il Serpme Kahvaltı è una colazione turca tradizionale con oltre 15 articoli: formaggi, olive, miele, kaymak, uova, marmellate, simit e altro. Il nostro Serpme è servito per 2 persone." },
-      { q: "A che ora viene servita la colazione?", a: "La colazione è servita tutti i giorni dalle 09:00 alle 13:00. Il menu completo è disponibile dalle 09:00 alle 02:00." },
+      { q: "A che ora viene servita la colazione?", a: "La colazione è servita tutti i giorni dalle 09:00 alle 13:00. Il menu completo è disponibile dalle 09:00 alle 00:00." },
       { q: "Ci sono opzioni vegetariane per la colazione?", a: "Sì! Menemen, Omelette e Sahanda Yumurta sono vegetariani. Il nostro Serpme Kahvaltı include anche molti articoli vegetariani." },
       {
       q: `Come arrivo da Taksim, Galata o Karaköy?`,
@@ -432,7 +432,7 @@ const breakfastTranslations = {
     faq: [
       { q: "¿Necesito reservar para el desayuno?", a: "No, no es necesario reservar. Tenemos mucho espacio en nuestro tranquilo restaurante, así que puedes venir cuando quieras." },
       { q: "¿Qué es el Serpme Kahvaltı y para cuántas personas?", a: "El Serpme Kahvaltı es un desayuno turco tradicional con más de 15 artículos: quesos, aceitunas, miel, kaymak, huevos, mermeladas, simit y más. Nuestro Serpme se sirve para 2 personas." },
-      { q: "¿A qué hora se sirve el desayuno?", a: "El desayuno se sirve todos los días de 09:00 a 13:00. El menú completo está disponible de 09:00 a 02:00." },
+      { q: "¿A qué hora se sirve el desayuno?", a: "El desayuno se sirve todos los días de 09:00 a 13:00. El menú completo está disponible de 09:00 a 00:00." },
       { q: "¿Hay opciones vegetarianas para el desayuno?", a: "¡Sí! Menemen, Tortilla y Sahanda Yumurta son vegetarianos. Nuestro Serpme Kahvaltı también incluye muchos artículos vegetarianos." },
       {
       q: `¿Cómo llego desde Taksim, Galata o Karaköy?`,
@@ -483,7 +483,7 @@ const breakfastTranslations = {
     faq: [
       { q: "早餐需要预订吗？", a: "不需要预订！我们的餐厅宽敞安静，随时欢迎您直接光临。" },
       { q: "什么是 Serpme Kahvaltı？供几个人？", a: "Serpme Kahvaltı 是传统土耳其早餐，包含15种以上食品：奶酪、橄榄、蜂蜜、奶油、鸡蛋、果酱、芝麻面包圈等。我们的 Serpme 供2人享用。" },
-      { q: "早餐什么时间供应？", a: "早餐每天09:00至13:00供应。完整菜单09:00至02:00可用。" },
+      { q: "早餐什么时间供应？", a: "早餐每天09:00至13:00供应。完整菜单09:00至00:00可用。" },
       { q: "有素食早餐选择吗？", a: "有！Menemen、煎蛋和 Sahanda Yumurta 都是素食的。我们的 Serpme Kahvaltı 也包含许多素食选项。" },
       {
       q: `如何从塔克西姆、加拉太或卡拉柯伊到达餐厅？`,

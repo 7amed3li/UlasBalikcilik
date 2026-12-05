@@ -20,7 +20,7 @@ export default function SeoStorytelling({ locale = 'en' }) {
       viewDish: "View Dish",
       hospitalityTitle: "A Warm Anatolian Welcome",
       hospitalityText1: "Every guest at Kardeşler Kebap is treated like family. Our commitment goes beyond serving Istanbul's best kebab; it's about providing a traditional dining experience in a cozy, authentic atmosphere.",
-      hospitalityText2: "Whether you are a local artisan from Cihangir or a traveler exploring Beyoğlu, our doors are open until 2:00 AM, offering a safe, vibrant, and unforgettable taste of Turkey.",
+      hospitalityText2: "Whether you are a local artisan from Cihangir or a traveler exploring Beyoğlu, our doors are open until 12:00 AM, offering a safe, vibrant, and unforgettable taste of Turkey.",
       qualityTitle: "100% Halal & Daily Freshness",
       qualityText1: "The secret to our legendary flavor is uncompromised quality. We source our meat daily from trusted local farms, ensuring every cut is 100% Halal and entirely free from freezing or artificial preservatives.",
       qualityText2: "Combined with hand-picked spices from Gaziantep and baked in our traditional stone oven using pure oak wood, every dish is a masterpiece of Anatolian culinary arts."

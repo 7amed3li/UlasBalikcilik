@@ -206,7 +206,7 @@ export default function ReservationModal({ isOpen, onClose }) {
         </div>
 
         <p className="text-center text-[11px] text-[#53636E] mt-4 flex items-center justify-center gap-1">
-          <span>Firuzağa Mah., Cihangir, Beyoğlu • 09:00 - 02:00</span>
+          <span>Firuzağa Mah., Cihangir, Beyoğlu • 09:00 - 00:00</span>
         </p>
       </div>
     </div>

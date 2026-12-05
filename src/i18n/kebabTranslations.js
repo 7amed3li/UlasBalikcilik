@@ -25,7 +25,7 @@ const kebabTranslations = {
     addressLabel: "Address",
     addressText: "Firuzağa Mah. Firuzağa Camii Sok. No:1A, Cihangir, Beyoğlu, Istanbul",
     hoursLabel: "Hours",
-    hoursText: "Open Everyday | 09:00 AM – 02:00 AM",
+    hoursText: "Open Everyday | 09:00 AM – 12:00 AM",
     reservationsLabel: "Reservations",
     reservationsText: "Walk-ins are always welcome."
   },
@@ -55,7 +55,7 @@ const kebabTranslations = {
     addressLabel: "Adres",
     addressText: "Firuzağa Mah. Firuzağa Camii Sok. No:1A, Cihangir, Beyoğlu, İstanbul",
     hoursLabel: "Saatler",
-    hoursText: "Her Gün Açık | 09:00 – 02:00",
+    hoursText: "Her Gün Açık | 09:00 – 00:00",
     reservationsLabel: "Rezervasyon",
     reservationsText: "Rezervasyon gerekmez, her zaman bekleriz."
   },
@@ -85,7 +85,7 @@ const kebabTranslations = {
     addressLabel: "العنوان",
     addressText: "دفتاردار يوكوشو رقم: 1/A، محلة فيروز آغا، جيهانكير، بيوغلو، إسطنبول",
     hoursLabel: "ساعات العمل",
-    hoursText: "مفتوح يومياً | 09:00 صباحاً – 02:00 بعد منتصف الليل",
+    hoursText: "مفتوح يومياً | 09:00 صباحاً – 12:00 منتصف الليل",
     reservationsLabel: "الحجز",
     reservationsText: "نرحب بكم دائماً بدون الحاجة لحجز مسبق."
   },
@@ -115,7 +115,7 @@ const kebabTranslations = {
     addressLabel: "Адрес",
     addressText: "Firuzağa Mah. Firuzağa Camii Sok. No:1A, Джихангир, Стамбул",
     hoursLabel: "Часы работы",
-    hoursText: "Ежедневно | 09:00 – 02:00",
+    hoursText: "Ежедневно | 09:00 – 00:00",
     reservationsLabel: "Бронирование",
     reservationsText: "Бронирование не обязательно, ждем вас всегда."
   },
@@ -175,7 +175,7 @@ const kebabTranslations = {
     addressLabel: "Adresse",
     addressText: "Firuzağa Mah. Firuzağa Camii Sok. No:1A, Cihangir, Istanbul",
     hoursLabel: "Horaires",
-    hoursText: "Ouvert tous les jours | 09h00 – 02h00",
+    hoursText: "Ouvert tous les jours | 09h00 – 00h00",
     reservationsLabel: "Réservations",
     reservationsText: "Sans réservation, vous êtes toujours les bienvenus."
   },
@@ -205,7 +205,7 @@ const kebabTranslations = {
     addressLabel: "Adresse",
     addressText: "Firuzağa Mah. Firuzağa Camii Sok. No:1A, Cihangir, Istanbul",
     hoursLabel: "Öffnungszeiten",
-    hoursText: "Täglich | 09:00 – 02:00",
+    hoursText: "Täglich | 09:00 – 00:00",
     reservationsLabel: "Reservierungen",
     reservationsText: "Kommen Sie einfach vorbei."
   },
@@ -235,7 +235,7 @@ const kebabTranslations = {
     addressLabel: "Indirizzo",
     addressText: "Firuzağa Mah. Firuzağa Camii Sok. No:1A, Cihangir, Istanbul",
     hoursLabel: "Orari",
-    hoursText: "Tutti i giorni | 09:00 – 02:00",
+    hoursText: "Tutti i giorni | 09:00 – 00:00",
     reservationsLabel: "Prenotazioni",
     reservationsText: "Siete sempre i benvenuti senza prenotazione."
   },
@@ -265,7 +265,7 @@ const kebabTranslations = {
     addressLabel: "Dirección",
     addressText: "Firuzağa Mah. Firuzağa Camii Sok. No:1A, Cihangir, Estambul",
     hoursLabel: "Horario",
-    hoursText: "Todos los días | 09:00 – 02:00",
+    hoursText: "Todos los días | 09:00 – 00:00",
     reservationsLabel: "Reservas",
     reservationsText: "Siempre son bienvenidos sin reserva."
   },
@@ -295,7 +295,7 @@ const kebabTranslations = {
     addressLabel: "地址",
     addressText: "Firuzağa Mah. Firuzağa Camii Sok. No:1A, Cihangir, Istanbul",
     hoursLabel: "营业时间",
-    hoursText: "每天营业 | 上午 09:00 – 凌晨 02:00",
+    hoursText: "每天营业 | 上午 09:00 – 凌晨 00:00",
     reservationsLabel: "预订",
     reservationsText: "欢迎随时光临。"
   }

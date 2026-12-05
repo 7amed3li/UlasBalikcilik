@@ -26,8 +26,7 @@ function isCihangirOpenIstanbul() {
     );
     const day = now.getDay(); // 0 = Sunday
     const mins = now.getHours() * 60 + now.getMinutes();
-    // Mon-Sat: 11:00–02:00 (next day), Sun: 13:00–02:00 (next day)
-    if (mins < 120) return true; // 00:00–02:00
+    // Mon-Sat: 11:00–00:00, Sun: 13:00–00:00 (closes at midnight)
     const openMins = day === 0 ? 13 * 60 : 11 * 60;
     return mins >= openMins;
   } catch {
@@ -61,7 +60,7 @@ export default function Footer() {
       ? cihangir.hours[lang]
       : typeof cihangir?.hours?.tr === "string"
       ? cihangir.hours.tr
-      : "Pzt–Cmt: 11:00–02:00 • Pazar: 13:00–02:00";
+      : "Pzt–Cmt: 11:00–00:00 • Pazar: 13:00–00:00";
 
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });

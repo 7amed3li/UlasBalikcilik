@@ -28,7 +28,7 @@ BEHAVIOR RULES:
 MENU:${menuString}
 
 RESTAURANT INFO:
-- Cihangir Branch: Kuloğlu, Liva Sk. No: 15/A, 34433 Beyoğlu/İstanbul (Mon–Sat 11:00–02:00, Sun 13:00–02:00)
+- Cihangir Branch: Kuloğlu, Liva Sk. No: 15/A, 34433 Beyoğlu/İstanbul (Mon–Sat 11:00–00:00, Sun 13:00–00:00)
 - Maslak 1453 Branch: Ağaoğlu Maslak 1453, Maslak Mahallesi, Sarıyer/İstanbul — Phone: 0212 813 57 57
 - Instagram: https://www.instagram.com/ulasbalik/
 `;

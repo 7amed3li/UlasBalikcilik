@@ -423,7 +423,7 @@ function Branches() {
                 Kuloğlu, Liva Sk. No: 15/A, Beyoğlu
               </p>
               <p className="lux-sans mt-2 text-[13px] leading-relaxed tabular-nums" style={{ color: C.soft }}>
-                {h.cihangirHours || "Pzt–Cmt 11:00–02:00, Paz 13:00–02:00"}
+                {h.cihangirHours || "Pzt–Cmt 11:00–00:00, Paz 13:00–00:00"}
               </p>
               <a href={PHONE_CIHANGIR.href} className="lux-serif mt-6 block text-3xl tabular-nums" style={{ color: C.ink }}>{PHONE_CIHANGIR.display}</a>
               <a href={cihMap} target="_blank" rel="noopener noreferrer" className="lux-link lux-sans mt-8 inline-block pb-1 text-[12px] font-semibold uppercase tracking-[0.25em]" style={{ color: C.azure }}>
