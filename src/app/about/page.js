@@ -339,7 +339,7 @@ export default function AboutPage() {
                 </div>
                 <div className="flex items-start gap-2.5">
                   <Clock size={16} className="text-[#0C96DF] shrink-0 mt-0.5" />
-                  <span>{maslak.hoursNote[lang] || maslak.hoursNote.tr}</span>
+                  <span>{maslak.hours[lang] || maslak.hours.tr}</span>
                 </div>
               </div>
             </div>

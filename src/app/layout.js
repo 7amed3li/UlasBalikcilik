@@ -220,7 +220,6 @@ const globalSchemaGraph = {
       ],
       sameAs: [
         "https://www.instagram.com/ulasbalik_restaurant/",
-        "https://www.instagram.com/ulasbalik/",
       ],
     },
     {

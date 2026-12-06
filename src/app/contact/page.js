@@ -171,7 +171,7 @@ export default function ContactPage() {
                       {c.hoursLabel || "Çalışma Saatleri"}
                     </div>
                     <div className="text-xs text-[#53636E]">
-                      {maslak.hoursNote[lang] || maslak.hoursNote.tr}
+                      {maslak.hours[lang] || maslak.hours.tr}
                     </div>
                   </div>
                 </div>
@@ -224,7 +224,7 @@ export default function ContactPage() {
                 <FaInstagram size={20} />
               </div>
               <div>
-                <h2 className="text-base font-black text-[#2E3B44]">@ulasbalik</h2>
+                <h2 className="text-base font-black text-[#2E3B44]">{ULAS_CONFIG.instagramHandle}</h2>
                 <p className="text-xs text-[#53636E] font-medium">
                   Resmi Instagram Hesabımız
                 </p>

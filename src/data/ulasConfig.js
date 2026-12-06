@@ -31,8 +31,8 @@ export const ULAS_CONFIG = {
   },
   logoPath: "/ulas-logo.webp",
   logoJpgPath: "/ulas-logo.webp",
-  instagramUrl: "https://www.instagram.com/ulasbalik/",
-  instagramHandle: "@ulasbalik",
+  instagramUrl: "https://www.instagram.com/ulasbalik_restaurant/",
+  instagramHandle: "@ulasbalik_restaurant",
   branches: {
     cihangir: {
       id: "cihangir",
