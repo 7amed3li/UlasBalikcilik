@@ -7,7 +7,6 @@ import {
   TbMapPin as MapPin,
   TbPhone as Phone,
   TbClock as Clock,
-  TbInfoCircle as AlertCircle,
   TbExternalLink as ExternalLink,
   TbPhoneCall as PhoneCall,
   TbToolsKitchen2 as Utensils,
@@ -89,28 +88,13 @@ export default function ContactPage() {
                   </div>
                 </div>
 
-                {cihangir.phoneHref ? (
-                  <a
-                    href={cihangir.phoneHref}
-                    className="flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-[#0C96DF] text-white font-bold text-sm"
-                  >
-                    <Phone size={16} />
-                    <span>{cihangir.confirmedPhone}</span>
-                  </a>
-                ) : (
-                  <div className="p-3 rounded-xl bg-white border border-dashed border-[#0C96DF] text-xs text-[#53636E] flex items-start gap-2.5">
-                    <AlertCircle size={16} className="text-[#0C96DF] shrink-0 mt-0.5" />
-                    <div>
-                      <strong className="text-[#2E3B44] block mb-0.5">
-                        {lang === "ar"
-                          ? "رقم هاتف جيهانغير بانتظار تأكيد الإدارة:"
-                          : "Cihangir Telefon Numarası Teyit Bekliyor:"}
-                      </strong>
-                      <div>Google Maps &amp; Paket İlanı: 0212 434 25 02</div>
-                      <div>Instagram Bio: 0212 434 23 02</div>
-                    </div>
-                  </div>
-                )}
+                <a
+                  href={cihangir.phoneHref}
+                  className="flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-[#0C96DF] text-white font-bold text-sm"
+                >
+                  <Phone size={16} />
+                  <span>{cihangir.confirmedPhone}</span>
+                </a>
               </div>
             </div>
 
@@ -143,9 +127,6 @@ export default function ContactPage() {
                   <div>
                     <div className="font-bold text-[#2E3B44]">{c.addressLabel || "Adres"}</div>
                     <div className="text-[#53636E]">{maslak.address}</div>
-                    <div className="text-xs text-[#53636E]/80 mt-0.5">
-                      {maslak.addressNote[lang] || maslak.addressNote.tr}
-                    </div>
                   </div>
                 </div>
 
@@ -213,7 +194,7 @@ export default function ContactPage() {
               </h2>
               <p className="text-xs text-[#53636E] leading-relaxed font-medium">
                 {t.phoneReservationNotice ||
-                  "En iyi hizmeti sunabilmek adına rezervasyonları ve paket siparişlerinizi telefon üzerinden kabul etmekteyiz."}
+                  "En iyi hizmeti sunabilmek adına rezervasyonlarınızı rezervasyon formu (WhatsApp) üzerinden ve telefonla kabul etmekteyiz."}
               </p>
             </div>
           </div>

@@ -437,6 +437,9 @@ function Branches() {
               <p className="lux-serif text-6xl tabular-nums" style={{ color: C.ink }}>4.9</p>
               <p className="lux-sans mt-2 text-[11px] uppercase tracking-[0.25em]" style={{ color: C.soft }}>{h.maslakBadge || "Yeni Şube"}</p>
               <p className="lux-sans mt-8 text-[14px] leading-relaxed" style={{ color: C.ink }}>Ağaoğlu Maslak 1453, Sarıyer</p>
+              <p className="lux-sans mt-2 text-[13px] leading-relaxed tabular-nums" style={{ color: C.soft }}>
+                {h.maslakHours || "Her gün 09:00–00:00"}
+              </p>
               <a href={PHONE_MASLAK.href} className="lux-serif mt-6 block text-3xl tabular-nums" style={{ color: C.ink }}>{PHONE_MASLAK.display}</a>
               <a href={masMap} target="_blank" rel="noopener noreferrer" className="lux-link lux-sans mt-8 inline-block pb-1 text-[12px] font-semibold uppercase tracking-[0.25em]" style={{ color: C.azure }}>
                 {h.directions || "Yol Tarifi"}

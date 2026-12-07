@@ -7,7 +7,6 @@ import {
   TbMapPin as MapPin,
   TbPhone as Phone,
   TbClock as Clock,
-  TbInfoCircle as AlertCircle,
   TbToolsKitchen2 as Utensils,
   TbAnchor as Anchor,
   TbShieldCheck as ShieldCheck,
@@ -282,22 +281,12 @@ export default function AboutPage() {
                   <Clock size={16} className="text-[#0C96DF] shrink-0 mt-0.5" />
                   <span>{cihangir.hours[lang] || cihangir.hours.tr}</span>
                 </div>
-                {cihangir.phoneHref ? (
-                  <div className="flex items-center gap-2.5">
-                    <Phone size={16} className="text-[#0C96DF] shrink-0" />
-                    <a href={cihangir.phoneHref} className="font-bold text-[#2E3B44]">
-                      {cihangir.confirmedPhone}
-                    </a>
-                  </div>
-                ) : (
-                  <div className="p-3 rounded-xl bg-white border border-dashed border-[#90C6DF]/40 text-[11px] flex items-start gap-2">
-                    <AlertCircle size={14} className="text-[#0C96DF] shrink-0 mt-0.5" />
-                    <div>
-                      <strong className="text-[#2E3B44] block">Telefon Teyit Bekliyor:</strong>
-                      <span>Google: 0212 434 25 02 • Instagram: 0212 434 23 02</span>
-                    </div>
-                  </div>
-                )}
+                <div className="flex items-center gap-2.5">
+                  <Phone size={16} className="text-[#0C96DF] shrink-0" />
+                  <a href={cihangir.phoneHref} className="font-bold text-[#2E3B44]">
+                    {cihangir.confirmedPhone}
+                  </a>
+                </div>
               </div>
             </div>
           </section>
@@ -323,9 +312,6 @@ export default function AboutPage() {
                   <MapPin size={16} className="text-[#0C96DF] shrink-0 mt-0.5" />
                   <div>
                     <div>{maslak.address}</div>
-                    <div className="text-[11px] text-[#53636E]/80 mt-0.5">
-                      ({maslak.addressNote[lang] || maslak.addressNote.tr})
-                    </div>
                   </div>
                 </div>
                 <div className="flex items-center gap-2.5">

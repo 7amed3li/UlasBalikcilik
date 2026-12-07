@@ -3,15 +3,13 @@
  * Single source of truth for branch addresses, maps, social links, and phone numbers.
  *
  * NOTE ON CIHANGIR PHONE NUMBER:
- * Google Maps & Cihangir delivery post show: 0212 434 25 02
- * Instagram bio shows: 0212 434 23 02
- * Per instructions, `confirmedPhone` for Cihangir is left `null` (not linked as `tel:`)
- * until management confirms which number is active. Once confirmed, set
- * `CIHANGIR_CONFIRMED_PHONE` below (e.g. "+902124342502" or "+902124342302").
+ * The site is standardized on the Google Maps number 0212 434 25 02
+ * (confirmed 2026-12-07). The old Instagram-bio number is retired and
+ * is no longer used anywhere on the site.
  */
 
-export const CIHANGIR_CONFIRMED_PHONE = null; // Set to "+902124342502" or "+902124342302" after confirmation
-export const CIHANGIR_CONFIRMED_PHONE_DISPLAY = null; // Set to "0212 434 25 02" or "0212 434 23 02" after confirmation
+export const CIHANGIR_CONFIRMED_PHONE = "+902124342502";
+export const CIHANGIR_CONFIRMED_PHONE_DISPLAY = "0212 434 25 02";
 
 export const ULAS_CONFIG = {
   brandName: "Ulaş Balıkçılık",
@@ -63,13 +61,9 @@ export const ULAS_CONFIG = {
         "https://maps.google.com/maps?q=41.0329702,28.9823786&z=17&output=embed",
       rating: "4.8",
       reviewsCount: "601",
-      confirmedPhone: CIHANGIR_CONFIRMED_PHONE,
+      confirmedPhone: CIHANGIR_CONFIRMED_PHONE_DISPLAY,
       confirmedPhoneDisplay: CIHANGIR_CONFIRMED_PHONE_DISPLAY,
-      phoneHref: CIHANGIR_CONFIRMED_PHONE ? `tel:${CIHANGIR_CONFIRMED_PHONE}` : null,
-      unconfirmedPhones: {
-        googleAndDelivery: "0212 434 25 02",
-        instagramBio: "0212 434 23 02",
-      },
+      phoneHref: `tel:${CIHANGIR_CONFIRMED_PHONE}`,
       hours: {
         tr: "Pzt–Cmt: 11:00–00:00 • Pazar: 13:00–00:00",
         en: "Mon–Sat: 11:00–00:00 • Sun: 13:00–00:00",
@@ -121,18 +115,6 @@ export const ULAS_CONFIG = {
         zh: "Maslak 1453 分店（新店）",
       },
       address: "Ağaoğlu Maslak 1453, Maslak Mahallesi, Sarıyer/İstanbul",
-      addressNote: {
-        tr: "Tam mağaza/giriş numarası ve Google Maps pini yönetim teyidi bekliyor",
-        en: "Exact unit/entrance number & Google Maps pin pending confirmation",
-        ar: "رقم المحل/المدخل الدقيق ودبوس Google بانتظار تأكيد الإدارة",
-        ru: "Точный номер входа и точка Google Maps ожидают подтверждения",
-        fa: "شماره دقیق واحد/ورودی و لوکیشن گوگل در انتظار تایید مدیریت",
-        fr: "Numéro exact de l'entrée et point Google Maps en attente de confirmation",
-        de: "Genaue Eingangsnummer & Google Maps-Pin warten auf Bestätigung",
-        it: "Numero civico/ingresso esatto e pin Google Maps in attesa di conferma",
-        es: "Número exacto de local/entrada y pin de Google Maps pendientes de confirmación",
-        zh: "具体店铺/入口编号及 Google 地图定位待管理层确认",
-      },
       mapUrl: "https://yandex.com/maps/org/maslak_ulas_balikcilik/80591156850/",
       yandexMapsUrl: "https://yandex.com/maps/org/maslak_ulas_balikcilik/80591156850/",
       googleMapsUrl:

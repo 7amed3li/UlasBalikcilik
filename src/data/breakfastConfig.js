@@ -22,7 +22,7 @@ export const BREAKFAST_HOURS = {
 
 export const RESTAURANT_INFO = {
   name: "Ulaş Balıkçılık — Cihangir & Maslak 1453",
-  phone: null, // Cihangir phone awaiting confirmation (0212 434 25 02 vs 0212 434 23 02)
+  phone: null, // Cihangir phone standardized on the Google Maps number 0212 434 25 02 (see ulasConfig.js)
   phoneDisplay: "0212 813 57 57 (Maslak)",
   address: {
     street: "Kuloğlu, Liva Sk. No: 15/A",
