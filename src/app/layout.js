@@ -305,7 +305,7 @@ export default async function RootLayout({ children }) {
         className="min-h-full flex flex-col bg-[#F4F9FB] text-[#2E3B44] font-[var(--font-jakarta)]"
         suppressHydrationWarning
       >
-        <GoogleTagManager gtmId="GTM-PRHLP84Z" />
+        <GoogleTagManager gtmId="GTM-5F97RSDR" />
 
         <AppProvider>
           <Analytics />
