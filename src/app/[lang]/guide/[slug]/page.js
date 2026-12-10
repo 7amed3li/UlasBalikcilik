@@ -13,7 +13,7 @@ import { ULAS_CONFIG } from "@/data/ulasConfig";
 import { GUIDE_RICH_A } from "@/data/guideRichA";
 import { GUIDE_RICH_B } from "@/data/guideRichB";
 import { GUIDE_RICH_C } from "@/data/guideRichC";
-import { GUIDE_DISHES, SEASONAL_CALENDAR, GUIDE_RICH_UI } from "@/data/guideRichData";
+import { GUIDE_DISHES, SEASONAL_CALENDAR, GUIDE_RICH_UI, FISH_NAMES } from "@/data/guideRichData";
 import { menuData } from "@/data/menuData";
 import { getLivePricesMap } from "@/lib/services/priceService";
 import menuTr from "@/i18n/menu/tr.json";
@@ -219,7 +219,10 @@ export default async function GuidePage({ params }) {
                   {SEASONAL_CALENDAR.map((fish, i) => (
                     <tr key={i} className="border-b border-[#EEF6FA] last:border-0">
                       <td className="px-4 py-2.5 font-semibold">{monthName(i)}</td>
-                      <td className="px-4 py-2.5">{fish.join(", ")}</td>
+                      <td className="px-4 py-2.5">{fish.map((name) => {
+                        const local = FISH_NAMES[name]?.[lang];
+                        return local ? `${local} (${name})` : name;
+                      }).join(", ")}</td>
                     </tr>
                   ))}
                 </tbody>
