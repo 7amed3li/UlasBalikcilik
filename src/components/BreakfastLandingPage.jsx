@@ -215,11 +215,11 @@ export default function BreakfastLandingPage({ locale = "en" }) {
               {t.walkInsWelcome}
             </p>
             <a 
-              href="tel:+902122513696"
+              href="tel:+902124342502"
               className="inline-flex items-center gap-2 px-6 py-3 border border-[#2E3B44]/30 hover:bg-[#2E3B44]/5 text-[#2E3B44] font-bold text-[10px] tracking-[0.2em] uppercase transition-colors mt-2"
             >
               <Phone size={14} />
-              <span>+90 212 251 36 96</span>
+              <span>+90 212 434 25 02</span>
             </a>
           </div>
         </div>

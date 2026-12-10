@@ -60,7 +60,7 @@ export const ULAS_CONFIG = {
       mapEmbedUrl:
         "https://maps.google.com/maps?q=41.0329702,28.9823786&z=17&output=embed",
       rating: "4.8",
-      reviewsCount: "601",
+      reviewsCount: "603",
       confirmedPhone: CIHANGIR_CONFIRMED_PHONE_DISPLAY,
       confirmedPhoneDisplay: CIHANGIR_CONFIRMED_PHONE_DISPLAY,
       phoneHref: `tel:${CIHANGIR_CONFIRMED_PHONE}`,
@@ -122,7 +122,7 @@ export const ULAS_CONFIG = {
       mapEmbedUrl:
         "https://maps.google.com/maps?q=Ula%C5%9F%20Bal%C4%B1k%C3%A7%C4%B1l%C4%B1k%20Maslak%201453%2C%20A%C4%9Fao%C4%9Flu%20Maslak%201453%2C%20Sar%C4%B1yer%2F%C4%B0stanbul&z=16&output=embed",
       rating: "4.9",
-      reviewsCount: "361",
+      reviewsCount: "363",
       confirmedPhone: "0212 813 57 57",
       confirmedPhoneDisplay: "0212 813 57 57",
       phoneHref: "tel:+902128135757",

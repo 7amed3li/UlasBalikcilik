@@ -193,7 +193,7 @@ export default function ChatWidget() {
       console.error("Chat Error:", error);
       setMessages(prev => [...prev, { 
         role: "model", 
-        text: "Sorry, I'm having trouble connecting. Please reach out via WhatsApp: wa.me/902122513696" 
+        text: "Sorry, I'm having trouble connecting. Please reach out via WhatsApp: wa.me/905324527430"
       }]);
     } finally {
       setIsLoading(false);
@@ -245,7 +245,7 @@ export default function ChatWidget() {
 
         {/* WhatsApp Fallback Link */}
         <div className="px-4 py-2 bg-[#F4F9FB] text-xs text-center border-b border-[#90C6DF]/10 text-[#53636E]">
-          <a href="https://wa.me/902122513696" target="_blank" rel="noopener noreferrer" className="hover:text-[#2E3B44] transition-colors underline decoration-[#0C96DF]/50 underline-offset-2 font-medium">
+          <a href="https://wa.me/905324527430" target="_blank" rel="noopener noreferrer" className="hover:text-[#2E3B44] transition-colors underline decoration-[#0C96DF]/50 underline-offset-2 font-medium">
             {strings.contact}
           </a>
         </div>

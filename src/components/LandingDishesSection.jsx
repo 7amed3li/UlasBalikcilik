@@ -648,7 +648,7 @@ export default function LandingDishesSection({ currentLocale = "ar" }) {
     return getLivePrice(menuItem);
   };
 
-  const phoneOrderLink = "tel:+902122513696";
+  const phoneOrderLink = "tel:+902124342502";
 
   return (
     <section className="py-14 sm:py-20 bg-[#F4F9FB] border-y border-[#90C6DF]/20 px-4 sm:px-6 lg:px-8">
