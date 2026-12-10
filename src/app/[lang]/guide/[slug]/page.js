@@ -3,6 +3,12 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { GUIDE_CONTENT, GUIDE_IMAGES, GUIDE_UI } from "@/data/guideContent";
 import { GUIDE_LABELS, GUIDE_SLUGS } from "@/data/guideLinks";
+import {
+  CIHANGIR_BRANCH_PHOTO,
+  CIHANGIR_BRANCH_PHOTO_ALT,
+  MASLAK_BRANCH_PHOTO,
+  MASLAK_BRANCH_PHOTO_ALT,
+} from "@/data/branchPhotos";
 import { ULAS_CONFIG } from "@/data/ulasConfig";
 import { GUIDE_RICH_A } from "@/data/guideRichA";
 import { GUIDE_RICH_B } from "@/data/guideRichB";
@@ -63,7 +69,7 @@ function restaurantSchema(branch, lang) {
     telephone: branch.confirmedPhoneDisplay,
     servesCuisine: ["Seafood", "Turkish"],
     priceRange: "$$",
-    image: `${siteUrl}${isCihangir ? "/images/ulas-cihangir-branch.webp" : "/images/ulas-maslak-branch.webp"}`,
+    image: `${siteUrl}${isCihangir ? CIHANGIR_BRANCH_PHOTO : MASLAK_BRANCH_PHOTO}`,
     address: {
       "@type": "PostalAddress",
       streetAddress: branch.address,
@@ -118,6 +124,14 @@ export default async function GuidePage({ params }) {
   const monthName = (i) => new Intl.DateTimeFormat(INTL_LOCALE[lang] || "en-GB", { month: "long" }).format(new Date(2026, i, 1));
   const ui = GUIDE_UI[lang] || GUIDE_UI.en;
   const images = GUIDE_IMAGES[slug];
+  const imageAlt = (src, fallback) =>
+    src === CIHANGIR_BRANCH_PHOTO
+      ? CIHANGIR_BRANCH_PHOTO_ALT[lang] || CIHANGIR_BRANCH_PHOTO_ALT.en
+      : src === MASLAK_BRANCH_PHOTO
+      ? MASLAK_BRANCH_PHOTO_ALT[lang] || MASLAK_BRANCH_PHOTO_ALT.en
+      : fallback;
+  const imageClass = (src) =>
+    src === CIHANGIR_BRANCH_PHOTO ? "object-cover object-[center_22%]" : "object-cover";
   const isRTL = lang === "ar" || lang === "fa";
   const prefix = `/${lang}`;
   const cihangir = ULAS_CONFIG.branches.cihangir;
@@ -147,7 +161,7 @@ export default async function GuidePage({ params }) {
         <p className="mt-5 text-base leading-8 sm:text-lg">{content.intro}</p>
 
         <div className="relative mt-8 aspect-[16/9] overflow-hidden rounded-2xl">
-          <Image src={images[0]} alt={content.h1} fill className="object-cover" priority sizes="(max-width: 896px) 100vw, 896px" />
+          <Image src={images[0]} alt={imageAlt(images[0], content.h1)} fill className={imageClass(images[0])} priority sizes="(max-width: 896px) 100vw, 896px" />
         </div>
 
         {content.sections.map(([heading, body], i) => (
@@ -156,7 +170,7 @@ export default async function GuidePage({ params }) {
             <p className="mt-3 leading-8">{body}</p>
             {images[i + 1] ? (
               <div className="relative mt-6 aspect-[16/9] overflow-hidden rounded-2xl">
-                <Image src={images[i + 1]} alt={heading} fill className="object-cover" sizes="(max-width: 896px) 100vw, 896px" />
+                <Image src={images[i + 1]} alt={imageAlt(images[i + 1], heading)} fill className={imageClass(images[i + 1])} sizes="(max-width: 896px) 100vw, 896px" />
               </div>
             ) : null}
           </section>

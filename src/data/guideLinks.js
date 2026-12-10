@@ -10,6 +10,19 @@ export const GUIDE_SLUGS = [
   "fish-restaurant-reservation",
 ];
 
+export const GUIDE_HEADING = {
+  tr: "Balık Restoranı Rehberleri",
+  en: "Fish Restaurant Guides",
+  ar: "أدلة مطعم السمك",
+  ru: "Гиды по рыбному ресторану",
+  fa: "راهنمای رستوران ماهی",
+  fr: "Guides du restaurant de poisson",
+  de: "Fischrestaurant-Ratgeber",
+  it: "Guide al ristorante di pesce",
+  es: "Guías del restaurante de pescado",
+  zh: "海鲜餐厅指南",
+};
+
 export const GUIDE_LABELS = {
   "best-fish-restaurant-istanbul": {
     tr: "İstanbul'da En İyi Balık Restoranı",

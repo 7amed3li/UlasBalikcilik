@@ -7,6 +7,7 @@ import { ULAS_CONFIG } from "@/data/ulasConfig";
 import { menuData } from "@/data/menuData";
 import { useAppContext } from "@/context/AppContext";
 import ReservationModal from "@/components/ReservationModal";
+import { CIHANGIR_BRANCH_PHOTO, CIHANGIR_BRANCH_PHOTO_ALT } from "@/data/branchPhotos";
 
 /* Palette — logo hue line, 60-30-10 */
 const C = {
@@ -403,7 +404,7 @@ function Meze() {
 }
 
 function Branches() {
-  const { t } = useAppContext();
+  const { t, lang } = useAppContext();
   const h = t.home || {};
   const cihMap = ULAS_CONFIG?.branches?.cihangir?.googleMapsUrl || ULAS_CONFIG?.branches?.cihangir?.mapUrl;
   const masMap = ULAS_CONFIG?.branches?.maslak?.mapUrl;
@@ -416,6 +417,15 @@ function Branches() {
         </div>
         <div className="grid gap-10 md:grid-cols-12">
           <div className="md:col-span-7">
+            <div className="relative aspect-[16/10] overflow-hidden">
+              <Image
+                src={CIHANGIR_BRANCH_PHOTO}
+                alt={CIHANGIR_BRANCH_PHOTO_ALT[lang] || CIHANGIR_BRANCH_PHOTO_ALT.en}
+                fill
+                sizes="(max-width: 768px) 100vw, 720px"
+                className="object-cover object-[center_22%]"
+              />
+            </div>
             <div style={{ background: C.tint1 }} className="p-10 sm:p-14">
               <p className="lux-sans mb-6 text-[11px] font-semibold uppercase tracking-[0.22em]" style={{ color: C.soft }}>Cihangir</p>
               <p className="lux-serif text-6xl tabular-nums" style={{ color: C.ink }}>4.8</p>

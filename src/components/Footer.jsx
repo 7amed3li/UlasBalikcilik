@@ -18,7 +18,7 @@ import { FaStar, FaInstagram } from "react-icons/fa6";
 import RestaurantMap from "./RestaurantMap";
 import ReservationModal from "./ReservationModal";
 import { ULAS_CONFIG } from "../data/ulasConfig";
-import { GUIDE_LABELS, GUIDE_SLUGS } from "../data/guideLinks";
+import { GUIDE_HEADING, GUIDE_LABELS, GUIDE_SLUGS } from "../data/guideLinks";
 
 function isCihangirOpenIstanbul() {
   try {
@@ -332,20 +332,32 @@ export default function Footer() {
                     <span>{fc.contact || "Şubeler & İletişim"}</span>
                   </Link>
                 </li>
-                {GUIDE_SLUGS.map((slug) => (
-                  <li key={slug}>
-                    <Link
-                      href={`/${lang}/guide/${slug}`}
-                      className="text-[#D6EBF5]/85 hover:text-white transition-colors inline-flex items-center gap-1.5 min-h-[40px]"
-                    >
-                      <ArrowIcon size={13} className="text-[#0C96DF]" />
-                      <span>{GUIDE_LABELS[slug][lang] || GUIDE_LABELS[slug].en}</span>
-                    </Link>
-                  </li>
-                ))}
               </ul>
             </div>
           </div>
+
+          {/* Guides: always visible, readable size, own section */}
+          <nav
+            aria-label={GUIDE_HEADING[lang] || GUIDE_HEADING.en}
+            className="py-10 border-b border-white/10 text-start"
+          >
+            <h3 className="text-base sm:text-lg font-bold text-white mb-5">
+              {GUIDE_HEADING[lang] || GUIDE_HEADING.en}
+            </h3>
+            <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-1">
+              {GUIDE_SLUGS.map((slug) => (
+                <li key={slug}>
+                  <Link
+                    href={`/${lang}/guide/${slug}`}
+                    className="text-[15px] leading-snug text-[#D6EBF5] hover:text-white underline decoration-[#0C96DF]/60 underline-offset-4 hover:decoration-white transition-colors inline-flex items-center gap-2 min-h-[44px] py-1"
+                  >
+                    <ArrowIcon size={15} className="text-[#0C96DF] shrink-0" />
+                    <span>{GUIDE_LABELS[slug][lang] || GUIDE_LABELS[slug].en}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
 
           {/* Interactive Map Strip */}
           <div className="py-8 border-b border-white/10">

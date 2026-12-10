@@ -18,13 +18,13 @@ export const GUIDE_UI = {
 };
 
 export const GUIDE_IMAGES = {
-  "best-fish-restaurant-istanbul": ["/images/ulas-cihangir-branch.webp", "/images/ulas_photos/BA07-levrek-izgara.webp", "/images/ulas-maslak-branch.webp"],
-  "cihangir-fish-restaurant": ["/images/ulas-cihangir-branch.webp", "/images/ulas_photos/KL20-hamsi-tava.webp", "/images/ulas_photos/KL38-balik-corbasi.webp"],
+  "best-fish-restaurant-istanbul": ["/images/ulas-cihangir-branch-evening.webp", "/images/ulas_photos/BA07-levrek-izgara.webp", "/images/ulas-maslak-branch.webp"],
+  "cihangir-fish-restaurant": ["/images/ulas-cihangir-branch-evening.webp", "/images/ulas_photos/KL20-hamsi-tava.webp", "/images/ulas_photos/KL38-balik-corbasi.webp"],
   "maslak-fish-restaurant": ["/images/ulas-maslak-branch.webp", "/images/ulas_photos/KL17-cipura-izgara.webp", "/images/ulas_photos/KL32-kalamar-tava.webp"],
-  "alcohol-free-family-fish-restaurant": ["/images/ulas-maslak-branch.webp", "/images/ulas-cihangir-branch.webp", "/images/ulas_photos/KL30-midye-dolma.webp"],
+  "alcohol-free-family-fish-restaurant": ["/images/ulas-maslak-branch.webp", "/images/ulas-cihangir-branch-evening.webp", "/images/ulas_photos/KL30-midye-dolma.webp"],
   "seasonal-fish-istanbul": ["/images/ulas_photos/KL20-hamsi-tava.webp", "/images/ulas_photos/BA07-levrek-izgara.webp", "/images/ulas_photos/KL16-karides-sis.webp"],
   "fish-menu-and-prices": ["/images/ulas_photos/KL17-cipura-izgara.webp", "/images/ulas_photos/KL27-jumbo-karides.webp", "/images/ulas_photos/KL38-balik-corbasi.webp"],
-  "fish-restaurant-reservation": ["/images/ulas-cihangir-branch.webp", "/images/ulas-maslak-branch.webp", "/images/ulas_photos/KL32-kalamar-tava.webp"],
+  "fish-restaurant-reservation": ["/images/ulas-cihangir-branch-evening.webp", "/images/ulas-maslak-branch.webp", "/images/ulas_photos/KL32-kalamar-tava.webp"],
 };
 
 export const GUIDE_CONTENT = {

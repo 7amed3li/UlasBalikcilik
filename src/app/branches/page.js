@@ -16,14 +16,22 @@ import { useAppContext } from "@/context/AppContext";
 import RestaurantMap from "@/components/RestaurantMap";
 import ReservationModal from "@/components/ReservationModal";
 import { ULAS_CONFIG } from "@/data/ulasConfig";
+import {
+  CIHANGIR_BRANCH_PHOTO,
+  CIHANGIR_BRANCH_PHOTO_ALT,
+  MASLAK_BRANCH_PHOTO,
+  MASLAK_BRANCH_PHOTO_ALT,
+} from "@/data/branchPhotos";
 
 const BRANCH_VISUALS = {
   cihangir: {
-    photo: "/images/ulas-cihangir-branch.webp",
+    photo: CIHANGIR_BRANCH_PHOTO,
+    alt: CIHANGIR_BRANCH_PHOTO_ALT,
     storyIcon: Anchor,
   },
   maslak: {
-    photo: "/images/ulas-maslak-branch.webp",
+    photo: MASLAK_BRANCH_PHOTO,
+    alt: MASLAK_BRANCH_PHOTO_ALT,
     storyIcon: Building,
   },
 };
@@ -41,10 +49,10 @@ function BranchSection({ branchId, bp, lang, directionsLabel, onReserve }) {
         <div className="relative w-full aspect-[16/10] sm:aspect-[16/6]">
           <Image
             src={visual.photo}
-            alt={cfg.name[lang] || cfg.name.tr}
+            alt={visual.alt[lang] || visual.alt.en}
             fill
             sizes="(max-width: 768px) 100vw, 1152px"
-            className="object-cover"
+            className={`object-cover ${branchId === "cihangir" ? "object-[center_22%]" : ""}`}
           />
           <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#06384E]/85 to-transparent px-5 sm:px-8 pt-14 pb-4">
             <h3
