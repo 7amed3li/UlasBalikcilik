@@ -60,8 +60,12 @@ function saveRatesToStorage(rates, source, lastUpdated) {
   }
 }
 
-export function AppProvider({ children }) {
-  const [lang, setLang] = useState("tr");
+export function AppProvider({ children, initialLang = "tr" }) {
+  const [lang, setLang] = useState(
+    ["tr", "en", "ar", "ru", "fa", "fr", "de", "it", "es", "zh"].includes(initialLang)
+      ? initialLang
+      : "tr"
+  );
   const [currency, setCurrency] = useState("TRY");
   const [exchangeRates, setExchangeRates] = useState(HARDCODED_FALLBACK);
   const [ratesSource, setRatesSource] = useState("fallback");

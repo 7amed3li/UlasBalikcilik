@@ -307,7 +307,7 @@ export default async function RootLayout({ children }) {
       >
         <GoogleTagManager gtmId="GTM-5F97RSDR" />
 
-        <AppProvider>
+        <AppProvider initialLang={locale}>
           <Analytics />
           <SiteChrome>{children}</SiteChrome>
         </AppProvider>
