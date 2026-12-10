@@ -109,7 +109,7 @@
     "addressLabel": "Adres",
     "phoneLabel": "Sipariş Hattı",
     "hoursLabel": "Çalışma Saatleri",
-    "hours": "Cihangir: Pzt–Cmt 11:00–00:00, Paz 13:00–00:00 (Maslak saatleri teyit bekliyor)",
+    "hours": "Cihangir: Pzt–Cmt 11:00–00:00, Paz 13:00–00:00; Maslak her gün 09:00–00:00",
     "whatsapp": "Telefonla Sipariş",
     "directions": "Yol Tarifi Al",
     "findUs": "Bizi Bulun"
@@ -245,5 +245,21 @@
     "storyMaslak": "Ailemiz büyüyünce ikinci evimizi Sarıyer'deki Ağaoğlu Maslak 1453'te açtık. Kural aynı: her gün taze balık, aynı menü, aynı özen. Maslak 1453 şubemizde de Cihangir'deki sofranın lezzetini bulursunuz.",
     "reserve": "Rezervasyon Yap",
     "googleReviews": "Google yorumu"
+  },
+  "aria": {
+      "decreaseQuantity": "Adedi azalt",
+      "increaseQuantity": "Adedi artır",
+      "closeWindow": "Pencereyi kapat",
+      "viewFullscreen": "Görseli tam ekranda görüntüle",
+      "closeFullscreen": "Tam ekranı kapat",
+      "copyDishLink": "Yemeğin bağlantısını kopyala",
+      "clearSearch": "Aramayı temizle",
+      "navigationMenu": "Gezinme menüsü",
+      "closeBasket": "Sepeti kapat",
+      "backToTop": "Yukarı çık",
+      "instagram": "Ulaş Balıkçılık Instagram hesabı",
+      "currentCurrency": "Geçerli para birimi: {value}",
+      "selectedLanguage": "Seçili dil: {language}",
+      "mapLocation": "Google Haritalar: Ulaş Balıkçılık {branch}"
   }
 }

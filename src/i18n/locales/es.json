@@ -110,7 +110,7 @@
     "addressLabel": "Dirección",
     "phoneLabel": "Línea de Pedidos",
     "hoursLabel": "Horario",
-    "hours": "Cihangir: Mon–Sat 11:00–00:00, Sun 13:00–00:00 (Maslak hours pending confirmation)",
+    "hours": "Cihangir: lun–sáb 11:00–00:00, dom 13:00–00:00; Maslak todos los días 09:00–00:00",
     "whatsapp": "Pedido telefónico",
     "directions": "Obtener Direcciones",
     "findUs": "Encuéntranos"
@@ -245,5 +245,21 @@
     "storyMaslak": "Cuando la familia creció, abrimos nuestra segunda casa en Ağaoğlu Maslak 1453, en Sarıyer. La regla es la misma: pescado fresco cada día, el mismo menú, el mismo cuidado. En Maslak 1453 encontrará los mismos sabores que en la mesa de Cihangir.",
     "reserve": "Reservar una mesa",
     "googleReviews": "reseñas de Google"
+  },
+  "aria": {
+      "decreaseQuantity": "Reducir cantidad",
+      "increaseQuantity": "Aumentar cantidad",
+      "closeWindow": "Cerrar ventana",
+      "viewFullscreen": "Ver imagen en pantalla completa",
+      "closeFullscreen": "Cerrar pantalla completa",
+      "copyDishLink": "Copiar enlace del plato",
+      "clearSearch": "Borrar búsqueda",
+      "navigationMenu": "Menú de navegación",
+      "closeBasket": "Cerrar cesta",
+      "backToTop": "Volver arriba",
+      "instagram": "Ulaş Balıkçılık en Instagram",
+      "currentCurrency": "Moneda actual: {value}",
+      "selectedLanguage": "Idioma seleccionado: {language}",
+      "mapLocation": "Google Maps: Ulaş Balıkçılık {branch}"
   }
 }

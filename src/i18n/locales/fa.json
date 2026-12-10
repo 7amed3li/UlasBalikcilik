@@ -97,7 +97,7 @@
     "addressLabel": "آدرس",
     "phoneLabel": "تلفن تماس و سفارش",
     "hoursLabel": "ساعات کاری",
-    "hours": "Cihangir: Mon–Sat 11:00–00:00, Sun 13:00–00:00 (Maslak hours pending confirmation)",
+    "hours": "جیهانگیر: دوشنبه تا شنبه 11:00–00:00، یکشنبه 13:00–00:00؛ مسلک هر روز 09:00–00:00",
     "whatsapp": "سفارش تلفنی",
     "directions": "مسیریابی روی نقشه",
     "findUs": "ما را پیدا کنید"
@@ -245,5 +245,21 @@
     "storyMaslak": "وقتی خانواده ما بزرگ‌تر شد، خانه دوممان را در آغاوغلو مسلک ۱۴۵۳ در ساری‌یر باز کردیم. قاعده همان است: ماهی تازه هر روز، همان منو، همان دقت. در شعبه مسلک ۱۴۵۳ همان طعم سفره جهانگیر را خواهید یافت.",
     "reserve": "رزرو میز",
     "googleReviews": "نظر در گوگل"
+  },
+  "aria": {
+      "decreaseQuantity": "کاهش تعداد",
+      "increaseQuantity": "افزایش تعداد",
+      "closeWindow": "بستن پنجره",
+      "viewFullscreen": "مشاهده تصویر در تمام صفحه",
+      "closeFullscreen": "بستن تمام صفحه",
+      "copyDishLink": "کپی پیوند غذا",
+      "clearSearch": "پاک کردن جستجو",
+      "navigationMenu": "منوی پیمایش",
+      "closeBasket": "بستن سبد",
+      "backToTop": "بازگشت به بالا",
+      "instagram": "اینستاگرام اولاش بالیکچیلیک",
+      "currentCurrency": "ارز فعلی: {value}",
+      "selectedLanguage": "زبان انتخاب‌شده: {language}",
+      "mapLocation": "نقشه‌های گوگل: اولاش بالیکچیلیک {branch}"
   }
 }

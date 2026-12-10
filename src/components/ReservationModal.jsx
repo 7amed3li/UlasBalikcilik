@@ -224,7 +224,7 @@ export default function ReservationModal({ isOpen, onClose, initialBranch = "cih
         <button
           onClick={onClose}
           className="absolute top-4 end-4 w-9 h-9 rounded-md bg-[#E7F3F9] border border-[#90C6DF]/20 flex items-center justify-center text-[#2E3B44] hover:text-[#0C96DF] transition-colors"
-          aria-label="Close"
+          aria-label={appT?.close || "Kapat"}
         >
           <X size={18} />
         </button>

@@ -84,7 +84,7 @@ export default function Footer() {
               <button
                 type="button"
                 onClick={scrollToTop}
-                aria-label="Back to top"
+                aria-label={t?.aria?.backToTop || "Yukarı çık"}
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-white/15 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#D6EBF5]/80 hover:border-[#0C96DF] hover:text-white transition-colors duration-300 cursor-pointer shrink-0"
               >
                 <ArrowUp size={12} />
@@ -146,7 +146,7 @@ export default function Footer() {
                 href="https://www.instagram.com/ulasbalik_restaurant/"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Ulaş Balık Instagram"
+                aria-label={t?.aria?.instagram || "Ulaş Balıkçılık Instagram hesabı"}
                 className="lux-link inline-flex items-center gap-2 min-h-[40px] text-xs font-semibold text-[#0C96DF] hover:text-[#D6EBF5] transition-colors"
               >
                 <FaInstagram size={15} />

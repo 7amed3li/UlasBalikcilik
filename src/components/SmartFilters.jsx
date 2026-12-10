@@ -96,7 +96,7 @@ export default function SmartFilters({
               type="button"
               onClick={() => setSearchQuery("")}
               className="absolute end-2.5 top-1/2 -translate-y-1/2 text-[#53636E] hover:text-[#2E3B44] cursor-pointer"
-              aria-label="Clear search"
+              aria-label={t?.aria?.clearSearch || "Aramayı temizle"}
             >
               <TbX size={14} />
             </button>

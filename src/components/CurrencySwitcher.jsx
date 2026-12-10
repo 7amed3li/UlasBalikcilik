@@ -15,7 +15,7 @@ import SaudiRiyalIcon from "./SaudiRiyalIcon";
 export { SaudiRiyalIcon };
 
 export default function CurrencySwitcher() {
-  const { currency, changeCurrency } = useAppContext();
+  const { currency, changeCurrency, t } = useAppContext();
   const [isOpen, setIsOpen] = useState(false);
   const dropdownRef = useRef(null);
 
@@ -46,7 +46,7 @@ export default function CurrencySwitcher() {
     <div className="relative" ref={dropdownRef}>
       <button
         onClick={() => setIsOpen(!isOpen)}
-        aria-label={`Current Currency: ${currency}`}
+        aria-label={(t?.aria?.currentCurrency || "Geçerli para birimi: {value}").replace("{value}", currency)}
         className={`flex items-center gap-1.5 px-2.5 sm:px-3.5 py-1.5 rounded-xl border transition-colors h-9 sm:h-10 text-xs font-bold cursor-pointer ${
           isOpen
             ? "bg-white border-white text-[#0C96DF]"

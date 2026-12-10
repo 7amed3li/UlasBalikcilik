@@ -19,7 +19,7 @@ const languagesConfig = [
 ];
 
 export default function LanguageSwitcher() {
-  const { lang, changeLang } = useAppContext();
+  const { lang, changeLang, t } = useAppContext();
   const [isOpen, setIsOpen] = useState(false);
   const dropdownRef = useRef(null);
   const pathname = usePathname();
@@ -81,7 +81,7 @@ export default function LanguageSwitcher() {
     <div className="relative" ref={dropdownRef}>
       <button
         onClick={() => setIsOpen(!isOpen)}
-        aria-label={`Selected Language: ${currentLangObj.name}`}
+        aria-label={(t?.aria?.selectedLanguage || "Seçili dil: {language}").replace("{language}", currentLangObj.name)}
         className={`flex items-center gap-1.5 px-2.5 sm:px-3.5 py-1.5 rounded-xl border transition-colors h-9 sm:h-10 text-xs font-bold cursor-pointer ${
           isOpen
             ? "bg-white border-white text-[#0C96DF]"

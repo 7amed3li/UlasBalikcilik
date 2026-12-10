@@ -168,7 +168,7 @@ export default function Header() {
                     ? "bg-white border-white text-[#0C96DF]"
                     : "bg-white/15 border-white/35 text-white hover:bg-white/25"
                 }`}
-                aria-label="Menu"
+                aria-label={t?.aria?.navigationMenu || "Gezinme menüsü"}
               >
                 <List size={20} weight="bold" />
               </button>

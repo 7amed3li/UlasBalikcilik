@@ -33,7 +33,7 @@ export default function RestaurantMap({
   showDirectionsButton = false,
   branch = "cihangir",
 }) {
-  const { lang, language } = useAppContext();
+  const { lang, language, t } = useAppContext();
   const currentLang = lang || language || "tr";
   const [isMapVisible, setIsMapVisible] = useState(false);
   const [iframeFailed, setIframeFailed] = useState(false);
@@ -185,7 +185,7 @@ export default function RestaurantMap({
           target="_blank"
           rel="noopener noreferrer"
           className="absolute inset-0 z-20 cursor-pointer"
-          aria-label={`Google Maps: Ulaş Balıkçılık ${meta.short}`}
+          aria-label={(t?.aria?.mapLocation || "Google Haritalar: Ulaş Balıkçılık {branch}").replace("{branch}", meta.short)}
         />
       </div>
 

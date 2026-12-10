@@ -97,7 +97,7 @@
     "addressLabel": "Адрес",
     "phoneLabel": "Линия заказов",
     "hoursLabel": "Часы работы",
-    "hours": "Cihangir: Mon–Sat 11:00–00:00, Sun 13:00–00:00 (Maslak hours pending confirmation)",
+    "hours": "Джихангир: пн–сб 11:00–00:00, вс 13:00–00:00; Маслак ежедневно 09:00–00:00",
     "whatsapp": "Заказ по телефону",
     "directions": "Проложить маршрут",
     "findUs": "Как нас найти"
@@ -245,5 +245,21 @@
     "storyMaslak": "Когда наша семья выросла, мы открыли второй дом в Ağaoğlu Maslak 1453 в Сарыере. Правило то же: свежая рыба каждый день, то же меню, та же забота. В Маслак 1453 вы найдёте те же вкусы, что и за столом в Джихангире.",
     "reserve": "Забронировать стол",
     "googleReviews": "отзывов в Google"
+  },
+  "aria": {
+      "decreaseQuantity": "Уменьшить количество",
+      "increaseQuantity": "Увеличить количество",
+      "closeWindow": "Закрыть окно",
+      "viewFullscreen": "Открыть изображение на весь экран",
+      "closeFullscreen": "Закрыть полноэкранный просмотр",
+      "copyDishLink": "Скопировать ссылку на блюдо",
+      "clearSearch": "Очистить поиск",
+      "navigationMenu": "Меню навигации",
+      "closeBasket": "Закрыть корзину",
+      "backToTop": "Наверх",
+      "instagram": "Ulaş Balıkçılık в Instagram",
+      "currentCurrency": "Текущая валюта: {value}",
+      "selectedLanguage": "Выбранный язык: {language}",
+      "mapLocation": "Google Карты: Ulaş Balıkçılık {branch}"
   }
 }

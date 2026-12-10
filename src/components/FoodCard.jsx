@@ -35,7 +35,7 @@ function CartCounter({ item, compact = false }) {
     return (
       <button
         onClick={handleAdd}
-        aria-label="Add to list"
+        aria-label={t?.addToCart || "Listeme Ekle"}
         className={`flex items-center justify-center gap-1.5 rounded-xl bg-[#0C96DF] text-white hover:bg-[#104760] active:scale-95 transition-all shadow-sm cursor-pointer ${compact ? "w-9 h-9" : "px-5 py-2.5 w-full max-w-[220px] font-bold text-sm"
           }`}
       >
@@ -52,7 +52,7 @@ function CartCounter({ item, compact = false }) {
     >
       <button
         onClick={handleRemove}
-        aria-label="Decrease quantity"
+        aria-label={t?.aria?.decreaseQuantity || "Adedi azalt"}
         className="w-7 h-7 flex items-center justify-center rounded-lg bg-white text-[#2E3B44] hover:text-[#0C96DF] transition-colors shadow-2xs cursor-pointer"
       >
         <Minus size={13} weight="bold" />
@@ -62,7 +62,7 @@ function CartCounter({ item, compact = false }) {
       </span>
       <button
         onClick={handleAdd}
-        aria-label="Increase quantity"
+        aria-label={t?.aria?.increaseQuantity || "Adedi artır"}
         className="w-7 h-7 flex items-center justify-center rounded-lg bg-[#0C96DF] text-white hover:bg-[#104760] transition-colors shadow-2xs cursor-pointer"
       >
         <Plus size={13} weight="bold" />
@@ -273,7 +273,7 @@ export default function FoodCard({ item, categoryId = "izgaralar", isVertical = 
               <div className="absolute top-3.5 end-3.5 z-50 flex items-center gap-2">
                 <button
                   onClick={handleCopyLink}
-                  aria-label="Copy link to dish"
+                  aria-label={t?.aria?.copyDishLink || "Yemeğin bağlantısını kopyala"}
                   className="w-9 h-9 flex items-center justify-center rounded-xl bg-white/90 text-[#2E3B44] hover:text-[#0C96DF] transition-all border border-[#D6EBF5] shadow-xs cursor-pointer"
                 >
                   {isCopied ? (
@@ -285,7 +285,7 @@ export default function FoodCard({ item, categoryId = "izgaralar", isVertical = 
 
                 <button
                   onClick={() => setIsModalOpen(false)}
-                  aria-label="Close modal"
+                  aria-label={t?.aria?.closeWindow || "Pencereyi kapat"}
                   className="w-9 h-9 flex items-center justify-center rounded-xl bg-white/90 text-[#2E3B44] hover:text-[#0C96DF] transition-all border border-[#D6EBF5] shadow-xs cursor-pointer"
                 >
                   <X size={18} weight="bold" />
@@ -304,7 +304,7 @@ export default function FoodCard({ item, categoryId = "izgaralar", isVertical = 
                   />
                   <button
                     onClick={() => setIsFullscreenImage(true)}
-                    aria-label="View fullscreen image"
+                    aria-label={t?.aria?.viewFullscreen || "Görseli tam ekranda görüntüle"}
                     className="absolute bottom-3 end-3 z-20 w-9 h-9 flex items-center justify-center rounded-xl bg-[#06384E] text-white hover:bg-[#0C96DF] transition-colors shadow-md cursor-pointer"
                   >
                     <MagnifyingGlassPlus size={16} weight="bold" />
@@ -365,7 +365,7 @@ export default function FoodCard({ item, categoryId = "izgaralar", isVertical = 
 
                 <button
                   onClick={() => setIsModalOpen(false)}
-                  aria-label="Close modal"
+                  aria-label={t?.aria?.closeWindow || "Pencereyi kapat"}
                   className="mt-1 w-full py-2.5 rounded-xl bg-white text-[#2E3B44] font-bold hover:bg-[#06384E] hover:text-white transition-colors border border-[#D6EBF5] text-xs uppercase tracking-wider cursor-pointer"
                 >
                   {t.close || "Kapat"}
@@ -387,7 +387,7 @@ export default function FoodCard({ item, categoryId = "izgaralar", isVertical = 
           >
             <button
               onClick={() => setIsFullscreenImage(false)}
-              aria-label="Close fullscreen image"
+              aria-label={t?.aria?.closeFullscreen || "Tam ekranı kapat"}
               className="absolute top-6 end-6 z-[9999999] w-12 h-12 flex items-center justify-center rounded-full bg-white text-[#2E3B44] hover:bg-[#0C96DF] hover:text-white transition-all shadow-lg cursor-pointer"
             >
               <X size={26} weight="bold" />

@@ -205,7 +205,7 @@ export default function OrderMenu() {
                           <button
                             onClick={() => removeFromCart(item.id)}
                             className="w-7 h-7 rounded-lg bg-[#F4F9FB] flex items-center justify-center text-[#2E3B44] hover:bg-[#0C96DF] hover:text-white transition-colors cursor-pointer"
-                            aria-label="Decrease quantity"
+                            aria-label={t?.aria?.decreaseQuantity || "Adedi azalt"}
                           >
                             {qty === 1 ? <Trash2 size={13} /> : <Minus size={13} />}
                           </button>
@@ -215,7 +215,7 @@ export default function OrderMenu() {
                           <button
                             onClick={() => addToCart(item)}
                             className="w-7 h-7 rounded-lg bg-[#0C96DF] flex items-center justify-center text-white hover:bg-[#104760] transition-colors cursor-pointer"
-                            aria-label="Increase quantity"
+                            aria-label={t?.aria?.increaseQuantity || "Adedi artır"}
                           >
                             <Plus size={13} />
                           </button>

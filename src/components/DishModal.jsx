@@ -32,7 +32,7 @@ function CartCounter({ item, compact = false }) {
     return (
       <button
         onClick={handleAdd}
-        aria-label="Add to cart"
+        aria-label={t?.addToCart || "Listeme Ekle"}
         className={`flex items-center justify-center gap-1.5 rounded-xl bg-[#0C96DF] hover:bg-[#104760] text-white transition-all duration-200 hover:scale-102 active:scale-95 shadow-sm cursor-pointer ${
           compact ? "w-8 h-8" : "px-5 py-2.5 w-full max-w-[220px]"
         }`}
@@ -56,7 +56,7 @@ function CartCounter({ item, compact = false }) {
     >
       <button
         onClick={handleRemove}
-        aria-label="Decrease quantity"
+        aria-label={t?.aria?.decreaseQuantity || "Adedi azalt"}
         className={`flex items-center justify-center rounded-lg bg-white text-[#2E3B44] hover:text-[#0C96DF] transition-colors cursor-pointer ${
           compact ? "w-6 h-6" : "w-9 h-9"
         }`}
@@ -73,7 +73,7 @@ function CartCounter({ item, compact = false }) {
       </span>
       <button
         onClick={handleAdd}
-        aria-label="Increase quantity"
+        aria-label={t?.aria?.increaseQuantity || "Adedi artır"}
         className={`flex items-center justify-center rounded-lg bg-[#0C96DF] text-white hover:bg-[#06384E] transition-colors cursor-pointer ${
           compact ? "w-6 h-6" : "w-9 h-9"
         }`}
@@ -177,7 +177,7 @@ export default function DishModal({
             {/* Close Button */}
             <button
               onClick={() => setIsOpen(false)}
-              aria-label="Close modal"
+              aria-label={t?.aria?.closeWindow || "Pencereyi kapat"}
               className={`absolute top-4 ${
                 isRTL ? "start-4" : "end-4"
               } z-50 w-9 h-9 flex items-center justify-center rounded-xl bg-white/90 text-[#2E3B44] hover:text-[#0C96DF] transition-colors border border-[#D6EBF5] cursor-pointer`}
@@ -197,7 +197,7 @@ export default function DishModal({
                 />
                 <button
                   onClick={() => setIsFullscreenImage(true)}
-                  aria-label="View fullscreen image"
+                  aria-label={t?.aria?.viewFullscreen || "Görseli tam ekranda görüntüle"}
                   className={`absolute bottom-4 ${
                     isRTL ? "start-4" : "end-4"
                   } z-20 w-9 h-9 flex items-center justify-center rounded-xl bg-[#06384E] text-white hover:bg-[#0C96DF] transition-all shadow-md`}
@@ -297,7 +297,7 @@ export default function DishModal({
 
               <button
                 onClick={() => setIsOpen(false)}
-                aria-label="Close modal"
+                aria-label={t?.aria?.closeWindow || "Pencereyi kapat"}
                 className="mt-1 w-full py-2.5 rounded-xl bg-white text-[#2E3B44] font-bold hover:bg-[#06384E] hover:text-white transition-colors border border-[#D6EBF5] text-xs uppercase tracking-wider cursor-pointer"
               >
                 {t?.close || "Kapat"}
@@ -318,7 +318,7 @@ export default function DishModal({
           >
             <button
               onClick={() => setIsFullscreenImage(false)}
-              aria-label="Close fullscreen image"
+              aria-label={t?.aria?.closeFullscreen || "Tam ekranı kapat"}
               className="absolute top-6 end-6 z-[9999999] w-12 h-12 flex items-center justify-center rounded-full bg-white text-[#2E3B44] hover:bg-[#0C96DF] hover:text-white transition-all shadow-lg"
             >
               <X size={28} weight="bold" />
