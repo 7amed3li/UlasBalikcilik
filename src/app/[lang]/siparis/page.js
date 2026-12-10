@@ -6,8 +6,8 @@ const siteUrl = RESTAURANT_INFO.siteUrl;
 export async function generateMetadata({ params }) {
   const { lang } = await params;
   const titles = {
-    tr: "Online Sipariş | Ulaş Balıkçılık — Cihangir & Maslak 1453",
-    en: "Online Order | Ulaş Balıkçılık — Cihangir & Maslak 1453",
+    tr: "Online Sipariş | Ulaş Balıkçılık | Cihangir & Maslak 1453",
+    en: "Online Order | Ulaş Balıkçılık | Cihangir & Maslak 1453",
     ar: "الطلب أونلاين | مطعم أولاش باليك للأسماك والمأكولات البحرية",
     fa: "سفارش آنلاین | رستوران ماهی و غذاهای دریایی اولاش بالیک",
     ru: "Онлайн-заказ | Рыбный ресторан Ulaş Balıkçılık",

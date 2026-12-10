@@ -239,27 +239,46 @@
     "title": "Unsere Filialen",
     "subtitle": "Die Tafel, die in Cihangir begann, wird jetzt auch in Maslak 1453 gedeckt.",
     "storyTitle": "Zwei Filialen, eine Tafel",
-    "storyCihangirTitle": "Cihangir — Unser erstes Zuhause",
+    "storyCihangirTitle": "Cihangir · Unser erstes Zuhause",
     "storyCihangir": "Das erste Zuhause von Ulaş Balıkçılık liegt in der Liva-Straße in Cihangir, dem historischen Viertel von Beyoğlu. Jede Nacht wählt unser Küchenchef den frischen Schwarzmeerfisch des Tages persönlich auf dem Istanbuler Fischmarkt aus; Grill- und Pfannengerichte sowie warme und kalte Mezze werden mit derselben Sorgfalt zubereitet. Wir sind ein alkoholfreies Familienrestaurant, und an unserer Tafel ist Platz für alle.",
-    "storyMaslakTitle": "Maslak 1453 — Unser neues Zuhause",
+    "storyMaslakTitle": "Maslak 1453 · Unser neues Zuhause",
     "storyMaslak": "Als unsere Familie wuchs, eröffneten wir unser zweites Zuhause im Ağaoğlu Maslak 1453 in Sarıyer. Die Regel bleibt gleich: jeden Tag frischer Fisch, dieselbe Speisekarte, dieselbe Sorgfalt. In Maslak 1453 finden Sie denselben Geschmack wie an der Tafel in Cihangir.",
     "reserve": "Tisch reservieren",
-    "googleReviews": "Google-Bewertungen"
+    "googleReviews": "Google-Bewertungen",
+    "faqTitle": "Häufige Fragen",
+    "faq": [
+      {
+        "q": "Ich suche ein Fischrestaurant in Cihangir. Wo sind Sie und wie lange haben Sie geöffnet?",
+        "a": "Unsere Filiale in Cihangir liegt in Beyoğlu, Viertel Kuloğlu, Liva-Straße Nr. 15/A. Geöffnet ist Montag bis Samstag von 11:00 bis 00:00 Uhr und sonntags von 13:00 bis 00:00 Uhr. Unsere Google-Bewertung liegt bei 4,8."
+      },
+      {
+        "q": "Wo ist Ihre Filiale Maslak 1453 in Sarıyer und wie sind die Öffnungszeiten?",
+        "a": "Die Filiale Maslak 1453 befindet sich im Komplex Ağaoğlu Maslak 1453 in Sarıyer. Wir servieren täglich von 09:00 bis 00:00 Uhr. Unsere Google-Bewertung liegt bei 4,9."
+      },
+      {
+        "q": "Kann ich per WhatsApp bestellen oder einen Tisch reservieren?",
+        "a": "Ja. Wählen Sie auf der Online-Bestellseite Ihre Filiale, fügen Sie die Gerichte hinzu und senden Sie die Bestellung per WhatsApp. Für eine Reservierung rufen Sie Cihangir unter 0212 434 25 02 oder Maslak 1453 unter 0212 813 57 57 an."
+      },
+      {
+        "q": "Welche Fische und Meze stehen auf der Karte, und servieren Sie Alkohol?",
+        "a": "Die Karte mit 138 Positionen umfasst gebratene Sardellen, gegrillten Wolfsbarsch und Goldbrasse, frittierte Calamari, gefüllte Muscheln, Fischsuppe, Fischsandwiches, kalte und warme Meeresfrüchte-Meze und warmes Halva aus dem Ofen. Wir sind ein alkoholfreies Familienrestaurant, Alkohol wird nicht serviert."
+      }
+    ]
   },
   "aria": {
-      "decreaseQuantity": "Menge verringern",
-      "increaseQuantity": "Menge erhöhen",
-      "closeWindow": "Fenster schließen",
-      "viewFullscreen": "Bild im Vollbild ansehen",
-      "closeFullscreen": "Vollbild schließen",
-      "copyDishLink": "Link zum Gericht kopieren",
-      "clearSearch": "Suche löschen",
-      "navigationMenu": "Navigationsmenü",
-      "closeBasket": "Warenkorb schließen",
-      "backToTop": "Nach oben",
-      "instagram": "Ulaş Balıkçılık auf Instagram",
-      "currentCurrency": "Aktuelle Währung: {value}",
-      "selectedLanguage": "Ausgewählte Sprache: {language}",
-      "mapLocation": "Google Maps: Ulaş Balıkçılık {branch}"
+    "decreaseQuantity": "Menge verringern",
+    "increaseQuantity": "Menge erhöhen",
+    "closeWindow": "Fenster schließen",
+    "viewFullscreen": "Bild im Vollbild ansehen",
+    "closeFullscreen": "Vollbild schließen",
+    "copyDishLink": "Link zum Gericht kopieren",
+    "clearSearch": "Suche löschen",
+    "navigationMenu": "Navigationsmenü",
+    "closeBasket": "Warenkorb schließen",
+    "backToTop": "Nach oben",
+    "instagram": "Ulaş Balıkçılık auf Instagram",
+    "currentCurrency": "Aktuelle Währung: {value}",
+    "selectedLanguage": "Ausgewählte Sprache: {language}",
+    "mapLocation": "Google Maps: Ulaş Balıkçılık {branch}"
   }
 }

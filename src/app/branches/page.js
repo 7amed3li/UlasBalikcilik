@@ -200,6 +200,47 @@ export default function BranchesPage() {
           <BranchSection branchId="cihangir" bp={bp} lang={lang} directionsLabel={t?.directions || "Yol Tarifi"} onReserve={openReserve} />
           <BranchSection branchId="maslak" bp={bp} lang={lang} directionsLabel={t?.directions || "Yol Tarifi"} onReserve={openReserve} />
         </div>
+
+        {/* Branch questions, answered in the visitor's own language */}
+        {Array.isArray(bp.faq) && bp.faq.length > 0 && (
+          <section className="mt-14">
+            <h2
+              className="text-2xl sm:text-3xl font-black text-[#2E3B44] tracking-tight text-center mb-6"
+              style={{ fontFamily: "var(--font-cairo)" }}
+            >
+              {bp.faqTitle}
+            </h2>
+            <div className="space-y-3">
+              {bp.faq.map((item) => (
+                <details
+                  key={item.q}
+                  className="group rounded-2xl bg-white border border-[#D6EBF5] shadow-sm px-5 py-4 sm:px-6"
+                >
+                  <summary className="font-bold text-sm sm:text-base text-[#2E3B44] cursor-pointer list-none">
+                    {item.q}
+                  </summary>
+                  <p className="text-sm leading-7 text-[#53636E] mt-3 pt-3 border-t border-[#D6EBF5]">
+                    {item.a}
+                  </p>
+                </details>
+              ))}
+            </div>
+            <script
+              type="application/ld+json"
+              dangerouslySetInnerHTML={{
+                __html: JSON.stringify({
+                  "@context": "https://schema.org",
+                  "@type": "FAQPage",
+                  mainEntity: bp.faq.map((item) => ({
+                    "@type": "Question",
+                    name: item.q,
+                    acceptedAnswer: { "@type": "Answer", text: item.a },
+                  })),
+                }),
+              }}
+            />
+          </section>
+        )}
       </div>
 
       <ReservationModal

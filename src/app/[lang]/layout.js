@@ -29,16 +29,16 @@ export async function generateMetadata({ params }) {
   };
 
   const descriptions = {
-    tr: "Cihangir (Beyoğlu) ve Maslak 1453 (Sarıyer) şubelerimizde günlük taze Karadeniz balıkları, ızgaralar, tavalar, deniz mezeleri ve fırında sıcak helva.",
-    en: "Daily fresh Black Sea catch, grilled and pan-fried fish, coastal mezze, and warm halva at our Cihangir and Maslak 1453 branches in Istanbul.",
-    ar: "أسماك البحر الأسود الطازجة يومياً، المشويات والمقالي البحرية والمقبلات والحلاوة الساخنة في فرعي جيهانغير ومسلك 1453 بإسطنبول.",
-    ru: "Свежая черноморская рыба, блюда на гриле и сковороде, морские закуски мезе и горячая халва в наших филиалах в Джихангире и Маслак 1453.",
-    fa: "ماهی تازه دریای سیاه، کبابی و تابه‌ای، مزه‌های دریایی و حلوای داغ در شعبه‌های جیهانگیر و مسلک ۱۴۵۳ استانبول.",
-    fr: "Poissons frais de la mer Noire, grillades, poêlées, mezzés de la mer et halva chaud à Cihangir et Maslak 1453.",
-    de: "Täglich frischer Schwarzmeerfisch, Grill- und Pfannengerichte, Meeresfrüchte-Mezze und warmes Halva in Cihangir und Maslak 1453.",
-    it: "Pesce fresco del Mar Nero, grigliate, padellate, antipasti di mare e halva calda a Cihangir e Maslak 1453.",
-    es: "Pescado fresco del Mar Negro, a la parrilla y sartén, mezze marinero y halva caliente en Cihangir y Maslak 1453.",
-    zh: "伊斯坦布尔 Cihangir 与 Maslak 1453 分店每日供应新鲜黑海鱼类、炭烤与香煎海鲜、传统冷盘及热烤哈尔瓦。",
+    tr: "Cihangir (Beyoğlu, 4.8) ve Maslak 1453 (Sarıyer, 4.9) balık restoranı: günlük Karadeniz balığı, hamsi tava, levrek ızgara, deniz mezeleri, fırında sıcak helva. Alkolsüz aile restoranı, iki şube de 00.00'a kadar açık, WhatsApp siparişi ve rezervasyon alınır.",
+    en: "Fish restaurant in Cihangir, Beyoğlu (4.8) and Maslak 1453, Sarıyer (4.9): daily Black Sea catch, pan-fried anchovies, grilled sea bass, seafood meze and warm halva. Alcohol-free family restaurant, both branches open until midnight, WhatsApp orders and table booking.",
+    ar: "مطعم أسماك في جيهانغير ببي أوغلو (4.8) ومسلك 1453 في ساريير (4.9): صيد البحر الأسود اليومي، همسي مقلي، قاروص مشوي، مقبلات بحرية وحلاوة ساخنة. مطعم عائلي بدون كحول، الفرعان يفتحان حتى منتصف الليل، مع طلب واتساب وحجز طاولات.",
+    ru: "Рыбный ресторан в Джихангире, Бейоглу (4.8) и Маслак 1453, Сарыер (4.9): ежедневный черноморский улов, жареная хамса, сибас на гриле, морские мезе и горячая халва. Семейный ресторан без алкоголя, оба филиала открыты до полуночи, заказ в WhatsApp и бронь столов.",
+    fa: "رستوران ماهی در جیهانگیر بیوغلو (۴.۸) و مسلک ۱۴۵۳ سارییر (۴.۹): صید روزانه دریای سیاه، همسی تابه‌ای، سی‌باس کبابی، مزه‌های دریایی و حلوای داغ. رستوران خانوادگی بدون الکل، هر دو شعبه تا نیمه‌شب بازند، با سفارش واتس‌اپی و رزرو میز.",
+    fr: "Restaurant de poisson à Cihangir, Beyoğlu (4,8) et Maslak 1453, Sarıyer (4,9) : pêche du jour de la mer Noire, anchois poêlés, bar grillé, mezzés de la mer et halva chaud. Restaurant familial sans alcool, ouvert jusqu'à minuit, commande WhatsApp et réservation.",
+    de: "Fischrestaurant in Cihangir, Beyoğlu (4,8) und Maslak 1453, Sarıyer (4,9): täglicher Schwarzmeerfang, gebratene Sardellen, gegrillter Wolfsbarsch, Meeresfrüchte-Meze und warmes Halva. Alkoholfreies Familienrestaurant, bis Mitternacht geöffnet, WhatsApp-Bestellung und Reservierung.",
+    it: "Ristorante di pesce a Cihangir, Beyoğlu (4,8) e Maslak 1453, Sarıyer (4,9): pescato del giorno del Mar Nero, alici in padella, branzino alla griglia, antipasti di mare e halva calda. Ristorante per famiglie senza alcol, aperto fino a mezzanotte, ordini WhatsApp e prenotazioni.",
+    es: "Restaurante de pescado en Cihangir, Beyoğlu (4,8) y Maslak 1453, Sarıyer (4,9): captura diaria del Mar Negro, boquerones en sartén, lubina a la parrilla, mezze marinero y halva caliente. Restaurante familiar sin alcohol, abierto hasta medianoche, pedidos por WhatsApp y reservas.",
+    zh: "Beyoğlu 区 Cihangir（4.8）与 Sarıyer 区 Maslak 1453（4.9）海鲜餐厅：每日黑海渔获、香煎凤尾鱼、炭烤海鲈鱼、海鲜前菜和热烤哈尔瓦。无酒精家庭餐厅，两家分店营业至午夜，可 WhatsApp 订餐和订桌。",
   };
 
   const currentLocale = localeMap[lang] || "tr_TR";

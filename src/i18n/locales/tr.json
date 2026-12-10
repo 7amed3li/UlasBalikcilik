@@ -239,27 +239,46 @@
     "title": "Şubelerimiz",
     "subtitle": "Cihangir'de başlayan sofra, şimdi Maslak 1453'te de kuruluyor.",
     "storyTitle": "İki Şube, Tek Sofra",
-    "storyCihangirTitle": "Cihangir — İlk Evimiz",
+    "storyCihangirTitle": "Cihangir · İlk Evimiz",
     "storyCihangir": "Ulaş Balıkçılık'ın ilk evi, Beyoğlu'nun tarihi semti Cihangir'de, Liva Sokak'ta. Şefimiz her gece İstanbul balık halinden günün taze Karadeniz balıklarını bizzat seçer; ızgara ve tavalar, soğuk ve sıcak mezeler aynı özenle hazırlanır. Alkolsüz bir aile restoranıyız; soframızda herkese yer var.",
-    "storyMaslakTitle": "Maslak 1453 — Yeni Evimiz",
+    "storyMaslakTitle": "Maslak 1453 · Yeni Evimiz",
     "storyMaslak": "Ailemiz büyüyünce ikinci evimizi Sarıyer'deki Ağaoğlu Maslak 1453'te açtık. Kural aynı: her gün taze balık, aynı menü, aynı özen. Maslak 1453 şubemizde de Cihangir'deki sofranın lezzetini bulursunuz.",
     "reserve": "Rezervasyon Yap",
-    "googleReviews": "Google yorumu"
+    "googleReviews": "Google yorumu",
+    "faqTitle": "Sık Sorulan Sorular",
+    "faq": [
+      {
+        "q": "Cihangir'de balık restoranı arıyorum, şubeniz nerede ve kaça kadar açık?",
+        "a": "Cihangir şubemiz Beyoğlu'nda, Kuloğlu Mahallesi Liva Sokak No: 15/A adresinde. Pazartesi ile Cumartesi arası 11.00 ile 00.00, Pazar günü 13.00 ile 00.00 arasında açığız. Google puanı 4.8."
+      },
+      {
+        "q": "Maslak 1453 şubeniz Sarıyer'de nerede, çalışma saatleri nedir?",
+        "a": "Maslak 1453 şubemiz Sarıyer'deki Ağaoğlu Maslak 1453 içinde. Her gün 09.00 ile 00.00 arasında hizmet veriyoruz. Google puanı 4.9."
+      },
+      {
+        "q": "WhatsApp ile sipariş verebilir veya masa ayırtabilir miyim?",
+        "a": "Evet. Online sipariş sayfasından şubenizi seçip yemeklerinizi ekleyerek siparişinizi WhatsApp ile gönderebilirsiniz. Rezervasyon için Cihangir şubesi 0212 434 25 02, Maslak 1453 şubesi 0212 813 57 57 numarasından aranabilir."
+      },
+      {
+        "q": "Menüde hangi balıklar ve mezeler var, alkollü içecek servis ediliyor mu?",
+        "a": "138 kalemlik menümüzde hamsi tava, levrek ızgara, çipura ızgara, kalamar tava, midye dolma, balık çorbası, ekmek arası balık, soğuk ve sıcak deniz mezeleri ile fırında sıcak helva bulunur. Alkolsüz bir aile restoranıyız, içki servisi yapılmaz."
+      }
+    ]
   },
   "aria": {
-      "decreaseQuantity": "Adedi azalt",
-      "increaseQuantity": "Adedi artır",
-      "closeWindow": "Pencereyi kapat",
-      "viewFullscreen": "Görseli tam ekranda görüntüle",
-      "closeFullscreen": "Tam ekranı kapat",
-      "copyDishLink": "Yemeğin bağlantısını kopyala",
-      "clearSearch": "Aramayı temizle",
-      "navigationMenu": "Gezinme menüsü",
-      "closeBasket": "Sepeti kapat",
-      "backToTop": "Yukarı çık",
-      "instagram": "Ulaş Balıkçılık Instagram hesabı",
-      "currentCurrency": "Geçerli para birimi: {value}",
-      "selectedLanguage": "Seçili dil: {language}",
-      "mapLocation": "Google Haritalar: Ulaş Balıkçılık {branch}"
+    "decreaseQuantity": "Adedi azalt",
+    "increaseQuantity": "Adedi artır",
+    "closeWindow": "Pencereyi kapat",
+    "viewFullscreen": "Görseli tam ekranda görüntüle",
+    "closeFullscreen": "Tam ekranı kapat",
+    "copyDishLink": "Yemeğin bağlantısını kopyala",
+    "clearSearch": "Aramayı temizle",
+    "navigationMenu": "Gezinme menüsü",
+    "closeBasket": "Sepeti kapat",
+    "backToTop": "Yukarı çık",
+    "instagram": "Ulaş Balıkçılık Instagram hesabı",
+    "currentCurrency": "Geçerli para birimi: {value}",
+    "selectedLanguage": "Seçili dil: {language}",
+    "mapLocation": "Google Haritalar: Ulaş Balıkçılık {branch}"
   }
 }

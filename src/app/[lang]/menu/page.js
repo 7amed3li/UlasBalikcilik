@@ -6,8 +6,8 @@ const siteUrl = RESTAURANT_INFO.siteUrl;
 export async function generateMetadata({ params }) {
   const { lang } = await params;
   const titles = {
-    tr: "Menü | Ulaş Balıkçılık — Cihangir & Maslak 1453",
-    en: "Menu | Ulaş Balıkçılık — Fish & Seafood Restaurant",
+    tr: "Menü | Ulaş Balıkçılık | Cihangir & Maslak 1453",
+    en: "Menu | Ulaş Balıkçılık | Fish & Seafood Restaurant",
     ar: "قائمة الطعام (المنيو) | مطعم أولاش باليك للأسماك والمأكولات البحرية",
     fa: "منوی غذا | رستوران ماهی و غذاهای دریایی اولاش بالیک",
     ru: "Меню | Рыбный ресторан Ulaş Balıkçılık",
@@ -18,16 +18,16 @@ export async function generateMetadata({ params }) {
     zh: "菜单 | Ulaş Balıkçılık 海鲜与鲜鱼餐厅",
   };
   const descriptions = {
-    tr: "Ulaş Balıkçılık Cihangir ve Maslak 1453 menüsü: günlük taze ızgara ve tava balıklar, Karadeniz hamsisi, soğuk ve sıcak deniz mezeleri, salatalar ve fırında sıcak helva.",
-    en: "Ulaş Balıkçılık Cihangir & Maslak 1453 menu: daily fresh grilled and pan-fried fish, Black Sea anchovies, seafood mezze, salads, and warm baked halva.",
-    ar: "قائمة طعام مطعم أولاش باليك (جيهانغير ومسلك 1453): أسماك طازجة مشوية ومقلية، همسي البحر الأسود، مقبلات بحرية باردة وساخنة، سلطات وحلاوة ساخنة بالفرن.",
-    fa: "منوی رستوران اولاش بالیک در جیهانگیر و مسلک ۱۴۵۳: ماهی‌های تازه کبابی و تابه‌ای، مزه‌های دریایی، سالاد و حلوای داغ.",
-    ru: "Меню ресторана Ulaş Balıkçılık в Джихангире и Маслак 1453: свежая рыба на гриле и сковороде, черноморская хамса, морские закуски мезе и горячая халва.",
-    fr: "Menu du restaurant Ulaş Balıkçılık à Cihangir et Maslak 1453 : poissons frais grillés et poêlés, anchois de la mer Noire, mezzés de fruits de mer et halva chaud.",
-    de: "Speisekarte von Ulaş Balıkçılık in Cihangir & Maslak 1453: täglich frischer Grill- und Pfannenfisch, Schwarzmeer-Sardellen, Meeresfrüchte-Mezze und warmes Halva.",
-    it: "Menu del ristorante Ulaş Balıkçılık a Cihangir e Maslak 1453: pesce fresco alla griglia e in padella, alici del Mar Nero, antipasti di mare e halva calda.",
-    es: "Menú del restaurante Ulaş Balıkçılık en Cihangir y Maslak 1453: pescado fresco a la parrilla y sartén, anchoas del Mar Negro, mezze de mariscos y halva caliente.",
-    zh: "Ulaş Balıkçılık 吉汉吉尔与 Maslak 1453 菜单：每日新鲜炭烤与香煎海鱼、黑海凤尾鱼、海鲜前菜及热烤哈尔瓦甜点。",
+    tr: "138 kalemlik balık menüsü: hamsi tava, levrek ızgara, çipura ızgara, kalamar tava, midye dolma, balık çorbası, ekmek arası balık, deniz mezeleri ve fırında sıcak helva. Cihangir ve Maslak 1453 şubelerinde aynı menü.",
+    en: "A 138-item fish menu: pan-fried anchovies, grilled sea bass and sea bream, fried calamari, stuffed mussels, fish soup, fish sandwiches, seafood meze and warm baked halva, served in Cihangir and Maslak 1453.",
+    ar: "منيو أسماك من 138 صنفاً: همسي مقلي، قاروص ودنيس مشويان، كالاماري مقلي، محار محشي، شوربة سمك، سندويشات سمك، مقبلات بحرية وحلاوة ساخنة بالفرن، في فرعي جيهانغير ومسلك 1453.",
+    fa: "منوی ماهی ۱۳۸ قلمی: همسی تابه‌ای، سی‌باس و چوپورای کبابی، کالاماری سوخاری، صدف شکم‌پر، سوپ ماهی، ساندویچ ماهی، مزه‌های دریایی و حلوای داغ، در شعبه‌های جیهانگیر و مسلک ۱۴۵۳.",
+    ru: "Рыбное меню из 138 позиций: жареная хамса, сибас и дорада на гриле, жареные кальмары, фаршированные мидии, рыбный суп, рыбные сэндвичи, морские мезе и горячая халва в Джихангире и Маслак 1453.",
+    fr: "Un menu de poisson de 138 articles : anchois poêlés, bar et daurade grillés, calamars frits, moules farcies, soupe de poisson, sandwichs au poisson, mezzés de la mer et halva chaud, à Cihangir et Maslak 1453.",
+    de: "Eine Fischkarte mit 138 Positionen: gebratene Sardellen, gegrillter Wolfsbarsch und Goldbrasse, frittierte Calamari, gefüllte Muscheln, Fischsuppe, Fischsandwiches, Meeresfrüchte-Meze und warmes Halva in Cihangir und Maslak 1453.",
+    it: "Un menu di pesce di 138 voci: alici in padella, branzino e orata alla griglia, calamari fritti, cozze ripiene, zuppa di pesce, panini al pesce, antipasti di mare e halva calda, a Cihangir e Maslak 1453.",
+    es: "Un menú de pescado de 138 artículos: boquerones en sartén, lubina y dorada a la parrilla, calamares fritos, mejillones rellenos, sopa de pescado, bocadillos de pescado, mezze marinero y halva caliente en Cihangir y Maslak 1453.",
+    zh: "138 道菜的海鲜菜单：香煎凤尾鱼、炭烤海鲈鱼和海鲷、炸鱿鱼、酿贻贝、鱼汤、鱼肉三明治、海鲜前菜和热烤哈尔瓦，Cihangir 与 Maslak 1453 两家分店供应。",
   };
 
   const currentTitle = titles[lang] || titles.en;

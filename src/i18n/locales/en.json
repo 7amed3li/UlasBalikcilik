@@ -239,27 +239,46 @@
     "title": "Our Branches",
     "subtitle": "The table that started in Cihangir is now also set in Maslak 1453.",
     "storyTitle": "Two Branches, One Table",
-    "storyCihangirTitle": "Cihangir — Our First Home",
+    "storyCihangirTitle": "Cihangir · Our First Home",
     "storyCihangir": "Ulaş Balıkçılık's first home is on Liva Street in Cihangir, the historic Beyoğlu neighbourhood. Every night our chef hand-picks the day's fresh Black Sea fish at the Istanbul fish market; grills, pans and hot and cold mezes are prepared with the same care. We are an alcohol-free family restaurant, and there is a seat for everyone at our table.",
-    "storyMaslakTitle": "Maslak 1453 — Our New Home",
+    "storyMaslakTitle": "Maslak 1453 · Our New Home",
     "storyMaslak": "As our family grew, we opened our second home in Ağaoğlu Maslak 1453, Sarıyer. The rule is the same: fresh fish every day, the same menu, the same care. At Maslak 1453 you will find the same flavours as the table in Cihangir.",
     "reserve": "Book a Table",
-    "googleReviews": "Google reviews"
+    "googleReviews": "Google reviews",
+    "faqTitle": "Frequently Asked Questions",
+    "faq": [
+      {
+        "q": "I am looking for a fish restaurant in Cihangir. Where are you and how late are you open?",
+        "a": "Our Cihangir branch is at Kuloğlu, Liva Street No: 15/A in Beyoğlu. We are open Monday to Saturday from 11:00 to 00:00 and on Sunday from 13:00 to 00:00. Our Google rating is 4.8."
+      },
+      {
+        "q": "Where is your Maslak 1453 branch in Sarıyer, and what are its hours?",
+        "a": "The Maslak 1453 branch sits inside Ağaoğlu Maslak 1453 in Sarıyer. We serve every day from 09:00 to 00:00. Our Google rating is 4.9."
+      },
+      {
+        "q": "Can I order on WhatsApp or book a table?",
+        "a": "Yes. Pick your branch on the online order page, add your dishes and send the order through WhatsApp. For a reservation, call Cihangir on 0212 434 25 02 or Maslak 1453 on 0212 813 57 57."
+      },
+      {
+        "q": "What fish and meze are on the menu, and do you serve alcohol?",
+        "a": "The 138-item menu covers pan-fried anchovies, grilled sea bass and sea bream, fried calamari, stuffed mussels, fish soup, fish sandwiches, cold and hot seafood meze and warm baked halva. We are an alcohol-free family restaurant, so no alcohol is served."
+      }
+    ]
   },
   "aria": {
-      "decreaseQuantity": "Decrease quantity",
-      "increaseQuantity": "Increase quantity",
-      "closeWindow": "Close window",
-      "viewFullscreen": "View fullscreen image",
-      "closeFullscreen": "Close fullscreen image",
-      "copyDishLink": "Copy link to dish",
-      "clearSearch": "Clear search",
-      "navigationMenu": "Navigation menu",
-      "closeBasket": "Close basket",
-      "backToTop": "Back to top",
-      "instagram": "Ulaş Balıkçılık on Instagram",
-      "currentCurrency": "Current currency: {value}",
-      "selectedLanguage": "Selected language: {language}",
-      "mapLocation": "Google Maps: Ulaş Balıkçılık {branch}"
+    "decreaseQuantity": "Decrease quantity",
+    "increaseQuantity": "Increase quantity",
+    "closeWindow": "Close window",
+    "viewFullscreen": "View fullscreen image",
+    "closeFullscreen": "Close fullscreen image",
+    "copyDishLink": "Copy link to dish",
+    "clearSearch": "Clear search",
+    "navigationMenu": "Navigation menu",
+    "closeBasket": "Close basket",
+    "backToTop": "Back to top",
+    "instagram": "Ulaş Balıkçılık on Instagram",
+    "currentCurrency": "Current currency: {value}",
+    "selectedLanguage": "Selected language: {language}",
+    "mapLocation": "Google Maps: Ulaş Balıkçılık {branch}"
   }
 }

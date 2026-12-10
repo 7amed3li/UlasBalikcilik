@@ -239,27 +239,46 @@
     "title": "Nuestras Sucursales",
     "subtitle": "La mesa que nació en Cihangir ahora también se pone en Maslak 1453.",
     "storyTitle": "Dos sucursales, una misma mesa",
-    "storyCihangirTitle": "Cihangir — Nuestra primera casa",
+    "storyCihangirTitle": "Cihangir · Nuestra primera casa",
     "storyCihangir": "La primera casa de Ulaş Balıkçılık está en la calle Liva, en Cihangir, el histórico barrio de Beyoğlu. Cada noche nuestro chef elige personalmente el pescado fresco del mar Negro en el mercado de pescado de Estambul; parrillas, sartenes y mezze fríos y calientes se preparan con el mismo cuidado. Somos un restaurante familiar sin alcohol, y en nuestra mesa hay sitio para todos.",
-    "storyMaslakTitle": "Maslak 1453 — Nuestra nueva casa",
+    "storyMaslakTitle": "Maslak 1453 · Nuestra nueva casa",
     "storyMaslak": "Cuando la familia creció, abrimos nuestra segunda casa en Ağaoğlu Maslak 1453, en Sarıyer. La regla es la misma: pescado fresco cada día, el mismo menú, el mismo cuidado. En Maslak 1453 encontrará los mismos sabores que en la mesa de Cihangir.",
     "reserve": "Reservar una mesa",
-    "googleReviews": "reseñas de Google"
+    "googleReviews": "reseñas de Google",
+    "faqTitle": "Preguntas frecuentes",
+    "faq": [
+      {
+        "q": "Busco un restaurante de pescado en Cihangir. ¿Dónde están y hasta qué hora abren?",
+        "a": "Nuestra sucursal de Cihangir está en Beyoğlu, barrio de Kuloğlu, calle Liva n.º 15/A. Abrimos de lunes a sábado de 11:00 a 00:00 y el domingo de 13:00 a 00:00. Nuestra nota en Google es 4,8."
+      },
+      {
+        "q": "¿Dónde está la sucursal Maslak 1453 en Sarıyer y cuál es su horario?",
+        "a": "La sucursal Maslak 1453 está dentro de Ağaoğlu Maslak 1453, en Sarıyer. Servimos todos los días de 09:00 a 00:00. Nuestra nota en Google es 4,9."
+      },
+      {
+        "q": "¿Puedo pedir por WhatsApp o reservar una mesa?",
+        "a": "Sí. Elige tu sucursal en la página de pedido en línea, añade tus platos y envía el pedido por WhatsApp. Para reservar, llama a Cihangir al 0212 434 25 02 o a Maslak 1453 al 0212 813 57 57."
+      },
+      {
+        "q": "¿Qué pescados y mezze hay en el menú y sirven alcohol?",
+        "a": "El menú de 138 artículos incluye boquerones en sartén, lubina y dorada a la parrilla, calamares fritos, mejillones rellenos, sopa de pescado, bocadillos de pescado, mezze marinero frío y caliente y halva caliente al horno. Somos un restaurante familiar sin alcohol, no servimos bebidas alcohólicas."
+      }
+    ]
   },
   "aria": {
-      "decreaseQuantity": "Reducir cantidad",
-      "increaseQuantity": "Aumentar cantidad",
-      "closeWindow": "Cerrar ventana",
-      "viewFullscreen": "Ver imagen en pantalla completa",
-      "closeFullscreen": "Cerrar pantalla completa",
-      "copyDishLink": "Copiar enlace del plato",
-      "clearSearch": "Borrar búsqueda",
-      "navigationMenu": "Menú de navegación",
-      "closeBasket": "Cerrar cesta",
-      "backToTop": "Volver arriba",
-      "instagram": "Ulaş Balıkçılık en Instagram",
-      "currentCurrency": "Moneda actual: {value}",
-      "selectedLanguage": "Idioma seleccionado: {language}",
-      "mapLocation": "Google Maps: Ulaş Balıkçılık {branch}"
+    "decreaseQuantity": "Reducir cantidad",
+    "increaseQuantity": "Aumentar cantidad",
+    "closeWindow": "Cerrar ventana",
+    "viewFullscreen": "Ver imagen en pantalla completa",
+    "closeFullscreen": "Cerrar pantalla completa",
+    "copyDishLink": "Copiar enlace del plato",
+    "clearSearch": "Borrar búsqueda",
+    "navigationMenu": "Menú de navegación",
+    "closeBasket": "Cerrar cesta",
+    "backToTop": "Volver arriba",
+    "instagram": "Ulaş Balıkçılık en Instagram",
+    "currentCurrency": "Moneda actual: {value}",
+    "selectedLanguage": "Idioma seleccionado: {language}",
+    "mapLocation": "Google Maps: Ulaş Balıkçılık {branch}"
   }
 }
