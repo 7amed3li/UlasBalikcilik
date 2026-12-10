@@ -4,6 +4,26 @@ import { notFound } from "next/navigation";
 import { GUIDE_CONTENT, GUIDE_IMAGES, GUIDE_UI } from "@/data/guideContent";
 import { GUIDE_LABELS, GUIDE_SLUGS } from "@/data/guideLinks";
 import { ULAS_CONFIG } from "@/data/ulasConfig";
+import { GUIDE_RICH_A } from "@/data/guideRichA";
+import { GUIDE_RICH_B } from "@/data/guideRichB";
+import { GUIDE_RICH_C } from "@/data/guideRichC";
+import { GUIDE_DISHES, SEASONAL_CALENDAR, GUIDE_RICH_UI } from "@/data/guideRichData";
+import { menuData } from "@/data/menuData";
+import { getLivePricesMap } from "@/lib/services/priceService";
+import menuTr from "@/i18n/menu/tr.json";
+import menuEn from "@/i18n/menu/en.json";
+import menuAr from "@/i18n/menu/ar.json";
+import menuRu from "@/i18n/menu/ru.json";
+import menuFa from "@/i18n/menu/fa.json";
+import menuFr from "@/i18n/menu/fr.json";
+import menuDe from "@/i18n/menu/de.json";
+import menuIt from "@/i18n/menu/it.json";
+import menuEs from "@/i18n/menu/es.json";
+import menuZh from "@/i18n/menu/zh.json";
+
+const MENU_I18N = { tr: menuTr, en: menuEn, ar: menuAr, ru: menuRu, fa: menuFa, fr: menuFr, de: menuDe, it: menuIt, es: menuEs, zh: menuZh };
+const MENU_ITEMS = Object.fromEntries(menuData.flatMap((c) => c.items.map((i) => [i.id, i])));
+const INTL_LOCALE = { tr: "tr-TR", en: "en-GB", ar: "ar-EG", ru: "ru-RU", fa: "fa-IR", fr: "fr-FR", de: "de-DE", it: "it-IT", es: "es-ES", zh: "zh-CN" };
 
 const LOCALES = ["tr", "en", "ar", "ru", "fa", "fr", "de", "it", "es", "zh"];
 const siteUrl = ULAS_CONFIG.siteUrl;
@@ -86,6 +106,16 @@ export default async function GuidePage({ params }) {
   const { lang, slug } = await params;
   if (!LOCALES.includes(lang) || !GUIDE_SLUGS.includes(slug)) notFound();
   const content = GUIDE_CONTENT[slug][lang];
+  const rich = GUIDE_RICH_A[slug]?.[lang] || GUIDE_RICH_B[slug]?.[lang] || GUIDE_RICH_C[slug]?.[lang] || { sections: [], faq: [] };
+  const richUi = GUIDE_RICH_UI[lang] || GUIDE_RICH_UI.en;
+  const livePrices = await getLivePricesMap().catch(() => ({}));
+  const dishes = (GUIDE_DISHES[slug] || []).map((id) => {
+    const item = MENU_ITEMS[id];
+    const loc = MENU_I18N[lang]?.items?.[id] || MENU_I18N.en.items[id] || {};
+    return { id, image: item?.image, name: loc.name || id, desc: loc.desc || "", price: livePrices[id] ?? item?.price };
+  }).filter((d) => d.price);
+  const allFaq = [...content.faq, ...rich.faq];
+  const monthName = (i) => new Intl.DateTimeFormat(INTL_LOCALE[lang] || "en-GB", { month: "long" }).format(new Date(2026, i, 1));
   const ui = GUIDE_UI[lang] || GUIDE_UI.en;
   const images = GUIDE_IMAGES[slug];
   const isRTL = lang === "ar" || lang === "fa";
@@ -98,7 +128,7 @@ export default async function GuidePage({ params }) {
     "@graph": [
       {
         "@type": "FAQPage",
-        mainEntity: content.faq.map(([q, a]) => ({
+        mainEntity: allFaq.map(([q, a]) => ({
           "@type": "Question",
           name: q,
           acceptedAnswer: { "@type": "Answer", text: a },
@@ -132,6 +162,58 @@ export default async function GuidePage({ params }) {
           </section>
         ))}
 
+        {rich.sections.map(([heading, body]) => (
+          <section key={heading} className="mt-10">
+            <h2 className="text-2xl font-bold">{heading}</h2>
+            <p className="mt-3 leading-8">{body}</p>
+          </section>
+        ))}
+
+        <section className="mt-12">
+          <h2 className="text-2xl font-bold">{richUi.dishes}</h2>
+          <div className="mt-5 grid gap-4 sm:grid-cols-2">
+            {dishes.map((d) => (
+              <Link key={d.id} href={`${prefix}/dish/${d.id}`} className="flex gap-4 rounded-2xl bg-white p-4 shadow-sm">
+                {d.image ? (
+                  <span className="relative h-20 w-24 shrink-0 overflow-hidden rounded-xl">
+                    <Image src={d.image} alt={d.name} fill className="object-cover" sizes="96px" />
+                  </span>
+                ) : null}
+                <span>
+                  <span className="font-bold">{d.name}</span>
+                  <span className="mt-1 block text-sm leading-6">{d.desc}</span>
+                  <span className="mt-1 block font-extrabold text-[#0C96DF]">{d.price} ₺</span>
+                </span>
+              </Link>
+            ))}
+          </div>
+          <p className="mt-3 text-sm">{richUi.priceNote} <Link href={`${prefix}/menu`} className="font-semibold text-[#0C96DF] underline underline-offset-4">{richUi.fullMenu}</Link></p>
+        </section>
+
+        {slug === "seasonal-fish-istanbul" || slug === "best-fish-restaurant-istanbul" ? (
+          <section className="mt-12">
+            <h2 className="text-2xl font-bold">{richUi.calendar}</h2>
+            <div className="mt-5 overflow-x-auto rounded-2xl bg-white shadow-sm">
+              <table className="w-full text-left text-sm">
+                <thead>
+                  <tr className="border-b border-[#D6EBF5]">
+                    <th className="px-4 py-3 font-bold">{richUi.month}</th>
+                    <th className="px-4 py-3 font-bold">{richUi.fish}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {SEASONAL_CALENDAR.map((fish, i) => (
+                    <tr key={i} className="border-b border-[#EEF6FA] last:border-0">
+                      <td className="px-4 py-2.5 font-semibold">{monthName(i)}</td>
+                      <td className="px-4 py-2.5">{fish.join(", ")}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        ) : null}
+
         <section className="mt-12 rounded-2xl bg-white p-6 shadow-sm">
           <h2 className="text-2xl font-bold">{ui.branches}</h2>
           <div className="mt-4 grid gap-6 sm:grid-cols-2">
@@ -161,7 +243,7 @@ export default async function GuidePage({ params }) {
 
         <section className="mt-12">
           <h2 className="text-2xl font-bold">{ui.faq}</h2>
-          {content.faq.map(([q, a]) => (
+          {allFaq.map(([q, a]) => (
             <div key={q} className="mt-5">
               <h3 className="font-bold">{q}</h3>
               <p className="mt-1 leading-7">{a}</p>
