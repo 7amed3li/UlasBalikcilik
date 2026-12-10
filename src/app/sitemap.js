@@ -1,4 +1,5 @@
 import { menuData } from "@/data/menuData";
+import { GUIDE_SLUGS } from "@/data/guideLinks";
 
 export default async function sitemap() {
   const baseUrl = "https://www.ulasbalikcilik.com";
@@ -86,6 +87,17 @@ export default async function sitemap() {
         }
       );
     });
+
+  locales.forEach((loc) => {
+    GUIDE_SLUGS.forEach((slug) => {
+      pages.push({
+        url: `${baseUrl}/${loc}/guide/${slug}`,
+        lastModified: currentDate,
+        changeFrequency: "weekly",
+        priority: 0.8,
+      });
+    });
+  });
 
   menuData.forEach((cat) => {
     (cat.items || []).forEach((item) => {

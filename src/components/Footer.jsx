@@ -18,6 +18,7 @@ import { FaStar, FaInstagram } from "react-icons/fa6";
 import RestaurantMap from "./RestaurantMap";
 import ReservationModal from "./ReservationModal";
 import { ULAS_CONFIG } from "../data/ulasConfig";
+import { GUIDE_LABELS, GUIDE_SLUGS } from "../data/guideLinks";
 
 function isCihangirOpenIstanbul() {
   try {
@@ -331,6 +332,17 @@ export default function Footer() {
                     <span>{fc.contact || "Şubeler & İletişim"}</span>
                   </Link>
                 </li>
+                {GUIDE_SLUGS.map((slug) => (
+                  <li key={slug}>
+                    <Link
+                      href={`/${lang}/guide/${slug}`}
+                      className="text-[#D6EBF5]/85 hover:text-white transition-colors inline-flex items-center gap-1.5 min-h-[40px]"
+                    >
+                      <ArrowIcon size={13} className="text-[#0C96DF]" />
+                      <span>{GUIDE_LABELS[slug][lang] || GUIDE_LABELS[slug].en}</span>
+                    </Link>
+                  </li>
+                ))}
               </ul>
             </div>
           </div>
