@@ -370,18 +370,22 @@ export default function Footer() {
               &copy; {currentYear} Ulaş Balıkçılık (Cihangir &amp; Maslak 1453).{" "}
               {fc.rights || "Tüm Hakları Saklıdır."}
             </p>
-            <p className="text-[#90C6DF]/80 text-[10px] tracking-[0.18em] uppercase flex items-center gap-1.5">
-              <span>{fc.madeBy || "Tasarım & Geliştirme:"}</span>
-              <Link
-                href={lang === "tr" ? "/tasarim-gelistirme" : `/${lang}/design-development`}
-                className="text-[#D6EBF5] hover:text-white transition-colors underline underline-offset-4 font-semibold"
+            <p className="text-[#90C6DF] text-[11px] flex items-center gap-1.5">
+              <span>{fc.madeBy || "Tasarım ve geliştirme:"}</span>
+              <a
+                href={`https://www.hamedmohamed.dev/${
+                  lang === "tr" || lang === "ar" ? lang : "en"
+                }`}
+                target="_blank"
+                rel="noopener"
+                className="hover:opacity-80 transition-opacity underline underline-offset-4 font-semibold"
               >
                 {lang === "ar" || lang === "fa"
                   ? "حامد محمد"
                   : lang === "ru"
                   ? "Хамед Мохамед"
                   : "Hamed Mohamed"}
-              </Link>
+              </a>
             </p>
           </div>
         </div>
