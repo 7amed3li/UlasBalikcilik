@@ -10,6 +10,7 @@ import {
   MASLAK_BRANCH_PHOTO_ALT,
 } from "@/data/branchPhotos";
 import { ULAS_CONFIG } from "@/data/ulasConfig";
+import FaqAccordion from "@/components/FaqAccordion";
 import { GUIDE_RICH_A } from "@/data/guideRichA";
 import { GUIDE_RICH_B } from "@/data/guideRichB";
 import { GUIDE_RICH_C } from "@/data/guideRichC";
@@ -258,14 +259,9 @@ export default async function GuidePage({ params }) {
           </div>
         </section>
 
-        <section className="mt-12">
-          <h2 className="text-2xl font-bold">{ui.faq}</h2>
-          {allFaq.map(([q, a]) => (
-            <div key={q} className="mt-5">
-              <h3 className="font-bold">{q}</h3>
-              <p className="mt-1 leading-7">{a}</p>
-            </div>
-          ))}
+        <section id="faq" className="mt-12 scroll-mt-24">
+          <h2 className="text-2xl font-bold sm:text-3xl">{ui.faq}</h2>
+          <FaqAccordion items={allFaq.map(([q, a]) => ({ q, a }))} />
         </section>
 
         <nav className="mt-12 border-t border-[#D6EBF5] pt-8" aria-label={ui.other}>

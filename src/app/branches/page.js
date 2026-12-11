@@ -15,6 +15,7 @@ import {
 import { useAppContext } from "@/context/AppContext";
 import RestaurantMap from "@/components/RestaurantMap";
 import ReservationModal from "@/components/ReservationModal";
+import FaqAccordion from "@/components/FaqAccordion";
 import { ULAS_CONFIG } from "@/data/ulasConfig";
 import {
   CIHANGIR_BRANCH_PHOTO,
@@ -218,21 +219,7 @@ export default function BranchesPage() {
             >
               {bp.faqTitle}
             </h2>
-            <div className="space-y-3">
-              {bp.faq.map((item) => (
-                <details
-                  key={item.q}
-                  className="group rounded-2xl bg-white border border-[#D6EBF5] shadow-sm px-5 py-4 sm:px-6"
-                >
-                  <summary className="font-bold text-sm sm:text-base text-[#2E3B44] cursor-pointer list-none">
-                    {item.q}
-                  </summary>
-                  <p className="text-sm leading-7 text-[#53636E] mt-3 pt-3 border-t border-[#D6EBF5]">
-                    {item.a}
-                  </p>
-                </details>
-              ))}
-            </div>
+            <FaqAccordion items={bp.faq} />
             <script
               type="application/ld+json"
               dangerouslySetInnerHTML={{
