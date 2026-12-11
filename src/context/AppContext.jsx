@@ -1,14 +1,21 @@
 "use client";
 
-import React, { createContext, useContext, useState, useEffect, useCallback, useRef } from "react";
-import { translations, menuTranslations } from "../i18n/translations";
+import React, { createContext, useContext, useState, useEffect, useCallback, useRef, useMemo } from "react";
 import SaudiRiyalIcon from "../components/SaudiRiyalIcon";
-import { menuData } from "../data/menuData";
-import { ORDER_ITEMS_BY_ID } from "../data/orderMenu";
+import { MENU_FALLBACK_PRICES, ORDER_FALLBACK } from "../data/fallbackPrices";
 import { ULAS_CONFIG } from "../data/ulasConfig";
 
-// Flat lookup for menuData items by id
-const allMenuItems = menuData.flatMap((cat) => cat.items || []);
+// Only the active locale dictionary ships with the page (passed from the
+// server layout). Other locales load on demand when the visitor switches
+// language, instead of bundling all 10 dictionaries into every page.
+const LOCALES = ["tr", "en", "ar", "ru", "fa", "fr", "de", "it", "es", "zh"];
+async function loadDicts(lang) {
+  const [ui, menu] = await Promise.all([
+    import(`../i18n/locales/${lang}.json`),
+    import(`../i18n/menu/${lang}.json`),
+  ]);
+  return { ui: ui.default, menu: menu.default };
+}
 
 const AppContext = createContext();
 
@@ -60,12 +67,26 @@ function saveRatesToStorage(rates, source, lastUpdated) {
   }
 }
 
-export function AppProvider({ children, initialLang = "tr" }) {
+export function AppProvider({ children, initialLang = "tr", initialDicts = null }) {
   const [lang, setLang] = useState(
-    ["tr", "en", "ar", "ru", "fa", "fr", "de", "it", "es", "zh"].includes(initialLang)
-      ? initialLang
-      : "tr"
+    LOCALES.includes(initialLang) ? initialLang : "tr"
   );
+  const [dicts, setDicts] = useState(initialDicts);
+  const dictLangRef = useRef(initialDicts ? initialLang : null);
+
+  // Route locale changed (language switcher navigation keeps this layout
+  // mounted): swap in that locale dictionary.
+  useEffect(() => {
+    if (!LOCALES.includes(initialLang) || dictLangRef.current === initialLang) return;
+    let alive = true;
+    loadDicts(initialLang).then((d) => {
+      if (!alive) return;
+      dictLangRef.current = initialLang;
+      setDicts(d);
+      setLang(initialLang);
+    });
+    return () => { alive = false; };
+  }, [initialLang]);
   const [currency, setCurrency] = useState("TRY");
   const [exchangeRates, setExchangeRates] = useState(HARDCODED_FALLBACK);
   const [ratesSource, setRatesSource] = useState("fallback");
@@ -109,16 +130,21 @@ export function AppProvider({ children, initialLang = "tr" }) {
   }, []);
 
   useEffect(() => {
-    const locales = ["tr", "en", "ar", "ru", "fa", "fr", "de", "it", "es", "zh"];
     const pathLocale = window.location.pathname.split("/")[1];
     const savedLang = localStorage.getItem("app_lang");
-    const initialLang = locales.includes(pathLocale)
+    const resolvedLang = LOCALES.includes(pathLocale)
       ? pathLocale
-      : locales.includes(savedLang)
+      : LOCALES.includes(savedLang)
         ? savedLang
         : "tr";
-    localStorage.setItem("app_lang", initialLang);
-    requestAnimationFrame(() => setLang(initialLang));
+    localStorage.setItem("app_lang", resolvedLang);
+    if (resolvedLang !== dictLangRef.current) {
+      loadDicts(resolvedLang).then((d) => {
+        dictLangRef.current = resolvedLang;
+        setDicts(d);
+        setLang(resolvedLang);
+      });
+    }
 
     const savedCurrency = localStorage.getItem("app_currency");
     if (savedCurrency && ["TRY", "USD", "EUR", "GBP", "RUB", "SAR"].includes(savedCurrency)) {
@@ -157,7 +183,7 @@ export function AppProvider({ children, initialLang = "tr" }) {
       });
     }
 
-    const initialFetchTimer = setTimeout(fetchRates, 0);
+    const initialFetchTimer = setTimeout(fetchRates, 2500);
     const interval = setInterval(fetchRates, REFRESH_INTERVAL_MS);
 
     // Fetch live prices from unified API
@@ -187,8 +213,16 @@ export function AppProvider({ children, initialLang = "tr" }) {
   }, [fetchRates]);
 
   const changeLang = (newLang) => {
-    setLang(newLang);
     localStorage.setItem("app_lang", newLang);
+    if (dictLangRef.current === newLang) {
+      setLang(newLang);
+      return;
+    }
+    loadDicts(newLang).then((d) => {
+      dictLangRef.current = newLang;
+      setDicts(d);
+      setLang(newLang);
+    });
   };
 
   // Persist in the setter (not an effect) so the initial null state
@@ -215,13 +249,12 @@ export function AppProvider({ children, initialLang = "tr" }) {
       if (livePrices[item.id] !== undefined && livePrices[item.id] !== null) {
         return livePrices[item.id];
       }
-      const legacyId = item.legacyId || ORDER_ITEMS_BY_ID[item.id]?.legacyId;
+      const legacyId = item.legacyId || ORDER_FALLBACK[item.id]?.legacyId;
       if (legacyId && livePrices[legacyId] !== undefined && livePrices[legacyId] !== null) {
         return livePrices[legacyId];
       }
-      if (item.price !== undefined && item.price !== null) return item.price;
-      const found = allMenuItems.find((m) => m.id === item.id || (legacyId && m.id === legacyId));
-      return found?.price ?? ORDER_ITEMS_BY_ID[item.id]?.price ?? null;
+      if (item.price) return item.price;
+      return MENU_FALLBACK_PRICES[item.id] ?? (legacyId ? MENU_FALLBACK_PRICES[legacyId] : undefined) ?? ORDER_FALLBACK[item.id]?.price ?? null;
     },
     [livePrices]
   );
@@ -285,7 +318,7 @@ export function AppProvider({ children, initialLang = "tr" }) {
           ...prev,
           {
             id: item.id,
-            legacyId: item.legacyId || ORDER_ITEMS_BY_ID[item.id]?.legacyId,
+            legacyId: item.legacyId || ORDER_FALLBACK[item.id]?.legacyId,
             image: item.image,
             price,
             qty: 1,
@@ -369,8 +402,8 @@ export function AppProvider({ children, initialLang = "tr" }) {
     });
   };
 
-  const t = createDeepProxy(translations[lang], translations["en"]);
-  const menuT = createDeepProxy(menuTranslations[lang], menuTranslations["en"]);
+  const t = useMemo(() => createDeepProxy(dicts?.ui, null), [dicts]);
+  const menuT = useMemo(() => createDeepProxy(dicts?.menu, null), [dicts]);
   const isRtl = lang === "ar" || lang === "fa";
 
   const value = {

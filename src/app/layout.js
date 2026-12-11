@@ -1,9 +1,8 @@
 import { AppProvider } from "@/context/AppContext";
 import SiteChrome from "@/components/SiteChrome";
-import { Analytics } from "@vercel/analytics/next";
-import { GoogleTagManager } from "@next/third-parties/google";
-import Script from "next/script";
+import DeferredAnalytics from "@/components/DeferredAnalytics";
 import { headers } from "next/headers";
+import { translations, menuTranslations } from "@/i18n/translations";
 import {
   Alexandria,
   Caveat,
@@ -14,11 +13,14 @@ import {
 import { ULAS_CONFIG } from "@/data/ulasConfig";
 import "./globals.css";
 
-const outfit = Outfit({ subsets: ["latin", "latin-ext"], weight: ["400", "500", "600", "700", "800", "900"], variable: "--font-outfit", display: "swap" });
-const jakarta = Plus_Jakarta_Sans({ subsets: ["latin", "latin-ext"], weight: ["400", "500", "600", "700", "800"], variable: "--font-jakarta", display: "swap" });
-const alexandria = Alexandria({ subsets: ["arabic", "latin", "latin-ext"], weight: ["400", "500", "600", "700", "800", "900"], variable: "--font-alexandria", display: "swap" });
-const caveat = Caveat({ subsets: ["latin", "latin-ext"], weight: ["600", "700"], variable: "--font-caveat", display: "swap" });
-const cormorant = Cormorant_Garamond({ subsets: ["latin", "latin-ext"], weight: ["400", "500", "600"], style: ["normal", "italic"], variable: "--font-cormorant", display: "swap" });
+// Font diet: only the two text families preload. Alexandria (Arabic and
+// Persian pages) and Caveat (dish detail accent) download on demand
+// instead of on every Turkish page; unused weights are dropped.
+const outfit = Outfit({ subsets: ["latin", "latin-ext"], variable: "--font-outfit", display: "swap" });
+const jakarta = Plus_Jakarta_Sans({ subsets: ["latin", "latin-ext"], variable: "--font-jakarta", display: "swap" });
+const alexandria = Alexandria({ subsets: ["arabic", "latin", "latin-ext"], variable: "--font-alexandria", display: "swap", preload: false });
+const caveat = Caveat({ subsets: ["latin", "latin-ext"], weight: ["700"], variable: "--font-caveat", display: "swap", preload: false });
+const cormorant = Cormorant_Garamond({ subsets: ["latin", "latin-ext"], weight: ["500"], variable: "--font-cormorant", display: "swap" });
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.ulasbalikcilik.com";
 
@@ -268,6 +270,8 @@ const globalSchemaGraph = {
 export default async function RootLayout({ children }) {
   const headersList = await headers();
   const locale = headersList.get("x-locale") || "tr";
+  const pathname = headersList.get("x-pathname") || "/";
+  const isHome = /^\/([a-z]{2})?\/?$/.test(pathname);
   const dir = locale === "ar" || locale === "fa" ? "rtl" : "ltr";
 
   return (
@@ -279,21 +283,6 @@ export default async function RootLayout({ children }) {
       data-scroll-behavior="smooth"
     >
       <head>
-        {process.env.NEXT_PUBLIC_GA4_ID && (
-          <>
-            <Script
-              strategy="afterInteractive"
-              src={`https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GA4_ID}`}
-            />
-            <Script
-              id="ga4-script"
-              strategy="afterInteractive"
-              dangerouslySetInnerHTML={{
-                __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${process.env.NEXT_PUBLIC_GA4_ID}');`,
-              }}
-            />
-          </>
-        )}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -305,11 +294,12 @@ export default async function RootLayout({ children }) {
         className="min-h-full flex flex-col bg-[#F4F9FB] text-[#2E3B44] font-[var(--font-jakarta)]"
         suppressHydrationWarning
       >
-        <GoogleTagManager gtmId="GTM-5F97RSDR" />
-
-        <AppProvider initialLang={locale}>
-          <Analytics />
-          <SiteChrome>{children}</SiteChrome>
+        <DeferredAnalytics gtmId="GTM-5F97RSDR" gaId={process.env.NEXT_PUBLIC_GA4_ID} />
+        <AppProvider
+          initialLang={locale}
+          initialDicts={{ ui: translations[locale] || translations.tr, menu: menuTranslations[locale] || menuTranslations.tr }}
+        >
+          <SiteChrome lang={locale} t={translations[locale] || translations.tr} isHome={isHome}>{children}</SiteChrome>
         </AppProvider>
       </body>
     </html>

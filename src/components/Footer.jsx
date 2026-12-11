@@ -1,71 +1,35 @@
-"use client";
-
-import React, { useState, useEffect } from "react";
+import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { useAppContext } from "../context/AppContext";
 import {
   TbMapPin as MapPin,
   TbPhone as Phone,
   TbClock as Clock,
   TbChevronRight as ChevronRight,
   TbChevronLeft as ChevronLeft,
-  TbChevronDown as ChevronDown,
   TbNavigation as Navigation,
-  TbArrowUp as ArrowUp,
 } from "react-icons/tb";
 import { FaStar, FaInstagram } from "react-icons/fa6";
-import RestaurantMap from "./RestaurantMap";
-import ReservationModal from "./ReservationModal";
+import { BackToTopButton, FooterReserveButton, OpenNowBadge, QuickLinksToggle, LazyRestaurantMap } from "./FooterIslands";
 import { ULAS_CONFIG } from "../data/ulasConfig";
 import { GUIDE_HEADING, GUIDE_LABELS, GUIDE_SLUGS } from "../data/guideLinks";
 
-function isCihangirOpenIstanbul() {
-  try {
-    const now = new Date(
-      new Date().toLocaleString("en-US", { timeZone: "Europe/Istanbul" })
-    );
-    const day = now.getDay(); // 0 = Sunday
-    const mins = now.getHours() * 60 + now.getMinutes();
-    // Mon-Sat: 11:00–00:00, Sun: 13:00–00:00 (closes at midnight)
-    const openMins = day === 0 ? 13 * 60 : 11 * 60;
-    return mins >= openMins;
-  } catch {
-    return true;
-  }
-}
-
-export default function Footer() {
-  const { t, lang } = useAppContext();
+// Server-rendered footer. Back-to-top, reservation, open-now badge and
+// the mobile quick-links toggle hydrate as small client islands.
+export default function Footer({ lang = "tr", t = {} }) {
   const currentYear = new Date().getFullYear();
   const fc = t?.footer || {};
-
-  const [resOpen, setResOpen] = useState(false);
-  const [linksOpen, setLinksOpen] = useState(false);
-  const [isOpenNow, setIsOpenNow] = useState(true);
-
-  useEffect(() => {
-    const id = requestAnimationFrame(() => setIsOpenNow(isCihangirOpenIstanbul()));
-    return () => cancelAnimationFrame(id);
-  }, []);
-
   const isRTL = lang === "ar" || lang === "fa";
   const ArrowIcon = isRTL ? ChevronLeft : ChevronRight;
   const prefix = lang === "tr" ? "" : `/${lang}`;
-
   const cihangir = ULAS_CONFIG?.branches?.cihangir || {};
   const maslak = ULAS_CONFIG?.branches?.maslak || {};
-
   const cihangirHoursText =
     typeof cihangir?.hours?.[lang] === "string"
       ? cihangir.hours[lang]
       : typeof cihangir?.hours?.tr === "string"
       ? cihangir.hours.tr
       : "Pzt–Cmt: 11:00–00:00 • Pazar: 13:00–00:00";
-
-  const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  };
 
   return (
     <>
@@ -82,17 +46,10 @@ export default function Footer() {
                   : "Ulaş Balıkçılık • İstanbul"}
               </p>
 
-              <button
-                type="button"
-                onClick={scrollToTop}
-                aria-label={t?.aria?.backToTop || "Yukarı çık"}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-white/15 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#D6EBF5]/80 hover:border-[#0C96DF] hover:text-white transition-colors duration-300 cursor-pointer shrink-0"
-              >
-                <ArrowUp size={12} />
-                <span className="hidden sm:inline">
-                  {lang === "ar" ? "الأعلى" : lang === "en" ? "Top" : "Yukarı"}
-                </span>
-              </button>
+              <BackToTopButton
+                label={t?.aria?.backToTop || "Yukarı çık"}
+                text={lang === "ar" ? "الأعلى" : lang === "en" ? "Top" : "Yukarı"}
+              />
             </div>
 
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
@@ -105,20 +62,10 @@ export default function Footer() {
               </h2>
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">
-                <button
-                  type="button"
-                  onClick={() => setResOpen(true)}
-                  className="inline-flex items-center justify-center gap-2 min-h-[46px] px-7 py-3 rounded-lg bg-[#EE7B3F] hover:bg-[#D15015] text-[#06384E] hover:text-white font-bold text-xs uppercase tracking-[0.2em] transition-colors duration-300 cursor-pointer shadow-sm"
-                >
-                  <span>
-                    {lang === "ar"
-                      ? "احجز طاولة"
-                      : lang === "en"
-                      ? "Reserve a Table"
-                      : "Rezervasyon Yap"}
-                  </span>
-                  <ArrowIcon size={14} />
-                </button>
+                <FooterReserveButton
+                  isRTL={isRTL}
+                  label={lang === "ar" ? "احجز طاولة" : lang === "en" ? "Reserve a Table" : "Rezervasyon Yap"}
+                />
               </div>
             </div>
           </div>
@@ -147,8 +94,8 @@ export default function Footer() {
                 href="https://www.instagram.com/ulasbalik_restaurant/"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={t?.aria?.instagram || "Ulaş Balıkçılık Instagram hesabı"}
-                className="lux-link inline-flex items-center gap-2 min-h-[40px] text-xs font-semibold text-[#0C96DF] hover:text-[#D6EBF5] transition-colors"
+                aria-label={`@ulasbalik_restaurant ${t?.aria?.instagram || "Ulaş Balıkçılık Instagram hesabı"}`}
+                className="lux-link inline-flex items-center gap-2 min-h-[40px] text-xs font-semibold text-[#5FB6E8] hover:text-[#D6EBF5] transition-colors"
               >
                 <FaInstagram size={15} />
                 <span>@ulasbalik_restaurant</span>
@@ -162,28 +109,7 @@ export default function Footer() {
                   <h3 className="text-xs font-bold text-white tracking-[0.18em] uppercase">
                     Cihangir
                   </h3>
-                  <span
-                    className={`inline-flex items-center gap-1 text-[10px] font-semibold ${
-                      isOpenNow ? "text-[#90C6DF]" : "text-[#D6EBF5]/60"
-                    }`}
-                  >
-                    <span
-                      className={`w-1.5 h-1.5 rounded-full ${
-                        isOpenNow ? "bg-[#0C96DF]" : "bg-white/30"
-                      }`}
-                    />
-                    {isOpenNow
-                      ? lang === "ar"
-                        ? "مفتوح"
-                        : lang === "en"
-                        ? "Open"
-                        : "Açık"
-                      : lang === "ar"
-                      ? "مغلق"
-                      : lang === "en"
-                      ? "Closed"
-                      : "Kapalı"}
-                  </span>
+                  <OpenNowBadge lang={lang} />
                 </div>
                 <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#F4F9FB]">
                   <FaStar size={11} className="text-[#EE7B3F]" />
@@ -222,7 +148,7 @@ export default function Footer() {
                 href={cihangir.googleMapsUrl || cihangir.mapUrl || "#"}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="lux-link inline-flex items-center gap-1.5 min-h-[40px] text-xs font-semibold text-[#0C96DF] hover:text-[#D6EBF5] transition-colors"
+                className="lux-link inline-flex items-center gap-1.5 min-h-[40px] text-xs font-semibold text-[#5FB6E8] hover:text-[#D6EBF5] transition-colors"
               >
                 <Navigation size={13} />
                 <span>{lang === "ar" ? "الاتجاهات" : lang === "en" ? "Directions" : "Yol Tarifi"}</span>
@@ -268,7 +194,7 @@ export default function Footer() {
                 href={maslak.mapUrl || maslak.yandexMapsUrl || "#"}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="lux-link inline-flex items-center gap-1.5 min-h-[40px] text-xs font-semibold text-[#0C96DF] hover:text-[#D6EBF5] transition-colors"
+                className="lux-link inline-flex items-center gap-1.5 min-h-[40px] text-xs font-semibold text-[#5FB6E8] hover:text-[#D6EBF5] transition-colors"
               >
                 <Navigation size={13} />
                 <span>{lang === "ar" ? "الاتجاهات" : lang === "en" ? "Directions" : "Yol Tarifi"}</span>
@@ -277,27 +203,9 @@ export default function Footer() {
 
             {/* 4. Quick Links (collapsible on mobile, open on desktop) */}
             <div className="flex flex-col items-start">
-              <button
-                type="button"
-                onClick={() => setLinksOpen((v) => !v)}
-                aria-expanded={linksOpen}
-                className="sm:pointer-events-none flex items-center justify-between w-full text-xs font-bold text-white tracking-[0.18em] uppercase mb-3 sm:mb-4 pb-2.5 border-b border-white/10 cursor-pointer sm:cursor-default"
-              >
-                <span>{fc.quickLinks || "Hızlı Bağlantılar"}</span>
-                <ChevronDown
-                  size={15}
-                  className={`sm:hidden text-[#90C6DF] transition-transform duration-300 ${
-                    linksOpen ? "rotate-180" : ""
-                  }`}
-                />
-              </button>
-              <ul
-                className={`${
-                  linksOpen ? "flex" : "hidden"
-                } sm:flex flex-col space-y-1 text-xs sm:text-sm w-full`}
-              >
+              <QuickLinksToggle heading={fc.quickLinks || "Hızlı Bağlantılar"}>
                 <li>
-                  <Link
+                  <Link prefetch={false}
                     href={prefix || "/"}
                     className="text-[#D6EBF5]/85 hover:text-white transition-colors inline-flex items-center gap-1.5 min-h-[40px]"
                   >
@@ -306,7 +214,7 @@ export default function Footer() {
                   </Link>
                 </li>
                 <li>
-                  <Link
+                  <Link prefetch={false}
                     href={`${prefix}/menu`}
                     className="text-white hover:text-[#0C96DF] transition-colors inline-flex items-center gap-1.5 min-h-[40px] font-semibold"
                   >
@@ -315,7 +223,7 @@ export default function Footer() {
                   </Link>
                 </li>
                 <li>
-                  <Link
+                  <Link prefetch={false}
                     href={`${prefix}/about`}
                     className="text-[#D6EBF5]/85 hover:text-white transition-colors inline-flex items-center gap-1.5 min-h-[40px]"
                   >
@@ -324,7 +232,7 @@ export default function Footer() {
                   </Link>
                 </li>
                 <li>
-                  <Link
+                  <Link prefetch={false}
                     href={`${prefix}/contact`}
                     className="text-[#D6EBF5]/85 hover:text-white transition-colors inline-flex items-center gap-1.5 min-h-[40px]"
                   >
@@ -332,7 +240,7 @@ export default function Footer() {
                     <span>{fc.contact || "Şubeler & İletişim"}</span>
                   </Link>
                 </li>
-              </ul>
+              </QuickLinksToggle>
             </div>
           </div>
 
@@ -347,7 +255,7 @@ export default function Footer() {
             <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-1">
               {GUIDE_SLUGS.map((slug) => (
                 <li key={slug}>
-                  <Link
+                  <Link prefetch={false}
                     href={`/${lang}/guide/${slug}`}
                     className="text-[15px] leading-snug text-[#D6EBF5] hover:text-white underline decoration-[#0C96DF]/60 underline-offset-4 hover:decoration-white transition-colors inline-flex items-center gap-2 min-h-[44px] py-1"
                   >
@@ -361,7 +269,7 @@ export default function Footer() {
 
           {/* Interactive Map Strip */}
           <div className="py-8 border-b border-white/10">
-            <RestaurantMap heightClass="h-44 sm:h-52" />
+            <LazyRestaurantMap heightClass="h-44 sm:h-52" />
           </div>
 
           {/* Bottom Colophon Bar */}
@@ -391,7 +299,6 @@ export default function Footer() {
         </div>
       </footer>
 
-      <ReservationModal isOpen={resOpen} onClose={() => setResOpen(false)} />
     </>
   );
 }

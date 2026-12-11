@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 :root {
+  --header-height: 92px;
   /* Ulaş Balıkçılık — Logo-hue colour system (azure hue line 198°–205°; 60-30-10) */
   /* 60% sea family */
   --sea-deep: #06384E;
@@ -308,4 +309,7 @@ h1, h2, h3, h4, h5, h6 {
 .luxury-home button:focus-visible {
   outline: 2px solid var(--brand-azure);
   outline-offset: 3px;
+}
+@media (min-width: 640px) {
+  :root { --header-height: 100px; }
 }

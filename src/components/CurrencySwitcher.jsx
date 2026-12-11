@@ -65,7 +65,7 @@ export default function CurrencySwitcher() {
 
       {isOpen && (
         <div className="absolute mt-2 w-44 bg-[#F4F9FB] border border-[#D6EBF5] rounded-2xl overflow-hidden shadow-2xl z-50 end-0 p-1.5 animate-fadeIn text-[#2E3B44]">
-          <div className="px-3 py-1.5 text-[10px] uppercase tracking-wider text-[#0C96DF] font-extrabold border-b border-[#D6EBF5]">
+          <div className="px-3 py-1.5 text-[10px] uppercase tracking-wider text-[#0773AC] font-extrabold border-b border-[#D6EBF5]">
             Döviz / Currency
           </div>
           <div className="py-1 space-y-0.5">
@@ -80,7 +80,7 @@ export default function CurrencySwitcher() {
                   }}
                   className={`w-full text-start px-3 py-2 text-xs rounded-xl font-medium transition-colors flex items-center justify-between gap-2 cursor-pointer ${
                     isSelected
-                      ? "bg-[#0C96DF] text-white font-bold"
+                      ? "bg-[#0773AC] text-white font-bold"
                       : "text-[#2E3B44] hover:bg-[#E7F3F9]"
                   }`}
                 >
@@ -89,7 +89,7 @@ export default function CurrencySwitcher() {
                       className={`w-6 h-5 rounded-md flex items-center justify-center font-bold text-xs border ${
                         isSelected
                           ? "bg-white/20 text-white border-white/30"
-                          : "bg-white text-[#0C96DF] border-[#D6EBF5]"
+                          : "bg-white text-[#0773AC] border-[#D6EBF5]"
                       }`}
                     >
                       {c.icon}

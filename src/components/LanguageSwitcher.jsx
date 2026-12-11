@@ -81,7 +81,7 @@ export default function LanguageSwitcher() {
     <div className="relative" ref={dropdownRef}>
       <button
         onClick={() => setIsOpen(!isOpen)}
-        aria-label={(t?.aria?.selectedLanguage || "Seçili dil: {language}").replace("{language}", currentLangObj.name)}
+        aria-label={`${currentLangObj.short} ${(t?.aria?.selectedLanguage || "Seçili dil: {language}").replace("{language}", currentLangObj.name)}`}
         className={`flex items-center gap-1.5 px-2.5 sm:px-3.5 py-1.5 rounded-xl border transition-colors h-9 sm:h-10 text-xs font-bold cursor-pointer ${
           isOpen
             ? "bg-white border-white text-[#0C96DF]"
@@ -102,7 +102,7 @@ export default function LanguageSwitcher() {
 
       {isOpen && (
         <div className="absolute mt-2 end-0 w-48 bg-[#F4F9FB] border border-[#D6EBF5] rounded-2xl shadow-2xl overflow-hidden z-50 p-1.5 animate-fadeIn text-[#2E3B44]">
-          <div className="px-3 py-1.5 flex items-center justify-between text-[10px] uppercase tracking-wider text-[#0C96DF] font-extrabold border-b border-[#D6EBF5]">
+          <div className="px-3 py-1.5 flex items-center justify-between text-[10px] uppercase tracking-wider text-[#0773AC] font-extrabold border-b border-[#D6EBF5]">
             <span className="flex items-center gap-1.5">
               <TbWorld size={13} className="text-[#0C96DF]" />
               <span>Dil / Language</span>
@@ -118,7 +118,7 @@ export default function LanguageSwitcher() {
                   onClick={() => selectLang(item.code)}
                   className={`w-full px-3 py-2 text-xs rounded-xl font-medium transition-colors flex items-center justify-between gap-2 text-start cursor-pointer ${
                     isSelected
-                      ? "bg-[#0C96DF] text-white font-bold"
+                      ? "bg-[#0773AC] text-white font-bold"
                       : "text-[#2E3B44] hover:bg-[#E7F3F9]"
                   }`}
                 >
@@ -127,7 +127,7 @@ export default function LanguageSwitcher() {
                       className={`w-6 h-5 rounded-md text-[10px] font-extrabold flex items-center justify-center border ${
                         isSelected
                           ? "bg-white/20 text-white border-white/30"
-                          : "bg-white text-[#0C96DF] border-[#D6EBF5]"
+                          : "bg-white text-[#0773AC] border-[#D6EBF5]"
                       }`}
                     >
                       {item.short}

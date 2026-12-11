@@ -1,6 +1,3 @@
-"use client";
-
-import React from "react";
 
 /**
  * Fixed Bottom Coastal Wave Ribbon matching `media_1794143364186_a24d3f6d.jpg`
@@ -15,6 +12,7 @@ export default function MobileStickyCTA() {
         {/* Smooth Asymmetric S-Curve Top Wave Edge */}
         <div className="relative w-full leading-none -mb-px">
           <svg
+            aria-hidden="true"
             viewBox="0 0 1200 42"
             preserveAspectRatio="none"
             className="w-full h-3.5 sm:h-4 block drop-shadow-[0_-2px_6px_rgba(8, 42, 58,0.18)]"

@@ -17,7 +17,6 @@ import {
   getOrderItemName,
   getOrderCategoryName,
 } from "../data/orderMenu";
-import { menuTranslations } from "../i18n/translations";
 import { ULAS_CONFIG } from "../data/ulasConfig";
 import { CategoryIcon } from "./BrandIcons";
 
@@ -29,6 +28,7 @@ const BRANCH_CARDS = [
 export default function OrderMenu() {
   const {
     t,
+    menuT,
     lang,
     cart,
     addToCart,
@@ -146,8 +146,8 @@ export default function OrderMenu() {
                   const name = getOrderItemName(
                     item,
                     lang,
-                    menuTranslations[lang],
-                    menuTranslations.en
+                    menuT,
+                    menuT
                   );
                   const qty = getItemQuantity(item.id);
                   return (

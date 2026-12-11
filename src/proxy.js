@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 
 const locales = ['tr', 'en', 'ar', 'ru', 'fa', 'fr', 'de', 'it', 'es', 'zh'];
-const defaultLocale = 'en';
+const defaultLocale = 'tr'; // unprefixed routes are the Turkish site
 
 // In-memory rate limiter for Edge/Node Middleware
 // Use globalThis to persist the Map across Next.js dev reloads
@@ -107,6 +107,7 @@ export function proxy(request) {
 
   const requestHeaders = new Headers(request.headers);
   requestHeaders.set('x-locale', locale);
+  requestHeaders.set('x-pathname', pathname);
 
   return NextResponse.next({
     request: {

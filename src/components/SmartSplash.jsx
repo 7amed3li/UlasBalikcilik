@@ -1,40 +1,11 @@
-"use client";
-
-import React, { useState, useEffect } from "react";
-import { usePathname } from "next/navigation";
 import Image from "next/image";
 
+// CSS-only splash: no JavaScript, no timers, never blocks input, and it
+// fades out on its own even if hydration is slow. Decorative, so it is
+// hidden from assistive technology.
 export default function SmartSplash() {
-  const pathname = usePathname();
-  const [show, setShow] = useState(true);
-  const [isFadingOut, setIsFadingOut] = useState(false);
-  const [prevPath, setPrevPath] = useState(pathname);
-
-  if (prevPath !== pathname) {
-    setPrevPath(pathname);
-    setShow(true);
-    setIsFadingOut(false);
-  }
-
-  useEffect(() => {
-    const fadeOutTimer = setTimeout(() => {
-      setIsFadingOut(true);
-    }, 650);
-
-    const unmountTimer = setTimeout(() => {
-      setShow(false);
-    }, 900);
-
-    return () => {
-      clearTimeout(fadeOutTimer);
-      clearTimeout(unmountTimer);
-    };
-  }, [pathname]);
-
-  if (!show) return null;
-
   return (
-    <div id="smart-splash-container" className={`splash-container ${isFadingOut ? "fade-out" : ""}`}>
+    <div id="smart-splash-container" className="splash-container" aria-hidden="true">
       <style>{`
         .splash-container {
           position: fixed;
@@ -47,24 +18,16 @@ export default function SmartSplash() {
           flex-direction: column;
           align-items: center;
           justify-content: center;
-          background: linear-gradient(160deg, #104760 0%, #0C96DF 50%, #0C96DF 100%);
+          background: transparent;
           overflow: hidden;
           font-family: var(--font-inter, sans-serif);
-          transition: opacity 0.25s cubic-bezier(0.4, 0, 0.2, 1);
-          will-change: opacity;
-          animation: css-safety-hide 0.1s 2.5s forwards;
-        }
-
-        @keyframes css-safety-hide {
-          to { visibility: hidden; pointer-events: none; opacity: 0; }
-        }
-
-        .splash-container.fade-out {
-          opacity: 0;
           pointer-events: none;
+          animation: splash-hide 0.3s cubic-bezier(0.4, 0, 0.2, 1) 0.3s forwards;
         }
-
-        .stage {
+        @keyframes splash-hide {
+          to { visibility: hidden; opacity: 0; }
+        }
+        .splash-stage {
           position: relative;
           width: min(72vw, 280px);
           aspect-ratio: 1024/675;
@@ -76,89 +39,73 @@ export default function SmartSplash() {
           border-radius: 20px;
           padding: 16px;
           box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35), 0 0 0 3px rgba(144, 198, 223, 0.35);
-          animation: mid-settle 450ms cubic-bezier(.22, .9, .32, 1.15) forwards;
+          animation: splash-settle 400ms cubic-bezier(.22, .9, .32, 1.15) forwards;
         }
-
-        .logo-layer {
+        .splash-logo {
           position: relative;
           width: 100%;
           height: 100%;
           object-fit: contain;
         }
-
-        @keyframes mid-settle {
+        @keyframes splash-settle {
           from { opacity: 0; transform: scale(0.92); }
           to { opacity: 1; transform: scale(1); }
         }
-
-        .tagline {
+        .splash-tagline {
+          text-shadow: 0 1px 8px rgba(6,56,78,0.8);
           margin-top: 20px;
           font-weight: 800;
           letter-spacing: 0.28em;
           font-size: clamp(11px, 1.5vw, 13px);
           color: #F4F9FB;
           text-transform: uppercase;
-          opacity: 0;
           text-align: center;
-          animation: fade-up 350ms 250ms ease-out forwards;
+          animation: splash-fade-up 300ms 150ms ease-out both;
           z-index: 2;
         }
-
-        .tagline span {
-          color: #0C96DF;
-        }
-
-        @keyframes fade-up {
+        @keyframes splash-fade-up {
           from { opacity: 0; transform: translate3d(0, 8px, 0); }
           to { opacity: 1; transform: translate3d(0, 0, 0); }
         }
-
-        .loader {
+        .splash-loader {
           margin-top: 14px;
           width: 120px;
           height: 3px;
           background: rgba(144, 198, 223, 0.2);
           border-radius: 99px;
           overflow: hidden;
-          opacity: 0;
-          animation: fade-up 300ms 300ms ease-out forwards;
           z-index: 2;
         }
-
-        .loader-bar {
+        .splash-loader-bar {
           height: 100%;
           width: 100%;
           background: linear-gradient(90deg, #D6EBF5, #0C96DF);
           border-radius: 99px;
           transform-origin: left center;
           transform: scaleX(0);
-          animation: fill 500ms 320ms cubic-bezier(.4, 0, .2, 1) forwards;
+          animation: splash-fill 450ms 100ms cubic-bezier(.4, 0, .2, 1) forwards;
         }
-
-        @keyframes fill {
+        @keyframes splash-fill {
           to { transform: scaleX(1); }
         }
+        @media (prefers-reduced-motion: reduce) {
+          .splash-container { animation-delay: 0s; animation-duration: 0.01s; }
+          .splash-stage, .splash-tagline, .splash-loader-bar { animation: none; }
+        }
       `}</style>
-
-      <div className="stage">
+      <div className="splash-stage">
         <Image
-          className="logo-layer"
+          className="splash-logo"
           src="/ulas-logo.webp"
-          alt="Ulaş Balıkçılık Logo"
+          alt=""
           fill
-          priority
-         
           sizes="280px"
           style={{ objectFit: "contain", padding: "10px" }}
         />
       </div>
-
-      <div className="tagline">
-        Ulaş Balıkçılık <span>&bull;</span> Cihangir &amp; Maslak 1453
-      </div>
-
-      <div className="loader">
-        <div className="loader-bar" />
+      <div className="splash-tagline">Ulaş Balıkçılık · Cihangir &amp; Maslak 1453</div>
+      <div className="splash-loader">
+        <div className="splash-loader-bar" />
       </div>
     </div>
   );

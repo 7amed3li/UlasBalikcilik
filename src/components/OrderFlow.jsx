@@ -23,7 +23,7 @@ import WhatsAppIcon from "./WhatsAppIcon";
 import { CategoryIcon, FishLineArt } from "./BrandIcons";
 import { ORDER_ITEMS_BY_ID, getOrderItemName } from "../data/orderMenu";
 import { buildWhatsAppOrderUrl } from "../lib/whatsappOrder";
-import { menuTranslations } from "../i18n/translations";
+import menuTr from "../i18n/menu/tr.json";
 import { trackEvent } from "../lib/trackingUtils";
 
 // Accuracy-gated position capture for the "add my location" opt-in.
@@ -348,7 +348,7 @@ export default function OrderFlow() {
   const waOrderArgs = {
     cart,
     getItemName: (id) =>
-      ORDER_ITEMS_BY_ID[id]?.name.tr || menuTranslations["tr"]?.items?.[id]?.name || id,
+      ORDER_ITEMS_BY_ID[id]?.name.tr || menuTr?.items?.[id]?.name || id,
     getPrice: (item) => getLivePrice(ORDER_ITEMS_BY_ID[item.id] || item),
     branch: orderBranch,
     paymentMethod,
@@ -569,7 +569,7 @@ export default function OrderFlow() {
                   cart.map((item) => {
                     const orderItem = ORDER_ITEMS_BY_ID[item.id];
                     const name = orderItem
-                      ? getOrderItemName(orderItem, lang, menuTranslations[lang], menuTranslations.en)
+                      ? getOrderItemName(orderItem, lang, menuT, menuT)
                       : menuT?.items?.[item.id]?.name || item.id;
                     const unitPrice = getLivePrice(orderItem || item);
                     const itemSubtotal = unitPrice != null ? unitPrice * item.qty : null;

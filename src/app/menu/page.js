@@ -6,7 +6,7 @@ import FoodCard from "@/components/FoodCard";
 import Image from "next/image";
 import { useAppContext } from "@/context/AppContext";
 import dynamic from "next/dynamic";
-const SmartFilters = dynamic(() => import("@/components/SmartFilters"), { ssr: false });
+import SmartFilters from "@/components/SmartFilters";
 const DishModal = dynamic(() => import("@/components/DishModal"), { ssr: false });
 import { TbChevronRight as CaretRight } from "react-icons/tb";
 import { CategoryIcon } from "@/components/BrandIcons";
@@ -437,6 +437,7 @@ export default function MenuPage() {
                         item={item}
                         categoryId={category.id}
                         index={index}
+                        priority={index < 2}
                       />
                     ))
                 ) : (

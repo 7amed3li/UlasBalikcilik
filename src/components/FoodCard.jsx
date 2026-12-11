@@ -36,7 +36,7 @@ function CartCounter({ item, compact = false }) {
       <button
         onClick={handleAdd}
         aria-label={t?.addToCart || "Listeme Ekle"}
-        className={`flex items-center justify-center gap-1.5 rounded-xl bg-[#0C96DF] text-white hover:bg-[#104760] active:scale-95 transition-all shadow-sm cursor-pointer ${compact ? "w-9 h-9" : "px-5 py-2.5 w-full max-w-[220px] font-bold text-sm"
+        className={`flex items-center justify-center gap-1.5 rounded-xl bg-[#0773AC] text-white hover:bg-[#104760] active:scale-95 transition-all shadow-sm cursor-pointer ${compact ? "w-9 h-9" : "px-5 py-2.5 w-full max-w-[220px] font-bold text-sm"
           }`}
       >
         <Plus size={compact ? 18 : 20} weight="bold" />
@@ -63,7 +63,7 @@ function CartCounter({ item, compact = false }) {
       <button
         onClick={handleAdd}
         aria-label={t?.aria?.increaseQuantity || "Adedi artır"}
-        className="w-7 h-7 flex items-center justify-center rounded-lg bg-[#0C96DF] text-white hover:bg-[#104760] transition-colors shadow-2xs cursor-pointer"
+        className="w-7 h-7 flex items-center justify-center rounded-lg bg-[#0773AC] text-white hover:bg-[#104760] transition-colors shadow-2xs cursor-pointer"
       >
         <Plus size={13} weight="bold" />
       </button>
@@ -71,7 +71,7 @@ function CartCounter({ item, compact = false }) {
   );
 }
 
-export default function FoodCard({ item, categoryId = "izgaralar", isVertical = false }) {
+export default function FoodCard({ item, categoryId = "izgaralar", isVertical = false, priority = false }) {
   const {
     menuT,
     t,
@@ -149,7 +149,8 @@ export default function FoodCard({ item, categoryId = "izgaralar", isVertical = 
                 fill
                 style={{ objectFit: "cover" }}
                 sizes="(max-width: 768px) 136px, 162px"
-                priority={false}
+                priority={priority}
+                fetchPriority={priority ? "high" : undefined}
               />
             </div>
           ) : (
@@ -180,7 +181,7 @@ export default function FoodCard({ item, categoryId = "izgaralar", isVertical = 
                 <span>{t.vegetarian || "VEJETARYEN"}</span>
               </span>
             ) : item.tags?.includes("spicy") ? (
-              <span className="inline-flex items-center gap-1 px-2 py-0.5 text-[9px] uppercase tracking-wider text-white bg-[#0C96DF]/90 backdrop-blur-xs rounded-full font-extrabold border border-white/15 shadow-xs">
+              <span className="inline-flex items-center gap-1 px-2 py-0.5 text-[9px] uppercase tracking-wider text-white bg-[#0773AC]/95 backdrop-blur-xs rounded-full font-extrabold border border-white/15 shadow-xs">
                 <FaPepperHot size={10} className="text-white" />
                 <span>{t.spicy || "ACILI"}</span>
               </span>
@@ -201,13 +202,13 @@ export default function FoodCard({ item, categoryId = "izgaralar", isVertical = 
             <div className="flex items-center justify-between gap-2 mb-1.5">
               {/* Sea-Glass Brush Price Badge */}
               <span
-                className="inline-flex items-center px-3 py-0.5 rounded-md bg-[#E7F3F9] text-[#D15015] font-black text-xs sm:text-sm tracking-wide"
+                className="inline-flex items-center px-3 py-0.5 rounded-md bg-[#E7F3F9] text-[#B23E0E] font-black text-xs sm:text-sm tracking-wide"
                 style={{ fontFamily: "var(--font-inter)" }}
               >
                 {pricesLoading && displayPrice == null ? (
                   <span className="animate-pulse">...</span>
                 ) : displayPrice == null ? (
-                  <span className="text-[#D15015]">— {symbol}</span>
+                  <span className="text-[#B23E0E]">— {symbol}</span>
                 ) : (
                   <>
                     {displayPrice} {symbol}
@@ -250,7 +251,7 @@ export default function FoodCard({ item, categoryId = "izgaralar", isVertical = 
 
         {/* Quantity Badge Overlay */}
         {qty > 0 && (
-          <div className="absolute top-2 start-2 z-20 w-6 h-6 rounded-full bg-[#0C96DF] text-white text-xs font-extrabold flex items-center justify-center border-2 border-[#F4F9FB] shadow-xs pointer-events-none">
+          <div className="absolute top-2 start-2 z-20 w-6 h-6 rounded-full bg-[#0773AC] text-white text-xs font-extrabold flex items-center justify-center border-2 border-[#F4F9FB] shadow-xs pointer-events-none">
             {qty}
           </div>
         )}
@@ -332,7 +333,7 @@ export default function FoodCard({ item, categoryId = "izgaralar", isVertical = 
                     {name}
                   </h2>
                   <span
-                    className="shrink-0 text-base sm:text-lg font-extrabold text-[#D15015] bg-[#E7F3F9] px-3 py-1 rounded-xl border border-[#D6EBF5]"
+                    className="shrink-0 text-base sm:text-lg font-extrabold text-[#B23E0E] bg-[#E7F3F9] px-3 py-1 rounded-xl border border-[#D6EBF5]"
                     style={{ fontFamily: "var(--font-inter)" }}
                   >
                     {displayPrice != null ? (
@@ -347,7 +348,7 @@ export default function FoodCard({ item, categoryId = "izgaralar", isVertical = 
 
                 {description && (
                   <div className="mt-1">
-                    <h4 className="text-xs font-extrabold text-[#0C96DF] mb-1 uppercase tracking-widest">
+                    <h4 className="text-xs font-extrabold text-[#0773AC] mb-1 uppercase tracking-widest">
                       {t.description || "Detaylar"}
                     </h4>
                     <p

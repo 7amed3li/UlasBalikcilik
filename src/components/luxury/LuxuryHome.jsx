@@ -1,13 +1,13 @@
-"use client";
-
-import React, { useState } from "react";
+import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ULAS_CONFIG } from "@/data/ulasConfig";
-import { menuData } from "@/data/menuData";
-import { useAppContext } from "@/context/AppContext";
-import ReservationModal from "@/components/ReservationModal";
+import { HeroMedia, ReserveButton, PriceText } from "./HomeIslands";
 import { CIHANGIR_BRANCH_PHOTO, CIHANGIR_BRANCH_PHOTO_ALT } from "@/data/branchPhotos";
+
+// Server component: the whole homepage renders on the server in the
+// route language. Only the hero video, reservation button and live
+// price labels hydrate, as small client islands.
 
 /* Palette — logo hue line, 60-30-10 */
 const C = {
@@ -18,12 +18,12 @@ const C = {
   tint1: "#D6EBF5",
   tint2: "#E7F3F9",
   haze: "#90C6DF",
-  azure: "#0C96DF",
+  azure: "#0773AC",
   ink: "#2E3B44",
   soft: "#53636E",
   sand: "#F1E8D8",
-  amber: "#EE7B3F",
-  amberDeep: "#D15015",
+  amber: "#F28C4F",
+  amberDeep: "#B23E0E",
 };
 
 const PHONE_MASLAK = { display: "0212 813 57 57", href: "tel:+902128135757" };
@@ -124,12 +124,12 @@ export function LuxHeader({ extra = null }) {
       style={{ background: C.foam, borderColor: C.tint1 }}
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-5 py-3 sm:px-10">
-        <Link href="/" aria-label="Ulaş Balıkçılık" className="shrink-0">
+        <Link href="/" prefetch={false} aria-label="Ulaş Balıkçılık" className="shrink-0">
           <Image src="/ulas-logo.webp" alt="Ulaş Balıkçılık" width={150} height={56} className="h-10 w-auto sm:h-12" priority />
         </Link>
         <nav className="hidden items-center gap-9 md:flex">
           {links.map((l) => (
-            <Link key={l.label} href={l.href} className="lux-link lux-sans text-[13px] tracking-wide" style={{ color: C.ink }}>
+            <Link key={l.label} href={l.href} prefetch={false} className="lux-link lux-sans text-[13px] tracking-wide" style={{ color: C.ink }}>
               {l.label}
             </Link>
           ))}
@@ -148,7 +148,7 @@ export function LuxHeader({ extra = null }) {
       </div>
       <nav className="flex justify-center gap-6 border-t px-5 py-2 md:hidden" style={{ borderColor: C.tint1 }}>
         {links.map((l) => (
-          <Link key={l.label} href={l.href} className="lux-sans text-[12px]" style={{ color: C.ink }}>
+          <Link key={l.label} href={l.href} prefetch={false} className="lux-sans text-[12px]" style={{ color: C.ink }}>
             {l.label}
           </Link>
         ))}
@@ -157,30 +157,14 @@ export function LuxHeader({ extra = null }) {
   );
 }
 
-function Hero() {
-  const [resOpen, setResOpen] = useState(false);
-  const { t, lang } = useAppContext();
-  const h = t.home || {};
+function Hero({ h, lang }) {
   const prefix = lang === "tr" ? "" : `/${lang}`;
-
   return (
     <section
       className="relative flex min-h-[85vh] md:min-h-[calc(100vh-110px)] items-end overflow-hidden"
       style={{ background: C.sea }}
     >
-      <div className="absolute inset-0 overflow-hidden">
-        <video
-          src="/videos/emekten-sofraya.mp4"
-          poster="/videos/emekten-sofraya-poster.jpg"
-          autoPlay
-          loop
-          muted
-          playsInline
-          preload="auto"
-          aria-hidden="true"
-          className="h-full w-full object-cover object-center"
-        />
-      </div>
+      <HeroMedia />
 
       {/* Balanced dark-sea scrim so the background video stays atmospheric while hero typography remains crisp */}
       <div
@@ -203,30 +187,25 @@ function Hero() {
 
         <div className="mt-8 flex max-w-sm flex-col gap-3 sm:max-w-none sm:flex-row sm:items-center md:mt-10">
           <Link
+            prefetch={false}
             href={`${prefix}/menu`}
-            className="lux-sans inline-flex min-h-[46px] w-full items-center justify-center bg-[#0C96DF] px-8 py-3.5 text-xs font-semibold uppercase tracking-[0.22em] text-white shadow-lg transition-colors duration-300 hover:bg-[#104760] sm:w-auto sm:min-w-[210px]"
+            className="lux-sans inline-flex min-h-[46px] w-full items-center justify-center bg-[#0773AC] px-8 py-3.5 text-xs font-semibold uppercase tracking-[0.22em] text-white shadow-lg transition-colors duration-300 hover:bg-[#104760] sm:w-auto sm:min-w-[210px]"
           >
             {h.ctaMenu || "Menüyü Keşfet"}
           </Link>
-          <button
-            type="button"
-            onClick={() => setResOpen(true)}
-            className="lux-sans inline-flex min-h-[46px] w-full cursor-pointer items-center justify-center border px-8 py-3.5 text-xs font-semibold uppercase tracking-[0.22em] text-[#F4F9FB] transition-colors duration-300 hover:border-[#EE7B3F] hover:text-[#EE7B3F] sm:w-auto sm:min-w-[210px]"
+          <ReserveButton
+            label={h.ctaReserve || "Rezervasyon Yap"}
+            className="lux-sans inline-flex min-h-[46px] w-full cursor-pointer items-center justify-center border px-8 py-3.5 text-xs font-semibold uppercase tracking-[0.22em] text-[#F4F9FB] transition-colors duration-300 hover:border-[#F2A65A] hover:text-[#F2A65A] sm:w-auto sm:min-w-[210px]"
             style={{ background: C.abyss, borderColor: "rgba(244,249,251,0.5)" }}
-          >
-            {h.ctaReserve || "Rezervasyon Yap"}
-          </button>
+          />
         </div>
       </div>
 
-      <ReservationModal isOpen={resOpen} onClose={() => setResOpen(false)} />
     </section>
   );
 }
 
-function Manifesto() {
-  const { t } = useAppContext();
-  const h = t.home || {};
+function Manifesto({ h }) {
   return (
     <section id="manifesto" className="flex min-h-[58vh] items-center px-6 py-16 md:min-h-screen md:py-24" style={{ background: C.foam }}>
       <div className="mx-auto max-w-4xl">
@@ -247,22 +226,11 @@ function Manifesto() {
   );
 }
 
-function Signature() {
-  const { t, lang, menuT, getLivePrice, convertPrice, getCurrencySymbol, currency } = useAppContext();
-  const h = t.home || {};
+function Signature({ h, lang, menuT, prices }) {
   const prefix = lang === "tr" ? "" : `/${lang}`;
-  const symbol = getCurrencySymbol();
-  const formatPrice = (item) => {
-    const raw = getLivePrice({ id: item.id, price: item.fallbackPrice });
-    if (raw == null) return "—";
-    const val = currency === "TRY" ? Number(raw).toLocaleString("tr-TR") : convertPrice(raw);
-    return typeof symbol === "string" ? `${val} ${symbol}` : <>{val} {symbol}</>;
-  };
-  const totalDishes = menuData.reduce((sum, c) => sum + (c.items?.length || 0), 0);
   const countNote = (h.sigCountNote || "Menü, mevsimin avına göre her gün yeniden şekillenir. {cats} kategoride {items} çeşit.")
-    .replace("{cats}", String(menuData.length))
-    .replace("{items}", String(totalDishes));
-
+    .replace("{cats}", "11")
+    .replace("{items}", "138");
   const getDishName = (d) => menuT?.items?.[d.id]?.name || d.name;
   const getDishLine = (d) => h.sigLines?.[d.id] || menuT?.items?.[d.id]?.desc || d.line;
 
@@ -286,12 +254,13 @@ function Signature() {
                     alt={dishName}
                     fill
                     sizes="(min-width: 768px) 33vw, 100vw"
+                    quality={70}
                     style={{ objectFit: "cover" }}
                     className="transition-transform duration-[1200ms] ease-out hover:scale-[1.03]"
                   />
                 </div>
                 <figcaption className="mt-6">
-                  <Leader name={dishName} price={formatPrice(d)} big={d.lead} />
+                  <Leader name={dishName} price={<PriceText id={d.id} fallback={d.fallbackPrice} initial={prices[d.id]} />} big={d.lead} />
                   <p className="lux-sans mt-3 text-[13px] leading-relaxed" style={{ color: C.soft }}>{getDishLine(d)}</p>
                 </figcaption>
               </figure>
@@ -303,7 +272,7 @@ function Signature() {
         <div className="mx-auto mt-32 grid max-w-5xl grid-cols-1 gap-x-20 gap-y-12 md:grid-cols-2">
           {MORE.map((d) => (
             <div key={d.id}>
-              <Leader name={getDishName(d)} price={formatPrice(d)} />
+              <Leader name={getDishName(d)} price={<PriceText id={d.id} fallback={d.fallbackPrice} initial={prices[d.id]} />} />
               <p className="lux-sans mt-3 text-[13px] leading-relaxed" style={{ color: C.soft }}>{getDishLine(d)}</p>
             </div>
           ))}
@@ -314,7 +283,7 @@ function Signature() {
           <p className="lux-sans mx-auto mt-6 max-w-md text-[12px] leading-relaxed tracking-wide" style={{ color: C.soft }}>
             {countNote}
           </p>
-          <Link href={`${prefix}/menu`} className="lux-link lux-sans mt-10 inline-block pb-1 text-[12px] font-semibold uppercase tracking-[0.25em]" style={{ color: C.azure }}>
+          <Link prefetch={false} href={`${prefix}/menu`} className="lux-link lux-sans mt-10 inline-block pb-1 text-[12px] font-semibold uppercase tracking-[0.25em]" style={{ color: C.azure }}>
             {h.sigAllMenu || "Tüm menü"}
           </Link>
         </div>
@@ -323,9 +292,7 @@ function Signature() {
   );
 }
 
-function Journey() {
-  const { t } = useAppContext();
-  const h = t.home || {};
+function Journey({ h }) {
   const localizedChapters = CHAPTERS.map((c, idx) => ({
     ...c,
     title: h.chapters?.[idx]?.title || c.title,
@@ -342,7 +309,7 @@ function Journey() {
       {localizedChapters.map((c, i) => (
         <div key={c.n} className="px-6 py-24 sm:px-10 sm:py-36" style={{ background: i === 0 ? C.foam : c.bg }}>
           <div className="mx-auto grid max-w-6xl items-center gap-8 md:grid-cols-[auto_1fr] md:gap-20">
-            <span className="lux-serif text-[clamp(6rem,18vw,15rem)] leading-none" style={{ color: i === 1 ? C.haze : C.tint1 }}>
+            <span aria-hidden="true" className="lux-serif text-[clamp(6rem,18vw,15rem)] leading-none" style={{ color: "#4A84A8" }}>
               {c.n}
             </span>
             <div>
@@ -356,18 +323,7 @@ function Journey() {
   );
 }
 
-function Meze() {
-  const { t, menuT, getLivePrice, convertPrice, getCurrencySymbol, currency } = useAppContext();
-  const h = t.home || {};
-  const symbol = getCurrencySymbol();
-  const formatPrice = (id, fallback) => {
-    const raw = getLivePrice({ id, price: fallback });
-    if (raw == null) return "—";
-    const val = currency === "TRY" ? Number(raw).toLocaleString("tr-TR") : convertPrice(raw);
-    return typeof symbol === "string" ? `${val} ${symbol}` : <>{val} {symbol}</>;
-  };
-  const midyeRaw = getLivePrice({ id: "midye_dolma", price: 20 });
-  const midyeText = midyeRaw == null ? "—" : `${currency === "TRY" ? Number(midyeRaw).toLocaleString("tr-TR") : convertPrice(midyeRaw)} ${typeof symbol === "string" ? symbol : "₺"}`;
+function Meze({ h, menuT, prices }) {
   const noteTemplate = h.mezeNote || "Porsiyonlar yaklaşık 200 gramdır. Midye Dolma adet fiyatı {price}.";
   const noteParts = noteTemplate.split("{price}");
 
@@ -382,7 +338,7 @@ function Meze() {
               <span className="lux-serif text-2xl sm:text-3xl">{menuT?.items?.[m.id]?.name || m.name}</span>
               <span className="flex-1 translate-y-[-4px] border-b border-dotted" style={{ borderColor: "rgba(144,198,223,0.5)" }} />
               <span className="lux-sans text-sm font-semibold tabular-nums sm:text-base" style={{ color: C.amber }}>
-                {formatPrice(m.id, m.fallbackPrice)}
+                <PriceText id={m.id} fallback={m.fallbackPrice} initial={prices[m.id]} />
               </span>
             </div>
           ))}
@@ -391,7 +347,7 @@ function Meze() {
           {noteParts.length > 1 ? (
             <>
               {noteParts[0]}
-              {typeof symbol === "string" ? midyeText : formatPrice("midye_dolma", 20)}
+              <PriceText id="midye_dolma" fallback={20} initial={prices.midye_dolma} />
               {noteParts[1]}
             </>
           ) : (
@@ -403,9 +359,7 @@ function Meze() {
   );
 }
 
-function Branches() {
-  const { t, lang } = useAppContext();
-  const h = t.home || {};
+function Branches({ h, lang }) {
   const cihMap = ULAS_CONFIG?.branches?.cihangir?.googleMapsUrl || ULAS_CONFIG?.branches?.cihangir?.mapUrl;
   const masMap = ULAS_CONFIG?.branches?.maslak?.mapUrl;
   return (
@@ -423,6 +377,7 @@ function Branches() {
                 alt={CIHANGIR_BRANCH_PHOTO_ALT[lang] || CIHANGIR_BRANCH_PHOTO_ALT.en}
                 fill
                 sizes="(max-width: 768px) 100vw, 720px"
+                quality={70}
                 className="object-cover object-[center_22%]"
               />
             </div>
@@ -462,9 +417,7 @@ function Branches() {
   );
 }
 
-function Facts() {
-  const { t } = useAppContext();
-  const h = t.home || {};
+function Facts({ h }) {
   const rows = h.factsRows || [
     { label: "Alkolsüz", value: "Her iki şubede de içki servisi yok. Aile restoranıdır." },
     { label: "Fiyatlar", value: "Sitedeki fiyatlar, menüdeki fiyatlarla aynıdır." },
@@ -521,17 +474,19 @@ export function Colophon() {
   );
 }
 
-export default function LuxuryHome() {
-  const { isRtl } = useAppContext();
+export default function LuxuryHome({ lang = "tr", dicts, prices = {} }) {
+  const h = dicts?.ui?.home || {};
+  const menuT = dicts?.menu || {};
+  const isRtl = lang === "ar" || lang === "fa";
   return (
     <div dir={isRtl ? "rtl" : "ltr"} className="lux-sans luxury-home" style={{ background: C.foam, color: C.ink }}>
-      <Hero />
-      <Manifesto />
-      <Signature />
-      <Journey />
-      <Meze />
-      <Branches />
-      <Facts />
+      <Hero h={h} lang={lang} />
+      <Manifesto h={h} />
+      <Signature h={h} lang={lang} menuT={menuT} prices={prices} />
+      <Journey h={h} />
+      <Meze h={h} menuT={menuT} prices={prices} />
+      <Branches h={h} lang={lang} />
+      <Facts h={h} />
     </div>
   );
 }

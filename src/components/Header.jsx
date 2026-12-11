@@ -1,96 +1,23 @@
-"use client";
-
-import React, { useState, useEffect, useRef } from "react";
+import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import LanguageSwitcher from "./LanguageSwitcher";
-import CurrencySwitcher from "./CurrencySwitcher";
-import { useAppContext } from "../context/AppContext";
-import {
-  TbMenu2 as List,
-  TbHome as House,
-  TbBook2 as BookOpen,
-  TbInfoCircle as Info,
-  TbPhone as Phone,
-  TbMapPin as MapPin,
-  TbShoppingBag as ShoppingBag,
-} from "react-icons/tb";
+import HeaderControls from "./HeaderControls";
 
-export default function Header() {
-  const { t, lang } = useAppContext();
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const menuRef = useRef(null);
-  const headerRef = useRef(null);
-
+// Server-rendered header shell. Only the controls (currency, language,
+// hamburger) hydrate, as one small client island.
+export default function Header({ lang = "tr", t = {} }) {
   const prefix = lang === "tr" ? "" : `/${lang}`;
-
-  const getNavLabel = (key) => {
-    if (key === "home") {
-      if (lang === "ar") return "الرئيسية";
-      if (lang === "tr") return "Ana Sayfa";
-      return t.home || "Home";
-    }
-    if (key === "menu") {
-      if (lang === "ar") return "قائمة الطعام";
-      if (lang === "tr") return "Menü";
-      return t.menu || "Menu";
-    }
-    if (key === "order") {
-      if (lang === "ar") return "اطلب أونلاين";
-      if (lang === "tr") return "Online Sipariş";
-      return t.orderOnline || "Order Online";
-    }
-    if (key === "about") {
-      if (lang === "ar") return "من نحن";
-      if (lang === "tr") return "Hakkımızda";
-      return t.about || "About Us";
-    }
-    if (key === "branches") {
-      if (lang === "ar") return "فروعنا";
-      if (lang === "tr") return "Şubelerimiz";
-      return t.branchesNav || "Our Branches";
-    }
-    if (key === "contact") {
-      if (lang === "ar") return "الفروع والتواصل";
-      if (lang === "tr") return "Şubeler & İletişim";
-      return t.contact || "Branches & Contact";
-    }
-    return "";
+  const labels = {
+    home: lang === "ar" ? "الرئيسية" : lang === "tr" ? "Ana Sayfa" : t.home || "Home",
+    menu: lang === "ar" ? "قائمة الطعام" : lang === "tr" ? "Menü" : t.menu || "Menu",
+    about: lang === "ar" ? "من نحن" : lang === "tr" ? "Hakkımızda" : t.about || "About Us",
+    branches: lang === "ar" ? "فروعنا" : lang === "tr" ? "Şubelerimiz" : t.branchesNav || "Our Branches",
+    contact: lang === "ar" ? "الفروع والتواصل" : lang === "tr" ? "Şubeler & İletişim" : t.contact || "Branches & Contact",
+    navigationMenu: t?.aria?.navigationMenu || "Gezinme menüsü",
   };
-
-  useEffect(() => {
-    function handleClickOutside(event) {
-      if (menuRef.current && !menuRef.current.contains(event.target)) {
-        setIsMenuOpen(false);
-      }
-    }
-    document.addEventListener("mousedown", handleClickOutside);
-    return () => document.removeEventListener("mousedown", handleClickOutside);
-  }, []);
-
-  // Measure the sticky header body height and expose as `--header-height`
-  useEffect(() => {
-    const el = headerRef.current;
-    if (!el || typeof window === "undefined") return;
-
-    const updateHeight = () => {
-      const h = el.getBoundingClientRect().height;
-      document.documentElement.style.setProperty("--header-height", `${Math.round(h)}px`);
-    };
-
-    updateHeight();
-    const ro = new ResizeObserver(updateHeight);
-    ro.observe(el);
-    window.addEventListener("resize", updateHeight);
-    return () => {
-      ro.disconnect();
-      window.removeEventListener("resize", updateHeight);
-    };
-  }, []);
 
   return (
     <header
-      ref={headerRef}
       className="sticky top-0 z-40 w-full bg-gradient-to-r from-[#104760] via-[#104760] to-[#06384E] text-white overflow-visible select-none"
     >
       {/* Background Decorative Layer: Topographic Sea Contour Lines + Radial Glow */}
@@ -122,7 +49,7 @@ export default function Header() {
         {/* Top Row: Official Ulaş Balık Logo (`/ulas-logo.webp`) + ULAŞ BALIKÇILIK | Controls */}
         <div className="flex items-center justify-between gap-2 relative z-40">
           {/* Official Restaurant Logo Icon + Brand Name */}
-          <Link
+          <Link prefetch={false}
             href={prefix || "/"}
             className="flex items-center gap-2.5 sm:gap-3 hover:opacity-95 transition-opacity shrink-0 group"
           >
@@ -131,8 +58,8 @@ export default function Header() {
                 src="/ulas-fish-icon.webp"
                 alt="Ulaş Balıkçılık"
                 fill
-                priority
-               
+                sizes="56px"
+
                 style={{ objectFit: "contain", padding: "2px" }}
                 className="transition-transform duration-200 group-hover:scale-105"
               />
@@ -154,91 +81,7 @@ export default function Header() {
             </div>
           </Link>
 
-          {/* Right Side Dark Translucent Controls (Currency, Language, Menu) */}
-          <div className="flex items-center gap-1.5 sm:gap-2">
-            <CurrencySwitcher />
-            <LanguageSwitcher />
-
-            {/* Hamburger Menu Button */}
-            <div className="relative" ref={menuRef}>
-              <button
-                onClick={() => setIsMenuOpen(!isMenuOpen)}
-                className={`w-9 h-9 sm:w-10 sm:h-10 flex items-center justify-center rounded-xl border transition-colors cursor-pointer ${
-                  isMenuOpen
-                    ? "bg-white border-white text-[#0C96DF]"
-                    : "bg-white/15 border-white/35 text-white hover:bg-white/25"
-                }`}
-                aria-label={t?.aria?.navigationMenu || "Gezinme menüsü"}
-              >
-                <List size={20} weight="bold" />
-              </button>
-
-              {isMenuOpen && (
-                <div className="absolute end-0 mt-2 w-60 rounded-2xl bg-[#F4F9FB] border border-[#D6EBF5] shadow-2xl overflow-hidden z-50 animate-fadeIn text-[#2E3B44]">
-                  <div className="px-4 py-2.5 bg-[#0C96DF] text-white flex items-center justify-between">
-                    <span className="text-[11px] font-bold tracking-wider uppercase">
-                      Ulaş Balıkçılık
-                    </span>
-                    <span className="text-[10px] px-2 py-0.5 rounded-full bg-white/20 text-white font-semibold">
-                      Cihangir &amp; Maslak
-                    </span>
-                  </div>
-                  <div className="py-1.5 flex flex-col">
-                    <Link
-                      href={prefix || "/"}
-                      onClick={() => setIsMenuOpen(false)}
-                      className="px-4 py-2.5 flex items-center gap-3 text-xs font-bold text-[#2E3B44] hover:bg-[#E7F3F9] transition-colors"
-                    >
-                      <House size={18} weight="duotone" className="text-[#0C96DF]" />
-                      <span style={{ fontFamily: "var(--font-cairo)" }}>{getNavLabel("home")}</span>
-                    </Link>
-                    <Link
-                      href={`${prefix}/menu`}
-                      onClick={() => setIsMenuOpen(false)}
-                      className="px-4 py-2.5 flex items-center gap-3 text-xs font-bold text-[#2E3B44] hover:bg-[#E7F3F9] transition-colors"
-                    >
-                      <BookOpen size={18} weight="duotone" className="text-[#0C96DF]" />
-                      <span style={{ fontFamily: "var(--font-cairo)" }}>{getNavLabel("menu")}</span>
-                    </Link>
-                    <Link
-                      href={`${prefix}/about`}
-                      onClick={() => setIsMenuOpen(false)}
-                      className="px-4 py-2.5 flex items-center gap-3 text-xs font-bold text-[#2E3B44] hover:bg-[#E7F3F9] transition-colors"
-                    >
-                      <Info size={18} weight="duotone" className="text-[#0C96DF]" />
-                      <span style={{ fontFamily: "var(--font-cairo)" }}>{getNavLabel("about")}</span>
-                    </Link>
-                    <Link
-                      href={`${prefix}/branches`}
-                      onClick={() => setIsMenuOpen(false)}
-                      className="px-4 py-2.5 flex items-center gap-3 text-xs font-bold text-[#2E3B44] hover:bg-[#E7F3F9] transition-colors"
-                    >
-                      <MapPin size={18} weight="duotone" className="text-[#0C96DF]" />
-                      <span style={{ fontFamily: "var(--font-cairo)" }}>{getNavLabel("branches")}</span>
-                    </Link>
-                    <Link
-                      href={`${prefix}/contact`}
-                      onClick={() => setIsMenuOpen(false)}
-                      className="px-4 py-2.5 flex items-center gap-3 text-xs font-bold text-[#2E3B44] hover:bg-[#E7F3F9] transition-colors"
-                    >
-                      <Phone size={18} weight="duotone" className="text-[#0C96DF]" />
-                      <span style={{ fontFamily: "var(--font-cairo)" }}>
-                        {getNavLabel("contact")}
-                      </span>
-                    </Link>
-                    <div className="h-px bg-[#D6EBF5] my-1" />
-                    <div className="px-4 py-2 text-[11px] text-[#53636E] flex items-start gap-2">
-                      <MapPin size={15} weight="fill" className="text-[#0C96DF] shrink-0 mt-0.5" />
-                      <div>
-                        <div className="font-bold text-[#2E3B44]">Cihangir &amp; Maslak 1453</div>
-                        <div className="text-[10px]">Beyoğlu &amp; Sarıyer / İstanbul</div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              )}
-            </div>
-          </div>
+          <HeaderControls lang={lang} labels={labels} />
         </div>
 
         {/* Lower Right: Handwritten Tagline + Detailed Black Sea Fishing Trawler Silhouette */}
@@ -288,6 +131,7 @@ export default function Header() {
       {/* Transparent Bottom Wave Overhang */}
       <div className="absolute left-0 right-0 top-full w-full overflow-hidden leading-none pointer-events-none z-10 -mt-px">
         <svg
+          aria-hidden="true"
           viewBox="0 0 1200 44"
           preserveAspectRatio="none"
           className="w-full h-5 sm:h-6 block drop-shadow-xs"
