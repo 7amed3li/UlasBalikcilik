@@ -125,6 +125,6 @@ export const config = {
      * - _next/image (image optimization files)
      * - static assets: images, logo.webp, etc.
      */
-    "/((?!api|_next/static|_next/image|images|favicon.ico|logo.webp|manifest.webmanifest).*)",
+    "/((?!api|_next/static|_next/image|images|opt|videos|favicon.ico|logo.webp|manifest.webmanifest|.*\\.(?:webp|jpg|jpeg|png|svg|ico|mp4)$).*)",
   ],
 };

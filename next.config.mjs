@@ -20,13 +20,14 @@ const nextConfig = {
       "react-icons/pi",
     ],
   },
-  // Image optimization
+  // Images: pre-sized WebP variants in public/opt via a custom loader.
+  // Vercel Image Optimization quota (5,000 transformations) is exhausted on
+  // this team, so nothing may route through /_next/image.
   images: {
-    formats: ["image/avif", "image/webp"],
-    qualities: [60, 70, 75, 80, 85, 90, 100],
+    loader: "custom",
+    loaderFile: "./src/lib/imageLoader.js",
     deviceSizes: [375, 640, 750, 828, 1080, 1200],
     imageSizes: [16, 32, 48, 64, 96, 128, 256],
-    minimumCacheTTL: 60 * 60 * 24 * 30, // 30 days
   },
 
   // 301 Permanent Redirects for legacy WordPress / WooCommerce URLs
@@ -262,6 +263,15 @@ const nextConfig = {
           {
             key: "Cache-Control",
             value: "public, max-age=2592000, immutable", // 30 days
+          },
+        ],
+      },
+      {
+        source: "/opt/:path*",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=2592000, immutable",
           },
         ],
       },
