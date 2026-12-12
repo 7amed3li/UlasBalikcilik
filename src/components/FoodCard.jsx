@@ -208,7 +208,7 @@ export default function FoodCard({ item, categoryId = "izgaralar", isVertical = 
                 {pricesLoading && displayPrice == null ? (
                   <span className="animate-pulse">...</span>
                 ) : displayPrice == null ? (
-                  <span className="text-[#B23E0E]">— {symbol}</span>
+                  <span className="text-[#B23E0E]">- {symbol}</span>
                 ) : (
                   <>
                     {displayPrice} {symbol}
@@ -341,7 +341,7 @@ export default function FoodCard({ item, categoryId = "izgaralar", isVertical = 
                         {displayPrice} {symbol}
                       </>
                     ) : (
-                      `— ${symbol}`
+                      `- ${symbol}`
                     )}
                   </span>
                 </div>
