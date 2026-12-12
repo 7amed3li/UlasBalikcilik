@@ -2,6 +2,7 @@
   "language": "Français",
   "welcome": "Ulaş Balık",
   "heroTagline": "Restaurant de Poisson & Fruits de Mer",
+  "heroImageAlt": "Restaurant de poisson Ulaş Balıkçılık à Cihangir et Maslak 1453",
   "subtitle": "Poissons frais du jour de la mer Noire, grillades, poêlées et mezzés à Cihangir et Maslak 1453",
   "heroLocation": "Cihangir: Kuloğlu, Liva Sk. No:15/A • Maslak 1453",
   "heroRating": "4.8",
@@ -162,8 +163,8 @@
     "sendWhatsApp": "Commander via WhatsApp",
     "addAddressFirst": "Ajoutez d'abord votre adresse",
     "useMyLocation": "Utiliser ma position",
-    "locationFilled": "Adresse remplie depuis votre position — veuillez la vérifier",
-    "locationFailed": "Position introuvable — saisissez l'adresse manuellement"
+    "locationFilled": "Adresse remplie depuis votre position, veuillez la vérifier",
+    "locationFailed": "Position introuvable, saisissez l'adresse manuellement"
   },
   "home": {
     "eyebrow": "Ulaş Balıkçılık · Cihangir & Maslak 1453",
@@ -180,7 +181,7 @@
     "sigCountNote": "La carte évolue chaque jour selon la pêche de saison. {items} plats en {cats} catégories.",
     "sigAllMenu": "Tout le menu",
     "sigLines": {
-      "levrek_izgara": "Bar entier grillé au charbon — peau croustillante, chair juteuse.",
+      "levrek_izgara": "Bar entier grillé au charbon, peau croustillante, chair juteuse.",
       "hamsi_tava": "Anchois de la mer Noire panés à la farine de maïs et frits croustillants.",
       "kalamar_tava": "Enrobage doré croustillant, calamars frais et tendres à cœur.",
       "cipura_izgara": "À l'huile d'olive et au sel marin, grillée à la perfection.",

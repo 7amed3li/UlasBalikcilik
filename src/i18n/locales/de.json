@@ -2,6 +2,7 @@
   "language": "Deutsch",
   "welcome": "Ulaş Balık",
   "heroTagline": "Fisch- & Meeresfrüchte-Restaurant",
+  "heroImageAlt": "Fischrestaurant Ulaş Balıkçılık in Cihangir und Maslak 1453",
   "subtitle": "Täglich frischer Schwarzmeerfisch, Grillfisch, Pfannengerichte und Mezze in Cihangir & Maslak 1453",
   "heroLocation": "Cihangir: Kuloğlu, Liva Sk. No:15/A • Maslak 1453",
   "heroRating": "4.8",
@@ -162,8 +163,8 @@
     "sendWhatsApp": "Per WhatsApp bestellen",
     "addAddressFirst": "Geben Sie zuerst Ihre Adresse ein",
     "useMyLocation": "Meinen Standort verwenden",
-    "locationFilled": "Adresse aus Ihrem Standort ausgefüllt — bitte prüfen",
-    "locationFailed": "Standort nicht gefunden — Adresse bitte manuell eingeben"
+    "locationFilled": "Adresse aus Ihrem Standort ausgefüllt, bitte prüfen",
+    "locationFailed": "Standort nicht gefunden, Adresse bitte manuell eingeben"
   },
   "home": {
     "eyebrow": "Ulaş Balıkçılık · Cihangir & Maslak 1453",
@@ -180,7 +181,7 @@
     "sigCountNote": "Unsere Speisekarte passt sich täglich dem saisonalen Fang an. {items} Gerichte in {cats} Kategorien.",
     "sigAllMenu": "Komplette Speisekarte",
     "sigLines": {
-      "levrek_izgara": "Ganzer Wolfsbarsch vom Holzkohlegrill — knusprige Haut, saftiges Filet.",
+      "levrek_izgara": "Ganzer Wolfsbarsch vom Holzkohlegrill, knusprige Haut, saftiges Filet.",
       "hamsi_tava": "Schwarzmeer-Sardellen im Maismehl knusprig ausgebacken.",
       "kalamar_tava": "Goldbraun und knusprig paniert, innen zarter frischer Tintenfisch.",
       "cipura_izgara": "Mit Olivenöl und Meersalz auf den Punkt gegrillt.",

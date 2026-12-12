@@ -2,6 +2,7 @@
   "language": "Italiano",
   "welcome": "Ulaş Balık",
   "heroTagline": "Ristorante di Pesce e Frutti di Mare",
+  "heroImageAlt": "Ristorante di pesce Ulaş Balıkçılık a Cihangir e Maslak 1453",
   "subtitle": "Pesce fresco del Mar Nero, grigliate, padellate e mezze a Cihangir e Maslak 1453",
   "heroLocation": "Cihangir: Kuloğlu, Liva Sk. No:15/A • Maslak 1453",
   "heroRating": "4.8",
@@ -162,8 +163,8 @@
     "sendWhatsApp": "Ordina via WhatsApp",
     "addAddressFirst": "Inserisci prima il tuo indirizzo",
     "useMyLocation": "Usa la mia posizione",
-    "locationFilled": "Indirizzo compilato dalla tua posizione — controllalo",
-    "locationFailed": "Posizione non trovata — inserisci l'indirizzo manualmente"
+    "locationFilled": "Indirizzo compilato dalla tua posizione, controllalo",
+    "locationFailed": "Posizione non trovata, inserisci l'indirizzo manualmente"
   },
   "home": {
     "eyebrow": "Ulaş Balıkçılık · Cihangir e Maslak 1453",
@@ -180,7 +181,7 @@
     "sigCountNote": "Il menu si rinnova ogni giorno secondo il pescato di stagione. {items} piatti in {cats} categorie.",
     "sigAllMenu": "Tutto il menu",
     "sigLines": {
-      "levrek_izgara": "Branzino intero alla brace — pelle croccante, polpa succosa.",
+      "levrek_izgara": "Branzino intero alla brace, pelle croccante, polpa succosa.",
       "hamsi_tava": "Alici del Mar Nero infarinate nel mais e fritte croccanti.",
       "kalamar_tava": "Panatura dorata croccante, calamari freschi e teneri dentro.",
       "cipura_izgara": "Con olio d'oliva e sale marino, grigliata al punto giusto.",

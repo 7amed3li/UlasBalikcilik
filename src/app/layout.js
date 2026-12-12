@@ -82,7 +82,7 @@ export const metadata = {
         url: "/ulas-logo.webp",
         width: 1024,
         height: 675,
-        alt: "Ulaş Balıkçılık — Fish Restaurant Logo",
+        alt: "Ulaş Balıkçılık, Fish Restaurant Logo",
       },
     ],
   },
@@ -110,7 +110,7 @@ const globalSchemaGraph = {
     {
       "@type": "Restaurant",
       "@id": `${siteUrl}/#restaurant-cihangir`,
-      name: "Ulaş Balıkçılık — Cihangir",
+      name: "Ulaş Balıkçılık, Cihangir",
       alternateName: ["Ulaş Balık", "Ulaş Balık Cihangir", "Ulas Balikcilik"],
       description:
         "Fish and seafood restaurant in Cihangir, Beyoğlu serving daily fresh Black Sea fish, grilled and pan-fried seafood, and traditional mezze.",
@@ -123,7 +123,7 @@ const globalSchemaGraph = {
         "@id": `${siteUrl}/#logo`,
         url: `${siteUrl}/ulas-logo.webp`,
         contentUrl: `${siteUrl}/ulas-logo.webp`,
-        caption: "Ulaş Balıkçılık — Fish Restaurant Logo",
+        caption: "Ulaş Balıkçılık, Fish Restaurant Logo",
         width: 1024,
         height: 675,
       },
@@ -170,7 +170,7 @@ const globalSchemaGraph = {
       aggregateRating: {
         "@type": "AggregateRating",
         ratingValue: "4.8",
-        reviewCount: "603",
+        reviewCount: "604",
         bestRating: "5",
         worstRating: "1",
       },
@@ -200,7 +200,7 @@ const globalSchemaGraph = {
         {
           "@type": "Restaurant",
           "@id": `${siteUrl}/#restaurant-maslak`,
-          name: "Ulaş Balıkçılık — Maslak 1453",
+          name: "Ulaş Balıkçılık, Maslak 1453",
           telephone: "+902128135757",
           address: {
             "@type": "PostalAddress",

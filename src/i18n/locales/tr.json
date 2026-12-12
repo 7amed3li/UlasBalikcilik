@@ -2,6 +2,7 @@
   "language": "Türkçe",
   "welcome": "Ulaş Balık",
   "heroTagline": "Balık & Deniz Ürünleri",
+  "heroImageAlt": "Ulaş Balıkçılık, Cihangir ve Maslak 1453 balık restoranı",
   "subtitle": "Cihangir ve Maslak 1453'te günlük taze Karadeniz balıkları, ızgaralar, tavalar ve soğuk mezeler",
   "heroLocation": "Cihangir: Kuloğlu, Liva Sk. No:15/A • Maslak 1453",
   "heroRating": "4.8",
@@ -162,8 +163,8 @@
     "sendWhatsApp": "WhatsApp ile Sipariş Ver",
     "addAddressFirst": "Önce adres bilgilerinizi ekleyin",
     "useMyLocation": "Konumumu Kullan",
-    "locationFilled": "Adres konumunuzdan dolduruldu — lütfen kontrol edin",
-    "locationFailed": "Konum alınamadı — adresi elle yazabilirsiniz"
+    "locationFilled": "Adres konumunuzdan dolduruldu, lütfen kontrol edin",
+    "locationFailed": "Konum alınamadı, adresi elle yazabilirsiniz"
   },
   "home": {
     "eyebrow": "Ulaş Balıkçılık · Cihangir ve Maslak 1453",

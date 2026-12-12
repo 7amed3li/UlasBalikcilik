@@ -53,7 +53,7 @@ export const reviewsList = [
       ar: "تبرز أسماك همسي البحر الأسود الطازجة في موسمها، والدنيس والقاروص المشوي، والكالاماري المقلي من بين أكثر الأطباق تقديراً لدى الضيوف.",
       fa: "ماهی همسی تازه دریای سیاه، سی‌باس و سیم کبابی و کالاماری ترد از محبوب‌ترین انتخاب‌های مهمانان هستند.",
       fr: "Les anchois frais de la mer Noire en saison, le bar et la dorade grillés ainsi que les calamars croustillants figurent parmi les plats les plus appréciés.",
-      ru: "Свежая сезонная черноморская хамса, сибас и дорадо на гриле, а также хрустящие кальмары — среди самых популярных блюд.",
+      ru: "Свежая сезонная черноморская хамса, сибас и дорадо на гриле, а также хрустящие кальмары, среди самых популярных блюд.",
       de: "Saisonale frische Schwarzmeer-Sardellen, gegrillter Wolfsbarsch und Dorade sowie knusprige Calamari gehören zu den beliebtesten Gerichten.",
       it: "Le alici fresche del Mar Nero di stagione, il branzino e l'orata alla griglia e i calamari croccanti sono tra i piatti più apprezzati.",
       es: "Las anchoas frescas del Mar Negro de temporada, la lubina y dorada a la parrilla y los calamares crujientes destacan entre los favoritos.",

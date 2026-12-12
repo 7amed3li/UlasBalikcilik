@@ -4,7 +4,7 @@ import trMenu from "@/i18n/menu/tr.json";
 import { getLivePricesMap } from "@/lib/services/priceService";
 
 export const metadata = {
-  title: "Menü | Ulaş Balıkçılık — Cihangir & Maslak 1453 Balık Restoranı",
+  title: "Menü | Ulaş Balıkçılık, Cihangir & Maslak 1453 Balık Restoranı",
   description:
     "Ulaş Balıkçılık dijital menüsü: günlük taze Karadeniz hamsisi, ızgara ve tava balıklar, soğuk ve sıcak deniz mezeleri, salatalar ve fırında sıcak helva.",
   keywords: [
@@ -18,7 +18,7 @@ export const metadata = {
     "deniz mezeleri",
   ],
   openGraph: {
-    title: "Menü | Ulaş Balıkçılık — Cihangir & Maslak 1453",
+    title: "Menü | Ulaş Balıkçılık, Cihangir & Maslak 1453",
     description:
       "Günlük taze balıklar, ızgaralar, tavalar, deniz mezeleri ve tatlılar.",
     url: "https://www.ulasbalikcilik.com/menu",

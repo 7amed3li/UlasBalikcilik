@@ -10,6 +10,7 @@ const ReservationModal = dynamic(() => import("@/components/ReservationModal"), 
 // Hero poster paints first (LCP); the 3.9 MB video only loads after the
 // visitor interacts or a few seconds pass, then fades over the poster.
 export function HeroMedia() {
+  const { t } = useAppContext();
   const [videoReady, setVideoReady] = useState(false);
   useEffect(() => {
     const start = () => setVideoReady(true);
@@ -26,7 +27,7 @@ export function HeroMedia() {
     <div className="absolute inset-0 overflow-hidden">
       <Image
         src="/videos/emekten-sofraya-poster.jpg"
-        alt=""
+        alt={t.heroImageAlt}
         fill
         priority
         fetchPriority="high"
@@ -69,7 +70,7 @@ export function ReserveButton({ label, className, style }) {
 export function PriceText({ id, fallback, initial }) {
   const { getLivePrice, convertPrice, getCurrencySymbol, currency } = useAppContext();
   const raw = getLivePrice({ id, price: initial ?? fallback });
-  if (raw == null) return "—";
+  if (raw == null) return "-";
   const symbol = getCurrencySymbol();
   const val = currency === "TRY" ? Number(raw).toLocaleString("tr-TR") : convertPrice(raw);
   return typeof symbol === "string" ? `${val} ${symbol}` : <>{val} {symbol}</>;

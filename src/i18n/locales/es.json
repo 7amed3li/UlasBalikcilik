@@ -2,6 +2,7 @@
   "language": "Español",
   "welcome": "Ulaş Balık",
   "heroTagline": "Restaurante de Pescado y Mariscos",
+  "heroImageAlt": "Restaurante de pescado Ulaş Balıkçılık en Cihangir y Maslak 1453",
   "subtitle": "Pescado fresco del Mar Negro, a la parrilla, a la sartén y mezze en Cihangir y Maslak 1453",
   "heroLocation": "Cihangir: Kuloğlu, Liva Sk. No:15/A • Maslak 1453",
   "heroRating": "4.8",
@@ -162,8 +163,8 @@
     "sendWhatsApp": "Pedir por WhatsApp",
     "addAddressFirst": "Primero añade tu dirección",
     "useMyLocation": "Usar mi ubicación",
-    "locationFilled": "Dirección completada desde tu ubicación — revísala",
-    "locationFailed": "No se pudo obtener tu ubicación — escribe la dirección manualmente"
+    "locationFilled": "Dirección completada desde tu ubicación, revísala",
+    "locationFailed": "No se pudo obtener tu ubicación, escribe la dirección manualmente"
   },
   "home": {
     "eyebrow": "Ulaş Balıkçılık · Cihangir y Maslak 1453",
@@ -180,7 +181,7 @@
     "sigCountNote": "El menú se adapta cada día a la pesca de temporada. {items} platos en {cats} categorías.",
     "sigAllMenu": "Ver todo el menú",
     "sigLines": {
-      "levrek_izgara": "Lubina entera a la brasa — piel crujiente y carne jugosa.",
+      "levrek_izgara": "Lubina entera a la brasa, piel crujiente y carne jugosa.",
       "hamsi_tava": "Anchoas del Mar Negro rebozadas en harina de maíz y fritas crujientes.",
       "kalamar_tava": "Rebozado dorado crujiente y calamar fresco muy tierno por dentro.",
       "cipura_izgara": "Con aceite de oliva y sal marina, asada en su punto.",

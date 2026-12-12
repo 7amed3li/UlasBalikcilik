@@ -2,6 +2,7 @@
   "language": "English",
   "welcome": "Ulaş Balık",
   "heroTagline": "Fish & Seafood Restaurant",
+  "heroImageAlt": "Ulaş Balıkçılık fish restaurant in Cihangir and Maslak 1453",
   "subtitle": "Daily fresh Black Sea catch, charcoal-grilled fish, crispy pans & coastal mezze in Cihangir and Maslak 1453",
   "heroLocation": "Cihangir: Kuloğlu, Liva Sk. No:15/A • Maslak 1453",
   "heroRating": "4.8",
@@ -162,8 +163,8 @@
     "sendWhatsApp": "Order via WhatsApp",
     "addAddressFirst": "Add your address details first",
     "useMyLocation": "Use My Location",
-    "locationFilled": "Address filled from your location — please check it",
-    "locationFailed": "Couldn't get your location — you can type the address"
+    "locationFilled": "Address filled from your location, please check it",
+    "locationFailed": "Couldn't get your location, you can type the address"
   },
   "home": {
     "eyebrow": "Ulaş Balıkçılık · Cihangir & Maslak 1453",
@@ -180,7 +181,7 @@
     "sigCountNote": "Our menu adapts daily to the seasonal catch. {items} dishes across {cats} categories.",
     "sigAllMenu": "Full menu",
     "sigLines": {
-      "levrek_izgara": "Whole sea bass over charcoal — crisp skin, tender juicy flesh.",
+      "levrek_izgara": "Whole sea bass over charcoal, crisp skin, tender juicy flesh.",
       "hamsi_tava": "Black Sea anchovies dusted in cornmeal and pan-fried crisp.",
       "kalamar_tava": "Golden crispy batter outside, tender fresh squid inside.",
       "cipura_izgara": "Seasoned with olive oil and sea salt, grilled to perfection.",
