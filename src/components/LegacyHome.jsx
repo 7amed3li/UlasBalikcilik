@@ -58,7 +58,7 @@ export default function Home() {
         {convertPrice ? convertPrice(price) : price} {currencySymbol}
       </>
     ) : (
-      "— ₺"
+      "- ₺"
     );
 
   const allItemsMap = React.useMemo(() => {

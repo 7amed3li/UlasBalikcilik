@@ -33,7 +33,7 @@ export default function DishDetailClient({ itemId, livePrice }) {
         {convertPrice ? convertPrice(price) : price} {currencySymbol}
       </>
     ) : (
-      "— ₺"
+      "- ₺"
     );
 
   const { itemData, categoryData, relatedItems } = React.useMemo(() => {

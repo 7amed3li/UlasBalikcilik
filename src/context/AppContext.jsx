@@ -280,7 +280,7 @@ export function AppProvider({ children, initialLang = "tr", initialDicts = null 
   };
 
   const formatPrice = (priceInTRY) => {
-    if (priceInTRY == null) return "— ₺";
+    if (priceInTRY == null) return "- ₺";
     const converted = convertPrice(priceInTRY);
     const symbol = getCurrencySymbol();
     return (
