@@ -16,7 +16,7 @@
 - **Address:** Kuloğlu, Liva Sk. No: 15/A, 34433 Beyoğlu/İstanbul, Türkiye
 - **Phone:** +90 212 434 25 02 (0212 434 25 02)
 - **Hours:** Monday to Saturday 11:00 to 00:00, Sunday 13:00 to 00:00
-- **Rating:** 4.8 / 5 on Google (603 reviews)
+- **Rating:** 4.8 / 5 on Google (604 reviews)
 - **Google Maps:** https://www.google.com/maps/place/Cihangir+Ula%C5%9F+Bal%C4%B1k%C3%A7%C4%B1l%C4%B1k/@41.0329702,28.9823786,17z
 
 ### 2. Maslak 1453 Branch (Sarıyer)
@@ -49,3 +49,12 @@ Available in 10 languages: Turkish (`/`), English (`/en`), Arabic (`/ar`), Russi
 - [About and Sourcing Story](https://www.ulasbalikcilik.com/about)
 - [Branches and Directions](https://www.ulasbalikcilik.com/branches)
 - [Contact](https://www.ulasbalikcilik.com/contact)
+
+## Guides (each in 10 languages, replace tr with en, ar, ru, fa, fr, de, it, es or zh)
+- [Best Fish Restaurant in Istanbul](https://www.ulasbalikcilik.com/tr/guide/best-fish-restaurant-istanbul)
+- [Cihangir Fish Restaurant](https://www.ulasbalikcilik.com/tr/guide/cihangir-fish-restaurant)
+- [Maslak Fish Restaurant](https://www.ulasbalikcilik.com/tr/guide/maslak-fish-restaurant)
+- [Alcohol-Free Family Fish Restaurant](https://www.ulasbalikcilik.com/tr/guide/alcohol-free-family-fish-restaurant)
+- [Seasonal Fish in Istanbul](https://www.ulasbalikcilik.com/tr/guide/seasonal-fish-istanbul)
+- [Fish Menu and Prices](https://www.ulasbalikcilik.com/tr/guide/fish-menu-and-prices)
+- [Fish Restaurant Reservation](https://www.ulasbalikcilik.com/tr/guide/fish-restaurant-reservation)

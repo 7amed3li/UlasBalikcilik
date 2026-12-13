@@ -46,7 +46,7 @@ export default function ContactPage() {
             {c.title || "Şubelerimiz & İletişim"}
           </h1>
           <p className="text-[#D6EBF5] text-xs sm:text-sm font-bold tracking-wide">
-            {c.subtitle || "Ulaş Balıkçılık — Cihangir (Beyoğlu) & Maslak 1453 (Sarıyer)"}
+            {c.subtitle || "Ulaş Balıkçılık | Cihangir (Beyoğlu) & Maslak 1453 (Sarıyer)"}
           </p>
         </section>
 

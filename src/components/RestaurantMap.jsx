@@ -79,7 +79,7 @@ export default function RestaurantMap({
   const labels = {
     tr: {
       openMaps: "Haritalar'da Aç",
-      restaurantName: `Ulaş Balıkçılık — ${meta.short}`,
+      restaurantName: `Ulaş Balıkçılık | ${meta.short}`,
       address: meta.address,
       plusCode: meta.tag,
       getDirections: `${meta.short} Şube Yol Tarifi`,
@@ -88,7 +88,7 @@ export default function RestaurantMap({
     },
     en: {
       openMaps: "Open in Maps",
-      restaurantName: `Ulaş Balıkçılık — ${meta.short}`,
+      restaurantName: `Ulaş Balıkçılık | ${meta.short}`,
       address: meta.address,
       plusCode: meta.tag,
       getDirections: `Directions to ${meta.short} Branch`,
@@ -97,7 +97,7 @@ export default function RestaurantMap({
     },
     ar: {
       openMaps: "افتح في الخرائط",
-      restaurantName: `Ulaş Balıkçılık — ${meta.shortAr}`,
+      restaurantName: `Ulaş Balıkçılık | ${meta.shortAr}`,
       address: meta.address,
       plusCode: meta.tag,
       getDirections: `الاتجاهات إلى فرع ${meta.shortAr}`,
