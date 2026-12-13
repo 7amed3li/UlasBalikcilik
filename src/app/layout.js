@@ -64,8 +64,12 @@ export const metadata = {
     },
   },
   icons: {
-    icon: "/ulas-logo.webp",
-    apple: "/ulas-logo.webp",
+    icon: [
+      { url: "/favicon.ico", sizes: "16x16 32x32 48x48 64x64", type: "image/x-icon" },
+      { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icon-512.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
   },
   authors: [{ name: "Ulaş Balıkçılık" }],
   creator: "Hamed Mohamed",
