@@ -230,7 +230,7 @@ function Signature({ h, lang, menuT, prices }) {
   const prefix = lang === "tr" ? "" : `/${lang}`;
   const countNote = (h.sigCountNote || "Menü, mevsimin avına göre her gün yeniden şekillenir. {cats} kategoride {items} çeşit.")
     .replace("{cats}", "11")
-    .replace("{items}", "138");
+    .replace("{items}", "136");
   const getDishName = (d) => menuT?.items?.[d.id]?.name || d.name;
   const getDishLine = (d) => h.sigLines?.[d.id] || menuT?.items?.[d.id]?.desc || d.line;
 

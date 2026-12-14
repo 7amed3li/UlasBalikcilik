@@ -44,7 +44,7 @@ Current prices are published on the live menu at https://www.ulasbalikcilik.com/
 ## Site Directory and Multilingual Support
 Available in 10 languages: Turkish (`/`), English (`/en`), Arabic (`/ar`), Russian (`/ru`), Persian (`/fa`), French (`/fr`), German (`/de`), Italian (`/it`), Spanish (`/es`), Chinese (`/zh`).
 - [Homepage](https://www.ulasbalikcilik.com/)
-- [Full Digital Menu (138 items across 11 categories)](https://www.ulasbalikcilik.com/menu)
+- [Full Digital Menu (136 items across 11 categories)](https://www.ulasbalikcilik.com/menu)
 - [Online Order](https://www.ulasbalikcilik.com/siparis)
 - [About and Sourcing Story](https://www.ulasbalikcilik.com/about)
 - [Branches and Directions](https://www.ulasbalikcilik.com/branches)

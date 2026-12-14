@@ -377,17 +377,9 @@
       "name": "Karides Şiş",
       "desc": "Izgarada özenle pişirilmiş taze karides şiş."
     },
-    "kalkan_tava": {
-      "name": "Kalkan Tava",
-      "desc": "Mevsiminde taze Karadeniz kalkanı, tavada çıtır."
-    },
     "icli_kofte": {
       "name": "İçli Köfte",
       "desc": "Dışı çıtır bulgur, içi özenle hazırlanmış sıcak lezzet."
-    },
-    "pancar_salatasi": {
-      "name": "Pancar Salatası",
-      "desc": "Taze haşlanmış pancar ve yeşilliklerle ferah salata."
     },
     "nane_limonata": {
       "name": "Nane Limonata",

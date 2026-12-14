@@ -1,7 +1,7 @@
 // Rich extra guide content, locales it/es/zh, authored natively per language.
 // Facts: Cihangir Liva Sk. 15/A Beyoğlu, 4.8, Mon-Sat 11:00-00:00, Sun 13:00-00:00,
 // 0212 434 25 02; Maslak 1453 Sarıyer, 4.9, daily 09:00-00:00, 0212 813 57 57;
-// alcohol-free family restaurant, 138-item menu, WhatsApp order and reservation.
+// alcohol-free family restaurant, 136-item menu, WhatsApp order and reservation.
 // No prices are written here; the live menu page is the price source.
 
 export const GUIDE_RICH_C = {
@@ -79,7 +79,7 @@ export const GUIDE_RICH_C = {
     it: {
       sections: [
         ["Maslak, dove Istanbul lavora e pranza", "Maslak è uno dei cuori degli affari di Istanbul, tra uffici, torri residenziali e il complesso Maslak 1453 a Sarıyer. In un quartiere così il pranzo deve essere buono ma anche puntuale: chi ha un'ora di pausa non può permettersi attese lunghe né piatti pesanti che rovinano il pomeriggio. La nostra filiale, valutata 4.9 e aperta ogni giorno dalle 09:00 a mezzanotte, risponde proprio a questo ritmo, con pesce alla griglia leggero, zuppe calde e un servizio abituato ai tempi dell'ufficio."],
-        ["Colazione dalle 09:00 e tavoli per i colleghi", "A Maslak la giornata comincia presto e noi apriamo alle 09:00 tutti i giorni, colazione compresa: un vantaggio raro per chi vuole iniziare con qualcosa di caldo prima delle riunioni o nel fine settimana con la famiglia. A pranzo i gruppi di colleghi trovano tavoli capienti e un menu di 138 voci che accontenta gusti diversi, dal levrek alla griglia alle hamsi in padella. Scrivere su WhatsApp prima di uscire dall'ufficio aiuta a trovare tutto pronto e a rispettare l'orario di rientro."],
+        ["Colazione dalle 09:00 e tavoli per i colleghi", "A Maslak la giornata comincia presto e noi apriamo alle 09:00 tutti i giorni, colazione compresa: un vantaggio raro per chi vuole iniziare con qualcosa di caldo prima delle riunioni o nel fine settimana con la famiglia. A pranzo i gruppi di colleghi trovano tavoli capienti e un menu di 136 voci che accontenta gusti diversi, dal levrek alla griglia alle hamsi in padella. Scrivere su WhatsApp prima di uscire dall'ufficio aiuta a trovare tutto pronto e a rispettare l'orario di rientro."],
         ["Giorni feriali pieni, fine settimana più lenti", "Dal lunedì al venerdì Maslak vive di pranzi di lavoro e cene dopo l'ufficio, con il picco nelle ore centrali. Il sabato e la domenica il quartiere cambia faccia: meno traffico da ufficio, più famiglie e residenti di Maslak 1453 che si godono una cena senza fretta fino a mezzanotte. In entrambi i casi l'ambiente resta senza alcol e adatto a tutti. Per gruppi numerosi conviene prenotare allo 0212 813 57 57, indicando ora e numero di ospiti."],
       ],
       faq: [
@@ -90,7 +90,7 @@ export const GUIDE_RICH_C = {
     es: {
       sections: [
         ["Maslak, el distrito donde Estambul trabaja", "Maslak es uno de los centros de negocios de Estambul, entre oficinas, torres residenciales y el complejo Maslak 1453, en Sarıyer. Aquí el almuerzo tiene que ser bueno y puntual: quien dispone de una hora no puede perderla esperando ni volver pesado a la oficina. Nuestra sucursal, valorada con 4.9 y abierta cada día de 09:00 a medianoche, sigue ese ritmo con pescado a la parrilla ligero, sopas calientes y un servicio acostumbrado a los horarios de oficina."],
-        ["Desayuno desde las 09:00 y mesas para compañeros", "En Maslak el día empieza temprano y nosotros abrimos a las 09:00 todos los días, desayuno incluido, algo poco común que viene bien antes de las reuniones o el fin de semana en familia. Al mediodía los grupos de compañeros encuentran mesas amplias y una carta de 138 platos que contenta a todos, del levrek a la brasa al hamsi en sartén. Escribir por WhatsApp antes de salir de la oficina ayuda a que todo esté listo y a volver a tiempo."],
+        ["Desayuno desde las 09:00 y mesas para compañeros", "En Maslak el día empieza temprano y nosotros abrimos a las 09:00 todos los días, desayuno incluido, algo poco común que viene bien antes de las reuniones o el fin de semana en familia. Al mediodía los grupos de compañeros encuentran mesas amplias y una carta de 136 platos que contenta a todos, del levrek a la brasa al hamsi en sartén. Escribir por WhatsApp antes de salir de la oficina ayuda a que todo esté listo y a volver a tiempo."],
         ["Entre semana ajetreo, fin de semana con calma", "De lunes a viernes Maslak se mueve a ritmo de almuerzos de trabajo y cenas al salir, con el pico a mediodía. El sábado y el domingo el barrio cambia: menos oficinas y más familias y vecinos de Maslak 1453 cenando sin prisa hasta medianoche. En ambos casos el ambiente es sin alcohol y apto para todos. Para grupos grandes reserva en el 0212 813 57 57 indicando hora y número de comensales."],
       ],
       faq: [
@@ -101,7 +101,7 @@ export const GUIDE_RICH_C = {
     zh: {
       sections: [
         ["Maslak是伊斯坦布尔的商务区", "Maslak有许多写字楼和住宅塔楼，我们位于Sarıyer的Maslak 1453。这里午餐要好吃也准时，一小时休息不能久等，也不能吃太撑。本店评分4.9，每天09:00营业到午夜，炭烤鱼清淡，热汤暖胃，服务熟悉上班族节奏。"],
-        ["09:00早餐和同事聚餐", "Maslak一天开始得早，我们每天09:00开门供应早餐，开会前或周末带家人来都方便。午间同事聚餐有宽敞桌位，138道菜选择很多，从炭烤levrek到煎hamsi都有。出办公室前用WhatsApp留言，到店就能上菜，不耽误返回。"],
+        ["09:00早餐和同事聚餐", "Maslak一天开始得早，我们每天09:00开门供应早餐，开会前或周末带家人来都方便。午间同事聚餐有宽敞桌位，136道菜选择很多，从炭烤levrek到煎hamsi都有。出办公室前用WhatsApp留言，到店就能上菜，不耽误返回。"],
         ["工作日忙碌，周末放慢", "周一至周五以工作午餐和下班晚餐为主，中午最忙。周六周日商务人流减少，更多是Maslak 1453居民和家庭慢慢吃到午夜。无论哪天都是无酒精环境，适合所有人。人数多请打0212 813 57 57订位，说明时间和人数。"],
       ],
       faq: [
@@ -114,7 +114,7 @@ export const GUIDE_RICH_C = {
     it: {
       sections: [
         ["Bambini a tavola senza pensieri", "In un ristorante di pesce senza alcol l'atmosfera cambia: niente tavoli rumorosi, niente odore di rakı, solo famiglie che mangiano con calma. Per i bambini consigliamo piatti dal gusto morbido, come levrek o çipura alla griglia con polpa bianca e poche spine, zuppa di pesce tiepida e calamari dorati da condividere. Le porzioni si possono dividere tra fratelli e il personale aiuta a scegliere le parti più facili da pulire, così anche i più piccoli assaggiano il pesce senza fatica né paura delle spine."],
-        ["Grandi tavolate per compleanni e riunioni", "Le celebrazioni di famiglia chiedono spazio, un menu lungo e prezzi chiari prima di sedersi. Con 138 voci tra zuppe, meze di mare, grigliate e padelle, ogni ospite trova qualcosa, dal nonno che ama le hamsi alla cugina che preferisce i gamberi. Entrambe le filiali, Cihangir a Beyoğlu e Maslak 1453 a Sarıyer, accolgono tavolate numerose fino a mezzanotte. Per organizzare bene conviene prenotare su WhatsApp con qualche giorno di anticipo, indicando numero di ospiti, età dei bambini e orario di arrivo."],
+        ["Grandi tavolate per compleanni e riunioni", "Le celebrazioni di famiglia chiedono spazio, un menu lungo e prezzi chiari prima di sedersi. Con 136 voci tra zuppe, meze di mare, grigliate e padelle, ogni ospite trova qualcosa, dal nonno che ama le hamsi alla cugina che preferisce i gamberi. Entrambe le filiali, Cihangir a Beyoğlu e Maslak 1453 a Sarıyer, accolgono tavolate numerose fino a mezzanotte. Per organizzare bene conviene prenotare su WhatsApp con qualche giorno di anticipo, indicando numero di ospiti, età dei bambini e orario di arrivo."],
         ["Cosa bere quando non c'è alcol", "La tavola turca senza alcol ha le sue bevande classiche e stanno benissimo col pesce. Lo şalgam, succo di rapa rossa fermentata, piccante o dolce, taglia il grasso delle fritture; l'ayran, yogurt salato da bere, rinfresca e calma il palato. La soda minerale aiuta la digestione dopo una grigliata abbondante, mentre il tè finale, servito caldo nel bicchierino a tulipano, chiude il pasto come vuole la tradizione. Sono scelte semplici, adatte anche a chi guida e ai bambini."],
       ],
       faq: [
@@ -125,7 +125,7 @@ export const GUIDE_RICH_C = {
     es: {
       sections: [
         ["Niños en la mesa sin preocupaciones", "En un restaurante de pescado sin alcohol el ambiente se nota distinto: sin mesas ruidosas ni olor a rakı, solo familias comiendo tranquilas. Para los niños recomendamos sabores suaves, como levrek o çipura a la parrilla, de carne blanca y pocas espinas, sopa de pescado templada y calamares dorados para compartir. Las raciones se pueden repartir entre hermanos y el personal ayuda a elegir las partes más fáciles de limpiar, para que los pequeños prueben el pescado sin miedo a las espinas."],
-        ["Mesas grandes para cumpleaños y reuniones", "Una celebración familiar pide espacio, carta larga y precios claros antes de sentarse. Con 138 platos entre sopas, meze del mar, parrillas y sartenes, cada invitado encuentra lo suyo, del abuelo aficionado al hamsi a la prima que prefiere las gambas. Ambas sucursales, Cihangir en Beyoğlu y Maslak 1453 en Sarıyer, reciben grupos grandes hasta medianoche. Para organizarlo bien reserva por WhatsApp con unos días de margen, indicando número de invitados, edades de los niños y hora de llegada."],
+        ["Mesas grandes para cumpleaños y reuniones", "Una celebración familiar pide espacio, carta larga y precios claros antes de sentarse. Con 136 platos entre sopas, meze del mar, parrillas y sartenes, cada invitado encuentra lo suyo, del abuelo aficionado al hamsi a la prima que prefiere las gambas. Ambas sucursales, Cihangir en Beyoğlu y Maslak 1453 en Sarıyer, reciben grupos grandes hasta medianoche. Para organizarlo bien reserva por WhatsApp con unos días de margen, indicando número de invitados, edades de los niños y hora de llegada."],
         ["Qué beber cuando no hay alcohol", "La mesa turca sin alcohol tiene bebidas clásicas que combinan de maravilla con el pescado. El şalgam, zumo fermentado de nabo rojo, picante o suave, corta la grasa de los fritos; el ayran, yogur salado bebible, refresca y calma el paladar. La soda mineral ayuda a digerir tras una parrillada generosa, y el té final en vaso de tulipán cierra la comida como manda la tradición. Son opciones sencillas, aptas también para quien conduce y para los niños."],
       ],
       faq: [
@@ -136,7 +136,7 @@ export const GUIDE_RICH_C = {
     zh: {
       sections: [
         ["带孩子吃饭更安心", "无酒精鱼餐厅氛围不同，没有吵闹酒桌，只有家庭慢慢用餐。孩子适合口味温和的菜，如炭烤levrek和çipura，肉白刺少；温热鱼汤和鱿鱼也好分享。分量可由兄弟姐妹分吃，服务员会帮忙挑容易去刺的部位，小朋友也能安心尝鱼。"],
-        ["大桌适合生日和家庭聚会", "家庭庆祝需要空间、丰富菜单和清楚价格。138道菜包括汤、海鲜小吃、炭烤和煎鱼，长辈爱hamsi，年轻人爱虾，各取所需。Cihangir和Maslak 1453都可接待大桌到午夜。建议提前几天用WhatsApp订位，说明人数、孩子年龄和时间。"],
+        ["大桌适合生日和家庭聚会", "家庭庆祝需要空间、丰富菜单和清楚价格。136道菜包括汤、海鲜小吃、炭烤和煎鱼，长辈爱hamsi，年轻人爱虾，各取所需。Cihangir和Maslak 1453都可接待大桌到午夜。建议提前几天用WhatsApp订位，说明人数、孩子年龄和时间。"],
         ["不喝酒时喝什么", "土耳其无酒精餐桌有经典饮品，很配鱼菜。şalgam是发酵红萝卜汁，分辣味和原味，能解油炸的腻；ayran是咸酸奶饮品，清爽安抚味蕾。苏打水帮助消化丰盛炭烤，最后郁金香杯热茶收尾。开车的人和孩子都能喝。"],
       ],
       faq: [
@@ -183,7 +183,7 @@ export const GUIDE_RICH_C = {
   "fish-menu-and-prices": {
     it: {
       sections: [
-        ["138 voci, ma con un ordine chiaro", "Un menu di 138 voci può spaventare, finché non se ne capisce la logica. Si parte dalle zuppe, con la zuppa di pesce in testa, poi i meze di mare da condividere come calamari, gamberi e cozze ripiene. Il cuore sono i pesci alla griglia, levrek e çipura, e le padelle di hamsi e altri pesci piccoli. Seguono insalate, contorni e la helva calda per chiudere. A Maslak 1453 si aggiunge la colazione dalle 09:00. Letto così, il menu diventa una mappa semplice."],
+        ["136 voci, ma con un ordine chiaro", "Un menu di 136 voci può spaventare, finché non se ne capisce la logica. Si parte dalle zuppe, con la zuppa di pesce in testa, poi i meze di mare da condividere come calamari, gamberi e cozze ripiene. Il cuore sono i pesci alla griglia, levrek e çipura, e le padelle di hamsi e altri pesci piccoli. Seguono insalate, contorni e la helva calda per chiudere. A Maslak 1453 si aggiunge la colazione dalle 09:00. Letto così, il menu diventa una mappa semplice."],
         ["Porzioni generose e cosa fa cambiare il prezzo", "Le padelle di pesce arrivano in porzioni di circa 350 grammi, una quantità pensata per saziare una persona o per essere divisa come assaggio in mezzo alla tavola. Il prezzo di un pesce dipende da tre cose: se è selvatico o di allevamento, la stagione in cui lo si ordina e la dimensione della porzione. Il selvatico fuori stagione costa di più perché scarseggia, mentre levrek e çipura di allevamento restano stabili tutto l'anno. Per questo i prezzi veri stanno solo sul menu aggiornato del sito."],
         ["Mangiare bene spendendo poco", "Non serve ordinare il pesce più pregiato per uscire soddisfatti. I menu economici combinano zuppa, pesce del giorno e insalata in una formula completa, ideale a pranzo. L'ekmek arası, pesce servito dentro il pane con insalata e cipolla, è il classico pasto veloce ed economico di Istanbul, da mangiare con le mani. A Maslak la colazione dalle 09:00 è un'altra occasione per spendere poco e bene. E condividere meze e padelle in mezzo al tavolo abbassa sempre il conto per persona."],
       ],
@@ -194,7 +194,7 @@ export const GUIDE_RICH_C = {
     },
     es: {
       sections: [
-        ["138 platos con un orden fácil de leer", "Una carta de 138 platos impone hasta que entiendes su lógica. Empieza por las sopas, con la de pescado al frente, sigue con los meze del mar para compartir, calamares, gambas y mejillones rellenos. El centro son los pescados a la parrilla, levrek y çipura, y las sartenes de hamsi y otros pescados pequeños. Después vienen ensaladas, guarniciones y la helva caliente para cerrar. En Maslak 1453 se suma el desayuno desde las 09:00. Vista así, la carta es un mapa sencillo."],
+        ["136 platos con un orden fácil de leer", "Una carta de 136 platos impone hasta que entiendes su lógica. Empieza por las sopas, con la de pescado al frente, sigue con los meze del mar para compartir, calamares, gambas y mejillones rellenos. El centro son los pescados a la parrilla, levrek y çipura, y las sartenes de hamsi y otros pescados pequeños. Después vienen ensaladas, guarniciones y la helva caliente para cerrar. En Maslak 1453 se suma el desayuno desde las 09:00. Vista así, la carta es un mapa sencillo."],
         ["Raciones generosas y qué mueve el precio", "Las sartenes de pescado llegan en raciones de unos 350 gramos, cantidad pensada para saciar a una persona o compartirse como picoteo en el centro de la mesa. El precio de un pescado depende de tres cosas: si es salvaje o de cultivo, la temporada en que lo pides y el tamaño de la ración. El salvaje fuera de temporada cuesta más porque escasea, mientras levrek y çipura de cultivo se mantienen estables todo el año. Por eso los precios reales están solo en la carta actualizada de la web."],
         ["Comer bien sin gastar mucho", "No hace falta pedir el pescado más caro para salir contento. Los menús económicos combinan sopa, pescado del día y ensalada en una fórmula completa, ideal al mediodía. El ekmek arası, pescado dentro de pan con ensalada y cebolla, es el clásico bocado rápido y barato de Estambul, para comer con las manos. En Maslak el desayuno desde las 09:00 es otra ocasión de gastar poco y bien. Y compartir meze y sartenes en el centro siempre baja la cuenta por persona."],
       ],
@@ -205,7 +205,7 @@ export const GUIDE_RICH_C = {
     },
     zh: {
       sections: [
-        ["138道菜，顺序很清楚", "138道菜看着多，理清逻辑就不难。先是汤，鱼汤在前；接着分享海鲜小吃，如鱿鱼、虾和酿贻贝。核心是炭烤levrek、çipura和煎hamsi等小鱼。后面是沙拉、配菜和热helva。Maslak 1453还有09:00早餐。菜单其实是一张简单地图。"],
+        ["136道菜，顺序很清楚", "136道菜看着多，理清逻辑就不难。先是汤，鱼汤在前；接着分享海鲜小吃，如鱿鱼、虾和酿贻贝。核心是炭烤levrek、çipura和煎hamsi等小鱼。后面是沙拉、配菜和热helva。Maslak 1453还有09:00早餐。菜单其实是一张简单地图。"],
         ["分量实在，价格受什么影响", "平底锅鱼每份约350克，一个人能吃饱，也可放在桌中间分享。鱼价取决于三点：野生还是养殖、什么季节点、分量多大。反季节野生鱼稀少所以更贵，养殖levrek和çipura全年稳定。因此真实价格只看网站更新的菜单页。"],
         ["花小钱也能吃好", "不必点最贵的鱼才满足。经济套餐把汤、当日鱼和沙拉配成完整一餐，午餐很合适。ekmek arası是鱼夹面包配沙拉洋葱，平价经典，用手拿着吃。Maslak 09:00早餐也省钱吃好。小吃和煎鱼放桌中间分享，人均更低。"],
       ],

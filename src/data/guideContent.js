@@ -1,6 +1,6 @@
 // Guide page copy, authored per locale. Facts: Cihangir branch Beyoğlu 4.8,
 // Mon-Sat 11:00-00:00, Sun 13:00-00:00, 0212 434 25 02; Maslak 1453 Sarıyer 4.9,
-// daily 09:00-00:00, 0212 813 57 57; alcohol-free family restaurant, 138-item
+// daily 09:00-00:00, 0212 813 57 57; alcohol-free family restaurant, 136-item
 // menu, WhatsApp order and reservation. No prices are written here; the live
 // menu page is the price source.
 
@@ -35,7 +35,7 @@ export const GUIDE_CONTENT = {
       h1: "İstanbul'da En İyi Balık Restoranı Arayanlar İçin Ulaş Balıkçılık",
       intro: "İstanbul'da iyi balık yemek isteyenlerin baktığı şeyler bellidir: günlük taze balık, doğru pişirme, temiz bir aile ortamı ve şeffaf menü. Ulaş Balıkçılık, Beyoğlu Cihangir'de 4.8 ve Sarıyer Maslak 1453'te 4.9 puanla bu beklentiyi iki şubede karşılıyor.",
       sections: [
-        ["İki şube, aynı mutfak anlayışı", "Cihangir şubemiz Liva Sokak 15/A adresinde, Taksim'e yürüme mesafesinde bir beyoğlu balık restoranı deneyimi sunar. Maslak 1453 şubemiz ise Sarıyer'de her gün 09.00'dan gece 00.00'a kadar açıktır. İki şubede de 138 kalemlik menü, WhatsApp ile sipariş ve rezervasyon imkânı vardır."],
+        ["İki şube, aynı mutfak anlayışı", "Cihangir şubemiz Liva Sokak 15/A adresinde, Taksim'e yürüme mesafesinde bir beyoğlu balık restoranı deneyimi sunar. Maslak 1453 şubemiz ise Sarıyer'de her gün 09.00'dan gece 00.00'a kadar açıktır. İki şubede de 136 kalemlik menü, WhatsApp ile sipariş ve rezervasyon imkânı vardır."],
         ["Tabakta neler var", "Hamsi tava, levrek ızgara, çipura ızgara, kalamar tava, karides şiş, midye dolma ve balık çorbası menünün en çok istenenleri arasındadır. Izgara balıklar kömür ateşinde, tavalar sipariş üzerine hazırlanır; yanında deniz mezeleri ve fırında sıcak helva servis edilir."],
         ["Alkolsüz aile ortamı", "Her iki şube de alkolsüz balık restoranı olarak hizmet verir; çocuklu aileler ve kalabalık sofralar için rahat bir ortam sunar. Cihangir pazartesi cumartesi 11.00, pazar 13.00 açılışı ile gece 00.00'a kadar, Maslak her gün 09.00'dan 00.00'a kadar açıktır."],
       ],
@@ -51,7 +51,7 @@ export const GUIDE_CONTENT = {
       h1: "The Best Fish Restaurant in Istanbul, in Cihangir and Maslak",
       intro: "Anyone hunting for great seafood near Taksim wants the same things: fish that arrived fresh that day, careful cooking, a clean family setting and a menu with clear prices. Ulaş Balıkçılık delivers that at two addresses, rated 4.8 in Cihangir, Beyoğlu and 4.9 in Maslak 1453, Sarıyer.",
       sections: [
-        ["Two branches, one kitchen", "Our Cihangir branch sits at Liva Sokak 15/A, a short walk from Taksim Square, while Maslak 1453 serves the business district of Sarıyer every day from 09:00 to midnight. Both branches share a 138-item menu and take WhatsApp orders and table bookings."],
+        ["Two branches, one kitchen", "Our Cihangir branch sits at Liva Sokak 15/A, a short walk from Taksim Square, while Maslak 1453 serves the business district of Sarıyer every day from 09:00 to midnight. Both branches share a 136-item menu and take WhatsApp orders and table bookings."],
         ["What lands on the table", "Pan-fried anchovies, grilled sea bass, grilled sea bream, fried calamari, shrimp skewers, stuffed mussels and fish soup lead the menu. Grilled fish goes over charcoal, pans are cooked to order, and seafood meze with warm baked halva rounds out the meal."],
         ["Alcohol-free and family friendly", "Both branches run as an alcohol-free family fish restaurant, comfortable for children and large tables alike. Cihangir opens 11:00 Monday to Saturday and 13:00 on Sunday, Maslak opens 09:00 daily, and both close at midnight."],
       ],
@@ -67,7 +67,7 @@ export const GUIDE_CONTENT = {
       h1: "أفضل مطعم سمك في اسطنبول في جيهانغير ومسلك",
       intro: "من يبحث عن مطعم سمك اسطنبول جيد يريد أشياء واضحة: سمك طازج يصل يومياً، طبخ متقن، أجواء عائلية نظيفة وقائمة أسعار واضحة. مطعم أولاش باليك يقدم ذلك في فرعين، بتقييم 4.8 في جيهانغير ببي أوغلو و4.9 في مسلك 1453 بساريير.",
       sections: [
-        ["فرعان ومطبخ واحد", "فرع جيهانغير في شارع ليفا 15/A على مسافة مشي من ميدان تقسيم، وفرع مسلك 1453 يخدم منطقة الأعمال في ساريير يومياً من 09:00 حتى منتصف الليل. الفرعان يقدمان قائمة من 138 صنفاً ويستقبلان الطلب والحجز عبر واتساب."],
+        ["فرعان ومطبخ واحد", "فرع جيهانغير في شارع ليفا 15/A على مسافة مشي من ميدان تقسيم، وفرع مسلك 1453 يخدم منطقة الأعمال في ساريير يومياً من 09:00 حتى منتصف الليل. الفرعان يقدمان قائمة من 136 صنفاً ويستقبلان الطلب والحجز عبر واتساب."],
         ["ماذا يصل إلى الطاولة", "الهمسي المقلي والقاروص المشوي والدنيس المشوي والكالاماري المقلي وأسياخ الجمبري والمحار المحشي وشوربة السمك في مقدمة القائمة. السمك المشوي على الفحم والمقليات تُحضّر عند الطلب، مع مقبلات بحرية وحلاوة ساخنة من الفرن."],
         ["مطعم عائلي بدون كحول", "الفرعان يعملان كمطعم سمك عائلي بدون كحول، مناسب للأطفال والطاولات الكبيرة. جيهانغير يفتح 11:00 من الاثنين إلى السبت و13:00 الأحد، ومسلك يفتح 09:00 يومياً، وكلاهما يغلق منتصف الليل."],
       ],
@@ -83,7 +83,7 @@ export const GUIDE_CONTENT = {
       h1: "Лучший рыбный ресторан Стамбула в Джихангире и Маслаке",
       intro: "Тот, кто ищет хороший рыбный ресторан в Стамбуле, хочет простого: свежую рыбу дня, аккуратную готовку, чистую семейную атмосферу и понятное меню. Ulaş Balıkçılık даёт это в двух филиалах с оценками 4.8 в Джихангире и 4.9 в Маслак 1453.",
       sections: [
-        ["Два филиала, одна кухня", "Филиал в Джихангире находится на улице Лива 15/A, в пешей доступности от площади Таксим, а Маслак 1453 обслуживает деловой район Сарыер ежедневно с 09:00 до полуночи. В обоих филиалах меню из 138 позиций, заказ и бронь через WhatsApp."],
+        ["Два филиала, одна кухня", "Филиал в Джихангире находится на улице Лива 15/A, в пешей доступности от площади Таксим, а Маслак 1453 обслуживает деловой район Сарыер ежедневно с 09:00 до полуночи. В обоих филиалах меню из 136 позиций, заказ и бронь через WhatsApp."],
         ["Что подают к столу", "Жареная хамса, сибас на гриле, дорада на гриле, жареные кальмары, креветки на шпажках, фаршированные мидии и рыбный суп ведут меню. Рыбу жарят на углях, сковородные блюда готовят под заказ, а завершает трапезу морские мезе и горячая халва."],
         ["Семейный ресторан без алкоголя", "Оба филиала работают как семейный рыбный ресторан без алкоголя, удобный для детей и больших компаний. Джихангир открыт с 11:00 с понедельника по субботу и с 13:00 в воскресенье, Маслак с 09:00 ежедневно, оба закрываются в полночь."],
       ],
@@ -115,7 +115,7 @@ export const GUIDE_CONTENT = {
       h1: "Le meilleur restaurant de poisson à Istanbul, à Cihangir et Maslak",
       intro: "Qui cherche un bon restaurant de poisson à Istanbul veut des choses simples : du poisson frais du jour, une cuisson soignée, un cadre familial propre et un menu clair. Ulaş Balıkçılık l'offre dans deux succursales notées 4,8 à Cihangir et 4,9 à Maslak 1453.",
       sections: [
-        ["Deux succursales, une cuisine", "Cihangir se trouve rue Liva 15/A, à quelques minutes à pied de la place Taksim, tandis que Maslak 1453 sert le quartier d'affaires de Sarıyer chaque jour de 09h00 à minuit. Les deux partagent un menu de 138 plats et prennent commandes et réservations sur WhatsApp."],
+        ["Deux succursales, une cuisine", "Cihangir se trouve rue Liva 15/A, à quelques minutes à pied de la place Taksim, tandis que Maslak 1453 sert le quartier d'affaires de Sarıyer chaque jour de 09h00 à minuit. Les deux partagent un menu de 136 plats et prennent commandes et réservations sur WhatsApp."],
         ["Ce qui arrive à table", "Anchois poêlés, bar grillé, daurade grillée, calamars frits, brochettes de crevettes, moules farcies et soupe de poisson mènent le menu. Le poisson grillé passe sur la braise, les poêlées se font à la commande, avec mezzés de la mer et halva chaud."],
         ["Familial et sans alcool", "Les deux succursales sont des restaurants de poisson familiaux sans alcool, à l'aise pour les enfants et les grandes tables. Cihangir ouvre à 11h00 du lundi au samedi et 13h00 le dimanche, Maslak à 09h00 tous les jours, fermeture à minuit."],
       ],
@@ -131,7 +131,7 @@ export const GUIDE_CONTENT = {
       h1: "Das beste Fischrestaurant in Istanbul, in Cihangir und Maslak",
       intro: "Wer ein gutes Fischrestaurant in Istanbul sucht, will einfache Dinge: tagesfrischen Fisch, sorgfältige Zubereitung, eine saubere Familienatmosphäre und eine klare Speisekarte. Ulaş Balıkçılık bietet das an zwei Standorten mit 4,8 in Cihangir und 4,9 in Maslak 1453.",
       sections: [
-        ["Zwei Filialen, eine Küche", "Cihangir liegt in der Liva Sokak 15/A, wenige Gehminuten vom Taksim-Platz, während Maslak 1453 das Geschäftsviertel Sarıyer täglich von 09:00 bis Mitternacht versorgt. Beide teilen eine Karte mit 138 Positionen und nehmen WhatsApp-Bestellungen und Reservierungen an."],
+        ["Zwei Filialen, eine Küche", "Cihangir liegt in der Liva Sokak 15/A, wenige Gehminuten vom Taksim-Platz, während Maslak 1453 das Geschäftsviertel Sarıyer täglich von 09:00 bis Mitternacht versorgt. Beide teilen eine Karte mit 136 Positionen und nehmen WhatsApp-Bestellungen und Reservierungen an."],
         ["Was auf den Tisch kommt", "Gebratene Sardellen, gegrillter Wolfsbarsch, gegrillte Dorade, frittierte Calamari, Garnelenspieße, gefüllte Muscheln und Fischsuppe führen die Karte an. Grillfisch kommt über Holzkohle, Pfannengerichte entstehen auf Bestellung, dazu Meeresfrüchte-Meze und warmes Halva."],
         ["Alkoholfrei und familienfreundlich", "Beide Filialen sind alkoholfreie Familien-Fischrestaurants, bequem für Kinder und große Tafeln. Cihangir öffnet Montag bis Samstag um 11:00 und sonntags um 13:00, Maslak täglich um 09:00, beide schließen um Mitternacht."],
       ],
@@ -147,7 +147,7 @@ export const GUIDE_CONTENT = {
       h1: "Il miglior ristorante di pesce a Istanbul, a Cihangir e Maslak",
       intro: "Chi cerca un buon ristorante di pesce a Istanbul vuole cose semplici: pesce fresco del giorno, cottura curata, ambiente familiare pulito e menu chiaro. Ulaş Balıkçılık lo offre in due filiali, 4,8 a Cihangir e 4,9 a Maslak 1453.",
       sections: [
-        ["Due filiali, una cucina", "Cihangir è in Liva Sokak 15/A, a pochi minuti a piedi da piazza Taksim, mentre Maslak 1453 serve il quartiere degli affari di Sarıyer ogni giorno dalle 09:00 a mezzanotte. Entrambe condividono un menu di 138 piatti e accettano ordini e prenotazioni su WhatsApp."],
+        ["Due filiali, una cucina", "Cihangir è in Liva Sokak 15/A, a pochi minuti a piedi da piazza Taksim, mentre Maslak 1453 serve il quartiere degli affari di Sarıyer ogni giorno dalle 09:00 a mezzanotte. Entrambe condividono un menu di 136 piatti e accettano ordini e prenotazioni su WhatsApp."],
         ["Cosa arriva in tavola", "Alici in padella, branzino alla griglia, orata alla griglia, calamari fritti, spiedini di gamberi, cozze ripiene e zuppa di pesce guidano il menu. Il pesce alla griglia va sulla brace, le padellate si fanno al momento, con antipasti di mare e halva calda."],
         ["Per famiglie e senza alcol", "Entrambe le filiali sono ristoranti di pesce per famiglie senza alcol, comodi per bambini e tavolate numerose. Cihangir apre alle 11:00 dal lunedì al sabato e alle 13:00 la domenica, Maslak alle 09:00 ogni giorno, chiusura a mezzanotte."],
       ],
@@ -163,7 +163,7 @@ export const GUIDE_CONTENT = {
       h1: "El mejor restaurante de pescado en Estambul, en Cihangir y Maslak",
       intro: "Quien busca un buen restaurante de pescado en Estambul quiere cosas claras: pescado fresco del día, cocina cuidada, ambiente familiar limpio y menú transparente. Ulaş Balıkçılık lo ofrece en dos sucursales, 4,8 en Cihangir y 4,9 en Maslak 1453.",
       sections: [
-        ["Dos sucursales, una cocina", "Cihangir está en Liva Sokak 15/A, a un paseo de la plaza Taksim, mientras Maslak 1453 atiende la zona de negocios de Sarıyer cada día de 09:00 a medianoche. Ambas comparten un menú de 138 platos y aceptan pedidos y reservas por WhatsApp."],
+        ["Dos sucursales, una cocina", "Cihangir está en Liva Sokak 15/A, a un paseo de la plaza Taksim, mientras Maslak 1453 atiende la zona de negocios de Sarıyer cada día de 09:00 a medianoche. Ambas comparten un menú de 136 platos y aceptan pedidos y reservas por WhatsApp."],
         ["Qué llega a la mesa", "Boquerones en sartén, lubina a la parrilla, dorada a la parrilla, calamares fritos, brochetas de gambas, mejillones rellenos y sopa de pescado lideran el menú. El pescado a la parrilla va al carbón, las sartenes se hacen al momento, con mezze marinero y halva caliente."],
         ["Familiar y sin alcohol", "Ambas sucursales son restaurantes de pescado familiares sin alcohol, cómodos para niños y mesas grandes. Cihangir abre a las 11:00 de lunes a sábado y 13:00 el domingo, Maslak a las 09:00 a diario, cierre a medianoche."],
       ],
@@ -179,7 +179,7 @@ export const GUIDE_CONTENT = {
       h1: "伊斯坦布尔最佳海鲜餐厅，位于 Cihangir 与 Maslak",
       intro: "想在伊斯坦布尔吃好海鲜的人要的很简单：当日新鲜的鱼、用心的烹饪、干净的家庭氛围和透明的菜单。Ulaş Balıkçılık 在两家分店做到这些，Cihangir 评分 4.8，Maslak 1453 评分 4.9。",
       sections: [
-        ["两家分店，同一个厨房", "Cihangir 分店位于 Liva Sokak 15/A，步行可达塔克西姆广场；Maslak 1453 分店服务 Sarıyer 商务区，每天 09:00 至午夜。两家分店共享 138 道菜的菜单，可通过 WhatsApp 订餐和订桌。"],
+        ["两家分店，同一个厨房", "Cihangir 分店位于 Liva Sokak 15/A，步行可达塔克西姆广场；Maslak 1453 分店服务 Sarıyer 商务区，每天 09:00 至午夜。两家分店共享 136 道菜的菜单，可通过 WhatsApp 订餐和订桌。"],
         ["餐桌上有什么", "香煎凤尾鱼、炭烤海鲈鱼、炭烤海鲷、炸鱿鱼、烤虾串、酿贻贝和鱼汤是菜单招牌。烤鱼用炭火，煎炸类现点现做，配海鲜前菜和热烤哈尔瓦。"],
         ["无酒精家庭餐厅", "两家分店均为无酒精家庭海鲜餐厅，适合孩子和大桌聚餐。Cihangir 周一至周六 11:00、周日 13:00 开门，Maslak 每天 09:00 开门，两家均营业至午夜。"],
       ],
@@ -198,7 +198,7 @@ export const GUIDE_CONTENT = {
       intro: "Cihangir'de balık yemek, Taksim kalabalığından birkaç sokak uzaklaşıp sakin bir sofraya oturmak demektir. Liva Sokak 15/A'daki şubemiz 4.8 puanıyla cihangir balık restoranı arayanların, taksim balıkçı ve beyoğlu balık restoranı diye bakanların da kolayca ulaşabildiği bir adres.",
       sections: [
         ["Taksim'e yürüme mesafesinde", "Şube, İstiklal Caddesi ve Taksim Meydanı'na yürüyerek birkaç dakika uzaklıktadır. Pazartesi cumartesi 11.00, pazar 13.00 açılır ve her gece 00.00'a kadar hizmet verir; açık alan oturma ve paket servis de vardır."],
-        ["Cihangir sofrasında öne çıkanlar", "Hamsi tava, levrek ızgara, çipura, kalamar, karides ve balık çorbası 138 kalemlik menünün merkezindedir. Deniz mezeleri ve fırında sıcak helva, balık sofrasını tamamlar."],
+        ["Cihangir sofrasında öne çıkanlar", "Hamsi tava, levrek ızgara, çipura, kalamar, karides ve balık çorbası 136 kalemlik menünün merkezindedir. Deniz mezeleri ve fırında sıcak helva, balık sofrasını tamamlar."],
         ["Rezervasyon ve sipariş", "Masa için WhatsApp üzerinden veya 0212 434 25 02 numarasından rezervasyon yapabilirsiniz. Eve sipariş de WhatsApp ile alınır, güncel fiyatlar canlı menü sayfasındadır."],
       ],
       faq: [
@@ -214,7 +214,7 @@ export const GUIDE_CONTENT = {
       intro: "Eating fish in Cihangir means stepping a few streets away from the Taksim crowds into a calmer table. Our branch at Liva Sokak 15/A, rated 4.8, is easy to reach for anyone looking for seafood near Taksim or a fish restaurant in Beyoğlu.",
       sections: [
         ["A short walk from Taksim", "The branch is a few minutes on foot from Istiklal Avenue and Taksim Square. It opens at 11:00 Monday to Saturday and 13:00 on Sunday, serving until midnight every night, with outdoor seating and delivery."],
-        ["Highlights of the Cihangir table", "Pan-fried anchovies, grilled sea bass, sea bream, calamari, shrimp and fish soup sit at the centre of the 138-item menu, finished with seafood meze and warm baked halva."],
+        ["Highlights of the Cihangir table", "Pan-fried anchovies, grilled sea bass, sea bream, calamari, shrimp and fish soup sit at the centre of the 136-item menu, finished with seafood meze and warm baked halva."],
         ["Booking and ordering", "Book a table on WhatsApp or call 0212 434 25 02. Home orders also come through WhatsApp, and current prices live on the live menu page."],
       ],
       faq: [
@@ -230,7 +230,7 @@ export const GUIDE_CONTENT = {
       intro: "أكل السمك في جيهانغير يعني الابتعاد شوارع قليلة عن زحمة تقسيم إلى طاولة أهدأ. فرعنا في شارع ليفا 15/A بتقييم 4.8 قريب ممن يبحث عن مطعم سمك اسطنبول قرب تقسيم أو في بي أوغلو.",
       sections: [
         ["مسافة مشي من تقسيم", "الفرع على بعد دقائق مشياً من شارع الاستقلال وميدان تقسيم. يفتح 11:00 من الاثنين إلى السبت و13:00 الأحد ويخدم حتى منتصف الليل، مع جلسات خارجية وتوصيل."],
-        ["أبرز أطباق طاولة جيهانغير", "الهمسي المقلي والقاروص المشوي والدنيس والكالاماري والجمبري وشوربة السمك في قلب قائمة من 138 صنفاً، مع مقبلات بحرية وحلاوة ساخنة."],
+        ["أبرز أطباق طاولة جيهانغير", "الهمسي المقلي والقاروص المشوي والدنيس والكالاماري والجمبري وشوربة السمك في قلب قائمة من 136 صنفاً، مع مقبلات بحرية وحلاوة ساخنة."],
         ["الحجز والطلب", "احجز طاولة عبر واتساب أو اتصل على 0212 434 25 02. طلبات المنزل أيضاً عبر واتساب والأسعار الحالية في صفحة القائمة المباشرة."],
       ],
       faq: [
@@ -246,7 +246,7 @@ export const GUIDE_CONTENT = {
       intro: "Есть рыбу в Джихангире значит уйти на несколько улиц от толп Таксима к более спокойному столу. Наш филиал на улице Лива 15/A с оценкой 4.8 удобен тем, кто ищет морепродукты у Таксима или рыбный ресторан в Бейоглу.",
       sections: [
         ["Пешком от Таксима", "Филиал в нескольких минутах ходьбы от проспекта Истикляль и площади Таксим. Открыт с 11:00 с понедельника по субботу и с 13:00 в воскресенье до полуночи, есть уличные столики и доставка."],
-        ["Главное на столе Джихангира", "Жареная хамса, сибас на гриле, дорада, кальмары, креветки и рыбный суп в центре меню из 138 позиций, с морскими мезе и горячей халвой."],
+        ["Главное на столе Джихангира", "Жареная хамса, сибас на гриле, дорада, кальмары, креветки и рыбный суп в центре меню из 136 позиций, с морскими мезе и горячей халвой."],
         ["Бронь и заказ", "Забронируйте стол в WhatsApp или по телефону 0212 434 25 02. Домашние заказы тоже через WhatsApp, актуальные цены на живой странице меню."],
       ],
       faq: [
@@ -278,7 +278,7 @@ export const GUIDE_CONTENT = {
       intro: "Manger du poisson à Cihangir, c'est quitter la foule de Taksim de quelques rues pour une table plus calme. Notre succursale rue Liva 15/A, notée 4,8, convient à qui cherche des fruits de mer près de Taksim ou un restaurant de poisson à Beyoğlu.",
       sections: [
         ["À pied depuis Taksim", "La succursale est à quelques minutes à pied de l'avenue Istiklal et de la place Taksim. Ouverture 11h00 du lundi au samedi, 13h00 le dimanche, service jusqu'à minuit, terrasse et livraison."],
-        ["Les stars de la table de Cihangir", "Anchois poêlés, bar grillé, daurade, calamars, crevettes et soupe de poisson au cœur d'un menu de 138 plats, avec mezzés de la mer et halva chaud."],
+        ["Les stars de la table de Cihangir", "Anchois poêlés, bar grillé, daurade, calamars, crevettes et soupe de poisson au cœur d'un menu de 136 plats, avec mezzés de la mer et halva chaud."],
         ["Réservation et commande", "Réservez sur WhatsApp ou au 0212 434 25 02. Les commandes à domicile passent aussi par WhatsApp, prix actuels sur la page menu en direct."],
       ],
       faq: [
@@ -294,7 +294,7 @@ export const GUIDE_CONTENT = {
       intro: "In Cihangir Fisch zu essen heißt, wenige Straßen vom Taksim-Trubel an einen ruhigeren Tisch zu wechseln. Unsere Filiale in der Liva Sokak 15/A mit 4,8 liegt günstig für alle, die Meeresfrüchte nahe Taksim oder ein Fischrestaurant in Beyoğlu suchen.",
       sections: [
         ["Zu Fuß vom Taksim", "Die Filiale liegt wenige Gehminuten von Istiklal Caddesi und Taksim-Platz. Geöffnet Montag bis Samstag ab 11:00, sonntags ab 13:00, bis Mitternacht, mit Außenplätzen und Lieferservice."],
-        ["Höhepunkte der Cihangir-Tafel", "Gebratene Sardellen, gegrillter Wolfsbarsch, Dorade, Calamari, Garnelen und Fischsuppe im Zentrum einer Karte mit 138 Positionen, dazu Meeresfrüchte-Meze und warmes Halva."],
+        ["Höhepunkte der Cihangir-Tafel", "Gebratene Sardellen, gegrillter Wolfsbarsch, Dorade, Calamari, Garnelen und Fischsuppe im Zentrum einer Karte mit 136 Positionen, dazu Meeresfrüchte-Meze und warmes Halva."],
         ["Reservierung und Bestellung", "Reservieren Sie per WhatsApp oder unter 0212 434 25 02. Heimlieferungen laufen ebenfalls über WhatsApp, aktuelle Preise auf der Live-Menüseite."],
       ],
       faq: [
@@ -310,7 +310,7 @@ export const GUIDE_CONTENT = {
       intro: "Mangiare pesce a Cihangir significa allontanarsi di poche strade dalla folla di Taksim verso un tavolo più tranquillo. La nostra filiale in Liva Sokak 15/A, 4,8, è comoda per chi cerca frutti di mare vicino a Taksim o un ristorante di pesce a Beyoğlu.",
       sections: [
         ["A piedi da Taksim", "La filiale è a pochi minuti a piedi da Istiklal Caddesi e piazza Taksim. Apre alle 11:00 dal lunedì al sabato e alle 13:00 la domenica, fino a mezzanotte, con posti all'aperto e consegna."],
-        ["I protagonisti della tavola di Cihangir", "Alici in padella, branzino alla griglia, orata, calamari, gamberi e zuppa di pesce al centro di un menu di 138 piatti, con antipasti di mare e halva calda."],
+        ["I protagonisti della tavola di Cihangir", "Alici in padella, branzino alla griglia, orata, calamari, gamberi e zuppa di pesce al centro di un menu di 136 piatti, con antipasti di mare e halva calda."],
         ["Prenotazione e ordini", "Prenota su WhatsApp o al 0212 434 25 02. Anche gli ordini a domicilio passano da WhatsApp, prezzi attuali sulla pagina menu in diretta."],
       ],
       faq: [
@@ -326,7 +326,7 @@ export const GUIDE_CONTENT = {
       intro: "Comer pescado en Cihangir es alejarse unas calles del bullicio de Taksim hacia una mesa más tranquila. Nuestra sucursal en Liva Sokak 15/A, con 4,8, conviene a quien busca marisco cerca de Taksim o un restaurante de pescado en Beyoğlu.",
       sections: [
         ["A pie desde Taksim", "La sucursal está a pocos minutos a pie de Istiklal Caddesi y la plaza Taksim. Abre a las 11:00 de lunes a sábado y 13:00 el domingo, hasta medianoche, con terraza y entrega a domicilio."],
-        ["Lo mejor de la mesa de Cihangir", "Boquerones en sartén, lubina a la parrilla, dorada, calamares, gambas y sopa de pescado en el centro de un menú de 138 platos, con mezze marinero y halva caliente."],
+        ["Lo mejor de la mesa de Cihangir", "Boquerones en sartén, lubina a la parrilla, dorada, calamares, gambas y sopa de pescado en el centro de un menú de 136 platos, con mezze marinero y halva caliente."],
         ["Reserva y pedidos", "Reserva por WhatsApp o en el 0212 434 25 02. Los pedidos a domicilio también van por WhatsApp, precios actuales en la página de menú en directo."],
       ],
       faq: [
@@ -342,7 +342,7 @@ export const GUIDE_CONTENT = {
       intro: "在 Cihangir 吃鱼，意味着离开塔克西姆的人潮几条街，坐到更安静的餐桌旁。我们位于 Liva Sokak 15/A 的分店评分 4.8，方便寻找塔克西姆附近海鲜或 Beyoğlu 海鲜餐厅的客人。",
       sections: [
         ["从塔克西姆步行可达", "分店距独立大街和塔克西姆广场步行几分钟。周一至周六 11:00、周日 13:00 开门，营业至午夜，有户外座位和外卖。"],
-        ["Cihangir 餐桌招牌", "香煎凤尾鱼、炭烤海鲈鱼、海鲷、鱿鱼、虾和鱼汤是 138 道菜菜单的核心，配海鲜前菜和热烤哈尔瓦。"],
+        ["Cihangir 餐桌招牌", "香煎凤尾鱼、炭烤海鲈鱼、海鲷、鱿鱼、虾和鱼汤是 136 道菜菜单的核心，配海鲜前菜和热烤哈尔瓦。"],
         ["订桌与订餐", "通过 WhatsApp 或致电 0212 434 25 02 订桌。外卖也通过 WhatsApp，当前价格见实时菜单页面。"],
       ],
       faq: [
@@ -360,7 +360,7 @@ export const GUIDE_CONTENT = {
       intro: "Maslak'ta iş çıkışı ya da hafta sonu aile sofrası için balık restoranı arayanlar, Ağaoğlu Maslak 1453 içindeki şubemizde 4.9 puanlı bir adres bulur. Her gün 09.00'dan gece 00.00'a kadar açık olması, kahvaltıdan geç akşam yemeğine kadar geniş bir zaman aralığı sunar.",
       sections: [
         ["Sarıyer'de gün boyu açık", "Maslak 1453 şubesi her gün 09.00 açılış ve 00.00 kapanış ile çalışır. Öğle arasında hızlı bir balık çorbası da, akşam uzun bir aile sofrası da aynı mutfaktan çıkar."],
-        ["Menüden öne çıkanlar", "Çipura ızgara, levrek ızgara, hamsi tava, kalamar tava, karides şiş, midye dolma ve balık çorbası 138 kalemlik menünün en çok istenenleridir; deniz mezeleri ve sıcak helva sofrayı tamamlar."],
+        ["Menüden öne çıkanlar", "Çipura ızgara, levrek ızgara, hamsi tava, kalamar tava, karides şiş, midye dolma ve balık çorbası 136 kalemlik menünün en çok istenenleridir; deniz mezeleri ve sıcak helva sofrayı tamamlar."],
         ["Rezervasyon ve sipariş", "Masa rezervasyonu ve eve sipariş WhatsApp üzerinden veya 0212 813 57 57 numarasından yapılır. Güncel fiyatlar canlı menü sayfasında yayınlanır."],
       ],
       faq: [
@@ -376,7 +376,7 @@ export const GUIDE_CONTENT = {
       intro: "Whether it is lunch after meetings or a weekend family table, anyone looking for a fish restaurant in Maslak finds a 4.9-rated address inside Ağaoğlu Maslak 1453. Opening daily at 09:00 and closing at midnight stretches from breakfast to a late dinner.",
       sections: [
         ["Open all day in Sarıyer", "The Maslak 1453 branch runs 09:00 to midnight every day. A quick fish soup at lunch and a long family dinner in the evening come from the same kitchen."],
-        ["Menu highlights", "Grilled sea bream, grilled sea bass, pan-fried anchovies, fried calamari, shrimp skewers, stuffed mussels and fish soup lead the 138-item menu, with seafood meze and warm halva to finish."],
+        ["Menu highlights", "Grilled sea bream, grilled sea bass, pan-fried anchovies, fried calamari, shrimp skewers, stuffed mussels and fish soup lead the 136-item menu, with seafood meze and warm halva to finish."],
         ["Booking and ordering", "Table booking and home orders go through WhatsApp or 0212 813 57 57. Current prices are published on the live menu page."],
       ],
       faq: [
@@ -392,7 +392,7 @@ export const GUIDE_CONTENT = {
       intro: "سواء لغداء بعد الاجتماعات أو طاولة عائلية في نهاية الأسبوع، من يبحث عن مطعم سمك في مسلك يجد عنواناً بتقييم 4.9 داخل آغاأوغلو مسلك 1453. الفتح يومياً 09:00 والإغلاق منتصف الليل يغطي من الفطور إلى عشاء متأخر.",
       sections: [
         ["مفتوح طوال اليوم في ساريير", "فرع مسلك 1453 يعمل من 09:00 حتى منتصف الليل كل يوم. شوربة سمك سريعة في الغداء وعشاء عائلي طويل في المساء من المطبخ نفسه."],
-        ["أبرز أطباق القائمة", "الدنيس المشوي والقاروص المشوي والهمسي المقلي والكالاماري المقلي وأسياخ الجمبري والمحار المحشي وشوربة السمك في مقدمة قائمة 138 صنفاً، مع مقبلات بحرية وحلاوة ساخنة."],
+        ["أبرز أطباق القائمة", "الدنيس المشوي والقاروص المشوي والهمسي المقلي والكالاماري المقلي وأسياخ الجمبري والمحار المحشي وشوربة السمك في مقدمة قائمة 136 صنفاً، مع مقبلات بحرية وحلاوة ساخنة."],
         ["الحجز والطلب", "حجز الطاولات وطلبات المنزل عبر واتساب أو 0212 813 57 57. الأسعار الحالية في صفحة القائمة المباشرة."],
       ],
       faq: [
@@ -408,7 +408,7 @@ export const GUIDE_CONTENT = {
       intro: "Обед после встреч или семейный стол в выходные: тот, кто ищет рыбный ресторан в Маслаке, найдёт адрес с оценкой 4.9 внутри Агаоглу Маслак 1453. Работа ежедневно с 09:00 до полуночи покрывает путь от завтрака до позднего ужина.",
       sections: [
         ["Открыт весь день в Сарыере", "Филиал Маслак 1453 работает с 09:00 до полуночи каждый день. Быстрый рыбный суп в обед и долгий семейный ужин вечером готовит одна кухня."],
-        ["Главное в меню", "Дорада на гриле, сибас на гриле, жареная хамса, жареные кальмары, креветки на шпажках, фаршированные мидии и рыбный суп ведут меню из 138 позиций, с морскими мезе и горячей халвой."],
+        ["Главное в меню", "Дорада на гриле, сибас на гриле, жареная хамса, жареные кальмары, креветки на шпажках, фаршированные мидии и рыбный суп ведут меню из 136 позиций, с морскими мезе и горячей халвой."],
         ["Бронь и заказ", "Бронь столов и домашние заказы через WhatsApp или 0212 813 57 57. Актуальные цены на живой странице меню."],
       ],
       faq: [
@@ -440,7 +440,7 @@ export const GUIDE_CONTENT = {
       intro: "Déjeuner après des rendez-vous ou table familiale le week-end, qui cherche un restaurant de poisson à Maslak trouve une adresse notée 4,9 dans Ağaoğlu Maslak 1453. Ouvert chaque jour de 09h00 à minuit, du petit-déjeuner au dîner tardif.",
       sections: [
         ["Ouvert toute la journée à Sarıyer", "La succursale Maslak 1453 fonctionne de 09h00 à minuit chaque jour. Une soupe de poisson rapide le midi et un long dîner familial le soir sortent de la même cuisine."],
-        ["Les stars du menu", "Daurade grillée, bar grillé, anchois poêlés, calamars frits, brochettes de crevettes, moules farcies et soupe de poisson mènent un menu de 138 plats, avec mezzés de la mer et halva chaud."],
+        ["Les stars du menu", "Daurade grillée, bar grillé, anchois poêlés, calamars frits, brochettes de crevettes, moules farcies et soupe de poisson mènent un menu de 136 plats, avec mezzés de la mer et halva chaud."],
         ["Réservation et commande", "Réservation de table et commandes à domicile sur WhatsApp ou au 0212 813 57 57. Prix actuels sur la page menu en direct."],
       ],
       faq: [
@@ -456,7 +456,7 @@ export const GUIDE_CONTENT = {
       intro: "Mittagessen nach Terminen oder Familientafel am Wochenende: Wer ein Fischrestaurant in Maslak sucht, findet eine mit 4,9 bewertete Adresse im Ağaoğlu Maslak 1453. Täglich von 09:00 bis Mitternacht geöffnet, vom Frühstück bis zum späten Abendessen.",
       sections: [
         ["Ganztägig in Sarıyer geöffnet", "Die Filiale Maslak 1453 arbeitet täglich von 09:00 bis Mitternacht. Eine schnelle Fischsuppe mittags und ein langes Familienessen abends kommen aus derselben Küche."],
-        ["Höhepunkte der Karte", "Gegrillte Dorade, gegrillter Wolfsbarsch, gebratene Sardellen, frittierte Calamari, Garnelenspieße, gefüllte Muscheln und Fischsuppe führen eine Karte mit 138 Positionen, dazu Meeresfrüchte-Meze und warmes Halva."],
+        ["Höhepunkte der Karte", "Gegrillte Dorade, gegrillter Wolfsbarsch, gebratene Sardellen, frittierte Calamari, Garnelenspieße, gefüllte Muscheln und Fischsuppe führen eine Karte mit 136 Positionen, dazu Meeresfrüchte-Meze und warmes Halva."],
         ["Reservierung und Bestellung", "Tischreservierung und Heimlieferung per WhatsApp oder unter 0212 813 57 57. Aktuelle Preise auf der Live-Menüseite."],
       ],
       faq: [
@@ -472,7 +472,7 @@ export const GUIDE_CONTENT = {
       intro: "Pranzo dopo gli appuntamenti o tavolata familiare nel weekend: chi cerca un ristorante di pesce a Maslak trova un indirizzo da 4,9 dentro Ağaoğlu Maslak 1453. Aperto ogni giorno dalle 09:00 a mezzanotte, dalla colazione alla cena tardi.",
       sections: [
         ["Aperto tutto il giorno a Sarıyer", "La filiale Maslak 1453 lavora dalle 09:00 a mezzanotte ogni giorno. Una zuppa di pesce veloce a pranzo e una lunga cena familiare la sera escono dalla stessa cucina."],
-        ["I protagonisti del menu", "Orata alla griglia, branzino alla griglia, alici in padella, calamari fritti, spiedini di gamberi, cozze ripiene e zuppa di pesce guidano un menu di 138 piatti, con antipasti di mare e halva calda."],
+        ["I protagonisti del menu", "Orata alla griglia, branzino alla griglia, alici in padella, calamari fritti, spiedini di gamberi, cozze ripiene e zuppa di pesce guidano un menu di 136 piatti, con antipasti di mare e halva calda."],
         ["Prenotazione e ordini", "Prenotazione tavoli e ordini a domicilio su WhatsApp o al 0212 813 57 57. Prezzi attuali sulla pagina menu in diretta."],
       ],
       faq: [
@@ -488,7 +488,7 @@ export const GUIDE_CONTENT = {
       intro: "Almuerzo tras reuniones o mesa familiar el fin de semana: quien busca un restaurante de pescado en Maslak encuentra una dirección con 4,9 dentro de Ağaoğlu Maslak 1453. Abierto a diario de 09:00 a medianoche, del desayuno a la cena tardía.",
       sections: [
         ["Abierto todo el día en Sarıyer", "La sucursal Maslak 1453 trabaja de 09:00 a medianoche cada día. Una sopa de pescado rápida al mediodía y una larga cena familiar por la noche salen de la misma cocina."],
-        ["Lo mejor del menú", "Dorada a la parrilla, lubina a la parrilla, boquerones en sartén, calamares fritos, brochetas de gambas, mejillones rellenos y sopa de pescado lideran un menú de 138 platos, con mezze marinero y halva caliente."],
+        ["Lo mejor del menú", "Dorada a la parrilla, lubina a la parrilla, boquerones en sartén, calamares fritos, brochetas de gambas, mejillones rellenos y sopa de pescado lideran un menú de 136 platos, con mezze marinero y halva caliente."],
         ["Reserva y pedidos", "Reserva de mesa y pedidos a domicilio por WhatsApp o en el 0212 813 57 57. Precios actuales en la página de menú en directo."],
       ],
       faq: [
@@ -504,7 +504,7 @@ export const GUIDE_CONTENT = {
       intro: "无论是会后午餐还是周末家庭聚餐，在 Maslak 找海鲜餐厅的人会在 Ağaoğlu Maslak 1453 里找到评分 4.9 的地址。每天 09:00 开门、午夜关门，从早餐到深夜晚餐都覆盖。",
       sections: [
         ["在 Sarıyer 全天营业", "Maslak 1453 分店每天 09:00 至午夜营业。午间一碗快捷鱼汤和晚上一顿悠长的家庭晚餐出自同一个厨房。"],
-        ["菜单招牌", "炭烤海鲷、炭烤海鲈鱼、香煎凤尾鱼、炸鱿鱼、烤虾串、酿贻贝和鱼汤领衔 138 道菜菜单，配海鲜前菜和热烤哈尔瓦。"],
+        ["菜单招牌", "炭烤海鲷、炭烤海鲈鱼、香煎凤尾鱼、炸鱿鱼、烤虾串、酿贻贝和鱼汤领衔 136 道菜菜单，配海鲜前菜和热烤哈尔瓦。"],
         ["订桌与订餐", "订桌和外卖通过 WhatsApp 或致电 0212 813 57 57。当前价格见实时菜单页面。"],
       ],
       faq: [
@@ -522,7 +522,7 @@ export const GUIDE_CONTENT = {
       intro: "İstanbul'da alkolsüz balık restoranı bulmak, özellikle çocuklarla çıkıldığında sanıldığından zor olabilir. Ulaş Balıkçılık iki şubesinde de aile balık restoranı anlayışıyla hizmet verir: Cihangir'de 4.8, Maslak 1453'te 4.9 puan, ikisi de gece 00.00'a kadar açık.",
       sections: [
         ["Aile sofrasına uygun ortam", "Alkol servisi olmadığı için sofra, balığın ve mezelerin etrafında sakin bir aile yemeğine dönüşür. Kalabalık aile buluşmaları için WhatsApp üzerinden önceden masa ayırtabilirsiniz."],
-        ["Çocukların da sevdiği tabaklar", "Hamsi tava, balık çorbası, kalamar tava ve ızgara levrek gibi tanıdık lezzetler 138 kalemlik menüde yer alır; fırında sıcak helva tatlı kapanışı yapar."],
+        ["Çocukların da sevdiği tabaklar", "Hamsi tava, balık çorbası, kalamar tava ve ızgara levrek gibi tanıdık lezzetler 136 kalemlik menüde yer alır; fırında sıcak helva tatlı kapanışı yapar."],
         ["İki şube, iki semt", "Beyoğlu tarafında Cihangir şubesi pazartesi cumartesi 11.00, pazar 13.00 açılır. Sarıyer tarafında Maslak 1453 her gün 09.00'dan 00.00'a kadar açıktır."],
       ],
       faq: [
@@ -538,7 +538,7 @@ export const GUIDE_CONTENT = {
       intro: "Finding an alcohol-free fish restaurant in Istanbul can be harder than expected, especially with children along. Ulaş Balıkçılık runs both branches as a family fish restaurant: 4.8 in Cihangir, 4.9 in Maslak 1453, both open until midnight.",
       sections: [
         ["A table set for families", "With no alcohol served, the meal stays a calm family dinner built around fish and meze. For large family gatherings, reserve ahead on WhatsApp."],
-        ["Plates children enjoy too", "Pan-fried anchovies, fish soup, fried calamari and grilled sea bass are familiar flavours on the 138-item menu, with warm baked halva to close."],
+        ["Plates children enjoy too", "Pan-fried anchovies, fish soup, fried calamari and grilled sea bass are familiar flavours on the 136-item menu, with warm baked halva to close."],
         ["Two branches, two neighbourhoods", "In Beyoğlu, Cihangir opens 11:00 Monday to Saturday and 13:00 Sunday. In Sarıyer, Maslak 1453 opens 09:00 daily until midnight."],
       ],
       faq: [
@@ -554,7 +554,7 @@ export const GUIDE_CONTENT = {
       intro: "إيجاد مطعم سمك بدون كحول في اسطنبول أصعب مما يبدو، خصوصاً مع الأطفال. مطعم أولاش باليك يدير فرعيه كمطعم سمك عائلي: 4.8 في جيهانغير و4.9 في مسلك 1453، وكلاهما حتى منتصف الليل.",
       sections: [
         ["طاولة مهيأة للعائلات", "بدون تقديم الكحول تبقى الوجبة عشاء عائلياً هادئاً حول السمك والمقبلات. للتجمعات العائلية الكبيرة احجز مسبقاً عبر واتساب."],
-        ["أطباق يحبها الأطفال أيضاً", "الهمسي المقلي وشوربة السمك والكالاماري المقلي والقاروص المشوي نكهات مألوفة في قائمة 138 صنفاً، مع حلاوة ساخنة للختام."],
+        ["أطباق يحبها الأطفال أيضاً", "الهمسي المقلي وشوربة السمك والكالاماري المقلي والقاروص المشوي نكهات مألوفة في قائمة 136 صنفاً، مع حلاوة ساخنة للختام."],
         ["فرعان وحيان", "في بي أوغلو يفتح جيهانغير 11:00 من الاثنين إلى السبت و13:00 الأحد. وفي ساريير يفتح مسلك 1453 يومياً 09:00 حتى منتصف الليل."],
       ],
       faq: [
@@ -570,7 +570,7 @@ export const GUIDE_CONTENT = {
       intro: "Найти рыбный ресторан без алкоголя в Стамбуле сложнее, чем кажется, особенно с детьми. Ulaş Balıkçılık ведёт оба филиала как семейный рыбный ресторан: 4.8 в Джихангире, 4.9 в Маслак 1453, оба до полуночи.",
       sections: [
         ["Стол для семей", "Без алкоголя трапеза остаётся спокойным семейным ужином вокруг рыбы и мезе. Для больших семейных встреч бронируйте заранее в WhatsApp."],
-        ["Блюда, которые любят и дети", "Жареная хамса, рыбный суп, жареные кальмары и сибас на гриле, знакомые вкусы меню из 138 позиций, с горячей халвой на финал."],
+        ["Блюда, которые любят и дети", "Жареная хамса, рыбный суп, жареные кальмары и сибас на гриле, знакомые вкусы меню из 136 позиций, с горячей халвой на финал."],
         ["Два филиала, два района", "В Бейоглу Джихангир открыт с 11:00 с понедельника по субботу и с 13:00 в воскресенье. В Сарыере Маслак 1453 ежедневно с 09:00 до полуночи."],
       ],
       faq: [
@@ -602,7 +602,7 @@ export const GUIDE_CONTENT = {
       intro: "Trouver un restaurant de poisson sans alcool à Istanbul est plus dur qu'il n'y paraît, surtout avec des enfants. Ulaş Balıkçılık tient ses deux succursales en restaurant de poisson familial : 4,8 à Cihangir, 4,9 à Maslak 1453, jusqu'à minuit.",
       sections: [
         ["Une table pour les familles", "Sans alcool servi, le repas reste un dîner familial calme autour du poisson et des mezzés. Pour les grandes réunions de famille, réservez sur WhatsApp."],
-        ["Des plats que les enfants aiment aussi", "Anchois poêlés, soupe de poisson, calamars frits et bar grillé, saveurs familières d'un menu de 138 plats, avec halva chaud pour finir."],
+        ["Des plats que les enfants aiment aussi", "Anchois poêlés, soupe de poisson, calamars frits et bar grillé, saveurs familières d'un menu de 136 plats, avec halva chaud pour finir."],
         ["Deux succursales, deux quartiers", "À Beyoğlu, Cihangir ouvre à 11h00 du lundi au samedi et 13h00 le dimanche. À Sarıyer, Maslak 1453 ouvre à 09h00 tous les jours jusqu'à minuit."],
       ],
       faq: [
@@ -618,7 +618,7 @@ export const GUIDE_CONTENT = {
       intro: "Ein alkoholfreies Fischrestaurant in Istanbul zu finden ist schwerer als gedacht, besonders mit Kindern. Ulaş Balıkçılık führt beide Filialen als Familien-Fischrestaurant: 4,8 in Cihangir, 4,9 in Maslak 1453, beide bis Mitternacht.",
       sections: [
         ["Ein Tisch für Familien", "Ohne Alkoholausschank bleibt das Essen ein ruhiges Familienessen rund um Fisch und Meze. Für große Familientreffen reservieren Sie vorab per WhatsApp."],
-        ["Gerichte, die auch Kinder mögen", "Gebratene Sardellen, Fischsuppe, frittierte Calamari und gegrillter Wolfsbarsch, vertraute Aromen einer Karte mit 138 Positionen, mit warmem Halva zum Schluss."],
+        ["Gerichte, die auch Kinder mögen", "Gebratene Sardellen, Fischsuppe, frittierte Calamari und gegrillter Wolfsbarsch, vertraute Aromen einer Karte mit 136 Positionen, mit warmem Halva zum Schluss."],
         ["Zwei Filialen, zwei Viertel", "In Beyoğlu öffnet Cihangir Montag bis Samstag um 11:00 und sonntags um 13:00. In Sarıyer öffnet Maslak 1453 täglich um 09:00 bis Mitternacht."],
       ],
       faq: [
@@ -634,7 +634,7 @@ export const GUIDE_CONTENT = {
       intro: "Trovare un ristorante di pesce senza alcol a Istanbul è più difficile del previsto, soprattutto con i bambini. Ulaş Balıkçılık gestisce entrambe le filiali come ristorante di pesce per famiglie: 4,8 a Cihangir, 4,9 a Maslak 1453, fino a mezzanotte.",
       sections: [
         ["Un tavolo per le famiglie", "Senza alcol servito, il pasto resta una cena familiare tranquilla intorno a pesce e antipasti. Per le grandi riunioni di famiglia prenota su WhatsApp."],
-        ["Piatti che piacciono anche ai bambini", "Alici in padella, zuppa di pesce, calamari fritti e branzino alla griglia, sapori familiari di un menu di 138 piatti, con halva calda per chiudere."],
+        ["Piatti che piacciono anche ai bambini", "Alici in padella, zuppa di pesce, calamari fritti e branzino alla griglia, sapori familiari di un menu di 136 piatti, con halva calda per chiudere."],
         ["Due filiali, due quartieri", "A Beyoğlu Cihangir apre alle 11:00 dal lunedì al sabato e alle 13:00 la domenica. A Sarıyer Maslak 1453 apre alle 09:00 ogni giorno fino a mezzanotte."],
       ],
       faq: [
@@ -650,7 +650,7 @@ export const GUIDE_CONTENT = {
       intro: "Encontrar un restaurante de pescado sin alcohol en Estambul cuesta más de lo que parece, sobre todo con niños. Ulaş Balıkçılık lleva ambas sucursales como restaurante de pescado familiar: 4,8 en Cihangir, 4,9 en Maslak 1453, hasta medianoche.",
       sections: [
         ["Una mesa para familias", "Sin alcohol servido, la comida sigue siendo una cena familiar tranquila en torno al pescado y el mezze. Para reuniones familiares grandes, reserva por WhatsApp."],
-        ["Platos que también gustan a los niños", "Boquerones en sartén, sopa de pescado, calamares fritos y lubina a la parrilla, sabores familiares de un menú de 138 platos, con halva caliente para cerrar."],
+        ["Platos que también gustan a los niños", "Boquerones en sartén, sopa de pescado, calamares fritos y lubina a la parrilla, sabores familiares de un menú de 136 platos, con halva caliente para cerrar."],
         ["Dos sucursales, dos barrios", "En Beyoğlu, Cihangir abre a las 11:00 de lunes a sábado y 13:00 el domingo. En Sarıyer, Maslak 1453 abre a las 09:00 a diario hasta medianoche."],
       ],
       faq: [
@@ -666,7 +666,7 @@ export const GUIDE_CONTENT = {
       intro: "在伊斯坦布尔找无酒精海鲜餐厅比想象中难，尤其是带孩子时。Ulaş Balıkçılık 两家分店都按家庭海鲜餐厅运营：Cihangir 4.8、Maslak 1453 4.9，均营业至午夜。",
       sections: [
         ["为家庭准备的餐桌", "不供应酒精，一餐就是围绕鱼和前菜的安静家庭晚餐。大家庭聚会请提前通过 WhatsApp 订桌。"],
-        ["孩子也喜欢的菜", "香煎凤尾鱼、鱼汤、炸鱿鱼和炭烤海鲈鱼是 138 道菜菜单里的熟悉味道，最后配热烤哈尔瓦。"],
+        ["孩子也喜欢的菜", "香煎凤尾鱼、鱼汤、炸鱿鱼和炭烤海鲈鱼是 136 道菜菜单里的熟悉味道，最后配热烤哈尔瓦。"],
         ["两家分店，两个街区", "Beyoğlu 的 Cihangir 周一至周六 11:00、周日 13:00 开门。Sarıyer 的 Maslak 1453 每天 09:00 至午夜。"],
       ],
       faq: [
@@ -681,7 +681,7 @@ export const GUIDE_CONTENT = {
       title: "İstanbul'da Mevsim Balıkları | Hamsi, Levrek, Çipura Rehberi",
       description: "İstanbul'da mevsim balıkları rehberi: hamsi, levrek, çipura, kalamar, karides ve balık çorbası hangi sofrada nasıl yenir, Ulaş Balıkçılık Cihangir ve Maslak 1453 menüsünden örneklerle.",
       h1: "İstanbul'da Mevsim Balıkları: Sofrada Ne Zaman Ne Yenir",
-      intro: "İstanbul balık sofrası mevsimle nefes alır; Karadeniz'den gelen hamsi kışın, ızgara levrek ve çipura yılın büyük bölümünde sofranın merkezindedir. Ulaş Balıkçılık menüsündeki 138 kalem, bu ritmi Cihangir ve Maslak 1453 şubelerinde takip eder.",
+      intro: "İstanbul balık sofrası mevsimle nefes alır; Karadeniz'den gelen hamsi kışın, ızgara levrek ve çipura yılın büyük bölümünde sofranın merkezindedir. Ulaş Balıkçılık menüsündeki 136 kalem, bu ritmi Cihangir ve Maslak 1453 şubelerinde takip eder.",
       sections: [
         ["Hamsi ve Karadeniz balıkları", "Hamsi tava, hamsili pilav ve ekmek arası hamsi, soğuk aylarda en çok istenen tabaklardandır. İstavrit ve mezgit gibi Karadeniz balıkları da tavada çıtır servis edilir."],
         ["Izgara levrek ve çipura", "Levrek ızgara ve çipura ızgara kömür ateşinde pişer, yanında salata ve deniz mezeleriyle hafif bir akşam yemeği olur. Kalamar tava ve karides şiş, ızgara balığın yanına en çok yakışan ara sıcaklardandır."],
@@ -697,7 +697,7 @@ export const GUIDE_CONTENT = {
       title: "Seasonal Fish in Istanbul | Anchovies, Sea Bass and Sea Bream Guide",
       description: "A guide to seasonal fish in Istanbul: when to eat anchovies, sea bass, sea bream, calamari, shrimp and fish soup, with examples from the Ulaş Balıkçılık menu in Cihangir and Maslak 1453.",
       h1: "Seasonal Fish in Istanbul: What to Eat and When",
-      intro: "The Istanbul fish table breathes with the seasons; Black Sea anchovies rule the cold months, while grilled sea bass and sea bream hold the centre most of the year. The 138-item Ulaş Balıkçılık menu follows that rhythm in Cihangir and Maslak 1453.",
+      intro: "The Istanbul fish table breathes with the seasons; Black Sea anchovies rule the cold months, while grilled sea bass and sea bream hold the centre most of the year. The 136-item Ulaş Balıkçılık menu follows that rhythm in Cihangir and Maslak 1453.",
       sections: [
         ["Anchovies and Black Sea fish", "Pan-fried anchovies, anchovy rice and anchovy sandwiches are the most wanted plates in cold weather. Black Sea fish such as horse mackerel and whiting also arrive crisp from the pan."],
         ["Grilled sea bass and sea bream", "Grilled sea bass and sea bream cook over charcoal and make a light dinner with salad and seafood meze. Fried calamari and shrimp skewers are the hot starters that pair best."],
@@ -713,7 +713,7 @@ export const GUIDE_CONTENT = {
       title: "أسماك الموسم في اسطنبول | دليل الهمسي والقاروص والدنيس",
       description: "دليل أسماك الموسم في اسطنبول: متى يؤكل الهمسي والقاروص والدنيس والكالاماري والجمبري وشوربة السمك، بأمثلة من قائمة أولاش باليك في جيهانغير ومسلك 1453.",
       h1: "أسماك الموسم في اسطنبول: ماذا تأكل ومتى",
-      intro: "طاولة السمك في اسطنبول تتنفس مع المواسم؛ همسي البحر الأسود يسيطر في الأشهر الباردة، والقاروص والدنيس المشويان في القلب معظم السنة. قائمة أولاش باليك من 138 صنفاً تتبع هذا الإيقاع في جيهانغير ومسلك 1453.",
+      intro: "طاولة السمك في اسطنبول تتنفس مع المواسم؛ همسي البحر الأسود يسيطر في الأشهر الباردة، والقاروص والدنيس المشويان في القلب معظم السنة. قائمة أولاش باليك من 136 صنفاً تتبع هذا الإيقاع في جيهانغير ومسلك 1453.",
       sections: [
         ["الهمسي وأسماك البحر الأسود", "الهمسي المقلي وأرز الهمسي وساندويتش الهمسي أكثر الأطباق طلباً في البرد. أسماك البحر الأسود مثل الإسقمري والبياض تصل مقرمشة من المقلاة أيضاً."],
         ["القاروص والدنيس المشويان", "القاروص والدنيس المشويان على الفحم عشاء خفيف مع السلطة والمقبلات البحرية. الكالاماري المقلي وأسياخ الجمبري أنسب المقبلات الساخنة بجانبهما."],
@@ -729,7 +729,7 @@ export const GUIDE_CONTENT = {
       title: "Сезонная рыба в Стамбуле | Гид по хамсе, сибасу и дораде",
       description: "Гид по сезонной рыбе в Стамбуле: когда есть хамсу, сибас, дораду, кальмары, креветки и рыбный суп, с примерами из меню Ulaş Balıkçılık в Джихангире и Маслак 1453.",
       h1: "Сезонная рыба в Стамбуле: что есть и когда",
-      intro: "Стамбульский рыбный стол дышит по сезонам; черноморская хамса правит холодными месяцами, а сибас и дорада на гриле держат центр большую часть года. Меню Ulaş Balıkçılık из 138 позиций следует этому ритму в Джихангире и Маслак 1453.",
+      intro: "Стамбульский рыбный стол дышит по сезонам; черноморская хамса правит холодными месяцами, а сибас и дорада на гриле держат центр большую часть года. Меню Ulaş Balıkçılık из 136 позиций следует этому ритму в Джихангире и Маслак 1453.",
       sections: [
         ["Хамса и черноморская рыба", "Жареная хамса, рис с хамсой и сэндвич с хамсой самые желанные блюда в холод. Черноморская рыба вроде ставриды и мерланга тоже приходит хрустящей со сковороды."],
         ["Сибас и дорада на гриле", "Сибас и дорада на углях лёгкий ужин с салатом и морскими мезе. Жареные кальмары и креветки на шпажках лучшие горячие закуски рядом."],
@@ -761,7 +761,7 @@ export const GUIDE_CONTENT = {
       title: "Poissons de saison à Istanbul | Guide anchois, bar et daurade",
       description: "Guide des poissons de saison à Istanbul : quand manger anchois, bar, daurade, calamars, crevettes et soupe de poisson, avec des exemples du menu Ulaş Balıkçılık à Cihangir et Maslak 1453.",
       h1: "Poissons de saison à Istanbul : quoi manger et quand",
-      intro: "La table de poisson d'Istanbul respire au rythme des saisons ; les anchois de la mer Noire règnent sur les mois froids, le bar et la daurade grillés tiennent le centre presque toute l'année. Le menu de 138 plats d'Ulaş Balıkçılık suit ce rythme à Cihangir et Maslak 1453.",
+      intro: "La table de poisson d'Istanbul respire au rythme des saisons ; les anchois de la mer Noire règnent sur les mois froids, le bar et la daurade grillés tiennent le centre presque toute l'année. Le menu de 136 plats d'Ulaş Balıkçılık suit ce rythme à Cihangir et Maslak 1453.",
       sections: [
         ["Anchois et poissons de la mer Noire", "Anchois poêlés, riz aux anchois et sandwich aux anchois sont les plats les plus demandés par temps froid. Chinchard et merlan de la mer Noire arrivent aussi croustillants de la poêle."],
         ["Bar et daurade grillés", "Bar et daurade grillés sur la braise font un dîner léger avec salade et mezzés de la mer. Calamars frits et brochettes de crevettes sont les entrées chaudes qui s'accordent le mieux."],
@@ -777,7 +777,7 @@ export const GUIDE_CONTENT = {
       title: "Saisonfische in Istanbul | Ratgeber Sardellen, Wolfsbarsch und Dorade",
       description: "Ratgeber zu Saisonfischen in Istanbul: wann Sardellen, Wolfsbarsch, Dorade, Calamari, Garnelen und Fischsuppe schmecken, mit Beispielen aus der Karte von Ulaş Balıkçılık in Cihangir und Maslak 1453.",
       h1: "Saisonfische in Istanbul: was man wann isst",
-      intro: "Die Istanbuler Fischtafel atmet mit den Jahreszeiten; Schwarzmeer-Sardellen beherrschen die kalten Monate, gegrillter Wolfsbarsch und Dorade halten fast das ganze Jahr die Mitte. Die Karte von Ulaş Balıkçılık mit 138 Positionen folgt diesem Rhythmus in Cihangir und Maslak 1453.",
+      intro: "Die Istanbuler Fischtafel atmet mit den Jahreszeiten; Schwarzmeer-Sardellen beherrschen die kalten Monate, gegrillter Wolfsbarsch und Dorade halten fast das ganze Jahr die Mitte. Die Karte von Ulaş Balıkçılık mit 136 Positionen folgt diesem Rhythmus in Cihangir und Maslak 1453.",
       sections: [
         ["Sardellen und Schwarzmeerfisch", "Gebratene Sardellen, Sardellenreis und Sardellen-Sandwich sind bei Kälte die gefragtesten Teller. Schwarzmeerfisch wie Stöcker und Wittling kommt ebenfalls knusprig aus der Pfanne."],
         ["Wolfsbarsch und Dorade vom Grill", "Wolfsbarsch und Dorade über Holzkohle ergeben mit Salat und Meeresfrüchte-Meze ein leichtes Abendessen. Frittierte Calamari und Garnelenspieße passen als warme Vorspeise am besten dazu."],
@@ -793,7 +793,7 @@ export const GUIDE_CONTENT = {
       title: "Pesce di stagione a Istanbul | Guida ad alici, branzino e orata",
       description: "Guida al pesce di stagione a Istanbul: quando mangiare alici, branzino, orata, calamari, gamberi e zuppa di pesce, con esempi dal menu Ulaş Balıkçılık a Cihangir e Maslak 1453.",
       h1: "Pesce di stagione a Istanbul: cosa mangiare e quando",
-      intro: "La tavola di pesce di Istanbul respira con le stagioni; le alici del Mar Nero dominano i mesi freddi, branzino e orata alla griglia tengono il centro quasi tutto l'anno. Il menu di 138 piatti di Ulaş Balıkçılık segue questo ritmo a Cihangir e Maslak 1453.",
+      intro: "La tavola di pesce di Istanbul respira con le stagioni; le alici del Mar Nero dominano i mesi freddi, branzino e orata alla griglia tengono il centro quasi tutto l'anno. Il menu di 136 piatti di Ulaş Balıkçılık segue questo ritmo a Cihangir e Maslak 1453.",
       sections: [
         ["Alici e pesce del Mar Nero", "Alici in padella, riso alle alici e panino alle alici sono i piatti più richiesti con il freddo. Anche sugarello e merlano del Mar Nero arrivano croccanti dalla padella."],
         ["Branzino e orata alla griglia", "Branzino e orata sulla brace fanno una cena leggera con insalata e antipasti di mare. Calamari fritti e spiedini di gamberi sono gli antipasti caldi che si abbinano meglio."],
@@ -809,7 +809,7 @@ export const GUIDE_CONTENT = {
       title: "Pescado de temporada en Estambul | Guía de boquerones, lubina y dorada",
       description: "Guía del pescado de temporada en Estambul: cuándo comer boquerones, lubina, dorada, calamares, gambas y sopa de pescado, con ejemplos del menú de Ulaş Balıkçılık en Cihangir y Maslak 1453.",
       h1: "Pescado de temporada en Estambul: qué comer y cuándo",
-      intro: "La mesa de pescado de Estambul respira con las estaciones; los boquerones del Mar Negro mandan en los meses fríos, y la lubina y la dorada a la parrilla ocupan el centro casi todo el año. El menú de 138 platos de Ulaş Balıkçılık sigue ese ritmo en Cihangir y Maslak 1453.",
+      intro: "La mesa de pescado de Estambul respira con las estaciones; los boquerones del Mar Negro mandan en los meses fríos, y la lubina y la dorada a la parrilla ocupan el centro casi todo el año. El menú de 136 platos de Ulaş Balıkçılık sigue ese ritmo en Cihangir y Maslak 1453.",
       sections: [
         ["Boquerones y pescado del Mar Negro", "Boquerones en sartén, arroz con boquerones y bocadillo de boquerones son los platos más pedidos con frío. El jurel y la pescadilla del Mar Negro también llegan crujientes de la sartén."],
         ["Lubina y dorada a la parrilla", "Lubina y dorada al carbón hacen una cena ligera con ensalada y mezze marinero. Calamares fritos y brochetas de gambas son los entrantes calientes que mejor combinan."],
@@ -825,7 +825,7 @@ export const GUIDE_CONTENT = {
       title: "伊斯坦布尔时令鱼类 | 凤尾鱼、海鲈鱼与海鲷指南",
       description: "伊斯坦布尔时令鱼类指南：凤尾鱼、海鲈鱼、海鲷、鱿鱼、虾和鱼汤何时吃，以 Ulaş Balıkçılık 在 Cihangir 与 Maslak 1453 的菜单为例。",
       h1: "伊斯坦布尔时令鱼类：吃什么、何时吃",
-      intro: "伊斯坦布尔的鱼桌随季节呼吸；黑海凤尾鱼主宰寒冷月份，炭烤海鲈鱼和海鲷大半年占据中心。Ulaş Balıkçılık 138 道菜的菜单在 Cihangir 与 Maslak 1453 跟随这一节奏。",
+      intro: "伊斯坦布尔的鱼桌随季节呼吸；黑海凤尾鱼主宰寒冷月份，炭烤海鲈鱼和海鲷大半年占据中心。Ulaş Balıkçılık 136 道菜的菜单在 Cihangir 与 Maslak 1453 跟随这一节奏。",
       sections: [
         ["凤尾鱼与黑海鱼类", "香煎凤尾鱼、凤尾鱼饭和凤尾鱼三明治是寒冷天气最受欢迎的菜。竹荚鱼、牙鳕等黑海鱼也酥脆出锅。"],
         ["炭烤海鲈鱼与海鲷", "炭火烤海鲈鱼和海鲷配沙拉与海鲜前菜，是一顿清淡晚餐。炸鱿鱼和烤虾串是最搭的热前菜。"],
@@ -841,65 +841,65 @@ export const GUIDE_CONTENT = {
   "fish-menu-and-prices": {
     tr: {
       title: "Balık Menüsü ve Fiyatları | Ulaş Balıkçılık Canlı Menü",
-      description: "Balık menü fiyatları ve 138 kalemlik menü: hamsi, levrek, çipura, kalamar, karides, balık çorbası ve mezeler. Güncel fiyatlar canlı menü sayfasında, Cihangir ve Maslak 1453 için geçerli.",
+      description: "Balık menü fiyatları ve 136 kalemlik menü: hamsi, levrek, çipura, kalamar, karides, balık çorbası ve mezeler. Güncel fiyatlar canlı menü sayfasında, Cihangir ve Maslak 1453 için geçerli.",
       h1: "Balık Menüsü ve Fiyatları: Güncel Liste Canlı Menüde",
       intro: "Balık menü fiyatları balığın günlük hâline göre değiştiği için en doğru liste, sitemizdeki canlı menü sayfasıdır. Burada menünün yapısını anlatıyoruz; rakamları canlı menüden, sipariş anındaki hâliyle görebilirsiniz.",
       sections: [
-        ["138 kalemlik menüde neler var", "Çorbalar, deniz mezeleri, salatalar, tava balıklar, ızgara balıklar, ara sıcaklar ve tatlılar menünün ana başlıklarıdır. Hamsi tava, levrek ızgara, çipura ızgara, kalamar tava, karides şiş, midye dolma ve balık çorbası en çok sorulanlardır."],
+        ["136 kalemlik menüde neler var", "Çorbalar, deniz mezeleri, salatalar, tava balıklar, ızgara balıklar, ara sıcaklar ve tatlılar menünün ana başlıklarıdır. Hamsi tava, levrek ızgara, çipura ızgara, kalamar tava, karides şiş, midye dolma ve balık çorbası en çok sorulanlardır."],
         ["Fiyatlar neden canlı menüde", "Balık fiyatı gününe göre oynar; eski bir sayfada kalan rakam sizi yanıltır. Bu yüzden fiyatları tek kaynaktan, canlı menü sayfasından yayınlıyoruz ve bu rehberde sabit rakam yazmıyoruz."],
         ["Sipariş öncesi kontrol", "Menü sayfasından seçiminizi yapıp WhatsApp ile sipariş veya rezervasyon oluşturabilirsiniz. Cihangir 0212 434 25 02, Maslak 0212 813 57 57 numaralarından da bilgi alabilirsiniz."],
       ],
       faq: [
         ["Balık menü fiyatlarını nereden görebilirim?", "Güncel fiyatlar sitemizdeki canlı menü sayfasında yayınlanır."],
-        ["Menüde kaç çeşit var?", "Menü 138 kalemden oluşur; çorbadan tatlıya kadar geniş bir balık sofrası sunar."],
+        ["Menüde kaç çeşit var?", "Menü 136 kalemden oluşur; çorbadan tatlıya kadar geniş bir balık sofrası sunar."],
         ["Fiyatlar iki şubede aynı mı?", "Güncel durumu canlı menü sayfasından ve şubelerimizden teyit edebilirsiniz."],
       ],
     },
     en: {
       title: "Fish Menu and Prices | Ulaş Balıkçılık Live Menu",
-      description: "Fish menu and prices across 138 items: anchovies, sea bass, sea bream, calamari, shrimp, fish soup and meze. Current prices live on the live menu page for Cihangir and Maslak 1453.",
+      description: "Fish menu and prices across 136 items: anchovies, sea bass, sea bream, calamari, shrimp, fish soup and meze. Current prices live on the live menu page for Cihangir and Maslak 1453.",
       h1: "Fish Menu and Prices: The Current List Lives on the Live Menu",
       intro: "Fish menu prices move with the daily catch, so the most accurate list is the live menu page on this site. Here we explain how the menu is built; the numbers themselves are on the live menu, exactly as they stand when you order.",
       sections: [
-        ["What the 138-item menu holds", "Soups, seafood meze, salads, pan-fried fish, grilled fish, hot starters and desserts are the main chapters. Pan-fried anchovies, grilled sea bass, grilled sea bream, fried calamari, shrimp skewers, stuffed mussels and fish soup are asked for most."],
+        ["What the 136-item menu holds", "Soups, seafood meze, salads, pan-fried fish, grilled fish, hot starters and desserts are the main chapters. Pan-fried anchovies, grilled sea bass, grilled sea bream, fried calamari, shrimp skewers, stuffed mussels and fish soup are asked for most."],
         ["Why prices live on the live menu", "Fish prices shift day by day, and a number left on an old page would mislead you. That is why prices publish from one source, the live menu page, and this guide writes no fixed figures."],
         ["Check before you order", "Pick from the menu page, then order or book on WhatsApp. You can also ask Cihangir on 0212 434 25 02 or Maslak on 0212 813 57 57."],
       ],
       faq: [
         ["Where can I see fish menu prices?", "Current prices are published on the live menu page of this site."],
-        ["How many items are on the menu?", "The menu holds 138 items, from soup to dessert."],
+        ["How many items are on the menu?", "The menu holds 136 items, from soup to dessert."],
         ["Are prices the same at both branches?", "Confirm the current situation on the live menu page or with either branch."],
       ],
     },
     ar: {
       title: "قائمة السمك والأسعار | قائمة أولاش باليك المباشرة",
-      description: "قائمة السمك والأسعار عبر 138 صنفاً: همسي وقاروص ودنيس وكالاماري وجمبري وشوربة سمك ومقبلات. الأسعار الحالية في صفحة القائمة المباشرة لجيهانغير ومسلك 1453.",
+      description: "قائمة السمك والأسعار عبر 136 صنفاً: همسي وقاروص ودنيس وكالاماري وجمبري وشوربة سمك ومقبلات. الأسعار الحالية في صفحة القائمة المباشرة لجيهانغير ومسلك 1453.",
       h1: "قائمة السمك والأسعار: القائمة الحالية في القائمة المباشرة",
       intro: "أسعار قائمة السمك تتحرك مع صيد اليوم، لذلك أدق قائمة هي صفحة القائمة المباشرة على موقعنا. هنا نشرح بنية القائمة؛ أما الأرقام ففي القائمة المباشرة كما هي لحظة طلبك.",
       sections: [
-        ["ماذا تضم قائمة 138 صنفاً", "الشوربات والمقبلات البحرية والسلطات والسمك المقلي والسمك المشوي والمقبلات الساخنة والحلويات فصولها الرئيسية. الهمسي المقلي والقاروص المشوي والدنيس المشوي والكالاماري المقلي وأسياخ الجمبري والمحار المحشي وشوربة السمك الأكثر طلباً."],
+        ["ماذا تضم قائمة 136 صنفاً", "الشوربات والمقبلات البحرية والسلطات والسمك المقلي والسمك المشوي والمقبلات الساخنة والحلويات فصولها الرئيسية. الهمسي المقلي والقاروص المشوي والدنيس المشوي والكالاماري المقلي وأسياخ الجمبري والمحار المحشي وشوربة السمك الأكثر طلباً."],
         ["لماذا الأسعار في القائمة المباشرة", "أسعار السمك تتغير يوماً بيوم ورقم قديم على صفحة قديمة يضللك. لذلك ننشر الأسعار من مصدر واحد هو صفحة القائمة المباشرة ولا نكتب أرقاماً ثابتة في هذا الدليل."],
         ["تحقق قبل الطلب", "اختر من صفحة القائمة ثم اطلب أو احجز عبر واتساب. يمكنك أيضاً سؤال جيهانغير على 0212 434 25 02 أو مسلك على 0212 813 57 57."],
       ],
       faq: [
         ["أين أرى أسعار قائمة السمك؟", "الأسعار الحالية منشورة في صفحة القائمة المباشرة على موقعنا."],
-        ["كم صنفاً في القائمة؟", "القائمة تضم 138 صنفاً من الشوربة إلى الحلوى."],
+        ["كم صنفاً في القائمة؟", "القائمة تضم 136 صنفاً من الشوربة إلى الحلوى."],
         ["هل الأسعار نفسها في الفرعين؟", "تأكد من الوضع الحالي في صفحة القائمة المباشرة أو من أي فرع."],
       ],
     },
     ru: {
       title: "Рыбное меню и цены | Живое меню Ulaş Balıkçılık",
-      description: "Рыбное меню и цены по 138 позициям: хамса, сибас, дорада, кальмары, креветки, рыбный суп и мезе. Актуальные цены на живой странице меню для Джихангира и Маслак 1453.",
+      description: "Рыбное меню и цены по 136 позициям: хамса, сибас, дорада, кальмары, креветки, рыбный суп и мезе. Актуальные цены на живой странице меню для Джихангира и Маслак 1453.",
       h1: "Рыбное меню и цены: актуальный список в живом меню",
       intro: "Цены рыбного меню движутся вместе с уловом дня, поэтому самый точный список живая страница меню нашего сайта. Здесь мы объясняем устройство меню; сами цифры в живом меню, как они есть в момент заказа.",
       sections: [
-        ["Что в меню из 138 позиций", "Супы, морские мезе, салаты, жареная рыба, рыба на гриле, горячие закуски и десерты главные главы. Жареная хамса, сибас на гриле, дорада на гриле, жареные кальмары, креветки на шпажках, фаршированные мидии и рыбный суп спрашивают чаще всего."],
+        ["Что в меню из 136 позиций", "Супы, морские мезе, салаты, жареная рыба, рыба на гриле, горячие закуски и десерты главные главы. Жареная хамса, сибас на гриле, дорада на гриле, жареные кальмары, креветки на шпажках, фаршированные мидии и рыбный суп спрашивают чаще всего."],
         ["Почему цены в живом меню", "Цены на рыбу меняются день ото дня, и старая цифра на старой странице ввела бы вас в заблуждение. Поэтому цены публикуются из одного источника, живой страницы меню, а этот гид не пишет фиксированных цифр."],
         ["Проверьте перед заказом", "Выберите на странице меню, затем закажите или забронируйте в WhatsApp. Можно спросить Джихангир по 0212 434 25 02 или Маслак по 0212 813 57 57."],
       ],
       faq: [
         ["Где посмотреть цены рыбного меню?", "Актуальные цены опубликованы на живой странице меню нашего сайта."],
-        ["Сколько позиций в меню?", "В меню 138 позиций, от супа до десерта."],
+        ["Сколько позиций в меню?", "В меню 136 позиций, от супа до десерта."],
         ["Цены одинаковы в обоих филиалах?", "Уточняйте актуальную ситуацию на живой странице меню или в любом филиале."],
       ],
     },
@@ -921,81 +921,81 @@ export const GUIDE_CONTENT = {
     },
     fr: {
       title: "Menu poisson et prix | Menu en direct Ulaş Balıkçılık",
-      description: "Menu poisson et prix sur 138 plats : anchois, bar, daurade, calamars, crevettes, soupe de poisson et mezzés. Prix actuels sur la page menu en direct pour Cihangir et Maslak 1453.",
+      description: "Menu poisson et prix sur 136 plats : anchois, bar, daurade, calamars, crevettes, soupe de poisson et mezzés. Prix actuels sur la page menu en direct pour Cihangir et Maslak 1453.",
       h1: "Menu poisson et prix : la liste actuelle est sur le menu en direct",
       intro: "Les prix du menu poisson bougent avec la pêche du jour, la liste la plus juste est donc la page menu en direct de notre site. Ici nous expliquons la structure du menu ; les chiffres sont sur le menu en direct, tels qu'ils sont au moment de commander.",
       sections: [
-        ["Ce que contient le menu de 138 plats", "Soupes, mezzés de la mer, salades, poissons poêlés, poissons grillés, entrées chaudes et desserts en sont les chapitres. Anchois poêlés, bar grillé, daurade grillée, calamars frits, brochettes de crevettes, moules farcies et soupe de poisson sont les plus demandés."],
+        ["Ce que contient le menu de 136 plats", "Soupes, mezzés de la mer, salades, poissons poêlés, poissons grillés, entrées chaudes et desserts en sont les chapitres. Anchois poêlés, bar grillé, daurade grillée, calamars frits, brochettes de crevettes, moules farcies et soupe de poisson sont les plus demandés."],
         ["Pourquoi les prix sont sur le menu en direct", "Le prix du poisson change chaque jour et un chiffre resté sur une vieille page vous tromperait. Les prix paraissent donc d'une seule source, la page menu en direct, et ce guide n'écrit aucun chiffre fixe."],
         ["Vérifier avant de commander", "Choisissez sur la page menu, puis commandez ou réservez sur WhatsApp. Vous pouvez aussi demander à Cihangir au 0212 434 25 02 ou Maslak au 0212 813 57 57."],
       ],
       faq: [
         ["Où voir les prix du menu poisson ?", "Les prix actuels sont publiés sur la page menu en direct de notre site."],
-        ["Combien de plats au menu ?", "Le menu compte 138 plats, de la soupe au dessert."],
+        ["Combien de plats au menu ?", "Le menu compte 136 plats, de la soupe au dessert."],
         ["Les prix sont-ils les mêmes dans les deux succursales ?", "Confirmez la situation actuelle sur la page menu en direct ou auprès d'une succursale."],
       ],
     },
     de: {
       title: "Fischmenü und Preise | Live-Menü von Ulaş Balıkçılık",
-      description: "Fischmenü und Preise über 138 Positionen: Sardellen, Wolfsbarsch, Dorade, Calamari, Garnelen, Fischsuppe und Meze. Aktuelle Preise auf der Live-Menüseite für Cihangir und Maslak 1453.",
+      description: "Fischmenü und Preise über 136 Positionen: Sardellen, Wolfsbarsch, Dorade, Calamari, Garnelen, Fischsuppe und Meze. Aktuelle Preise auf der Live-Menüseite für Cihangir und Maslak 1453.",
       h1: "Fischmenü und Preise: die aktuelle Liste steht im Live-Menü",
       intro: "Fischmenü-Preise bewegen sich mit dem Tagesfang, die genaueste Liste ist daher die Live-Menüseite unserer Website. Hier erklären wir den Aufbau der Karte; die Zahlen selbst stehen im Live-Menü, genau wie bei Ihrer Bestellung.",
       sections: [
-        ["Was die Karte mit 138 Positionen enthält", "Suppen, Meeresfrüchte-Meze, Salate, Pfannenfisch, Grillfisch, warme Vorspeisen und Desserts sind die Hauptkapitel. Gebratene Sardellen, gegrillter Wolfsbarsch, gegrillte Dorade, frittierte Calamari, Garnelenspieße, gefüllte Muscheln und Fischsuppe werden am meisten gefragt."],
+        ["Was die Karte mit 136 Positionen enthält", "Suppen, Meeresfrüchte-Meze, Salate, Pfannenfisch, Grillfisch, warme Vorspeisen und Desserts sind die Hauptkapitel. Gebratene Sardellen, gegrillter Wolfsbarsch, gegrillte Dorade, frittierte Calamari, Garnelenspieße, gefüllte Muscheln und Fischsuppe werden am meisten gefragt."],
         ["Warum Preise im Live-Menü stehen", "Fischpreise ändern sich von Tag zu Tag, und eine alte Zahl auf einer alten Seite würde Sie täuschen. Darum erscheinen Preise aus einer Quelle, der Live-Menüseite, und dieser Ratgeber schreibt keine festen Zahlen."],
         ["Vor der Bestellung prüfen", "Wählen Sie auf der Menüseite und bestellen oder reservieren Sie per WhatsApp. Sie können auch Cihangir unter 0212 434 25 02 oder Maslak unter 0212 813 57 57 fragen."],
       ],
       faq: [
         ["Wo sehe ich die Fischmenü-Preise?", "Aktuelle Preise stehen auf der Live-Menüseite unserer Website."],
-        ["Wie viele Positionen hat die Karte?", "Die Karte hat 138 Positionen, von der Suppe bis zum Dessert."],
+        ["Wie viele Positionen hat die Karte?", "Die Karte hat 136 Positionen, von der Suppe bis zum Dessert."],
         ["Sind die Preise in beiden Filialen gleich?", "Bestätigen Sie die aktuelle Lage auf der Live-Menüseite oder in einer Filiale."],
       ],
     },
     it: {
       title: "Menu di pesce e prezzi | Menu in diretta Ulaş Balıkçılık",
-      description: "Menu di pesce e prezzi su 138 piatti: alici, branzino, orata, calamari, gamberi, zuppa di pesce e antipasti. Prezzi attuali sulla pagina menu in diretta per Cihangir e Maslak 1453.",
+      description: "Menu di pesce e prezzi su 136 piatti: alici, branzino, orata, calamari, gamberi, zuppa di pesce e antipasti. Prezzi attuali sulla pagina menu in diretta per Cihangir e Maslak 1453.",
       h1: "Menu di pesce e prezzi: la lista attuale è sul menu in diretta",
       intro: "I prezzi del menu di pesce si muovono con il pescato del giorno, la lista più precisa è quindi la pagina menu in diretta del nostro sito. Qui spieghiamo la struttura del menu; i numeri sono sul menu in diretta, come sono al momento dell'ordine.",
       sections: [
-        ["Cosa contiene il menu di 138 piatti", "Zuppe, antipasti di mare, insalate, pesce in padella, pesce alla griglia, antipasti caldi e dolci sono i capitoli principali. Alici in padella, branzino alla griglia, orata alla griglia, calamari fritti, spiedini di gamberi, cozze ripiene e zuppa di pesce sono i più richiesti."],
+        ["Cosa contiene il menu di 136 piatti", "Zuppe, antipasti di mare, insalate, pesce in padella, pesce alla griglia, antipasti caldi e dolci sono i capitoli principali. Alici in padella, branzino alla griglia, orata alla griglia, calamari fritti, spiedini di gamberi, cozze ripiene e zuppa di pesce sono i più richiesti."],
         ["Perché i prezzi sono sul menu in diretta", "Il prezzo del pesce cambia ogni giorno e un numero rimasto su una vecchia pagina ti ingannerebbe. I prezzi escono quindi da una sola fonte, la pagina menu in diretta, e questa guida non scrive cifre fisse."],
         ["Controlla prima di ordinare", "Scegli sulla pagina menu, poi ordina o prenota su WhatsApp. Puoi anche chiedere a Cihangir al 0212 434 25 02 o a Maslak al 0212 813 57 57."],
       ],
       faq: [
         ["Dove vedo i prezzi del menu di pesce?", "I prezzi attuali sono pubblicati sulla pagina menu in diretta del nostro sito."],
-        ["Quanti piatti ha il menu?", "Il menu ha 138 piatti, dalla zuppa al dolce."],
+        ["Quanti piatti ha il menu?", "Il menu ha 136 piatti, dalla zuppa al dolce."],
         ["I prezzi sono uguali nelle due filiali?", "Conferma la situazione attuale sulla pagina menu in diretta o in una filiale."],
       ],
     },
     es: {
       title: "Menú de pescado y precios | Menú en directo de Ulaş Balıkçılık",
-      description: "Menú de pescado y precios en 138 platos: boquerones, lubina, dorada, calamares, gambas, sopa de pescado y mezze. Precios actuales en la página de menú en directo para Cihangir y Maslak 1453.",
+      description: "Menú de pescado y precios en 136 platos: boquerones, lubina, dorada, calamares, gambas, sopa de pescado y mezze. Precios actuales en la página de menú en directo para Cihangir y Maslak 1453.",
       h1: "Menú de pescado y precios: la lista actual está en el menú en directo",
       intro: "Los precios del menú de pescado se mueven con la captura del día, así que la lista más exacta es la página de menú en directo de nuestro sitio. Aquí explicamos la estructura del menú; los números están en el menú en directo, tal como están al pedir.",
       sections: [
-        ["Qué contiene el menú de 138 platos", "Sopas, mezze marinero, ensaladas, pescado en sartén, pescado a la parrilla, entrantes calientes y postres son los capítulos principales. Boquerones en sartén, lubina a la parrilla, dorada a la parrilla, calamares fritos, brochetas de gambas, mejillones rellenos y sopa de pescado son los más pedidos."],
+        ["Qué contiene el menú de 136 platos", "Sopas, mezze marinero, ensaladas, pescado en sartén, pescado a la parrilla, entrantes calientes y postres son los capítulos principales. Boquerones en sartén, lubina a la parrilla, dorada a la parrilla, calamares fritos, brochetas de gambas, mejillones rellenos y sopa de pescado son los más pedidos."],
         ["Por qué los precios están en el menú en directo", "El precio del pescado cambia cada día y un número quedado en una página vieja te engañaría. Por eso los precios se publican desde una sola fuente, la página de menú en directo, y esta guía no escribe cifras fijas."],
         ["Revisa antes de pedir", "Elige en la página de menú y pide o reserva por WhatsApp. También puedes preguntar a Cihangir en el 0212 434 25 02 o a Maslak en el 0212 813 57 57."],
       ],
       faq: [
         ["¿Dónde veo los precios del menú de pescado?", "Los precios actuales se publican en la página de menú en directo de nuestro sitio."],
-        ["¿Cuántos platos tiene el menú?", "El menú tiene 138 platos, de la sopa al postre."],
+        ["¿Cuántos platos tiene el menú?", "El menú tiene 136 platos, de la sopa al postre."],
         ["¿Los precios son iguales en ambas sucursales?", "Confirma la situación actual en la página de menú en directo o en una sucursal."],
       ],
     },
     zh: {
       title: "海鲜菜单与价格 | Ulaş Balıkçılık 实时菜单",
-      description: "138 道菜的海鲜菜单与价格：凤尾鱼、海鲈鱼、海鲷、鱿鱼、虾、鱼汤和前菜。Cihangir 与 Maslak 1453 的当前价格见实时菜单页面。",
+      description: "136 道菜的海鲜菜单与价格：凤尾鱼、海鲈鱼、海鲷、鱿鱼、虾、鱼汤和前菜。Cihangir 与 Maslak 1453 的当前价格见实时菜单页面。",
       h1: "海鲜菜单与价格：当前清单在实时菜单",
       intro: "海鲜菜单价格随当日渔获浮动，因此最准确的清单是本网站的实时菜单页面。这里说明菜单结构；数字本身在实时菜单上，与您点餐时一致。",
       sections: [
-        ["138 道菜菜单包含什么", "汤、海鲜前菜、沙拉、煎鱼、烤鱼、热前菜和甜点是主要章节。香煎凤尾鱼、炭烤海鲈鱼、炭烤海鲷、炸鱿鱼、烤虾串、酿贻贝和鱼汤最受欢迎。"],
+        ["136 道菜菜单包含什么", "汤、海鲜前菜、沙拉、煎鱼、烤鱼、热前菜和甜点是主要章节。香煎凤尾鱼、炭烤海鲈鱼、炭烤海鲷、炸鱿鱼、烤虾串、酿贻贝和鱼汤最受欢迎。"],
         ["价格为何在实时菜单", "鱼价每天变化，旧页面上的旧数字会误导您。因此价格只从一个来源发布，即实时菜单页面，本指南不写固定数字。"],
         ["点餐前查看", "在菜单页面选择后，通过 WhatsApp 订餐或订桌。也可致电 Cihangir 0212 434 25 02 或 Maslak 0212 813 57 57 询问。"],
       ],
       faq: [
         ["在哪里看海鲜菜单价格？", "当前价格发布在本网站的实时菜单页面。"],
-        ["菜单有多少道菜？", "菜单有 138 道菜，从汤到甜点。"],
+        ["菜单有多少道菜？", "菜单有 136 道菜，从汤到甜点。"],
         ["两家分店价格相同吗？", "请在实时菜单页面或向任一分店确认当前情况。"],
       ],
     },

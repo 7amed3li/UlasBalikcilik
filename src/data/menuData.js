@@ -281,7 +281,7 @@ export const menuData = [
       {
         "id": "karides_sis",
         "categoryId": "izgaralar",
-        "price": null,
+        "price": 1100,
         "image": "/images/ulas_photos/KL16-karides-sis.webp",
         "tags": [],
         "trending": false,
@@ -590,22 +590,6 @@ export const menuData = [
         },
         "description": {
           "en": "Crispy battered fried mussels."
-        }
-      },
-      {
-        "id": "kalkan_tava",
-        "categoryId": "tavalar",
-        "price": null,
-        "image": "/images/ulas_photos/KL50-kalkan-tava.webp",
-        "tags": [
-          "signature"
-        ],
-        "trending": false,
-        "name": {
-          "en": "Pan-Fried Turbot (Kalkan)"
-        },
-        "description": {
-          "en": "Seasonal Black Sea turbot pan-fried until crisp."
         }
       }
     ]
@@ -926,7 +910,7 @@ export const menuData = [
       {
         "id": "icli_kofte",
         "categoryId": "mezeler",
-        "price": null,
+        "price": 350,
         "image": "/images/ulas_photos/KL25-i-cli-kofte.webp",
         "tags": [],
         "trending": false,
@@ -1035,22 +1019,6 @@ export const menuData = [
         },
         "description": {
           "en": "Diced tomatoes, cucumbers, peppers, onions, and parsley."
-        }
-      },
-      {
-        "id": "pancar_salatasi",
-        "categoryId": "salatalar",
-        "price": null,
-        "image": "/images/ulas_photos/KL04-pancar-salatasi.webp",
-        "tags": [
-          "vegetarian"
-        ],
-        "trending": false,
-        "name": {
-          "en": "Beetroot Salad"
-        },
-        "description": {
-          "en": "Fresh roasted beetroot salad with greens and olive oil."
         }
       }
     ]
@@ -1613,7 +1581,7 @@ export const menuData = [
       {
         "id": "nane_limonata",
         "categoryId": "icecekler",
-        "price": null,
+        "price": 300,
         "image": "/images/ulas_photos/IC01-nane-limonata.webp",
         "tags": [
           "vegetarian"
@@ -1629,7 +1597,7 @@ export const menuData = [
       {
         "id": "cilek_limonata",
         "categoryId": "icecekler",
-        "price": null,
+        "price": 300,
         "image": "/images/ulas_photos/IC02-cilek-limonata.webp",
         "tags": [
           "vegetarian"
@@ -1645,7 +1613,7 @@ export const menuData = [
       {
         "id": "iced_mocha",
         "categoryId": "icecekler",
-        "price": null,
+        "price": 300,
         "image": "/images/ulas_photos/IC03-iced-mocha.webp",
         "tags": [],
         "trending": false,
@@ -1659,7 +1627,7 @@ export const menuData = [
       {
         "id": "iced_latte_americano",
         "categoryId": "icecekler",
-        "price": null,
+        "price": 300,
         "image": "/images/ulas_photos/IC04-iced-latte-ve-iced-americano.webp",
         "tags": [],
         "trending": false,
@@ -1673,7 +1641,7 @@ export const menuData = [
       {
         "id": "redbull_mojito_alkolsuz",
         "categoryId": "icecekler",
-        "price": null,
+        "price": 300,
         "image": "/images/ulas_photos/IC05-redbull-mojito.webp",
         "tags": [
           "vegetarian"
@@ -1689,7 +1657,7 @@ export const menuData = [
       {
         "id": "misket_limonlu_mojito_alkolsuz",
         "categoryId": "icecekler",
-        "price": null,
+        "price": 300,
         "image": "/images/ulas_photos/IC06-taze-misket-limonlu-mojito.webp",
         "tags": [
           "vegetarian"
@@ -1705,7 +1673,7 @@ export const menuData = [
       {
         "id": "caramel_vanilla_iced_latte",
         "categoryId": "icecekler",
-        "price": null,
+        "price": 300,
         "image": "/images/ulas_photos/IC07-caramel-iced-latte-ve-iced-vanilla-latte.webp",
         "tags": [],
         "trending": false,
@@ -1719,7 +1687,7 @@ export const menuData = [
       {
         "id": "cikolatali_milkshake",
         "categoryId": "icecekler",
-        "price": null,
+        "price": 300,
         "image": "/images/ulas_photos/IC08-cikolatali-milkshake.webp",
         "tags": [],
         "trending": false,
@@ -1733,7 +1701,7 @@ export const menuData = [
       {
         "id": "cilekli_milkshake",
         "categoryId": "icecekler",
-        "price": null,
+        "price": 300,
         "image": "/images/ulas_photos/IC09-cilekli-milkshake.webp",
         "tags": [],
         "trending": false,
