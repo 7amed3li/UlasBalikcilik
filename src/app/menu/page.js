@@ -359,8 +359,29 @@ export default function MenuPage() {
     }
   }, [activeCategory, activeFilter]);
 
+  const menuHeadings = {
+    tr: "Menü",
+    en: "Menu",
+    ar: "قائمة الطعام",
+    fa: "منوی غذا",
+    ru: "Меню",
+    fr: "Menu",
+    de: "Speisekarte",
+    it: "Menu",
+    es: "Menú",
+    zh: "菜单",
+  };
+
   return (
     <div className="bg-[#E7F3F9] min-h-screen text-[#2E3B44] font-sans">
+      <div className="max-w-5xl mx-auto px-3 sm:px-5 pt-6 sm:pt-8">
+        <h1
+          className="text-2xl sm:text-3xl font-black text-[#2E3B44] tracking-wide"
+          style={{ fontFamily: "var(--font-cairo)" }}
+        >
+          {menuHeadings[lang] || t?.menu || menuHeadings.tr}
+        </h1>
+      </div>
       {/* ═══════════════════════════════════════════
           GÜNÜN AVI — COMPACT HORIZONTAL STRIP
           ═══════════════════════════════════════════ */}
