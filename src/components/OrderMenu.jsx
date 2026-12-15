@@ -55,12 +55,15 @@ export default function OrderMenu() {
         <p className="font-mono text-[11px] tracking-widest text-[#0C96DF] font-bold">
           01 / {ui.chooseBranch || "Şubenizi Seçin"}
         </p>
-        <h1
+        {/* Visible heading; the single semantic H1 is server-rendered
+            sr-only in the siparis page so crawlers see it before mount. */}
+        <p
+          aria-hidden="true"
           className="text-3xl sm:text-4xl font-black text-[#06384E] mt-2 leading-tight"
           style={{ fontFamily: "var(--font-cairo)", textWrap: "balance" }}
         >
           {ui.pageTitle || "Online Sipariş"}
-        </h1>
+        </p>
         <p className="text-sm text-[#53636E] mt-2 max-w-[65ch]" style={{ textWrap: "pretty" }}>
           {ui.pageIntro ||
             "Şubenizi seçin, yemeklerinizi ekleyin ve siparişinizi WhatsApp üzerinden gönderin."}

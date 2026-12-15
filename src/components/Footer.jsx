@@ -14,6 +14,20 @@ import { BackToTopButton, FooterReserveButton, OpenNowBadge, QuickLinksToggle, L
 import { ULAS_CONFIG } from "../data/ulasConfig";
 import { GUIDE_HEADING, GUIDE_LABELS, GUIDE_SLUGS } from "../data/guideLinks";
 
+// Reservation strip copy in every locale, authored per language.
+const RESERVE_STRIP = {
+  tr: { kicker: "Ulaş Balıkçılık • İstanbul", heading: "Akşam sofranız için yerinizi ayırtın", button: "Rezervasyon Yap", top: "Yukarı", topLabel: "Yukarı çık" },
+  en: { kicker: "Ulaş Balıkçılık • Istanbul", heading: "Reserve your table by the Black Sea catch", button: "Reserve a Table", top: "Top", topLabel: "Back to top" },
+  ar: { kicker: "أولاش باليكتشيليك • إسطنبول", heading: "احجز طاولتك لمائدة البحر الأسود", button: "احجز طاولة", top: "الأعلى", topLabel: "العودة إلى الأعلى" },
+  de: { kicker: "Ulaş Balıkçılık • Istanbul", heading: "Reservieren Sie Ihren Tisch für den Fang aus dem Schwarzen Meer", button: "Tisch reservieren", top: "Nach oben", topLabel: "Nach oben" },
+  fr: { kicker: "Ulaş Balıkçılık • Istanbul", heading: "Réservez votre table autour de la pêche de la mer Noire", button: "Réserver une table", top: "Haut", topLabel: "Retour en haut" },
+  ru: { kicker: "Ulaş Balıkçılık • Стамбул", heading: "Забронируйте столик к улову Чёрного моря", button: "Забронировать столик", top: "Наверх", topLabel: "Наверх" },
+  es: { kicker: "Ulaş Balıkçılık • Estambul", heading: "Reserve su mesa para la pesca del mar Negro", button: "Reservar una mesa", top: "Arriba", topLabel: "Volver arriba" },
+  it: { kicker: "Ulaş Balıkçılık • Istanbul", heading: "Prenota il tuo tavolo per il pescato del Mar Nero", button: "Prenota un tavolo", top: "Su", topLabel: "Torna su" },
+  fa: { kicker: "اولاش بالیک • استانبول", heading: "میزتان را برای صید دریای سیاه رزرو کنید", button: "رزرو میز", top: "بالا", topLabel: "بازگشت به بالا" },
+  zh: { kicker: "Ulaş Balıkçılık • 伊斯坦布尔", heading: "预订您的餐桌，品尝黑海渔获", button: "预订餐桌", top: "顶部", topLabel: "回到顶部" },
+};
+
 // Server-rendered footer. Back-to-top, reservation, open-now badge and
 // the mobile quick-links toggle hydrate as small client islands.
 export default function Footer({ lang = "tr", t = {} }) {
@@ -39,32 +53,24 @@ export default function Footer({ lang = "tr", t = {} }) {
           <div className="pb-10 mb-10 border-b border-white/10 text-start">
             <div className="flex items-center justify-between gap-4 mb-3">
               <p className="lux-kicker text-[#90C6DF]">
-                {lang === "ar"
-                  ? "أولاش باليكتشيليك • إسطنبول"
-                  : lang === "en"
-                  ? "Ulaş Balıkçılık • Istanbul"
-                  : "Ulaş Balıkçılık • İstanbul"}
+                {RESERVE_STRIP[lang]?.kicker || RESERVE_STRIP.tr.kicker}
               </p>
 
               <BackToTopButton
-                label={t?.aria?.backToTop || "Yukarı çık"}
-                text={lang === "ar" ? "الأعلى" : lang === "en" ? "Top" : "Yukarı"}
+                label={t?.aria?.backToTop || RESERVE_STRIP[lang]?.topLabel || RESERVE_STRIP.tr.topLabel}
+                text={RESERVE_STRIP[lang]?.top || RESERVE_STRIP.tr.top}
               />
             </div>
 
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
               <h2 className="lux-serif text-[clamp(1.75rem,5vw,2.5rem)] text-white leading-[1.15] text-balance max-w-lg">
-                {lang === "ar"
-                  ? "احجز طاولتك لمائدة البحر الأسود"
-                  : lang === "en"
-                  ? "Reserve your table by the Black Sea catch"
-                  : "Akşam sofranız için yerinizi ayırtın"}
+                {RESERVE_STRIP[lang]?.heading || RESERVE_STRIP.tr.heading}
               </h2>
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">
                 <FooterReserveButton
                   isRTL={isRTL}
-                  label={lang === "ar" ? "احجز طاولة" : lang === "en" ? "Reserve a Table" : "Rezervasyon Yap"}
+                  label={RESERVE_STRIP[lang]?.button || RESERVE_STRIP.tr.button}
                 />
               </div>
             </div>

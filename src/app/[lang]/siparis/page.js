@@ -61,10 +61,28 @@ export async function generateMetadata({ params }) {
   };
 }
 
+const ORDER_HEADINGS = {
+  tr: { title: "Online Sipariş", intro: "Şubenizi seçin, yemeklerinizi ekleyin ve siparişinizi WhatsApp üzerinden gönderin." },
+  en: { title: "Online Order", intro: "Choose your branch, add your dishes, and send your order via WhatsApp." },
+  ar: { title: "الطلب أونلاين", intro: "اختر الفرع، أضف أطباقك، وأرسل طلبك عبر واتساب." },
+  fa: { title: "سفارش آنلاین", intro: "شعبه را انتخاب کنید، غذاها را اضافه کنید و سفارش را از طریق واتس‌اپ بفرستید." },
+  ru: { title: "Онлайн-заказ", intro: "Выберите филиал, добавьте блюда и отправьте заказ через WhatsApp." },
+  fr: { title: "Commande en ligne", intro: "Choisissez votre succursale, ajoutez vos plats et envoyez votre commande via WhatsApp." },
+  de: { title: "Online-Bestellung", intro: "Wählen Sie Ihre Filiale, fügen Sie Ihre Gerichte hinzu und senden Sie Ihre Bestellung per WhatsApp." },
+  it: { title: "Ordine Online", intro: "Scegli la filiale, aggiungi i tuoi piatti e invia l'ordine tramite WhatsApp." },
+  es: { title: "Pedido en Línea", intro: "Elige tu sucursal, añade tus platos y envía tu pedido por WhatsApp." },
+  zh: { title: "在线订餐", intro: "选择分店，添加菜品，并通过 WhatsApp 发送您的订单。" },
+};
+
 export default async function LocalizedSiparisPage({ params }) {
   const { lang } = await params;
+  const heading = ORDER_HEADINGS[lang] || ORDER_HEADINGS.en;
   return (
     <div data-locale={lang} className="localized-siparis-wrapper">
+      {/* Server-rendered heading: the order menu itself mounts on the
+          client, so crawlers need the H1 and intro in the first HTML. */}
+      <h1 className="sr-only">{heading.title}</h1>
+      <p className="sr-only">{heading.intro}</p>
       <SiparisPage />
     </div>
   );

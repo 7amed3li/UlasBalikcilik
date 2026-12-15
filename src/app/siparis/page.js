@@ -38,5 +38,12 @@ export const metadata = {
 };
 
 export default function SiparisPage() {
-  return <OrderMenu />;
+  return (
+    <>
+      {/* Server-rendered heading: the order menu mounts on the client. */}
+      <h1 className="sr-only">Online Sipariş</h1>
+      <p className="sr-only">Şubenizi seçin, yemeklerinizi ekleyin ve siparişinizi WhatsApp üzerinden gönderin.</p>
+      <OrderMenu />
+    </>
+  );
 }
