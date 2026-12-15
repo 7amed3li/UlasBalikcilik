@@ -56,9 +56,14 @@ export function OpenNowBadge({ lang }) {
     const id = requestAnimationFrame(() => setIsOpenNow(isCihangirOpenIstanbul()));
     return () => cancelAnimationFrame(id);
   }, []);
-  const text = isOpenNow
-    ? lang === "ar" ? "مفتوح" : lang === "en" ? "Open" : "Açık"
-    : lang === "ar" ? "مغلق" : lang === "en" ? "Closed" : "Kapalı";
+  const OPEN_LABELS = {
+    tr: ["Açık", "Kapalı"], en: ["Open", "Closed"], ar: ["مفتوح", "مغلق"],
+    de: ["Geöffnet", "Geschlossen"], fr: ["Ouvert", "Fermé"], ru: ["Открыто", "Закрыто"],
+    es: ["Abierto", "Cerrado"], it: ["Aperto", "Chiuso"], fa: ["باز است", "بسته است"],
+    zh: ["营业中", "已打烊"],
+  };
+  const labels = OPEN_LABELS[lang] || OPEN_LABELS.tr;
+  const text = isOpenNow ? labels[0] : labels[1];
   return (
     <span className={`inline-flex items-center gap-1 text-[10px] font-semibold ${isOpenNow ? "text-[#90C6DF]" : "text-[#D6EBF5]/60"}`}>
       <span className={`w-1.5 h-1.5 rounded-full ${isOpenNow ? "bg-[#0C96DF]" : "bg-white/30"}`} />
