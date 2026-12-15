@@ -1,4 +1,4 @@
-import SiparisPage from "@/app/siparis/page";
+import OrderMenu from "@/components/OrderMenu";
 import { RESTAURANT_INFO } from "@/data/breakfastConfig";
 
 const siteUrl = RESTAURANT_INFO.siteUrl;
@@ -83,7 +83,7 @@ export default async function LocalizedSiparisPage({ params }) {
           client, so crawlers need the H1 and intro in the first HTML. */}
       <h1 className="sr-only">{heading.title}</h1>
       <p className="sr-only">{heading.intro}</p>
-      <SiparisPage />
+      <OrderMenu />
     </div>
   );
 }
