@@ -1,6 +1,7 @@
 import { AppProvider } from "@/context/AppContext";
 import SiteChrome from "@/components/SiteChrome";
 import DeferredAnalytics from "@/components/DeferredAnalytics";
+import { Analytics } from "@vercel/analytics/next";
 import { headers } from "next/headers";
 import { translations, menuTranslations } from "@/i18n/translations";
 import {
@@ -299,6 +300,7 @@ export default async function RootLayout({ children }) {
         suppressHydrationWarning
       >
         <DeferredAnalytics gtmId="GTM-5F97RSDR" gaId={process.env.NEXT_PUBLIC_GA4_ID} />
+        <Analytics />
         <AppProvider
           initialLang={locale}
           initialDicts={{ ui: translations[locale] || translations.tr, menu: menuTranslations[locale] || menuTranslations.tr }}
