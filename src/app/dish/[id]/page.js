@@ -16,6 +16,41 @@ import zh from "@/i18n/menu/zh.json";
 
 const translations = { tr, en, ar, ru, fa, fr, de, it, es, zh };
 
+// Factual suffix appended to the short dish description so the search
+// snippet says where and until when the dish can be ordered. Both
+// branches close at midnight and take WhatsApp orders.
+const DESC_SUFFIX = {
+  tr: "Cihangir ve Maslak 1453 şubelerinde gece yarısına kadar servis edilir, WhatsApp ile sipariş verebilirsiniz.",
+  en: "Served in Cihangir and Maslak 1453 until midnight, with WhatsApp ordering available.",
+  ar: "يُقدَّم في فرعي جيهانغير ومسلك 1453 حتى منتصف الليل، ويمكن الطلب عبر واتساب.",
+  ru: "Подаётся в филиалах Джихангир и Маслак 1453 до полуночи, заказ доступен в WhatsApp.",
+  fa: "در شعبه‌های جهانگیر و ماسلاک 1453 تا نیمه‌شب سرو می‌شود و سفارش از طریق واتساپ ممکن است.",
+  fr: "Servi à Cihangir et Maslak 1453 jusqu'à minuit, commande possible sur WhatsApp.",
+  de: "Wird in Cihangir und Maslak 1453 bis Mitternacht serviert, Bestellung per WhatsApp möglich.",
+  it: "Servito a Cihangir e Maslak 1453 fino a mezzanotte, con ordine via WhatsApp.",
+  es: "Se sirve en Cihangir y Maslak 1453 hasta medianoche, con pedidos por WhatsApp.",
+  zh: "在 Cihangir 和 Maslak 1453 两家分店供应至午夜，可通过 WhatsApp 下单。",
+};
+
+function findItem(id) {
+  for (const cat of menuData) {
+    const found = cat.items.find((i) => i.id === id);
+    if (found) return { item: found, category: cat };
+  }
+  return { item: null, category: null };
+}
+
+function dishText(id, lang) {
+  const { item, category } = findItem(id);
+  if (!item) return null;
+  const t = translations[lang] || translations.tr;
+  const name = t.items?.[id]?.name || item.name?.[lang] || item.name?.tr || item.id;
+  const desc = t.items?.[id]?.desc || item.description?.[lang] || item.description?.tr || "";
+  const categoryName =
+    t.categories?.[category?.id] || category?.category?.[lang] || category?.category?.tr || "";
+  return { item, name, desc, categoryName };
+}
+
 export async function generateStaticParams() {
   const params = [];
   menuData.forEach((category) => {
@@ -31,29 +66,19 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { id, lang = "tr" } = await params;
 
-  let itemData = null;
-  for (const cat of menuData) {
-    const found = cat.items.find((i) => i.id === id);
-    if (found) {
-      itemData = found;
-      break;
-    }
-  }
-
-  if (!itemData) return { title: "Ürün Bulunamadı | Ulaş Balıkçılık" };
-
-  const t = translations[lang] || translations.tr;
-  const itemName = t.items?.[id]?.name || itemData.name?.[lang] || itemData.name?.tr || itemData.id;
-  const itemDesc =
-    t.items?.[id]?.desc || itemData.description?.[lang] || itemData.description?.tr || "";
+  const found = dishText(id, lang);
+  if (!found) return { title: "Ürün Bulunamadı | Ulaş Balıkçılık" };
+  const { item: itemData, name: itemName, desc: itemDesc } = found;
+  const suffix = DESC_SUFFIX[lang] || DESC_SUFFIX.tr;
+  const description = itemDesc ? `${itemDesc} ${suffix}` : `${itemName}. ${suffix}`;
   const siteUrl = RESTAURANT_INFO.siteUrl;
 
   return {
     title: `${itemName} | Ulaş Balıkçılık`,
-    description: itemDesc || `${itemName} — Ulaş Balıkçılık Cihangir & Maslak 1453.`,
+    description,
     openGraph: {
       title: `${itemName} | Ulaş Balıkçılık`,
-      description: itemDesc,
+      description,
       url: `${siteUrl}/dish/${id}`,
       images: itemData.image ? [{ url: `${siteUrl}${itemData.image}` }] : [],
     },
@@ -61,7 +86,7 @@ export async function generateMetadata({ params }) {
 }
 
 export default async function DishPage({ params }) {
-  const { id } = await params;
+  const { id, lang = "tr" } = await params;
 
   let livePrice = null;
   try {
@@ -73,5 +98,17 @@ export default async function DishPage({ params }) {
     /* fallback to menuData price */
   }
 
-  return <DishDetailClient itemId={id} livePrice={livePrice} />;
+  // Server-rendered name, description and category: the client
+  // dictionaries load asynchronously, so without these the first paint
+  // (and the served HTML) showed the raw dish id as the H1.
+  const initial = dishText(id, lang);
+  return (
+    <DishDetailClient
+      itemId={id}
+      livePrice={livePrice}
+      initialName={initial?.name || ""}
+      initialDesc={initial?.desc || ""}
+      initialCategory={initial?.categoryName || ""}
+    />
+  );
 }

@@ -20,7 +20,7 @@ import {
 } from "react-icons/tb";
 import { FaAward } from "react-icons/fa6";
 
-export default function DishDetailClient({ itemId, livePrice }) {
+export default function DishDetailClient({ itemId, livePrice, initialName, initialDesc, initialCategory }) {
   const { t, lang, convertPrice, getCurrencySymbol, cart, addToCart, removeFromCart, setIsCartOpen } =
     useAppContext();
   const prefix = lang === "tr" ? "" : `/${lang}`;
@@ -72,16 +72,19 @@ export default function DishDetailClient({ itemId, livePrice }) {
 
   const itemName =
     t.items?.[itemData.id]?.name ||
+    initialName ||
     itemData.name?.[lang] ||
     itemData.name?.tr ||
     itemData.id;
   const itemDesc =
     t.items?.[itemData.id]?.desc ||
+    initialDesc ||
     itemData.description?.[lang] ||
     itemData.description?.tr ||
     "";
   const categoryName =
     t.categories?.[categoryData?.id] ||
+    initialCategory ||
     categoryData?.category?.[lang] ||
     categoryData?.category?.tr ||
     "";
@@ -227,11 +230,11 @@ export default function DishDetailClient({ itemId, livePrice }) {
         <section className="bg-[#F4F9FB] border border-[#D6EBF5] rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div className="flex items-start gap-3">
             <MapPin size={20} className="text-[#0C96DF] shrink-0 mt-0.5" />
-            <div className="text-xs sm:text-sm">
+            <div className="text-xs sm:text-sm min-w-0 flex-1">
               <div className="font-black text-[#2E3B44]">
-                Ulaş Balıkçılık — Cihangir &amp; Maslak 1453
+                Ulaş Balıkçılık | Cihangir &amp; Maslak 1453
               </div>
-              <div className="text-[#53636E]">
+              <div className="text-[#53636E] break-words">
                 {cihangir.address} • {maslak.address}
               </div>
             </div>
