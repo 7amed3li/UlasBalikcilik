@@ -1,11 +1,11 @@
 import OrderMenu from "@/components/OrderMenu";
 
 export const metadata = {
-  title: "Online Sipariş | Ulaş Balıkçılık — Cihangir & Maslak 1453",
+  title: "Online Sipariş | Ulaş Balıkçılık, Cihangir & Maslak 1453",
   description:
     "Ulaş Balıkçılık online sipariş: şubenizi seçin (Cihangir veya Maslak 1453), ızgara ve tava balıklar, mezeler, salatalar ve kahvaltıyı sepetinize ekleyin, siparişinizi WhatsApp ile gönderin.",
   openGraph: {
-    title: "Online Sipariş | Ulaş Balıkçılık — Cihangir & Maslak 1453",
+    title: "Online Sipariş | Ulaş Balıkçılık, Cihangir & Maslak 1453",
     description:
       "Şubenizi seçin, yemeklerinizi ekleyin, siparişinizi WhatsApp üzerinden gönderin.",
     url: "https://www.ulasbalikcilik.com/siparis",

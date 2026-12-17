@@ -73,9 +73,18 @@ export async function generateMetadata({ params }) {
   const description = itemDesc ? `${itemDesc} ${suffix}` : `${itemName}. ${suffix}`;
   const siteUrl = RESTAURANT_INFO.siteUrl;
 
+  const dishLangs = ["tr", "en", "ar", "ru", "fa", "fr", "de", "it", "es", "zh"];
+  const canonicalPath = lang === "tr" && !(await params).lang ? `/dish/${id}` : `/${lang}/dish/${id}`;
   return {
     title: `${itemName} | Ulaş Balıkçılık`,
     description,
+    alternates: {
+      canonical: `${siteUrl}${canonicalPath}`,
+      languages: {
+        "x-default": `${siteUrl}/dish/${id}`,
+        ...Object.fromEntries(dishLangs.map((l) => [l, `${siteUrl}/${l}/dish/${id}`])),
+      },
+    },
     openGraph: {
       title: `${itemName} | Ulaş Balıkçılık`,
       description,

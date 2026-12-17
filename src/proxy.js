@@ -95,6 +95,31 @@ export function proxy(request) {
     return res;
   }
 
+
+  // 3b. Unknown first segment is not a locale: without this guard any
+  // invented slug renders the homepage with status 200 (soft 404).
+  const KNOWN_ROOTS = new Set([
+    ...locales,
+    "menu", "about", "contact", "branches", "siparis", "dish",
+    "tasarim-gelistirme", "design-development", "guide", "admin", "api",
+    "urun", "urun-etiketi", "product", "urun-kategori", "product-category",
+    "product-tag", "kategori", "category", "shop", "magaza", "cart",
+    "checkout", "my-account", "menumuz", "menu-2", "hakkimizda",
+    "about-us", "iletisim", "contact-us", "bize-ulasin", "wp-admin",
+    "wp-content", "fonts", "images", "opt", "videos", "sitemap.xml",
+    "robots.txt", "llms.txt", "manifest.webmanifest", "favicon.ico",
+  ]);
+  const firstSegment = pathname.split("/")[1] || "";
+  if (
+    firstSegment &&
+    !KNOWN_ROOTS.has(firstSegment) &&
+    !firstSegment.includes(".")
+  ) {
+    const notFoundUrl = url.clone();
+    notFoundUrl.pathname = "/en/__notfound";
+    return NextResponse.rewrite(notFoundUrl);
+  }
+
   // 4. Inject locale for dynamic routing
   const pathnameIsMissingLocale = locales.every(
     (locale) => !pathname.startsWith(`/${locale}/`) && pathname !== `/${locale}`

@@ -72,6 +72,18 @@ export async function generateMetadata({ params }) {
   };
 }
 
-export default function LangLayout({ children }) {
+import { notFound } from "next/navigation";
+
+const LOCALES = ["tr", "en", "ar", "ru", "fa", "fr", "de", "it", "es", "zh"];
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return LOCALES.map((lang) => ({ lang }));
+}
+
+export default async function LangLayout({ children, params }) {
+  const { lang } = await params;
+  if (!LOCALES.includes(lang)) notFound();
   return children;
 }

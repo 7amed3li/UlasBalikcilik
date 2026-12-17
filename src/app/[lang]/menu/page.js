@@ -21,7 +21,7 @@ export async function generateMetadata({ params }) {
     tr: "136 kalemlik balık menüsü: hamsi tava, levrek ızgara, çipura ızgara, kalamar tava, midye dolma, balık çorbası, ekmek arası balık, deniz mezeleri ve fırında sıcak helva. Cihangir ve Maslak 1453 şubelerinde aynı menü.",
     en: "A 136-item fish menu: pan-fried anchovies, grilled sea bass and sea bream, fried calamari, stuffed mussels, fish soup, fish sandwiches, seafood meze and warm baked halva, served in Cihangir and Maslak 1453.",
     ar: "منيو أسماك من 136 صنفاً: همسي مقلي، قاروص ودنيس مشويان، كالاماري مقلي، محار محشي، شوربة سمك، سندويشات سمك، مقبلات بحرية وحلاوة ساخنة بالفرن، في فرعي جيهانغير ومسلك 1453.",
-    fa: "منوی ماهی ۱۳۸ قلمی: همسی تابه‌ای، سی‌باس و چوپورای کبابی، کالاماری سوخاری، صدف شکم‌پر، سوپ ماهی، ساندویچ ماهی، مزه‌های دریایی و حلوای داغ، در شعبه‌های جیهانگیر و مسلک ۱۴۵۳.",
+    fa: "منوی ماهی ۱۳۶ قلمی: همسی تابه‌ای، سی‌باس و چوپورای کبابی، کالاماری سوخاری، صدف شکم‌پر، سوپ ماهی، ساندویچ ماهی، مزه‌های دریایی و حلوای داغ، در شعبه‌های جیهانگیر و مسلک ۱۴۵۳.",
     ru: "Рыбное меню из 136 позиций: жареная хамса, сибас и дорада на гриле, жареные кальмары, фаршированные мидии, рыбный суп, рыбные сэндвичи, морские мезе и горячая халва в Джихангире и Маслак 1453.",
     fr: "Un menu de poisson de 136 articles : anchois poêlés, bar et daurade grillés, calamars frits, moules farcies, soupe de poisson, sandwichs au poisson, mezzés de la mer et halva chaud, à Cihangir et Maslak 1453.",
     de: "Eine Fischkarte mit 136 Positionen: gebratene Sardellen, gegrillter Wolfsbarsch und Goldbrasse, frittierte Calamari, gefüllte Muscheln, Fischsuppe, Fischsandwiches, Meeresfrüchte-Meze und warmes Halva in Cihangir und Maslak 1453.",
