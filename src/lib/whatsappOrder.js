@@ -10,6 +10,14 @@ export const BRANCH_WHATSAPP_NUMBERS = {
 };
 
 // Branch names as they appear in the (always Turkish) order message.
+// Direct chat link for a branch, server-renderable in the footer so a
+// visitor can reach the branch WhatsApp in one tap from any page.
+export function buildWhatsAppContactUrl(branch, text) {
+  const number = BRANCH_WHATSAPP_NUMBERS[branch];
+  if (!number) return null;
+  return text ? waUrl(number, text) : `https://api.whatsapp.com/send?phone=${number}`;
+}
+
 export const BRANCH_NAMES_TR = {
   cihangir: "Cihangir",
   maslak: "Maslak 1453",

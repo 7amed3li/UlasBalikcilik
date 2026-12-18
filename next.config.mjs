@@ -41,6 +41,13 @@ const nextConfig = {
       { source: "/konum", destination: "/branches", permanent: true },
       { source: "/fiyatlar", destination: "/menu", permanent: true },
       { source: "/prices", destination: "/menu", permanent: true },
+      { source: "/:lang(en|ar|ru|fa|fr|de|it|es|zh)/order", destination: "/:lang/siparis", permanent: true },
+      { source: "/:lang(en|ar|ru|fa|fr|de|it|es|zh)/reservation", destination: "/:lang/contact", permanent: true },
+      { source: "/tr/iletisim", destination: "/contact", permanent: true },
+      { source: "/tr/subeler", destination: "/branches", permanent: true },
+      { source: "/tr/hakkimizda", destination: "/about", permanent: true },
+      { source: "/cihangir", destination: "/branches", permanent: true },
+      { source: "/maslak", destination: "/branches", permanent: true },
       // Domain Canonicalization: non-www to www
       {
         source: '/:path*',

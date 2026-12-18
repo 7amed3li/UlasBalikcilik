@@ -262,7 +262,7 @@ export default function AboutPage() {
                 </span>
                 <span className="text-xs font-extrabold text-[#0C96DF] inline-flex items-center gap-1">
                   <Star size={12} className="fill-[#EE7B3F] text-[#EE7B3F]" />
-                  <span>4.8 (558)</span>
+                  <span>4.8 (604)</span>
                 </span>
               </div>
               <h3

@@ -12,6 +12,7 @@ import {
 import { FaStar, FaInstagram } from "react-icons/fa6";
 import { BackToTopButton, FooterReserveButton, OpenNowBadge, QuickLinksToggle, LazyRestaurantMap } from "./FooterIslands";
 import { ULAS_CONFIG } from "../data/ulasConfig";
+import { buildWhatsAppContactUrl } from "../lib/whatsappOrder";
 import { GUIDE_HEADING, GUIDE_LABELS, GUIDE_SLUGS } from "../data/guideLinks";
 
 // Reservation strip copy in every locale, authored per language.
@@ -28,6 +29,21 @@ const RESERVE_STRIP = {
   zh: { kicker: "Ulaş Balıkçılık • 伊斯坦布尔", heading: "预订您的餐桌，品尝黑海渔获", button: "预订餐桌", top: "顶部", topLabel: "回到顶部", directions: "路线", newBadge: "新" },
 };
 
+
+// Branch WhatsApp chat label and greeting in every locale.
+const WHATSAPP_CHAT = {
+  tr: { label: "WhatsApp ile Yaz", hello: "Merhaba, bilgi almak istiyorum." },
+  en: { label: "Chat on WhatsApp", hello: "Hello, I would like some information." },
+  ar: { label: "راسلنا على واتساب", hello: "مرحباً، أريد بعض المعلومات." },
+  de: { label: "Per WhatsApp schreiben", hello: "Hallo, ich hätte gern eine Auskunft." },
+  fr: { label: "Écrire sur WhatsApp", hello: "Bonjour, je voudrais un renseignement." },
+  ru: { label: "Написать в WhatsApp", hello: "Здравствуйте, хочу уточнить информацию." },
+  es: { label: "Escribir por WhatsApp", hello: "Hola, quiero pedir información." },
+  it: { label: "Scrivere su WhatsApp", hello: "Buongiorno, vorrei un'informazione." },
+  fa: { label: "پیام در واتس‌اپ", hello: "سلام، اطلاعاتی می‌خواهم." },
+  zh: { label: "WhatsApp 联系我们", hello: "您好，我想咨询一下。" },
+};
+
 // Server-rendered footer. Back-to-top, reservation, open-now badge and
 // the mobile quick-links toggle hydrate as small client islands.
 export default function Footer({ lang = "tr", t = {} }) {
@@ -38,6 +54,9 @@ export default function Footer({ lang = "tr", t = {} }) {
   const prefix = lang === "tr" ? "" : `/${lang}`;
   const cihangir = ULAS_CONFIG?.branches?.cihangir || {};
   const maslak = ULAS_CONFIG?.branches?.maslak || {};
+  const waChat = WHATSAPP_CHAT[lang] || WHATSAPP_CHAT.tr;
+  const maslakHoursText =
+    typeof maslak?.hours?.[lang] === "string" ? maslak.hours[lang] : maslak?.hours?.tr || "";
   const cihangirHoursText =
     typeof cihangir?.hours?.[lang] === "string"
       ? cihangir.hours[lang]
@@ -72,6 +91,13 @@ export default function Footer({ lang = "tr", t = {} }) {
                   isRTL={isRTL}
                   label={RESERVE_STRIP[lang]?.button || RESERVE_STRIP.tr.button}
                 />
+                <Link
+                  prefetch={false}
+                  href={`${prefix}/siparis`}
+                  className="inline-flex items-center justify-center gap-2 min-h-[46px] px-7 py-3 rounded-lg border border-white/40 hover:border-white hover:bg-white/10 text-white font-bold text-xs uppercase tracking-[0.2em] transition-colors duration-300"
+                >
+                  <span>{t?.orderOnline || "Online Sipariş"}</span>
+                </Link>
               </div>
             </div>
           </div>
@@ -119,7 +145,7 @@ export default function Footer({ lang = "tr", t = {} }) {
                 </div>
                 <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#F4F9FB]">
                   <FaStar size={11} className="text-[#EE7B3F]" />
-                  <span>4.8</span>
+                  <span>4.8 (604 Google)</span>
                 </span>
               </div>
 
@@ -151,6 +177,15 @@ export default function Footer({ lang = "tr", t = {} }) {
               </a>
 
               <a
+                href={buildWhatsAppContactUrl("cihangir", waChat.hello)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="lux-link inline-flex items-center gap-1.5 min-h-[40px] text-xs font-semibold text-[#5FB6E8] hover:text-[#D6EBF5] transition-colors"
+              >
+                <span>{waChat.label}</span>
+              </a>
+
+              <a
                 href={cihangir.googleMapsUrl || cihangir.mapUrl || "#"}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -169,7 +204,7 @@ export default function Footer({ lang = "tr", t = {} }) {
                 </h3>
                 <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#F4F9FB]">
                   <FaStar size={11} className="text-[#EE7B3F]" />
-                  <span>4.9</span>
+                  <span>4.9 (363 Google)</span>
                   <span className="text-[10px] text-[#90C6DF] font-medium">• {RESERVE_STRIP[lang]?.newBadge || RESERVE_STRIP.tr.newBadge}</span>
                 </span>
               </div>
@@ -188,12 +223,28 @@ export default function Footer({ lang = "tr", t = {} }) {
                 </span>
               </a>
 
+              {maslakHoursText ? (
+                <div className="flex items-start gap-2.5 mb-2 text-[#D6EBF5]/80">
+                  <Clock size={15} className="text-[#90C6DF] mt-0.5 shrink-0" />
+                  <span className="text-xs leading-relaxed">{maslakHoursText}</span>
+                </div>
+              ) : null}
+
               <a
                 href={maslak.phoneHref || "tel:+902128135757"}
                 className="inline-flex items-center gap-2.5 min-h-[44px] text-sm font-bold text-white hover:text-[#0C96DF] transition-colors"
               >
                 <Phone size={15} className="text-[#0C96DF] shrink-0" />
                 <span>{maslak.confirmedPhoneDisplay || "0212 813 57 57"}</span>
+              </a>
+
+              <a
+                href={buildWhatsAppContactUrl("maslak", waChat.hello)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="lux-link inline-flex items-center gap-1.5 min-h-[40px] text-xs font-semibold text-[#5FB6E8] hover:text-[#D6EBF5] transition-colors"
+              >
+                <span>{waChat.label}</span>
               </a>
 
               <a
@@ -226,6 +277,15 @@ export default function Footer({ lang = "tr", t = {} }) {
                   >
                     <ArrowIcon size={13} className="text-[#0C96DF]" />
                     <span>{fc.menu || "Dijital Menü"}</span>
+                  </Link>
+                </li>
+                <li>
+                  <Link prefetch={false}
+                    href={`${prefix}/siparis`}
+                    className="text-white hover:text-[#0C96DF] transition-colors inline-flex items-center gap-1.5 min-h-[40px] font-semibold"
+                  >
+                    <ArrowIcon size={13} className="text-[#0C96DF]" />
+                    <span>{t?.orderOnline || "Online Sipariş"}</span>
                   </Link>
                 </li>
                 <li>

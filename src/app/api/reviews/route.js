@@ -6,7 +6,7 @@ export async function GET() {
       platforms: initialPlatforms,
       reviews: initialReviews,
       aggregateRating: "4.8",
-      totalReviewsCount: "558",
+      totalReviewsCount: "604",
       source: "verified_summary",
       lastSynced: new Date().toISOString(),
       cached: true,

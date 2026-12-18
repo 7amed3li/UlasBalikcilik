@@ -108,6 +108,16 @@ export default async function sitemap() {
           changeFrequency: "weekly",
           priority: 0.75,
         });
+        locales
+          .filter((loc) => loc !== "tr")
+          .forEach((loc) => {
+            pages.push({
+              url: `${baseUrl}/${loc}/dish/${item.id}`,
+              lastModified: currentDate,
+              changeFrequency: "weekly",
+              priority: 0.7,
+            });
+          });
       }
     });
   });

@@ -174,7 +174,7 @@ export default function Home() {
                 <div className="flex items-center gap-1.5">
                   <Star size={14} className="text-[#EE7B3F]" />
                   <span className="font-black text-white">4.8</span>
-                  <span className="text-white/85 font-medium">(558+ Google)</span>
+                  <span className="text-white/85 font-medium">(604+ Google)</span>
                 </div>
                 <span className="text-white/30">•</span>
                 <div className="flex items-center gap-1.5">
