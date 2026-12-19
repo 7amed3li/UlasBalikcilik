@@ -164,7 +164,13 @@
     "addAddressFirst": "ابتدا اطلاعات نشانی را وارد کنید",
     "useMyLocation": "از موقعیت من استفاده کن",
     "locationFilled": "نشانی از موقعیت شما پر شد, لطفاً آن را بررسی کنید",
-    "locationFailed": "موقعیت پیدا نشد, نشانی را دستی بنویسید"
+    "locationFailed": "موقعیت پیدا نشد, نشانی را دستی بنویسید",
+    "whatsappDiscountOffer": "برای سفارش‌های واتس‌اپ، اگر مبلغ پس از تخفیف دست‌کم {minimum} لیر ترکیه باشد، {percent}٪ تخفیف اعمال می‌شود.",
+    "whatsappDiscountRemaining": "برای دریافت تخفیف، {amount} دیگر به سبدتان اضافه کنید.",
+    "whatsappDiscountApplied": "تخفیف واتس‌اپ اعمال شد.",
+    "subtotal": "جمع جزء",
+    "whatsappDiscount": "تخفیف واتس‌اپ",
+    "payableTotal": "مبلغ قابل پرداخت"
   },
   "home": {
     "eyebrow": "Ulaş Balıkçılık · جیهانگیر و مسلک ۱۴۵۳",

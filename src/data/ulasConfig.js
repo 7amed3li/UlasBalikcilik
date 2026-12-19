@@ -11,6 +11,15 @@
 export const CIHANGIR_CONFIRMED_PHONE = "+902124342502";
 export const CIHANGIR_CONFIRMED_PHONE_DISPLAY = "+90 212 434 25 02";
 
+// WhatsApp order discount, confirmed by Hamed on 2026-12-20:
+// 15% off when the payable total AFTER the discount is at least
+// TRY 1,000. This is the only place these two numbers live; the
+// cart, offer copy and WhatsApp message all read them from here.
+export const WHATSAPP_DISCOUNT = {
+  percent: 15,
+  minimumPayableTRY: 1000,
+};
+
 export const ULAS_CONFIG = {
   brandName: "Ulaş Balıkçılık",
   shortName: "Ulaş Balık",

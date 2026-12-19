@@ -164,7 +164,13 @@
     "addAddressFirst": "Add your address details first",
     "useMyLocation": "Use My Location",
     "locationFilled": "Address filled from your location, please check it",
-    "locationFailed": "Couldn't get your location, you can type the address"
+    "locationFailed": "Couldn't get your location, you can type the address",
+    "whatsappDiscountOffer": "Get {percent}% off WhatsApp orders when the total after the discount is at least TRY {minimum}.",
+    "whatsappDiscountRemaining": "Add {amount} more to your basket to get the discount.",
+    "whatsappDiscountApplied": "WhatsApp discount applied.",
+    "subtotal": "Subtotal",
+    "whatsappDiscount": "WhatsApp Discount",
+    "payableTotal": "Total to Pay"
   },
   "home": {
     "eyebrow": "Ulaş Balıkçılık · Cihangir & Maslak 1453",

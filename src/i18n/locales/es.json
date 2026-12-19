@@ -164,7 +164,13 @@
     "addAddressFirst": "Primero añade tu dirección",
     "useMyLocation": "Usar mi ubicación",
     "locationFilled": "Dirección completada desde tu ubicación, revísala",
-    "locationFailed": "No se pudo obtener tu ubicación, escribe la dirección manualmente"
+    "locationFailed": "No se pudo obtener tu ubicación, escribe la dirección manualmente",
+    "whatsappDiscountOffer": "{percent} % de descuento en pedidos por WhatsApp cuando el total después del descuento sea de al menos {minimum} liras turcas.",
+    "whatsappDiscountRemaining": "Añade {amount} más a tu cesta para conseguir el descuento.",
+    "whatsappDiscountApplied": "Descuento de WhatsApp aplicado.",
+    "subtotal": "Subtotal",
+    "whatsappDiscount": "Descuento de WhatsApp",
+    "payableTotal": "Total a pagar"
   },
   "home": {
     "eyebrow": "Ulaş Balıkçılık · Cihangir y Maslak 1453",

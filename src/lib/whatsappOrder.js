@@ -1,4 +1,5 @@
 // WhatsApp ordering helpers for Ulaş Balıkçılık.
+import { calculateWhatsAppDiscount } from "./whatsappDiscount.js";
 //
 // The customer chooses a branch first; the choice routes the order to
 // that branch's own WhatsApp number (owner ruling 2026-12-02):
@@ -53,6 +54,9 @@ const LABELS_TR = {
   title: "Yeni Sipariş",
   branch: "Şube",
   total: "Toplam",
+  subtotal: "Ara Toplam",
+  whatsappDiscount: "WhatsApp İndirimi",
+  grandTotal: "Genel Toplam",
   name: "İsim",
   address: "Adres",
   note: "Not",
@@ -86,14 +90,22 @@ export function buildWhatsAppOrderUrl({ cart, getItemName, getPrice, branch, pay
   if (!number) return null;
 
   const lines = [];
-  let grandTotal = 0;
+  let subtotalKurus = 0;
   for (const item of cart) {
     const unitPrice = getPrice(item);
     if (unitPrice == null) return null;
-    const lineTotal = unitPrice * item.qty;
-    grandTotal += lineTotal;
-    lines.push(`${item.qty} × ${getItemName(item.id)} — ${formatTRY(lineTotal)}`);
+    const lineTotalKurus = Math.round(unitPrice * item.qty * 100);
+    subtotalKurus += lineTotalKurus;
+    lines.push(`${item.qty} × ${getItemName(item.id)} — ${formatTRY(lineTotalKurus / 100)}`);
   }
+  const discount = calculateWhatsAppDiscount(subtotalKurus / 100);
+  const totalLines = discount.qualifies
+    ? [
+        `${LABELS_TR.subtotal}: ${formatTRY(discount.subtotalTRY)}`,
+        `${LABELS_TR.whatsappDiscount} (%${discount.percent}): -${formatTRY(discount.discountTRY)}`,
+        `*${LABELS_TR.grandTotal}: ${formatTRY(discount.payableTRY)}*`,
+      ]
+    : [`*${LABELS_TR.total}: ${formatTRY(discount.subtotalTRY)}*`];
 
   const contactLines = delivery
     ? [
@@ -110,7 +122,7 @@ export function buildWhatsAppOrderUrl({ cart, getItemName, getPrice, branch, pay
     divider,
     ...lines,
     divider,
-    `*${LABELS_TR.total}: ${formatTRY(grandTotal)}*`,
+    ...totalLines,
     `${LABELS_TR.payment}: ${paymentMethod === "card" ? LABELS_TR.payCardAtDoor : LABELS_TR.payCashAtDoor}`,
     "",
     ...contactLines,

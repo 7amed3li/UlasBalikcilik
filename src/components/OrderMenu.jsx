@@ -18,6 +18,7 @@ import {
   getOrderCategoryName,
 } from "../data/orderMenu";
 import { ULAS_CONFIG } from "../data/ulasConfig";
+import { formatWhatsAppDiscountOffer } from "../lib/whatsappDiscount";
 import { CategoryIcon } from "./BrandIcons";
 
 const BRANCH_CARDS = [
@@ -68,6 +69,11 @@ export default function OrderMenu() {
           {ui.pageIntro ||
             "Şubenizi seçin, yemeklerinizi ekleyin ve siparişinizi WhatsApp üzerinden gönderin."}
         </p>
+        {ui.whatsappDiscountOffer && (
+          <p className="mt-4 rounded-2xl border border-[#25D366]/50 bg-white px-4 py-3 text-sm font-extrabold leading-relaxed text-[#14532D]">
+            {formatWhatsAppDiscountOffer(ui.whatsappDiscountOffer, lang)}
+          </p>
+        )}
 
         {/* Branch Choice — the customer picks the branch first; the
             choice routes the WhatsApp order (AppContext). Switching

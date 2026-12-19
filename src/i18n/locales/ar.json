@@ -164,7 +164,13 @@
     "addAddressFirst": "أضف بيانات العنوان أولاً",
     "useMyLocation": "استخدم موقعي",
     "locationFilled": "تمت تعبئة العنوان من موقعك, يرجى مراجعته",
-    "locationFailed": "تعذر تحديد موقعك, يمكنك كتابة العنوان يدويًا"
+    "locationFailed": "تعذر تحديد موقعك, يمكنك كتابة العنوان يدويًا",
+    "whatsappDiscountOffer": "خصم {percent}% على طلبات واتساب عندما يكون الإجمالي بعد الخصم {minimum} ليرة تركية على الأقل.",
+    "whatsappDiscountRemaining": "أضف {amount} إلى سلتك للحصول على الخصم.",
+    "whatsappDiscountApplied": "تم تطبيق خصم واتساب.",
+    "subtotal": "المجموع الفرعي",
+    "whatsappDiscount": "خصم واتساب",
+    "payableTotal": "الإجمالي المستحق"
   },
   "home": {
     "eyebrow": "Ulaş Balıkçılık · جيهانغير ومسلك 1453",

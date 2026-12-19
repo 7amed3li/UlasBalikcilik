@@ -164,7 +164,13 @@
     "addAddressFirst": "Сначала укажите адрес",
     "useMyLocation": "Использовать моё местоположение",
     "locationFilled": "Адрес заполнен по вашему местоположению, проверьте его",
-    "locationFailed": "Не удалось определить местоположение, введите адрес вручную"
+    "locationFailed": "Не удалось определить местоположение, введите адрес вручную",
+    "whatsappDiscountOffer": "Скидка {percent}% на заказы через WhatsApp, если сумма после скидки составляет не менее {minimum} турецких лир.",
+    "whatsappDiscountRemaining": "Добавьте ещё на {amount}, чтобы получить скидку.",
+    "whatsappDiscountApplied": "Скидка WhatsApp применена.",
+    "subtotal": "Промежуточная сумма",
+    "whatsappDiscount": "Скидка WhatsApp",
+    "payableTotal": "Итого к оплате"
   },
   "home": {
     "eyebrow": "Ulaş Balıkçılık · Джихангир и Маслак 1453",

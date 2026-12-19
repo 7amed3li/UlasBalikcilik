@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ULAS_CONFIG } from "@/data/ulasConfig";
 import { HeroMedia, ReserveButton, PriceText } from "./HomeIslands";
 import { CIHANGIR_BRANCH_PHOTO, CIHANGIR_BRANCH_PHOTO_ALT } from "@/data/branchPhotos";
+import { formatWhatsAppDiscountOffer } from "@/lib/whatsappDiscount";
 
 // Server component: the whole homepage renders on the server in the
 // route language. Only the hero video, reservation button and live
@@ -157,7 +158,7 @@ export function LuxHeader({ extra = null }) {
   );
 }
 
-function Hero({ h, lang }) {
+function Hero({ h, lang, offerText }) {
   const prefix = lang === "tr" ? "" : `/${lang}`;
   return (
     <section
@@ -199,6 +200,15 @@ function Hero({ h, lang }) {
             style={{ background: C.abyss, borderColor: "rgba(244,249,251,0.5)" }}
           />
         </div>
+        {offerText && (
+          <Link
+            prefetch={false}
+            href={`${prefix}/siparis`}
+            className="lux-sans mt-6 inline-block max-w-xl border border-[#25D366]/70 bg-[#082A3A]/80 px-4 py-3 text-[13px] font-semibold leading-relaxed text-[#D9F99D] transition-colors duration-300 hover:border-[#25D366]"
+          >
+            {offerText}
+          </Link>
+        )}
       </div>
 
     </section>
@@ -480,7 +490,7 @@ export default function LuxuryHome({ lang = "tr", dicts, prices = {} }) {
   const isRtl = lang === "ar" || lang === "fa";
   return (
     <div dir={isRtl ? "rtl" : "ltr"} className="lux-sans luxury-home" style={{ background: C.foam, color: C.ink }}>
-      <Hero h={h} lang={lang} />
+      <Hero h={h} lang={lang} offerText={formatWhatsAppDiscountOffer(dicts?.ui?.orderUi?.whatsappDiscountOffer, lang)} />
       <Manifesto h={h} />
       <Signature h={h} lang={lang} menuT={menuT} prices={prices} />
       <Journey h={h} />

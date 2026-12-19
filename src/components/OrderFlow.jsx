@@ -23,6 +23,10 @@ import WhatsAppIcon from "./WhatsAppIcon";
 import { CategoryIcon, FishLineArt } from "./BrandIcons";
 import { ORDER_ITEMS_BY_ID, getOrderItemName } from "../data/orderMenu";
 import { buildWhatsAppOrderUrl } from "../lib/whatsappOrder";
+import {
+  calculateWhatsAppDiscount,
+  formatWhatsAppDiscountOffer,
+} from "../lib/whatsappDiscount";
 import menuTr from "../i18n/menu/tr.json";
 import { trackEvent } from "../lib/trackingUtils";
 
@@ -173,6 +177,15 @@ export default function OrderFlow() {
   const symbol = getCurrencySymbol();
   const labels = t.orderFlow || {};
   const ui = t.orderUi || {};
+  const discount =
+    cartTotal != null ? calculateWhatsAppDiscount(cartTotal) : null;
+  const offerText = formatWhatsAppDiscountOffer(
+    ui.whatsappDiscountOffer,
+    lang
+  );
+  const remainingParts = (ui.whatsappDiscountRemaining || "").split(
+    "{amount}"
+  );
   const isRTL = lang === "ar" || lang === "fa";
 
   const listTitle =
@@ -455,7 +468,7 @@ export default function OrderFlow() {
                 className="text-xs font-black text-[#D6EBF5]"
                 style={{ fontFamily: "var(--font-inter)" }}
               >
-                {convertPrice(cartTotal)} {symbol}
+                {convertPrice(discount.payableTRY)} {symbol}
               </span>
             ) : (
               <span className="text-[10px] font-semibold text-[#D6EBF5]/85">
@@ -509,6 +522,13 @@ export default function OrderFlow() {
 
             {/* Scrollable Body: Branch → Items → Delivery Form */}
             <div className="flex-1 overflow-y-auto no-scrollbar">
+              {offerText && (
+                <div className="px-3.5 sm:px-4 pt-3.5">
+                  <p className="rounded-2xl border border-[#25D366]/50 bg-white px-3.5 py-3 text-xs font-extrabold leading-relaxed text-[#14532D]">
+                    {offerText}
+                  </p>
+                </div>
+              )}
               {/* Branch Selector — the customer chooses the branch
                   first; the choice routes the WhatsApp order and can
                   be changed any time before sending (the cart is
@@ -806,23 +826,74 @@ export default function OrderFlow() {
             {/* Basket Footer — Total & WhatsApp Order Action */}
             {cart.length > 0 && (
               <div className="px-4 py-4 border-t border-[#D6EBF5] bg-[#F4F9FB] space-y-2.5 shrink-0">
-                {/* Estimated Total Box */}
-                <div className="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-[#D6EBF5] border border-[#90C6DF]">
-                  <span className="text-xs sm:text-sm font-extrabold text-[#2E3B44]">
-                    {t.estimatedTotal || labels.total || "Tahmini Toplam:"}
-                  </span>
-                  <span
-                    className="text-base sm:text-lg font-black text-[#D15015]"
-                    style={{ fontFamily: "var(--font-inter)" }}
-                  >
-                    {cartTotal != null ? (
-                      <>
-                        {convertPrice(cartTotal)} {symbol}
-                      </>
-                    ) : (
-                      `— ${symbol}`
-                    )}
-                  </span>
+                {/* Totals Box: subtotal, WhatsApp discount when the
+                    payable total reaches the minimum, payable total.
+                    Below the threshold it says exactly how much more
+                    the basket needs before the discount. */}
+                <div className="rounded-xl bg-[#D6EBF5] border border-[#90C6DF] px-3.5 py-2.5 space-y-1.5">
+                  {discount?.qualifies ? (
+                    <>
+                      <div className="flex items-center justify-between text-xs font-bold text-[#2E3B44]">
+                        <span>{ui.subtotal || "Ara Toplam"}</span>
+                        <span style={{ fontFamily: "var(--font-inter)" }}>
+                          {convertPrice(discount.subtotalTRY)} {symbol}
+                        </span>
+                      </div>
+                      <div className="flex items-center justify-between text-xs font-extrabold text-[#14532D]">
+                        <span>
+                          {(ui.whatsappDiscount || "WhatsApp İndirimi")} (%
+                          {discount.percent})
+                        </span>
+                        <span style={{ fontFamily: "var(--font-inter)" }}>
+                          -{convertPrice(discount.discountTRY)} {symbol}
+                        </span>
+                      </div>
+                      <div className="flex items-center justify-between border-t border-[#90C6DF] pt-1.5">
+                        <span className="text-xs sm:text-sm font-extrabold text-[#2E3B44]">
+                          {ui.payableTotal || "Ödenecek Toplam"}
+                        </span>
+                        <span
+                          className="text-base sm:text-lg font-black text-[#D15015]"
+                          style={{ fontFamily: "var(--font-inter)" }}
+                        >
+                          {convertPrice(discount.payableTRY)} {symbol}
+                        </span>
+                      </div>
+                      <p className="text-[11px] font-bold text-[#14532D]">
+                        {ui.whatsappDiscountApplied}
+                      </p>
+                    </>
+                  ) : (
+                    <>
+                      <div className="flex items-center justify-between">
+                        <span className="text-xs sm:text-sm font-extrabold text-[#2E3B44]">
+                          {t.estimatedTotal || labels.total || "Tahmini Toplam:"}
+                        </span>
+                        <span
+                          className="text-base sm:text-lg font-black text-[#D15015]"
+                          style={{ fontFamily: "var(--font-inter)" }}
+                        >
+                          {cartTotal != null ? (
+                            <>
+                              {convertPrice(cartTotal)} {symbol}
+                            </>
+                          ) : (
+                            `— ${symbol}`
+                          )}
+                        </span>
+                      </div>
+                      {discount && remainingParts.length > 1 && (
+                        <p className="text-[11px] font-bold leading-relaxed text-[#14532D]">
+                          {remainingParts[0]}
+                          <span style={{ fontFamily: "var(--font-inter)" }}>
+                            {convertPrice(discount.remainingSubtotalTRY)}{" "}
+                            {symbol}
+                          </span>
+                          {remainingParts[1]}
+                        </p>
+                      )}
+                    </>
+                  )}
                 </div>
 
                 {/* WhatsApp Order Button — the label itself says what

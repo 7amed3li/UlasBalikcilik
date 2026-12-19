@@ -164,7 +164,13 @@
     "addAddressFirst": "Önce adres bilgilerinizi ekleyin",
     "useMyLocation": "Konumumu Kullan",
     "locationFilled": "Adres konumunuzdan dolduruldu, lütfen kontrol edin",
-    "locationFailed": "Konum alınamadı, adresi elle yazabilirsiniz"
+    "locationFailed": "Konum alınamadı, adresi elle yazabilirsiniz",
+    "whatsappDiscountOffer": "WhatsApp siparişlerinde, indirim sonrası tutar en az {minimum} ₺ olduğunda %{percent} indirim uygulanır.",
+    "whatsappDiscountRemaining": "İndirim için sepetinize {amount} daha ekleyin.",
+    "whatsappDiscountApplied": "WhatsApp indirimi uygulandı.",
+    "subtotal": "Ara Toplam",
+    "whatsappDiscount": "WhatsApp İndirimi",
+    "payableTotal": "Ödenecek Toplam"
   },
   "home": {
     "eyebrow": "Ulaş Balıkçılık · Cihangir ve Maslak 1453",
