@@ -85,7 +85,10 @@ export default function SmartFilters({
             className="absolute start-3.5 top-1/2 -translate-y-1/2 text-[#53636E] pointer-events-none"
           />
           <input
-            type="text"
+            type="search"
+            name="menu-search"
+            autoComplete="off"
+            aria-label={t.searchPlaceholder || "Menüde ara..."}
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder={t.searchPlaceholder || "Menüde ara..."}

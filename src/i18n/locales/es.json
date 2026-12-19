@@ -281,5 +281,8 @@
     "currentCurrency": "Moneda actual: {value}",
     "selectedLanguage": "Idioma seleccionado: {language}",
     "mapLocation": "Google Maps: Ulaş Balıkçılık {branch}"
-  }
+  },
+  "officialInstagram": "Nuestra cuenta oficial de Instagram",
+  "followUs": "Seguir",
+  "yandexMaps": "Yandex Mapas"
 }

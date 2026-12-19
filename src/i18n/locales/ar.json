@@ -281,5 +281,8 @@
     "currentCurrency": "العملة الحالية: {value}",
     "selectedLanguage": "اللغة المختارة: {language}",
     "mapLocation": "خرائط جوجل: أولاش باليكتشيليك {branch}"
-  }
+  },
+  "officialInstagram": "حسابنا الرسمي على إنستغرام",
+  "followUs": "تابعنا",
+  "yandexMaps": "خرائط ياندكس"
 }

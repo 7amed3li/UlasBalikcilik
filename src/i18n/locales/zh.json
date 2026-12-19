@@ -281,5 +281,8 @@
     "currentCurrency": "当前货币：{value}",
     "selectedLanguage": "所选语言：{language}",
     "mapLocation": "Google 地图：Ulaş Balıkçılık {branch}"
-  }
+  },
+  "officialInstagram": "我们的官方 Instagram 账号",
+  "followUs": "关注",
+  "yandexMaps": "Yandex 地图"
 }

@@ -281,5 +281,8 @@
     "currentCurrency": "ارز فعلی: {value}",
     "selectedLanguage": "زبان انتخاب‌شده: {language}",
     "mapLocation": "نقشه‌های گوگل: اولاش بالیکچیلیک {branch}"
-  }
+  },
+  "officialInstagram": "حساب رسمی اینستاگرام ما",
+  "followUs": "دنبال کنید",
+  "yandexMaps": "نقشه یاندکس"
 }

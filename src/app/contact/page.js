@@ -175,7 +175,7 @@ export default function ContactPage() {
                 rel="noopener noreferrer"
                 className="flex items-center justify-center gap-1.5 px-4 py-3 rounded-xl bg-white border border-[#D6EBF5] text-[#2E3B44] font-bold text-xs hover:border-[#0C96DF]"
               >
-                <span>Yandex Harita</span>
+                <span>{t.yandexMaps || "Yandex Harita"}</span>
                 <ExternalLink size={13} />
               </a>
             </div>
@@ -207,7 +207,7 @@ export default function ContactPage() {
               <div>
                 <h2 className="text-base font-black text-[#2E3B44]">{ULAS_CONFIG.instagramHandle}</h2>
                 <p className="text-xs text-[#53636E] font-medium">
-                  Resmi Instagram Hesabımız
+                  {t.officialInstagram || "Resmi Instagram Hesabımız"}
                 </p>
               </div>
             </div>
@@ -217,7 +217,7 @@ export default function ContactPage() {
               rel="noopener noreferrer"
               className="px-4 py-2.5 rounded-xl bg-[#06384E] hover:bg-[#0C96DF] text-white text-xs font-extrabold flex items-center gap-1.5 transition-colors"
             >
-              <span>Takip Et</span>
+              <span>{t.followUs || "Takip Et"}</span>
               <ExternalLink size={12} />
             </a>
           </div>

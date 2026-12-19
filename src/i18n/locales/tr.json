@@ -281,5 +281,8 @@
     "currentCurrency": "Geçerli para birimi: {value}",
     "selectedLanguage": "Seçili dil: {language}",
     "mapLocation": "Google Haritalar: Ulaş Balıkçılık {branch}"
-  }
+  },
+  "officialInstagram": "Resmi Instagram Hesabımız",
+  "followUs": "Takip Et",
+  "yandexMaps": "Yandex Harita"
 }
