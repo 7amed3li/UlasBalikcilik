@@ -1,6 +1,6 @@
 // Guide page copy, authored per locale. Facts: Cihangir branch Beyoğlu 4.8,
-// Mon-Sat 11:00-00:00, Sun 13:00-00:00, 0212 434 25 02; Maslak 1453 Sarıyer 4.9,
-// daily 09:00-00:00, 0212 813 57 57; alcohol-free family restaurant, 136-item
+// Mon-Sat 11:00-00:00, Sun 13:00-00:00, +90 212 434 25 02; Maslak 1453 Sarıyer 4.9,
+// daily 09:00-00:00, +90 212 813 57 57; alcohol-free family restaurant, 136-item
 // menu, WhatsApp order and reservation. No prices are written here; the live
 // menu page is the price source.
 
@@ -41,7 +41,7 @@ export const GUIDE_CONTENT = {
       ],
       faq: [
         ["Ulaş Balıkçılık'ın şubeleri nerede?", "Cihangir şubesi Kuloğlu, Liva Sokak No 15/A, Beyoğlu adresindedir. Maslak 1453 şubesi Ağaoğlu Maslak 1453, Sarıyer adresindedir."],
-        ["Rezervasyon nasıl yapılır?", "WhatsApp üzerinden veya telefonla rezervasyon yapabilirsiniz. Cihangir için 0212 434 25 02, Maslak için 0212 813 57 57 numaralarını arayabilirsiniz."],
+        ["Rezervasyon nasıl yapılır?", "WhatsApp üzerinden veya telefonla rezervasyon yapabilirsiniz. Cihangir için +90 212 434 25 02, Maslak için +90 212 813 57 57 numaralarını arayabilirsiniz."],
         ["Menü fiyatlarını nereden görebilirim?", "Güncel balık menü fiyatları sitemizdeki canlı menü sayfasında yayınlanır; sipariş öncesi oradan kontrol edebilirsiniz."],
       ],
     },
@@ -57,7 +57,7 @@ export const GUIDE_CONTENT = {
       ],
       faq: [
         ["Where are the Ulaş Balıkçılık branches?", "Cihangir is at Kuloğlu, Liva Sokak No 15/A, Beyoğlu. Maslak 1453 is at Ağaoğlu Maslak 1453, Sarıyer."],
-        ["How do I book a table?", "Book on WhatsApp or by phone: 0212 434 25 02 for Cihangir and 0212 813 57 57 for Maslak."],
+        ["How do I book a table?", "Book on WhatsApp or by phone: +90 212 434 25 02 for Cihangir and +90 212 813 57 57 for Maslak."],
         ["Where can I see menu prices?", "Current fish menu prices are published on the live menu page of this site, so you can check before ordering."],
       ],
     },
@@ -73,7 +73,7 @@ export const GUIDE_CONTENT = {
       ],
       faq: [
         ["أين فروع أولاش باليك؟", "فرع جيهانغير في كولوغلو، شارع ليفا رقم 15/A، بي أوغلو. وفرع مسلك 1453 في آغاأوغلو مسلك 1453، ساريير."],
-        ["كيف أحجز طاولة؟", "الحجز عبر واتساب أو الهاتف: 0212 434 25 02 لجيهانغير و0212 813 57 57 لمسلك."],
+        ["كيف أحجز طاولة؟", "الحجز عبر واتساب أو الهاتف: +90 212 434 25 02 لجيهانغير و+90 212 813 57 57 لمسلك."],
         ["أين أرى أسعار القائمة؟", "أسعار قائمة السمك الحالية منشورة في صفحة القائمة المباشرة على موقعنا، ويمكنك مراجعتها قبل الطلب."],
       ],
     },
@@ -89,7 +89,7 @@ export const GUIDE_CONTENT = {
       ],
       faq: [
         ["Где находятся филиалы Ulaş Balıkçılık?", "Джихангир: Кулоолу, улица Лива 15/A, Бейоглу. Маслак 1453: Агаоглу Маслак 1453, Сарыер."],
-        ["Как забронировать стол?", "Через WhatsApp или по телефону: 0212 434 25 02 для Джихангира и 0212 813 57 57 для Маслака."],
+        ["Как забронировать стол?", "Через WhatsApp или по телефону: +90 212 434 25 02 для Джихангира и +90 212 813 57 57 для Маслака."],
         ["Где посмотреть цены меню?", "Актуальные цены рыбного меню опубликованы на живой странице меню нашего сайта."],
       ],
     },
@@ -105,7 +105,7 @@ export const GUIDE_CONTENT = {
       ],
       faq: [
         ["شعبه‌های اولاش بالیک کجا هستند؟", "جیهانگیر در کولوغلو، خیابان لیوا شماره ۱۵/A، بیوغلو و مسلک ۱۴۵۳ در آغاآوغلو مسلک ۱۴۵۳، سارییر."],
-        ["چطور میز رزرو کنم؟", "با واتس‌اپ یا تلفن: 0212 434 25 02 برای جیهانگیر و 0212 813 57 57 برای مسلک."],
+        ["چطور میز رزرو کنم؟", "با واتس‌اپ یا تلفن: +90 212 434 25 02 برای جیهانگیر و +90 212 813 57 57 برای مسلک."],
         ["قیمت‌های منو را کجا ببینم؟", "قیمت‌های روز منوی ماهی در صفحه منوی زنده سایت ما منتشر می‌شود."],
       ],
     },
@@ -121,7 +121,7 @@ export const GUIDE_CONTENT = {
       ],
       faq: [
         ["Où sont les succursales Ulaş Balıkçılık ?", "Cihangir : Kuloğlu, rue Liva n° 15/A, Beyoğlu. Maslak 1453 : Ağaoğlu Maslak 1453, Sarıyer."],
-        ["Comment réserver une table ?", "Sur WhatsApp ou par téléphone : 0212 434 25 02 pour Cihangir, 0212 813 57 57 pour Maslak."],
+        ["Comment réserver une table ?", "Sur WhatsApp ou par téléphone : +90 212 434 25 02 pour Cihangir, +90 212 813 57 57 pour Maslak."],
         ["Où voir les prix du menu ?", "Les prix actuels du menu poisson sont publiés sur la page menu en direct de notre site."],
       ],
     },
@@ -137,7 +137,7 @@ export const GUIDE_CONTENT = {
       ],
       faq: [
         ["Wo sind die Filialen von Ulaş Balıkçılık?", "Cihangir: Kuloğlu, Liva Sokak Nr. 15/A, Beyoğlu. Maslak 1453: Ağaoğlu Maslak 1453, Sarıyer."],
-        ["Wie reserviere ich einen Tisch?", "Per WhatsApp oder Telefon: 0212 434 25 02 für Cihangir und 0212 813 57 57 für Maslak."],
+        ["Wie reserviere ich einen Tisch?", "Per WhatsApp oder Telefon: +90 212 434 25 02 für Cihangir und +90 212 813 57 57 für Maslak."],
         ["Wo sehe ich die Menüpreise?", "Die aktuellen Fischmenü-Preise stehen auf der Live-Menüseite unserer Website."],
       ],
     },
@@ -153,7 +153,7 @@ export const GUIDE_CONTENT = {
       ],
       faq: [
         ["Dove sono le filiali Ulaş Balıkçılık?", "Cihangir: Kuloğlu, Liva Sokak n. 15/A, Beyoğlu. Maslak 1453: Ağaoğlu Maslak 1453, Sarıyer."],
-        ["Come prenoto un tavolo?", "Su WhatsApp o per telefono: 0212 434 25 02 per Cihangir e 0212 813 57 57 per Maslak."],
+        ["Come prenoto un tavolo?", "Su WhatsApp o per telefono: +90 212 434 25 02 per Cihangir e +90 212 813 57 57 per Maslak."],
         ["Dove vedo i prezzi del menu?", "I prezzi attuali del menu di pesce sono pubblicati sulla pagina menu in diretta del nostro sito."],
       ],
     },
@@ -169,7 +169,7 @@ export const GUIDE_CONTENT = {
       ],
       faq: [
         ["¿Dónde están las sucursales de Ulaş Balıkçılık?", "Cihangir: Kuloğlu, Liva Sokak n.º 15/A, Beyoğlu. Maslak 1453: Ağaoğlu Maslak 1453, Sarıyer."],
-        ["¿Cómo reservo una mesa?", "Por WhatsApp o teléfono: 0212 434 25 02 para Cihangir y 0212 813 57 57 para Maslak."],
+        ["¿Cómo reservo una mesa?", "Por WhatsApp o teléfono: +90 212 434 25 02 para Cihangir y +90 212 813 57 57 para Maslak."],
         ["¿Dónde veo los precios del menú?", "Los precios actuales del menú de pescado se publican en la página de menú en directo de nuestro sitio."],
       ],
     },
@@ -185,7 +185,7 @@ export const GUIDE_CONTENT = {
       ],
       faq: [
         ["Ulaş Balıkçılık 分店在哪里？", "Cihangir 分店位于 Beyoğlu 区 Kuloğlu, Liva Sokak 15/A；Maslak 1453 分店位于 Sarıyer 区 Ağaoğlu Maslak 1453。"],
-        ["如何订桌？", "通过 WhatsApp 或电话：Cihangir 0212 434 25 02，Maslak 0212 813 57 57。"],
+        ["如何订桌？", "通过 WhatsApp 或电话：Cihangir +90 212 434 25 02，Maslak +90 212 813 57 57。"],
         ["在哪里看菜单价格？", "当前海鲜菜单价格发布在本网站的实时菜单页面，点餐前可查看。"],
       ],
     },
@@ -199,7 +199,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["Taksim'e yürüme mesafesinde", "Şube, İstiklal Caddesi ve Taksim Meydanı'na yürüyerek birkaç dakika uzaklıktadır. Pazartesi cumartesi 11.00, pazar 13.00 açılır ve her gece 00.00'a kadar hizmet verir; açık alan oturma ve paket servis de vardır."],
         ["Cihangir sofrasında öne çıkanlar", "Hamsi tava, levrek ızgara, çipura, kalamar, karides ve balık çorbası 136 kalemlik menünün merkezindedir. Deniz mezeleri ve fırında sıcak helva, balık sofrasını tamamlar."],
-        ["Rezervasyon ve sipariş", "Masa için WhatsApp üzerinden veya 0212 434 25 02 numarasından rezervasyon yapabilirsiniz. Eve sipariş de WhatsApp ile alınır, güncel fiyatlar canlı menü sayfasındadır."],
+        ["Rezervasyon ve sipariş", "Masa için WhatsApp üzerinden veya +90 212 434 25 02 numarasından rezervasyon yapabilirsiniz. Eve sipariş de WhatsApp ile alınır, güncel fiyatlar canlı menü sayfasındadır."],
       ],
       faq: [
         ["Cihangir şubesi saat kaçta açılıyor?", "Pazartesi cumartesi 11.00, pazar 13.00 açılış yapılır, kapanış her gece 00.00'dır."],
@@ -215,7 +215,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["A short walk from Taksim", "The branch is a few minutes on foot from Istiklal Avenue and Taksim Square. It opens at 11:00 Monday to Saturday and 13:00 on Sunday, serving until midnight every night, with outdoor seating and delivery."],
         ["Highlights of the Cihangir table", "Pan-fried anchovies, grilled sea bass, sea bream, calamari, shrimp and fish soup sit at the centre of the 136-item menu, finished with seafood meze and warm baked halva."],
-        ["Booking and ordering", "Book a table on WhatsApp or call 0212 434 25 02. Home orders also come through WhatsApp, and current prices live on the live menu page."],
+        ["Booking and ordering", "Book a table on WhatsApp or call +90 212 434 25 02. Home orders also come through WhatsApp, and current prices live on the live menu page."],
       ],
       faq: [
         ["What time does the Cihangir branch open?", "11:00 Monday to Saturday and 13:00 on Sunday, closing at midnight every night."],
@@ -231,7 +231,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["مسافة مشي من تقسيم", "الفرع على بعد دقائق مشياً من شارع الاستقلال وميدان تقسيم. يفتح 11:00 من الاثنين إلى السبت و13:00 الأحد ويخدم حتى منتصف الليل، مع جلسات خارجية وتوصيل."],
         ["أبرز أطباق طاولة جيهانغير", "الهمسي المقلي والقاروص المشوي والدنيس والكالاماري والجمبري وشوربة السمك في قلب قائمة من 136 صنفاً، مع مقبلات بحرية وحلاوة ساخنة."],
-        ["الحجز والطلب", "احجز طاولة عبر واتساب أو اتصل على 0212 434 25 02. طلبات المنزل أيضاً عبر واتساب والأسعار الحالية في صفحة القائمة المباشرة."],
+        ["الحجز والطلب", "احجز طاولة عبر واتساب أو اتصل على +90 212 434 25 02. طلبات المنزل أيضاً عبر واتساب والأسعار الحالية في صفحة القائمة المباشرة."],
       ],
       faq: [
         ["متى يفتح فرع جيهانغير؟", "11:00 من الاثنين إلى السبت و13:00 الأحد، والإغلاق منتصف الليل كل ليلة."],
@@ -247,7 +247,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["Пешком от Таксима", "Филиал в нескольких минутах ходьбы от проспекта Истикляль и площади Таксим. Открыт с 11:00 с понедельника по субботу и с 13:00 в воскресенье до полуночи, есть уличные столики и доставка."],
         ["Главное на столе Джихангира", "Жареная хамса, сибас на гриле, дорада, кальмары, креветки и рыбный суп в центре меню из 136 позиций, с морскими мезе и горячей халвой."],
-        ["Бронь и заказ", "Забронируйте стол в WhatsApp или по телефону 0212 434 25 02. Домашние заказы тоже через WhatsApp, актуальные цены на живой странице меню."],
+        ["Бронь и заказ", "Забронируйте стол в WhatsApp или по телефону +90 212 434 25 02. Домашние заказы тоже через WhatsApp, актуальные цены на живой странице меню."],
       ],
       faq: [
         ["Во сколько открывается филиал в Джихангире?", "В 11:00 с понедельника по субботу и в 13:00 в воскресенье, закрытие в полночь."],
@@ -263,7 +263,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["پیاده از تقسیم", "شعبه چند دقیقه پیاده تا خیابان استقلال و میدان تقسیم فاصله دارد. دوشنبه تا شنبه ۱۱:۰۰ و یکشنبه ۱۳:۰۰ باز می‌شود و تا نیمه‌شب خدمت می‌دهد، با فضای باز و ارسال سفارش."],
         ["برجسته‌های میز جیهانگیر", "همسی تابه‌ای، سی‌باس کبابی، شانک، کالاماری، میگو و سوپ ماهی قلب منوی ۱۳۸ قلمی هستند، با مزه‌های دریایی و حلوای داغ."],
-        ["رزرو و سفارش", "با واتس‌اپ یا شماره 0212 434 25 02 میز رزرو کنید. سفارش منزل هم با واتس‌اپ است و قیمت‌های روز در صفحه منوی زنده."],
+        ["رزرو و سفارش", "با واتس‌اپ یا شماره +90 212 434 25 02 میز رزرو کنید. سفارش منزل هم با واتس‌اپ است و قیمت‌های روز در صفحه منوی زنده."],
       ],
       faq: [
         ["شعبه جیهانگیر ساعت چند باز می‌شود؟", "دوشنبه تا شنبه ۱۱:۰۰ و یکشنبه ۱۳:۰۰، بستن هر شب نیمه‌شب."],
@@ -279,7 +279,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["À pied depuis Taksim", "La succursale est à quelques minutes à pied de l'avenue Istiklal et de la place Taksim. Ouverture 11h00 du lundi au samedi, 13h00 le dimanche, service jusqu'à minuit, terrasse et livraison."],
         ["Les stars de la table de Cihangir", "Anchois poêlés, bar grillé, daurade, calamars, crevettes et soupe de poisson au cœur d'un menu de 136 plats, avec mezzés de la mer et halva chaud."],
-        ["Réservation et commande", "Réservez sur WhatsApp ou au 0212 434 25 02. Les commandes à domicile passent aussi par WhatsApp, prix actuels sur la page menu en direct."],
+        ["Réservation et commande", "Réservez sur WhatsApp ou au +90 212 434 25 02. Les commandes à domicile passent aussi par WhatsApp, prix actuels sur la page menu en direct."],
       ],
       faq: [
         ["À quelle heure ouvre Cihangir ?", "11h00 du lundi au samedi, 13h00 le dimanche, fermeture à minuit."],
@@ -295,7 +295,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["Zu Fuß vom Taksim", "Die Filiale liegt wenige Gehminuten von Istiklal Caddesi und Taksim-Platz. Geöffnet Montag bis Samstag ab 11:00, sonntags ab 13:00, bis Mitternacht, mit Außenplätzen und Lieferservice."],
         ["Höhepunkte der Cihangir-Tafel", "Gebratene Sardellen, gegrillter Wolfsbarsch, Dorade, Calamari, Garnelen und Fischsuppe im Zentrum einer Karte mit 136 Positionen, dazu Meeresfrüchte-Meze und warmes Halva."],
-        ["Reservierung und Bestellung", "Reservieren Sie per WhatsApp oder unter 0212 434 25 02. Heimlieferungen laufen ebenfalls über WhatsApp, aktuelle Preise auf der Live-Menüseite."],
+        ["Reservierung und Bestellung", "Reservieren Sie per WhatsApp oder unter +90 212 434 25 02. Heimlieferungen laufen ebenfalls über WhatsApp, aktuelle Preise auf der Live-Menüseite."],
       ],
       faq: [
         ["Wann öffnet die Filiale Cihangir?", "Montag bis Samstag 11:00, sonntags 13:00, Schluss um Mitternacht."],
@@ -311,7 +311,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["A piedi da Taksim", "La filiale è a pochi minuti a piedi da Istiklal Caddesi e piazza Taksim. Apre alle 11:00 dal lunedì al sabato e alle 13:00 la domenica, fino a mezzanotte, con posti all'aperto e consegna."],
         ["I protagonisti della tavola di Cihangir", "Alici in padella, branzino alla griglia, orata, calamari, gamberi e zuppa di pesce al centro di un menu di 136 piatti, con antipasti di mare e halva calda."],
-        ["Prenotazione e ordini", "Prenota su WhatsApp o al 0212 434 25 02. Anche gli ordini a domicilio passano da WhatsApp, prezzi attuali sulla pagina menu in diretta."],
+        ["Prenotazione e ordini", "Prenota su WhatsApp o al +90 212 434 25 02. Anche gli ordini a domicilio passano da WhatsApp, prezzi attuali sulla pagina menu in diretta."],
       ],
       faq: [
         ["A che ora apre Cihangir?", "11:00 dal lunedì al sabato, 13:00 la domenica, chiusura a mezzanotte."],
@@ -327,7 +327,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["A pie desde Taksim", "La sucursal está a pocos minutos a pie de Istiklal Caddesi y la plaza Taksim. Abre a las 11:00 de lunes a sábado y 13:00 el domingo, hasta medianoche, con terraza y entrega a domicilio."],
         ["Lo mejor de la mesa de Cihangir", "Boquerones en sartén, lubina a la parrilla, dorada, calamares, gambas y sopa de pescado en el centro de un menú de 136 platos, con mezze marinero y halva caliente."],
-        ["Reserva y pedidos", "Reserva por WhatsApp o en el 0212 434 25 02. Los pedidos a domicilio también van por WhatsApp, precios actuales en la página de menú en directo."],
+        ["Reserva y pedidos", "Reserva por WhatsApp o en el +90 212 434 25 02. Los pedidos a domicilio también van por WhatsApp, precios actuales en la página de menú en directo."],
       ],
       faq: [
         ["¿A qué hora abre Cihangir?", "11:00 de lunes a sábado, 13:00 el domingo, cierre a medianoche."],
@@ -343,7 +343,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["从塔克西姆步行可达", "分店距独立大街和塔克西姆广场步行几分钟。周一至周六 11:00、周日 13:00 开门，营业至午夜，有户外座位和外卖。"],
         ["Cihangir 餐桌招牌", "香煎凤尾鱼、炭烤海鲈鱼、海鲷、鱿鱼、虾和鱼汤是 136 道菜菜单的核心，配海鲜前菜和热烤哈尔瓦。"],
-        ["订桌与订餐", "通过 WhatsApp 或致电 0212 434 25 02 订桌。外卖也通过 WhatsApp，当前价格见实时菜单页面。"],
+        ["订桌与订餐", "通过 WhatsApp 或致电 +90 212 434 25 02 订桌。外卖也通过 WhatsApp，当前价格见实时菜单页面。"],
       ],
       faq: [
         ["Cihangir 分店几点开门？", "周一至周六 11:00、周日 13:00，午夜关门。"],
@@ -361,7 +361,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["Sarıyer'de gün boyu açık", "Maslak 1453 şubesi her gün 09.00 açılış ve 00.00 kapanış ile çalışır. Öğle arasında hızlı bir balık çorbası da, akşam uzun bir aile sofrası da aynı mutfaktan çıkar."],
         ["Menüden öne çıkanlar", "Çipura ızgara, levrek ızgara, hamsi tava, kalamar tava, karides şiş, midye dolma ve balık çorbası 136 kalemlik menünün en çok istenenleridir; deniz mezeleri ve sıcak helva sofrayı tamamlar."],
-        ["Rezervasyon ve sipariş", "Masa rezervasyonu ve eve sipariş WhatsApp üzerinden veya 0212 813 57 57 numarasından yapılır. Güncel fiyatlar canlı menü sayfasında yayınlanır."],
+        ["Rezervasyon ve sipariş", "Masa rezervasyonu ve eve sipariş WhatsApp üzerinden veya +90 212 813 57 57 numarasından yapılır. Güncel fiyatlar canlı menü sayfasında yayınlanır."],
       ],
       faq: [
         ["Maslak şubesi saat kaçta açılıyor?", "Her gün 09.00'da açılır, gece 00.00'a kadar hizmet verir."],
@@ -377,7 +377,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["Open all day in Sarıyer", "The Maslak 1453 branch runs 09:00 to midnight every day. A quick fish soup at lunch and a long family dinner in the evening come from the same kitchen."],
         ["Menu highlights", "Grilled sea bream, grilled sea bass, pan-fried anchovies, fried calamari, shrimp skewers, stuffed mussels and fish soup lead the 136-item menu, with seafood meze and warm halva to finish."],
-        ["Booking and ordering", "Table booking and home orders go through WhatsApp or 0212 813 57 57. Current prices are published on the live menu page."],
+        ["Booking and ordering", "Table booking and home orders go through WhatsApp or +90 212 813 57 57. Current prices are published on the live menu page."],
       ],
       faq: [
         ["What time does the Maslak branch open?", "09:00 every day, serving until midnight."],
@@ -393,7 +393,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["مفتوح طوال اليوم في ساريير", "فرع مسلك 1453 يعمل من 09:00 حتى منتصف الليل كل يوم. شوربة سمك سريعة في الغداء وعشاء عائلي طويل في المساء من المطبخ نفسه."],
         ["أبرز أطباق القائمة", "الدنيس المشوي والقاروص المشوي والهمسي المقلي والكالاماري المقلي وأسياخ الجمبري والمحار المحشي وشوربة السمك في مقدمة قائمة 136 صنفاً، مع مقبلات بحرية وحلاوة ساخنة."],
-        ["الحجز والطلب", "حجز الطاولات وطلبات المنزل عبر واتساب أو 0212 813 57 57. الأسعار الحالية في صفحة القائمة المباشرة."],
+        ["الحجز والطلب", "حجز الطاولات وطلبات المنزل عبر واتساب أو +90 212 813 57 57. الأسعار الحالية في صفحة القائمة المباشرة."],
       ],
       faq: [
         ["متى يفتح فرع مسلك؟", "09:00 كل يوم ويخدم حتى منتصف الليل."],
@@ -409,7 +409,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["Открыт весь день в Сарыере", "Филиал Маслак 1453 работает с 09:00 до полуночи каждый день. Быстрый рыбный суп в обед и долгий семейный ужин вечером готовит одна кухня."],
         ["Главное в меню", "Дорада на гриле, сибас на гриле, жареная хамса, жареные кальмары, креветки на шпажках, фаршированные мидии и рыбный суп ведут меню из 136 позиций, с морскими мезе и горячей халвой."],
-        ["Бронь и заказ", "Бронь столов и домашние заказы через WhatsApp или 0212 813 57 57. Актуальные цены на живой странице меню."],
+        ["Бронь и заказ", "Бронь столов и домашние заказы через WhatsApp или +90 212 813 57 57. Актуальные цены на живой странице меню."],
       ],
       faq: [
         ["Во сколько открывается филиал в Маслаке?", "В 09:00 каждый день, обслуживание до полуночи."],
@@ -425,7 +425,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["تمام روز در سارییر باز است", "شعبه مسلک ۱۴۵۳ هر روز ۰۹:۰۰ تا نیمه‌شب کار می‌کند. سوپ ماهی سریع در ناهار و شام خانوادگی طولانی در شب از یک آشپزخانه می‌آید."],
         ["برجسته‌های منو", "شانک کبابی، سی‌باس کبابی، همسی تابه‌ای، کالاماری سوخاری، سیخ میگو، صدف شکم‌پر و سوپ ماهی پیشتاز منوی ۱۳۸ قلمی هستند، با مزه‌های دریایی و حلوای داغ."],
-        ["رزرو و سفارش", "رزرو میز و سفارش منزل با واتس‌اپ یا 0212 813 57 57 انجام می‌شود. قیمت‌های روز در صفحه منوی زنده است."],
+        ["رزرو و سفارش", "رزرو میز و سفارش منزل با واتس‌اپ یا +90 212 813 57 57 انجام می‌شود. قیمت‌های روز در صفحه منوی زنده است."],
       ],
       faq: [
         ["شعبه مسلک ساعت چند باز می‌شود؟", "هر روز ۰۹:۰۰ و تا نیمه‌شب خدمت می‌دهد."],
@@ -441,7 +441,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["Ouvert toute la journée à Sarıyer", "La succursale Maslak 1453 fonctionne de 09h00 à minuit chaque jour. Une soupe de poisson rapide le midi et un long dîner familial le soir sortent de la même cuisine."],
         ["Les stars du menu", "Daurade grillée, bar grillé, anchois poêlés, calamars frits, brochettes de crevettes, moules farcies et soupe de poisson mènent un menu de 136 plats, avec mezzés de la mer et halva chaud."],
-        ["Réservation et commande", "Réservation de table et commandes à domicile sur WhatsApp ou au 0212 813 57 57. Prix actuels sur la page menu en direct."],
+        ["Réservation et commande", "Réservation de table et commandes à domicile sur WhatsApp ou au +90 212 813 57 57. Prix actuels sur la page menu en direct."],
       ],
       faq: [
         ["À quelle heure ouvre Maslak ?", "09h00 tous les jours, service jusqu'à minuit."],
@@ -457,7 +457,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["Ganztägig in Sarıyer geöffnet", "Die Filiale Maslak 1453 arbeitet täglich von 09:00 bis Mitternacht. Eine schnelle Fischsuppe mittags und ein langes Familienessen abends kommen aus derselben Küche."],
         ["Höhepunkte der Karte", "Gegrillte Dorade, gegrillter Wolfsbarsch, gebratene Sardellen, frittierte Calamari, Garnelenspieße, gefüllte Muscheln und Fischsuppe führen eine Karte mit 136 Positionen, dazu Meeresfrüchte-Meze und warmes Halva."],
-        ["Reservierung und Bestellung", "Tischreservierung und Heimlieferung per WhatsApp oder unter 0212 813 57 57. Aktuelle Preise auf der Live-Menüseite."],
+        ["Reservierung und Bestellung", "Tischreservierung und Heimlieferung per WhatsApp oder unter +90 212 813 57 57. Aktuelle Preise auf der Live-Menüseite."],
       ],
       faq: [
         ["Wann öffnet die Filiale Maslak?", "Täglich um 09:00, Service bis Mitternacht."],
@@ -473,7 +473,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["Aperto tutto il giorno a Sarıyer", "La filiale Maslak 1453 lavora dalle 09:00 a mezzanotte ogni giorno. Una zuppa di pesce veloce a pranzo e una lunga cena familiare la sera escono dalla stessa cucina."],
         ["I protagonisti del menu", "Orata alla griglia, branzino alla griglia, alici in padella, calamari fritti, spiedini di gamberi, cozze ripiene e zuppa di pesce guidano un menu di 136 piatti, con antipasti di mare e halva calda."],
-        ["Prenotazione e ordini", "Prenotazione tavoli e ordini a domicilio su WhatsApp o al 0212 813 57 57. Prezzi attuali sulla pagina menu in diretta."],
+        ["Prenotazione e ordini", "Prenotazione tavoli e ordini a domicilio su WhatsApp o al +90 212 813 57 57. Prezzi attuali sulla pagina menu in diretta."],
       ],
       faq: [
         ["A che ora apre Maslak?", "Alle 09:00 ogni giorno, servizio fino a mezzanotte."],
@@ -489,7 +489,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["Abierto todo el día en Sarıyer", "La sucursal Maslak 1453 trabaja de 09:00 a medianoche cada día. Una sopa de pescado rápida al mediodía y una larga cena familiar por la noche salen de la misma cocina."],
         ["Lo mejor del menú", "Dorada a la parrilla, lubina a la parrilla, boquerones en sartén, calamares fritos, brochetas de gambas, mejillones rellenos y sopa de pescado lideran un menú de 136 platos, con mezze marinero y halva caliente."],
-        ["Reserva y pedidos", "Reserva de mesa y pedidos a domicilio por WhatsApp o en el 0212 813 57 57. Precios actuales en la página de menú en directo."],
+        ["Reserva y pedidos", "Reserva de mesa y pedidos a domicilio por WhatsApp o en el +90 212 813 57 57. Precios actuales en la página de menú en directo."],
       ],
       faq: [
         ["¿A qué hora abre Maslak?", "A las 09:00 cada día, servicio hasta medianoche."],
@@ -505,7 +505,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["在 Sarıyer 全天营业", "Maslak 1453 分店每天 09:00 至午夜营业。午间一碗快捷鱼汤和晚上一顿悠长的家庭晚餐出自同一个厨房。"],
         ["菜单招牌", "炭烤海鲷、炭烤海鲈鱼、香煎凤尾鱼、炸鱿鱼、烤虾串、酿贻贝和鱼汤领衔 136 道菜菜单，配海鲜前菜和热烤哈尔瓦。"],
-        ["订桌与订餐", "订桌和外卖通过 WhatsApp 或致电 0212 813 57 57。当前价格见实时菜单页面。"],
+        ["订桌与订餐", "订桌和外卖通过 WhatsApp 或致电 +90 212 813 57 57。当前价格见实时菜单页面。"],
       ],
       faq: [
         ["Maslak 分店几点开门？", "每天 09:00 开门，营业至午夜。"],
@@ -847,7 +847,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["136 kalemlik menüde neler var", "Çorbalar, deniz mezeleri, salatalar, tava balıklar, ızgara balıklar, ara sıcaklar ve tatlılar menünün ana başlıklarıdır. Hamsi tava, levrek ızgara, çipura ızgara, kalamar tava, karides şiş, midye dolma ve balık çorbası en çok sorulanlardır."],
         ["Fiyatlar neden canlı menüde", "Balık fiyatı gününe göre oynar; eski bir sayfada kalan rakam sizi yanıltır. Bu yüzden fiyatları tek kaynaktan, canlı menü sayfasından yayınlıyoruz ve bu rehberde sabit rakam yazmıyoruz."],
-        ["Sipariş öncesi kontrol", "Menü sayfasından seçiminizi yapıp WhatsApp ile sipariş veya rezervasyon oluşturabilirsiniz. Cihangir 0212 434 25 02, Maslak 0212 813 57 57 numaralarından da bilgi alabilirsiniz."],
+        ["Sipariş öncesi kontrol", "Menü sayfasından seçiminizi yapıp WhatsApp ile sipariş veya rezervasyon oluşturabilirsiniz. Cihangir +90 212 434 25 02, Maslak +90 212 813 57 57 numaralarından da bilgi alabilirsiniz."],
       ],
       faq: [
         ["Balık menü fiyatlarını nereden görebilirim?", "Güncel fiyatlar sitemizdeki canlı menü sayfasında yayınlanır."],
@@ -863,7 +863,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["What the 136-item menu holds", "Soups, seafood meze, salads, pan-fried fish, grilled fish, hot starters and desserts are the main chapters. Pan-fried anchovies, grilled sea bass, grilled sea bream, fried calamari, shrimp skewers, stuffed mussels and fish soup are asked for most."],
         ["Why prices live on the live menu", "Fish prices shift day by day, and a number left on an old page would mislead you. That is why prices publish from one source, the live menu page, and this guide writes no fixed figures."],
-        ["Check before you order", "Pick from the menu page, then order or book on WhatsApp. You can also ask Cihangir on 0212 434 25 02 or Maslak on 0212 813 57 57."],
+        ["Check before you order", "Pick from the menu page, then order or book on WhatsApp. You can also ask Cihangir on +90 212 434 25 02 or Maslak on +90 212 813 57 57."],
       ],
       faq: [
         ["Where can I see fish menu prices?", "Current prices are published on the live menu page of this site."],
@@ -879,7 +879,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["ماذا تضم قائمة 136 صنفاً", "الشوربات والمقبلات البحرية والسلطات والسمك المقلي والسمك المشوي والمقبلات الساخنة والحلويات فصولها الرئيسية. الهمسي المقلي والقاروص المشوي والدنيس المشوي والكالاماري المقلي وأسياخ الجمبري والمحار المحشي وشوربة السمك الأكثر طلباً."],
         ["لماذا الأسعار في القائمة المباشرة", "أسعار السمك تتغير يوماً بيوم ورقم قديم على صفحة قديمة يضللك. لذلك ننشر الأسعار من مصدر واحد هو صفحة القائمة المباشرة ولا نكتب أرقاماً ثابتة في هذا الدليل."],
-        ["تحقق قبل الطلب", "اختر من صفحة القائمة ثم اطلب أو احجز عبر واتساب. يمكنك أيضاً سؤال جيهانغير على 0212 434 25 02 أو مسلك على 0212 813 57 57."],
+        ["تحقق قبل الطلب", "اختر من صفحة القائمة ثم اطلب أو احجز عبر واتساب. يمكنك أيضاً سؤال جيهانغير على +90 212 434 25 02 أو مسلك على +90 212 813 57 57."],
       ],
       faq: [
         ["أين أرى أسعار قائمة السمك؟", "الأسعار الحالية منشورة في صفحة القائمة المباشرة على موقعنا."],
@@ -895,7 +895,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["Что в меню из 136 позиций", "Супы, морские мезе, салаты, жареная рыба, рыба на гриле, горячие закуски и десерты главные главы. Жареная хамса, сибас на гриле, дорада на гриле, жареные кальмары, креветки на шпажках, фаршированные мидии и рыбный суп спрашивают чаще всего."],
         ["Почему цены в живом меню", "Цены на рыбу меняются день ото дня, и старая цифра на старой странице ввела бы вас в заблуждение. Поэтому цены публикуются из одного источника, живой страницы меню, а этот гид не пишет фиксированных цифр."],
-        ["Проверьте перед заказом", "Выберите на странице меню, затем закажите или забронируйте в WhatsApp. Можно спросить Джихангир по 0212 434 25 02 или Маслак по 0212 813 57 57."],
+        ["Проверьте перед заказом", "Выберите на странице меню, затем закажите или забронируйте в WhatsApp. Можно спросить Джихангир по +90 212 434 25 02 или Маслак по +90 212 813 57 57."],
       ],
       faq: [
         ["Где посмотреть цены рыбного меню?", "Актуальные цены опубликованы на живой странице меню нашего сайта."],
@@ -911,7 +911,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["منوی ۱۳۸ قلمی چه دارد", "سوپ‌ها، مزه‌های دریایی، سالادها، ماهی تابه‌ای، ماهی کبابی، پیش‌غذای گرم و دسر فصل‌های اصلی‌اند. همسی تابه‌ای، سی‌باس کبابی، شانک کبابی، کالاماری سوخاری، سیخ میگو، صدف شکم‌پر و سوپ ماهی پرخواست‌ترین‌ها هستند."],
         ["چرا قیمت‌ها در منوی زنده است", "قیمت ماهی روزبه‌روز جابه‌جا می‌شود و عدد مانده در صفحه قدیمی شما را گمراه می‌کند. برای همین قیمت‌ها از یک منبع، صفحه منوی زنده، منتشر می‌شود و این راهنما عدد ثابتی نمی‌نویسد."],
-        ["پیش از سفارش بررسی کنید", "از صفحه منو انتخاب کنید و با واتس‌اپ سفارش یا رزرو کنید. از جیهانگیر با 0212 434 25 02 یا مسلک با 0212 813 57 57 هم می‌توانید بپرسید."],
+        ["پیش از سفارش بررسی کنید", "از صفحه منو انتخاب کنید و با واتس‌اپ سفارش یا رزرو کنید. از جیهانگیر با +90 212 434 25 02 یا مسلک با +90 212 813 57 57 هم می‌توانید بپرسید."],
       ],
       faq: [
         ["قیمت‌های منوی ماهی را کجا ببینم؟", "قیمت‌های روز در صفحه منوی زنده سایت ما منتشر می‌شود."],
@@ -927,7 +927,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["Ce que contient le menu de 136 plats", "Soupes, mezzés de la mer, salades, poissons poêlés, poissons grillés, entrées chaudes et desserts en sont les chapitres. Anchois poêlés, bar grillé, daurade grillée, calamars frits, brochettes de crevettes, moules farcies et soupe de poisson sont les plus demandés."],
         ["Pourquoi les prix sont sur le menu en direct", "Le prix du poisson change chaque jour et un chiffre resté sur une vieille page vous tromperait. Les prix paraissent donc d'une seule source, la page menu en direct, et ce guide n'écrit aucun chiffre fixe."],
-        ["Vérifier avant de commander", "Choisissez sur la page menu, puis commandez ou réservez sur WhatsApp. Vous pouvez aussi demander à Cihangir au 0212 434 25 02 ou Maslak au 0212 813 57 57."],
+        ["Vérifier avant de commander", "Choisissez sur la page menu, puis commandez ou réservez sur WhatsApp. Vous pouvez aussi demander à Cihangir au +90 212 434 25 02 ou Maslak au +90 212 813 57 57."],
       ],
       faq: [
         ["Où voir les prix du menu poisson ?", "Les prix actuels sont publiés sur la page menu en direct de notre site."],
@@ -943,7 +943,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["Was die Karte mit 136 Positionen enthält", "Suppen, Meeresfrüchte-Meze, Salate, Pfannenfisch, Grillfisch, warme Vorspeisen und Desserts sind die Hauptkapitel. Gebratene Sardellen, gegrillter Wolfsbarsch, gegrillte Dorade, frittierte Calamari, Garnelenspieße, gefüllte Muscheln und Fischsuppe werden am meisten gefragt."],
         ["Warum Preise im Live-Menü stehen", "Fischpreise ändern sich von Tag zu Tag, und eine alte Zahl auf einer alten Seite würde Sie täuschen. Darum erscheinen Preise aus einer Quelle, der Live-Menüseite, und dieser Ratgeber schreibt keine festen Zahlen."],
-        ["Vor der Bestellung prüfen", "Wählen Sie auf der Menüseite und bestellen oder reservieren Sie per WhatsApp. Sie können auch Cihangir unter 0212 434 25 02 oder Maslak unter 0212 813 57 57 fragen."],
+        ["Vor der Bestellung prüfen", "Wählen Sie auf der Menüseite und bestellen oder reservieren Sie per WhatsApp. Sie können auch Cihangir unter +90 212 434 25 02 oder Maslak unter +90 212 813 57 57 fragen."],
       ],
       faq: [
         ["Wo sehe ich die Fischmenü-Preise?", "Aktuelle Preise stehen auf der Live-Menüseite unserer Website."],
@@ -959,7 +959,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["Cosa contiene il menu di 136 piatti", "Zuppe, antipasti di mare, insalate, pesce in padella, pesce alla griglia, antipasti caldi e dolci sono i capitoli principali. Alici in padella, branzino alla griglia, orata alla griglia, calamari fritti, spiedini di gamberi, cozze ripiene e zuppa di pesce sono i più richiesti."],
         ["Perché i prezzi sono sul menu in diretta", "Il prezzo del pesce cambia ogni giorno e un numero rimasto su una vecchia pagina ti ingannerebbe. I prezzi escono quindi da una sola fonte, la pagina menu in diretta, e questa guida non scrive cifre fisse."],
-        ["Controlla prima di ordinare", "Scegli sulla pagina menu, poi ordina o prenota su WhatsApp. Puoi anche chiedere a Cihangir al 0212 434 25 02 o a Maslak al 0212 813 57 57."],
+        ["Controlla prima di ordinare", "Scegli sulla pagina menu, poi ordina o prenota su WhatsApp. Puoi anche chiedere a Cihangir al +90 212 434 25 02 o a Maslak al +90 212 813 57 57."],
       ],
       faq: [
         ["Dove vedo i prezzi del menu di pesce?", "I prezzi attuali sono pubblicati sulla pagina menu in diretta del nostro sito."],
@@ -975,7 +975,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["Qué contiene el menú de 136 platos", "Sopas, mezze marinero, ensaladas, pescado en sartén, pescado a la parrilla, entrantes calientes y postres son los capítulos principales. Boquerones en sartén, lubina a la parrilla, dorada a la parrilla, calamares fritos, brochetas de gambas, mejillones rellenos y sopa de pescado son los más pedidos."],
         ["Por qué los precios están en el menú en directo", "El precio del pescado cambia cada día y un número quedado en una página vieja te engañaría. Por eso los precios se publican desde una sola fuente, la página de menú en directo, y esta guía no escribe cifras fijas."],
-        ["Revisa antes de pedir", "Elige en la página de menú y pide o reserva por WhatsApp. También puedes preguntar a Cihangir en el 0212 434 25 02 o a Maslak en el 0212 813 57 57."],
+        ["Revisa antes de pedir", "Elige en la página de menú y pide o reserva por WhatsApp. También puedes preguntar a Cihangir en el +90 212 434 25 02 o a Maslak en el +90 212 813 57 57."],
       ],
       faq: [
         ["¿Dónde veo los precios del menú de pescado?", "Los precios actuales se publican en la página de menú en directo de nuestro sitio."],
@@ -991,7 +991,7 @@ export const GUIDE_CONTENT = {
       sections: [
         ["136 道菜菜单包含什么", "汤、海鲜前菜、沙拉、煎鱼、烤鱼、热前菜和甜点是主要章节。香煎凤尾鱼、炭烤海鲈鱼、炭烤海鲷、炸鱿鱼、烤虾串、酿贻贝和鱼汤最受欢迎。"],
         ["价格为何在实时菜单", "鱼价每天变化，旧页面上的旧数字会误导您。因此价格只从一个来源发布，即实时菜单页面，本指南不写固定数字。"],
-        ["点餐前查看", "在菜单页面选择后，通过 WhatsApp 订餐或订桌。也可致电 Cihangir 0212 434 25 02 或 Maslak 0212 813 57 57 询问。"],
+        ["点餐前查看", "在菜单页面选择后，通过 WhatsApp 订餐或订桌。也可致电 Cihangir +90 212 434 25 02 或 Maslak +90 212 813 57 57 询问。"],
       ],
       faq: [
         ["在哪里看海鲜菜单价格？", "当前价格发布在本网站的实时菜单页面。"],
@@ -1003,12 +1003,12 @@ export const GUIDE_CONTENT = {
   "fish-restaurant-reservation": {
     tr: {
       title: "Balık Restoranı Rezervasyonu | WhatsApp ile Masa Ayırtın",
-      description: "Balık restoranı rezervasyon için Cihangir 0212 434 25 02 ve Maslak 1453 0212 813 57 57: WhatsApp ile masa ayırtma, alkolsüz aile ortamı, iki şube de gece 00.00'a kadar açık.",
+      description: "Balık restoranı rezervasyon için Cihangir +90 212 434 25 02 ve Maslak 1453 +90 212 813 57 57: WhatsApp ile masa ayırtma, alkolsüz aile ortamı, iki şube de gece 00.00'a kadar açık.",
       h1: "Balık Restoranı Rezervasyonu: WhatsApp ile Masa Ayırtın",
       intro: "Hafta sonu akşamı ya da kalabalık aile sofrası için balık restoranı rezervasyon işini önceden halletmek, kapıda beklemekten iyidir. Ulaş Balıkçılık'ta iki şube için de WhatsApp üzerinden veya telefonla masa ayırtabilirsiniz.",
       sections: [
         ["WhatsApp ile rezervasyon", "Sipariş ve rezervasyon sayfamızdan WhatsApp'a geçip şube, gün, saat ve kişi sayısını yazmanız yeterli. Ekibimiz masanızı onaylayıp size dönüş yapar."],
-        ["Telefonla rezervasyon", "Cihangir şubesi için 0212 434 25 02, Maslak 1453 şubesi için 0212 813 57 57 numaralarını arayabilirsiniz. Cihangir pazartesi cumartesi 11.00, pazar 13.00; Maslak her gün 09.00 açılır, ikisi de 00.00'a kadar açıktır."],
+        ["Telefonla rezervasyon", "Cihangir şubesi için +90 212 434 25 02, Maslak 1453 şubesi için +90 212 813 57 57 numaralarını arayabilirsiniz. Cihangir pazartesi cumartesi 11.00, pazar 13.00; Maslak her gün 09.00 açılır, ikisi de 00.00'a kadar açıktır."],
         ["Rezervasyonda belirtmeniz gerekenler", "Kişi sayısı, çocuk sandalyesi ihtiyacı ve varsa özel gün notunuzu iletin. Menüyü önceden canlı menü sayfasından inceleyip hamsi, levrek, çipura gibi seçimlerinizi hazır edebilirsiniz."],
       ],
       faq: [
@@ -1019,12 +1019,12 @@ export const GUIDE_CONTENT = {
     },
     en: {
       title: "Fish Restaurant Reservation | Book a Table on WhatsApp",
-      description: "Fish restaurant reservation for Cihangir on 0212 434 25 02 and Maslak 1453 on 0212 813 57 57: book a table on WhatsApp, alcohol-free family setting, both branches open until midnight.",
+      description: "Fish restaurant reservation for Cihangir on +90 212 434 25 02 and Maslak 1453 on +90 212 813 57 57: book a table on WhatsApp, alcohol-free family setting, both branches open until midnight.",
       h1: "Fish Restaurant Reservation: Book Your Table on WhatsApp",
       intro: "For a weekend evening or a large family table, sorting your fish restaurant reservation ahead beats waiting at the door. At Ulaş Balıkçılık you can book either branch on WhatsApp or by phone.",
       sections: [
         ["Booking on WhatsApp", "From our order and reservation page, step into WhatsApp and send the branch, day, time and party size. Our team confirms your table and replies."],
-        ["Booking by phone", "Call Cihangir on 0212 434 25 02 or Maslak 1453 on 0212 813 57 57. Cihangir opens 11:00 Monday to Saturday and 13:00 Sunday; Maslak opens 09:00 daily; both serve until midnight."],
+        ["Booking by phone", "Call Cihangir on +90 212 434 25 02 or Maslak 1453 on +90 212 813 57 57. Cihangir opens 11:00 Monday to Saturday and 13:00 Sunday; Maslak opens 09:00 daily; both serve until midnight."],
         ["What to mention when booking", "Party size, any highchair need and a special-occasion note if you have one. Browse the live menu first so anchovies, sea bass or sea bream choices are ready."],
       ],
       faq: [
@@ -1035,12 +1035,12 @@ export const GUIDE_CONTENT = {
     },
     ar: {
       title: "حجز مطعم سمك | احجز طاولة عبر واتساب",
-      description: "حجز مطعم سمك لجيهانغير على 0212 434 25 02 ومسلك 1453 على 0212 813 57 57: احجز طاولة عبر واتساب، مطعم عائلي بدون كحول، الفرعان حتى منتصف الليل.",
+      description: "حجز مطعم سمك لجيهانغير على +90 212 434 25 02 ومسلك 1453 على +90 212 813 57 57: احجز طاولة عبر واتساب، مطعم عائلي بدون كحول، الفرعان حتى منتصف الليل.",
       h1: "حجز مطعم سمك: احجز طاولتك عبر واتساب",
       intro: "لمساء نهاية الأسبوع أو طاولة عائلية كبيرة، ترتيب حجز مطعم السمك مسبقاً أفضل من الانتظار عند الباب. في أولاش باليك يمكنك حجز أي فرع عبر واتساب أو الهاتف.",
       sections: [
         ["الحجز عبر واتساب", "من صفحة الطلب والحجز انتقل إلى واتساب وأرسل الفرع واليوم والساعة وعدد الأشخاص. فريقنا يؤكد طاولتك ويرد عليك."],
-        ["الحجز بالهاتف", "اتصل بجيهانغير على 0212 434 25 02 أو مسلك 1453 على 0212 813 57 57. جيهانغير يفتح 11:00 من الاثنين إلى السبت و13:00 الأحد؛ مسلك يفتح 09:00 يومياً؛ وكلاهما حتى منتصف الليل."],
+        ["الحجز بالهاتف", "اتصل بجيهانغير على +90 212 434 25 02 أو مسلك 1453 على +90 212 813 57 57. جيهانغير يفتح 11:00 من الاثنين إلى السبت و13:00 الأحد؛ مسلك يفتح 09:00 يومياً؛ وكلاهما حتى منتصف الليل."],
         ["ما تذكره عند الحجز", "عدد الأشخاص وحاجة كرسي أطفال وملاحظة مناسبة خاصة إن وجدت. تصفح القائمة المباشرة أولاً لتجهز اختيارات الهمسي أو القاروص أو الدنيس."],
       ],
       faq: [
@@ -1051,12 +1051,12 @@ export const GUIDE_CONTENT = {
     },
     ru: {
       title: "Бронь рыбного ресторана | Забронируйте стол в WhatsApp",
-      description: "Бронь рыбного ресторана: Джихангир 0212 434 25 02 и Маслак 1453 0212 813 57 57, бронь стола в WhatsApp, семейный ресторан без алкоголя, оба филиала до полуночи.",
+      description: "Бронь рыбного ресторана: Джихангир +90 212 434 25 02 и Маслак 1453 +90 212 813 57 57, бронь стола в WhatsApp, семейный ресторан без алкоголя, оба филиала до полуночи.",
       h1: "Бронь рыбного ресторана: забронируйте стол в WhatsApp",
       intro: "Для вечера выходного дня или большого семейного стола бронь рыбного ресторана заранее лучше ожидания у двери. В Ulaş Balıkçılık любой филиал бронируется в WhatsApp или по телефону.",
       sections: [
         ["Бронь в WhatsApp", "Со страницы заказа и брони перейдите в WhatsApp и отправьте филиал, день, время и число гостей. Команда подтвердит стол и ответит."],
-        ["Бронь по телефону", "Джихангир 0212 434 25 02, Маслак 1453 0212 813 57 57. Джихангир открыт с 11:00 с понедельника по субботу и с 13:00 в воскресенье; Маслак ежедневно с 09:00; оба до полуночи."],
+        ["Бронь по телефону", "Джихангир +90 212 434 25 02, Маслак 1453 +90 212 813 57 57. Джихангир открыт с 11:00 с понедельника по субботу и с 13:00 в воскресенье; Маслак ежедневно с 09:00; оба до полуночи."],
         ["Что указать при брони", "Число гостей, нужен ли детский стул и заметку об особом поводе. Сначала посмотрите живое меню, чтобы выбор хамсы, сибаса или дорады был готов."],
       ],
       faq: [
@@ -1067,12 +1067,12 @@ export const GUIDE_CONTENT = {
     },
     fa: {
       title: "رزرو رستوران ماهی | با واتس‌اپ میز بگیرید",
-      description: "رزرو رستوران ماهی برای جیهانگیر با 0212 434 25 02 و مسلک ۱۴۵۳ با 0212 813 57 57: رزرو میز با واتس‌اپ، رستوران خانوادگی بدون الکل، هر دو شعبه تا نیمه‌شب.",
+      description: "رزرو رستوران ماهی برای جیهانگیر با +90 212 434 25 02 و مسلک ۱۴۵۳ با +90 212 813 57 57: رزرو میز با واتس‌اپ، رستوران خانوادگی بدون الکل، هر دو شعبه تا نیمه‌شب.",
       h1: "رزرو رستوران ماهی: میزتان را با واتس‌اپ بگیرید",
       intro: "برای شب آخر هفته یا میز بزرگ خانوادگی، رزرو رستوران ماهی از پیش بهتر از انتظار دم در است. در اولاش بالیک هر شعبه را با واتس‌اپ یا تلفن رزرو می‌کنید.",
       sections: [
         ["رزرو با واتس‌اپ", "از صفحه سفارش و رزرو وارد واتس‌اپ شوید و شعبه و روز و ساعت و تعداد نفرات را بفرستید. تیم ما میزتان را تأیید و پاسخ می‌دهد."],
-        ["رزرو تلفنی", "جیهانگیر 0212 434 25 02 و مسلک ۱۴۵۳ 0212 813 57 57. جیهانگیر دوشنبه تا شنبه ۱۱:۰۰ و یکشنبه ۱۳:۰۰ باز می‌شود؛ مسلک هر روز ۰۹:۰۰؛ هر دو تا نیمه‌شب."],
+        ["رزرو تلفنی", "جیهانگیر +90 212 434 25 02 و مسلک ۱۴۵۳ +90 212 813 57 57. جیهانگیر دوشنبه تا شنبه ۱۱:۰۰ و یکشنبه ۱۳:۰۰ باز می‌شود؛ مسلک هر روز ۰۹:۰۰؛ هر دو تا نیمه‌شب."],
         ["هنگام رزرو چه بگویید", "تعداد نفرات، نیاز صندلی کودک و یادداشت مناسبت خاص اگر دارید. اول منوی زنده را ببینید تا انتخاب همسی یا سی‌باس یا شانک آماده باشد."],
       ],
       faq: [
@@ -1083,12 +1083,12 @@ export const GUIDE_CONTENT = {
     },
     fr: {
       title: "Réservation restaurant de poisson | Réservez sur WhatsApp",
-      description: "Réservation restaurant de poisson : Cihangir au 0212 434 25 02 et Maslak 1453 au 0212 813 57 57, table sur WhatsApp, familial sans alcool, deux succursales jusqu'à minuit.",
+      description: "Réservation restaurant de poisson : Cihangir au +90 212 434 25 02 et Maslak 1453 au +90 212 813 57 57, table sur WhatsApp, familial sans alcool, deux succursales jusqu'à minuit.",
       h1: "Réservation restaurant de poisson : votre table sur WhatsApp",
       intro: "Pour un soir de week-end ou une grande table familiale, régler votre réservation de restaurant de poisson à l'avance vaut mieux qu'attendre à la porte. Chez Ulaş Balıkçılık, les deux succursales se réservent sur WhatsApp ou par téléphone.",
       sections: [
         ["Réserver sur WhatsApp", "Depuis notre page commande et réservation, passez sur WhatsApp et envoyez succursale, jour, heure et nombre de convives. Notre équipe confirme votre table et répond."],
-        ["Réserver par téléphone", "Cihangir au 0212 434 25 02, Maslak 1453 au 0212 813 57 57. Cihangir ouvre à 11h00 du lundi au samedi et 13h00 le dimanche ; Maslak à 09h00 tous les jours ; service jusqu'à minuit."],
+        ["Réserver par téléphone", "Cihangir au +90 212 434 25 02, Maslak 1453 au +90 212 813 57 57. Cihangir ouvre à 11h00 du lundi au samedi et 13h00 le dimanche ; Maslak à 09h00 tous les jours ; service jusqu'à minuit."],
         ["Que préciser à la réservation", "Nombre de convives, chaise haute éventuelle et note d'occasion spéciale. Parcourez d'abord le menu en direct pour préparer anchois, bar ou daurade."],
       ],
       faq: [
@@ -1099,12 +1099,12 @@ export const GUIDE_CONTENT = {
     },
     de: {
       title: "Fischrestaurant reservieren | Tisch per WhatsApp buchen",
-      description: "Fischrestaurant reservieren: Cihangir unter 0212 434 25 02 und Maslak 1453 unter 0212 813 57 57, Tisch per WhatsApp, alkoholfreies Familienrestaurant, beide Filialen bis Mitternacht.",
+      description: "Fischrestaurant reservieren: Cihangir unter +90 212 434 25 02 und Maslak 1453 unter +90 212 813 57 57, Tisch per WhatsApp, alkoholfreies Familienrestaurant, beide Filialen bis Mitternacht.",
       h1: "Fischrestaurant reservieren: Ihr Tisch per WhatsApp",
       intro: "Für einen Wochenendabend oder eine große Familientafel ist eine Reservierung im Fischrestaurant vorab besser als Warten an der Tür. Bei Ulaş Balıkçılık buchen Sie beide Filialen per WhatsApp oder Telefon.",
       sections: [
         ["Per WhatsApp reservieren", "Von unserer Bestell- und Reservierungsseite geht es in WhatsApp: Filiale, Tag, Uhrzeit und Personenzahl senden. Unser Team bestätigt Ihren Tisch und antwortet."],
-        ["Telefonisch reservieren", "Cihangir unter 0212 434 25 02, Maslak 1453 unter 0212 813 57 57. Cihangir öffnet Montag bis Samstag um 11:00 und sonntags um 13:00; Maslak täglich um 09:00; beide bis Mitternacht."],
+        ["Telefonisch reservieren", "Cihangir unter +90 212 434 25 02, Maslak 1453 unter +90 212 813 57 57. Cihangir öffnet Montag bis Samstag um 11:00 und sonntags um 13:00; Maslak täglich um 09:00; beide bis Mitternacht."],
         ["Was Sie bei der Reservierung angeben", "Personenzahl, Kinderstuhl-Bedarf und eine Notiz zum besonderen Anlass. Sehen Sie sich vorher das Live-Menü an, damit Sardellen, Wolfsbarsch oder Dorade bereitstehen."],
       ],
       faq: [
@@ -1115,12 +1115,12 @@ export const GUIDE_CONTENT = {
     },
     it: {
       title: "Prenotazione ristorante di pesce | Prenota su WhatsApp",
-      description: "Prenotazione ristorante di pesce: Cihangir al 0212 434 25 02 e Maslak 1453 al 0212 813 57 57, tavolo su WhatsApp, per famiglie senza alcol, entrambe le filiali fino a mezzanotte.",
+      description: "Prenotazione ristorante di pesce: Cihangir al +90 212 434 25 02 e Maslak 1453 al +90 212 813 57 57, tavolo su WhatsApp, per famiglie senza alcol, entrambe le filiali fino a mezzanotte.",
       h1: "Prenotazione ristorante di pesce: il tuo tavolo su WhatsApp",
       intro: "Per una sera del weekend o una grande tavolata familiare, sistemare la prenotazione del ristorante di pesce in anticipo batte l'attesa alla porta. Da Ulaş Balıkçılık entrambe le filiali si prenotano su WhatsApp o per telefono.",
       sections: [
         ["Prenotare su WhatsApp", "Dalla pagina ordini e prenotazioni passa a WhatsApp e invia filiale, giorno, ora e numero di persone. Il team conferma il tavolo e risponde."],
-        ["Prenotare per telefono", "Cihangir al 0212 434 25 02, Maslak 1453 al 0212 813 57 57. Cihangir apre alle 11:00 dal lunedì al sabato e alle 13:00 la domenica; Maslak alle 09:00 ogni giorno; servizio fino a mezzanotte."],
+        ["Prenotare per telefono", "Cihangir al +90 212 434 25 02, Maslak 1453 al +90 212 813 57 57. Cihangir apre alle 11:00 dal lunedì al sabato e alle 13:00 la domenica; Maslak alle 09:00 ogni giorno; servizio fino a mezzanotte."],
         ["Cosa indicare alla prenotazione", "Numero di persone, eventuale seggiolone e nota per un'occasione speciale. Sfoglia prima il menu in diretta per preparare alici, branzino o orata."],
       ],
       faq: [
@@ -1131,12 +1131,12 @@ export const GUIDE_CONTENT = {
     },
     es: {
       title: "Reserva en restaurante de pescado | Reserva mesa por WhatsApp",
-      description: "Reserva en restaurante de pescado: Cihangir en el 0212 434 25 02 y Maslak 1453 en el 0212 813 57 57, mesa por WhatsApp, familiar sin alcohol, ambas sucursales hasta medianoche.",
+      description: "Reserva en restaurante de pescado: Cihangir en el +90 212 434 25 02 y Maslak 1453 en el +90 212 813 57 57, mesa por WhatsApp, familiar sin alcohol, ambas sucursales hasta medianoche.",
       h1: "Reserva en restaurante de pescado: tu mesa por WhatsApp",
       intro: "Para una noche de fin de semana o una mesa familiar grande, dejar la reserva del restaurante de pescado hecha supera esperar en la puerta. En Ulaş Balıkçılık ambas sucursales se reservan por WhatsApp o teléfono.",
       sections: [
         ["Reservar por WhatsApp", "Desde nuestra página de pedidos y reservas pasa a WhatsApp y envía sucursal, día, hora y número de personas. Nuestro equipo confirma tu mesa y responde."],
-        ["Reservar por teléfono", "Cihangir en el 0212 434 25 02, Maslak 1453 en el 0212 813 57 57. Cihangir abre a las 11:00 de lunes a sábado y 13:00 el domingo; Maslak a las 09:00 a diario; servicio hasta medianoche."],
+        ["Reservar por teléfono", "Cihangir en el +90 212 434 25 02, Maslak 1453 en el +90 212 813 57 57. Cihangir abre a las 11:00 de lunes a sábado y 13:00 el domingo; Maslak a las 09:00 a diario; servicio hasta medianoche."],
         ["Qué indicar al reservar", "Número de personas, trona si hace falta y nota de ocasión especial. Revisa antes el menú en directo para preparar boquerones, lubina o dorada."],
       ],
       faq: [
@@ -1147,12 +1147,12 @@ export const GUIDE_CONTENT = {
     },
     zh: {
       title: "海鲜餐厅订桌 | 通过 WhatsApp 预订",
-      description: "海鲜餐厅订桌：Cihangir 0212 434 25 02、Maslak 1453 0212 813 57 57，通过 WhatsApp 订桌，无酒精家庭餐厅，两家分店营业至午夜。",
+      description: "海鲜餐厅订桌：Cihangir +90 212 434 25 02、Maslak 1453 +90 212 813 57 57，通过 WhatsApp 订桌，无酒精家庭餐厅，两家分店营业至午夜。",
       h1: "海鲜餐厅订桌：通过 WhatsApp 预订您的餐桌",
       intro: "周末晚上或大家庭聚餐，提前订好海鲜餐厅比在门口等更好。在 Ulaş Balıkçılık，两家分店都可通过 WhatsApp 或电话订桌。",
       sections: [
         ["通过 WhatsApp 订桌", "从订餐订桌页面进入 WhatsApp，发送分店、日期、时间和人数。我们的团队会确认餐桌并回复。"],
-        ["电话订桌", "Cihangir 0212 434 25 02，Maslak 1453 0212 813 57 57。Cihangir 周一至周六 11:00、周日 13:00 开门；Maslak 每天 09:00 开门；均营业至午夜。"],
+        ["电话订桌", "Cihangir +90 212 434 25 02，Maslak 1453 +90 212 813 57 57。Cihangir 周一至周六 11:00、周日 13:00 开门；Maslak 每天 09:00 开门；均营业至午夜。"],
         ["订桌时说明什么", "人数、是否需要儿童椅，以及特殊场合备注。先浏览实时菜单，准备好凤尾鱼、海鲈鱼或海鲷的选择。"],
       ],
       faq: [

@@ -2,6 +2,7 @@ import { menuData } from "@/data/menuData";
 import { RESTAURANT_INFO } from "@/data/breakfastConfig";
 import { getLivePricesMap } from "@/lib/services/priceService";
 import DishDetailClient from "@/components/DishDetailClient";
+import { notFound } from "next/navigation";
 
 import tr from "@/i18n/menu/tr.json";
 import en from "@/i18n/menu/en.json";
@@ -51,6 +52,9 @@ function dishText(id, lang) {
   return { item, name, desc, categoryName };
 }
 
+// Unknown dish slugs are a real 404, never a soft-404 200.
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   const params = [];
   menuData.forEach((category) => {
@@ -67,7 +71,15 @@ export async function generateMetadata({ params }) {
   const { id, lang = "tr" } = await params;
 
   const found = dishText(id, lang);
-  if (!found) return { title: "Ürün Bulunamadı | Ulaş Balıkçılık" };
+  if (!found) {
+    const titles = {
+      tr: "Ürün Bulunamadı", en: "Dish Not Found", ar: "الطبق غير موجود",
+      ru: "Блюдо не найдено", fa: "غذا پیدا نشد", fr: "Plat introuvable",
+      de: "Gericht nicht gefunden", it: "Piatto non trovato",
+      es: "Plato no encontrado", zh: "未找到该菜品",
+    };
+    return { title: `${titles[lang] || titles.en} | Ulaş Balıkçılık`, robots: { index: false } };
+  }
   const { item: itemData, name: itemName, desc: itemDesc } = found;
   const suffix = DESC_SUFFIX[lang] || DESC_SUFFIX.tr;
   const description = itemDesc ? `${itemDesc} ${suffix}` : `${itemName}. ${suffix}`;
@@ -96,6 +108,8 @@ export async function generateMetadata({ params }) {
 
 export default async function DishPage({ params }) {
   const { id, lang = "tr" } = await params;
+  const initial = dishText(id, lang);
+  if (!initial) notFound();
 
   let livePrice = null;
   try {
@@ -110,7 +124,6 @@ export default async function DishPage({ params }) {
   // Server-rendered name, description and category: the client
   // dictionaries load asynchronously, so without these the first paint
   // (and the served HTML) showed the raw dish id as the H1.
-  const initial = dishText(id, lang);
   return (
     <DishDetailClient
       itemId={id}

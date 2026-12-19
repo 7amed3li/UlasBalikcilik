@@ -92,9 +92,22 @@ export default function Header({ lang = "tr", t = {} }) {
             style={{ fontFamily: "var(--font-caveat), cursive" }}
           >
             <div>
-              {lang === "ar" ? "خيرات البحر الأسود" : "Karadeniz'in Bereketi"}
+              {({
+                tr: "Karadeniz'in Bereketi", en: "Bounty of the Black Sea",
+                ar: "خيرات البحر الأسود", ru: "Дары Чёрного моря",
+                fa: "برکت دریای سیاه", fr: "Les trésors de la mer Noire",
+                de: "Schätze des Schwarzen Meeres", it: "Tesori del Mar Nero",
+                es: "Tesoros del mar Negro", zh: "黑海的馈赠",
+              })[lang] || "Bounty of the Black Sea"}
             </div>
-            <div>{lang === "ar" ? "على مائدتنا" : "Soframızda"}</div>
+            <div>
+              {({
+                tr: "Soframızda", en: "On Our Table", ar: "على مائدتنا",
+                ru: "На нашем столе", fa: "بر سفره ما", fr: "Sur notre table",
+                de: "Auf unserem Tisch", it: "Sulla nostra tavola",
+                es: "En nuestra mesa", zh: "摆上餐桌",
+              })[lang] || "On Our Table"}
+            </div>
           </div>
 
           {/* Black Sea Trawler Silhouette */}

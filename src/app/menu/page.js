@@ -81,19 +81,27 @@ function FeaturedDishesShowcase({ onExplore }) {
   const activeLang = lang || "tr";
   const [selectedDish, setSelectedDish] = useState(null);
 
-  const getSectionTitle = () => {
-    if (activeLang === "ar") return "صيد اليوم";
-    if (activeLang === "tr") return "GÜNÜN AVI";
-    if (activeLang === "fa") return "صید روز";
-    if (activeLang === "ru") return "УЛОВ ДНЯ";
-    return "CATCH OF THE DAY";
-  };
+  const getSectionTitle = () =>
+    ({
+      tr: "GÜNÜN AVI", en: "CATCH OF THE DAY", ar: "صيد اليوم",
+      ru: "УЛОВ ДНЯ", fa: "صید روز", fr: "PÊCHE DU JOUR",
+      de: "FANG DES TAGES", it: "PESCATO DEL GIORNO",
+      es: "PESCA DEL DÍA", zh: "今日渔获",
+    })[activeLang] || "CATCH OF THE DAY";
 
-  const getSubtitle = () => {
-    if (activeLang === "ar") return "أشهى أطباق البحر الأسود الطازجة";
-    if (activeLang === "tr") return "Karadeniz'den en taze lezzetler";
-    return "Freshest flavors from the Black Sea";
-  };
+  const getSubtitle = () =>
+    ({
+      tr: "Karadeniz'den en taze lezzetler",
+      en: "Freshest flavors from the Black Sea",
+      ar: "أشهى أطباق البحر الأسود الطازجة",
+      ru: "Свежайшие вкусы Чёрного моря",
+      fa: "تازه‌ترین طعم‌های دریای سیاه",
+      fr: "Les saveurs les plus fraîches de la mer Noire",
+      de: "Frische Aromen vom Schwarzen Meer",
+      it: "I sapori più freschi del Mar Nero",
+      es: "Los sabores más frescos del mar Negro",
+      zh: "来自黑海的最新鲜风味",
+    })[activeLang] || "Freshest flavors from the Black Sea";
 
   return (
     <section className="relative w-full overflow-hidden bg-[#F4F9FB] border-b border-[#D6EBF5]/70 pt-6 sm:pt-7 pb-3.5 shadow-2xs">

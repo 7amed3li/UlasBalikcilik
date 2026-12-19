@@ -38,24 +38,28 @@ export function FooterReserveButton({ label, isRTL }) {
   );
 }
 
-function isCihangirOpenIstanbul() {
+function isBranchOpenIstanbul(branch) {
   try {
     const now = new Date(new Date().toLocaleString("en-US", { timeZone: "Europe/Istanbul" }));
     const day = now.getDay();
     const mins = now.getHours() * 60 + now.getMinutes();
-    const openMins = day === 0 ? 13 * 60 : 11 * 60;
+    // Both branches close at midnight. Cihangir opens 11:00 (Sun 13:00),
+    // Maslak opens 09:00 every day.
+    const openMins = branch === "maslak" ? 9 * 60 : day === 0 ? 13 * 60 : 11 * 60;
     return mins >= openMins;
   } catch {
     return true;
   }
 }
 
-export function OpenNowBadge({ lang }) {
-  const [isOpenNow, setIsOpenNow] = useState(true);
+export function OpenNowBadge({ lang, branch = "cihangir" }) {
+  // Initial state is computed during SSR too, so crawlers and no-JS
+  // visitors never read "Open" before opening time.
+  const [isOpenNow, setIsOpenNow] = useState(() => isBranchOpenIstanbul(branch));
   useEffect(() => {
-    const id = requestAnimationFrame(() => setIsOpenNow(isCihangirOpenIstanbul()));
+    const id = requestAnimationFrame(() => setIsOpenNow(isBranchOpenIstanbul(branch)));
     return () => cancelAnimationFrame(id);
-  }, []);
+  }, [branch]);
   const OPEN_LABELS = {
     tr: ["Açık", "Kapalı"], en: ["Open", "Closed"], ar: ["مفتوح", "مغلق"],
     de: ["Geöffnet", "Geschlossen"], fr: ["Ouvert", "Fermé"], ru: ["Открыто", "Закрыто"],

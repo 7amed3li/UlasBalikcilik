@@ -54,9 +54,15 @@ export default function DishDetailClient({ itemId, livePrice, initialName, initi
   }, [itemId]);
 
   if (!itemData) {
+    const NOT_FOUND = {
+      tr: "Ürün Bulunamadı", en: "Dish Not Found", ar: "الطبق غير موجود",
+      ru: "Блюдо не найдено", fa: "غذا پیدا نشد", fr: "Plat introuvable",
+      de: "Gericht nicht gefunden", it: "Piatto non trovato",
+      es: "Plato no encontrado", zh: "未找到该菜品",
+    };
     return (
       <div className="min-h-[60vh] bg-[#E7F3F9] flex flex-col items-center justify-center p-8 text-center">
-        <h1 className="text-2xl font-black text-[#2E3B44] mb-3">Ürün Bulunamadı</h1>
+        <h1 className="text-2xl font-black text-[#2E3B44] mb-3">{NOT_FOUND[lang] || NOT_FOUND.en}</h1>
         <Link
           href={`${prefix}/menu`}
           className="px-5 py-2.5 rounded-xl bg-[#0C96DF] text-white font-bold text-xs uppercase tracking-wider"
@@ -258,16 +264,29 @@ export default function DishDetailClient({ itemId, livePrice, initialName, initi
               >
                 <Utensils size={18} className="text-[#0C96DF]" />
                 <span>
-                  {lang === "ar"
-                    ? `أصناف أخرى في قسم ${categoryName}`
-                    : `${categoryName} Kategorisindeki Diğer Lezzetler`}
+                  {({
+                    tr: `${categoryName} Kategorisindeki Diğer Lezzetler`,
+                    en: `More from ${categoryName}`,
+                    ar: `أصناف أخرى في قسم ${categoryName}`,
+                    ru: `Ещё из раздела ${categoryName}`,
+                    fa: `گزینه‌های دیگر در ${categoryName}`,
+                    fr: `Autres plats : ${categoryName}`,
+                    de: `Mehr aus ${categoryName}`,
+                    it: `Altri piatti: ${categoryName}`,
+                    es: `Más de ${categoryName}`,
+                    zh: `${categoryName}的其他菜品`,
+                  })[lang] || `More from ${categoryName}`}
                 </span>
               </h2>
               <Link
                 href={`${prefix}/menu#${categoryData?.id || ""}`}
                 className="text-xs font-extrabold text-[#0C96DF] hover:underline inline-flex items-center gap-1"
               >
-                <span>{lang === "ar" ? "عرض الكل" : "Tümünü Gör"}</span>
+                <span>{({
+                  tr: "Tümünü Gör", en: "View All", ar: "عرض الكل",
+                  ru: "Смотреть всё", fa: "مشاهده همه", fr: "Tout voir",
+                  de: "Alle ansehen", it: "Vedi tutto", es: "Ver todo", zh: "查看全部",
+                })[lang] || "View All"}</span>
                 <ArrowRight size={13} />
               </Link>
             </div>

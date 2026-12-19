@@ -26,8 +26,8 @@ const C = {
   amberDeep: "#B23E0E",
 };
 
-const PHONE_MASLAK = { display: "0212 813 57 57", href: "tel:+902128135757" };
-const PHONE_CIHANGIR = { display: "0212 434 25 02", href: "tel:+902124342502" };
+const PHONE_MASLAK = { display: "+90 212 813 57 57", href: "tel:+902128135757" };
+const PHONE_CIHANGIR = { display: "+90 212 434 25 02", href: "tel:+902124342502" };
 
 const SIGNATURE = [
   {
@@ -64,7 +64,7 @@ const MORE = [
 const MEZE = [
   { id: "ahtapot_salatasi", name: "Ahtapot Salatası", fallbackPrice: 600 },
   { id: "isli_midye", name: "İsli Midye", fallbackPrice: 600 },
-  { id: "lekarda", name: "Lekarda", fallbackPrice: 550 },
+  { id: "lekarda", name: "Lakerda", fallbackPrice: 550 },
   { id: "ciroz", name: "Çiroz", fallbackPrice: 550 },
   { id: "saksuka_ulas", name: "Şakşuka", fallbackPrice: 350 },
   { id: "haydari", name: "Haydari", fallbackPrice: 300 },

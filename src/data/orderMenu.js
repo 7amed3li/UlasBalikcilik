@@ -76,7 +76,7 @@ export const ORDER_ITEMS = [
   { id: "saksuka", categoryId: "mezeler", legacyId: "saksuka_ulas", name: { tr: "Şakşuka", en: "Şakşuka" }, price: 350, portion: "~200 g", image: "/images/ulas_photos/KL05-saksuka.webp" },
   { id: "acili-ezme", categoryId: "mezeler", legacyId: "acili_ezme", name: { tr: "Acılı Ezme", en: "Hot Spicy Tomato Dip (Acılı Ezme)" }, price: 300, portion: "~200 g", image: "/images/ulas_photos/KL02-acili-ezme.webp" },
   { id: "arnavut-cigeri", categoryId: "mezeler", legacyId: "arnavut_cigeri", name: { tr: "Arnavut Ciğeri", en: "Albanian-Style Fried Liver (Arnavut Ciğeri)" }, price: 350, portion: "~180 g", image: "/images/ulas_photos/KL51-arnavut-cigeri.webp" },
-  { id: "lekarda", categoryId: "mezeler", legacyId: "lekarda", name: { tr: "Lekarda", en: "Lakerda (Cured Bonito)" }, price: 550, portion: "~250 g", image: "/images/ulas_photos/lekarda.webp" },
+  { id: "lekarda", categoryId: "mezeler", legacyId: "lekarda", name: { tr: "Lakerda", en: "Lakerda (Cured Bonito)" }, price: 550, portion: "~250 g", image: "/images/ulas_photos/lekarda.webp" },
   { id: "ciroz", categoryId: "mezeler", legacyId: "ciroz", name: { tr: "Çiroz", en: "Dried Mackerel Salad (Çiroz)" }, price: 550, portion: "~200 g", image: "/images/ulas_photos/KL44-ciroz.webp" },
   { id: "hamsi-soslu", categoryId: "mezeler", legacyId: "hamsi_soslu", name: { tr: "Hamsi Soslu", en: "Marinated Anchovies in Sauce (Hamsi Soslu)" }, price: 400, portion: "~200 g", image: "/images/ulas_photos/KL43-hamsi-soslu.webp" },
   { id: "patates", categoryId: "mezeler", legacyId: "patates_ulas", name: { tr: "Patates", en: "French Fries (Patates)" }, price: 250, portion: "~200 g", image: "/images/ulas_photos/KL41-patates-kizartmasi.webp" },

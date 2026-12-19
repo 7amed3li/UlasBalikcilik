@@ -5,7 +5,21 @@
  * calligraphic "Aynı Denizden / Daha Güzel Yarınlara" text, flowing turquoise wave strokes,
  * subtle fish-scale watermark, and "Karadeniz Ruhu, Gerçek Lezzet" on the right.
  */
-export default function MobileStickyCTA() {
+const SLOGAN = {
+  tr: ["Aynı Denizden", "Daha Güzel Yarınlara", "Karadeniz Ruhu, Gerçek Lezzet"],
+  en: ["From the Same Sea", "To Brighter Tomorrows", "Black Sea Soul, True Flavor"],
+  ar: ["من البحر نفسه", "إلى غد أجمل", "روح البحر الأسود، نكهة حقيقية"],
+  ru: ["Из того же моря", "К светлому завтра", "Душа Чёрного моря, настоящий вкус"],
+  fa: ["از همان دریا", "به فردایی روشن‌تر", "روح دریای سیاه، طعم واقعی"],
+  fr: ["De la même mer", "Vers des lendemains plus beaux", "Âme de la mer Noire, saveur vraie"],
+  de: ["Aus demselben Meer", "In eine schönere Zukunft", "Seele des Schwarzen Meeres, echter Geschmack"],
+  it: ["Dallo stesso mare", "Verso domani più belli", "Anima del Mar Nero, sapore vero"],
+  es: ["Del mismo mar", "Hacia mañanas más bonitos", "Alma del mar Negro, sabor auténtico"],
+  zh: ["来自同一片海", "走向更美的明天", "黑海之魂，真实风味"],
+};
+
+export default function MobileStickyCTA({ lang = "tr" }) {
+  const slogan = SLOGAN[lang] || SLOGAN.en;
   return (
     <div className="fixed bottom-0 left-0 right-0 z-40 w-full pointer-events-none select-none md:hidden">
       <div className="max-w-5xl mx-auto w-full">
@@ -66,8 +80,8 @@ export default function MobileStickyCTA() {
                   textShadow: "0 1px 2px rgba(0,0,0,0.35)",
                 }}
               >
-                <div>Aynı Denizden</div>
-                <div className="ps-2.5 text-white">Daha Güzel Yarınlara</div>
+                <div>{slogan[0]}</div>
+                <div className="ps-2.5 text-white">{slogan[1]}</div>
               </div>
 
               {/* Crisp Calligraphic Turquoise Wave Ribbons */}
@@ -103,7 +117,7 @@ export default function MobileStickyCTA() {
               className="text-[10.5px] sm:text-xs font-medium text-[#E7F3F9]/95 tracking-wide text-end shrink-0"
               style={{ fontFamily: "var(--font-inter)" }}
             >
-              Karadeniz Ruhu, Gerçek Lezzet
+              {slogan[2]}
             </div>
           </div>
         </div>

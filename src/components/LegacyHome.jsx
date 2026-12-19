@@ -634,7 +634,7 @@ export default function Home() {
                     <AlertCircle size={14} className="text-[#0C96DF] shrink-0 mt-0.5" />
                     <div>
                       <strong className="text-[#2E3B44] block">Telefon Teyit Bekliyor:</strong>
-                      <span>Google: 0212 434 25 02 • Instagram: 0212 434 23 02</span>
+                      <span>Google: +90 212 434 25 02 • Instagram: 0212 434 23 02</span>
                     </div>
                   </div>
                 )}

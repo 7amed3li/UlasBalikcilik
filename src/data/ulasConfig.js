@@ -3,13 +3,13 @@
  * Single source of truth for branch addresses, maps, social links, and phone numbers.
  *
  * NOTE ON CIHANGIR PHONE NUMBER:
- * The site is standardized on the Google Maps number 0212 434 25 02
+ * The site is standardized on the Google Maps number +90 212 434 25 02
  * (confirmed 2026-12-07). The old Instagram-bio number is retired and
  * is no longer used anywhere on the site.
  */
 
 export const CIHANGIR_CONFIRMED_PHONE = "+902124342502";
-export const CIHANGIR_CONFIRMED_PHONE_DISPLAY = "0212 434 25 02";
+export const CIHANGIR_CONFIRMED_PHONE_DISPLAY = "+90 212 434 25 02";
 
 export const ULAS_CONFIG = {
   brandName: "Ulaş Balıkçılık",
@@ -123,8 +123,8 @@ export const ULAS_CONFIG = {
         "https://maps.google.com/maps?q=Ula%C5%9F%20Bal%C4%B1k%C3%A7%C4%B1l%C4%B1k%20Maslak%201453%2C%20A%C4%9Fao%C4%9Flu%20Maslak%201453%2C%20Sar%C4%B1yer%2F%C4%B0stanbul&z=16&output=embed",
       rating: "4.9",
       reviewsCount: "363",
-      confirmedPhone: "0212 813 57 57",
-      confirmedPhoneDisplay: "0212 813 57 57",
+      confirmedPhone: "+90 212 813 57 57",
+      confirmedPhoneDisplay: "+90 212 813 57 57",
       phoneHref: "tel:+902128135757",
       // Hours as published on the branch's Google listing (read 2026-12-06):
       // open daily 09:00, closes 00:00 (matches the business-wide midnight

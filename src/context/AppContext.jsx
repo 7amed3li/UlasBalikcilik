@@ -262,9 +262,13 @@ export function AppProvider({ children, initialLang = "tr", initialDicts = null 
   const convertPrice = (priceInTRY) => {
     if (priceInTRY == null) return null;
     if (currency === "TRY") {
-      return Number.isInteger(Number(priceInTRY))
-        ? String(priceInTRY)
-        : Number(priceInTRY).toFixed(2);
+      const locale =
+        { tr: "tr-TR", en: "en-US", ar: "ar-EG", ru: "ru-RU", fa: "fa-IR",
+          fr: "fr-FR", de: "de-DE", it: "it-IT", es: "es-ES", zh: "zh-CN" }[lang] || "tr-TR";
+      return new Intl.NumberFormat(locale, {
+        minimumFractionDigits: Number.isInteger(Number(priceInTRY)) ? 0 : 2,
+        maximumFractionDigits: 2,
+      }).format(Number(priceInTRY));
     }
     const rateData = exchangeRates[currency] || HARDCODED_FALLBACK[currency];
     const { rate } = rateData;

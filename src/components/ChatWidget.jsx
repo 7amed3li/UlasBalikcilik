@@ -49,63 +49,63 @@ const chatI18n = {
     greeting: "مرحباً بكم في مطعم Ulaş Balıkçılık! هل تبحث عن أسماك مشوية أو مقلية أو مقبلات بحرية خاصة؟",
     placeholder: "اكتب استفسارك هنا...",
     send: "إرسال",
-    contact: "اتصل بفرع مسلك: 0212 813 57 57",
+    contact: "اتصل بفرع مسلك: +90 212 813 57 57",
     loading: "جاري الرد..."
   },
   fa: {
     greeting: "سلام! به رستوران Ulaş Balıkçılık خوش آمدید. به دنبال ماهی کبابی، سرخ‌شده یا پیش‌غذاهای دریایی هستید؟",
     placeholder: "پیام خود را بنویسید...",
     send: "ارسال",
-    contact: "تماس با شعبه مسلک: 0212 813 57 57",
+    contact: "تماس با شعبه مسلک: +90 212 813 57 57",
     loading: "در حال پاسخگویی..."
   },
   ru: {
     greeting: "Здравствуйте! Добро пожаловать в Ulaş Balıkçılık. Ищете свежую черноморскую рыбу на гриле или закуски мезе?",
     placeholder: "Напишите ваш вопрос...",
     send: "Отправить",
-    contact: "Позвонить в филиал Маслак: 0212 813 57 57",
+    contact: "Позвонить в филиал Маслак: +90 212 813 57 57",
     loading: "Печатает..."
   },
   fr: {
     greeting: "Bonjour ! Bienvenue chez Ulaş Balıkçılık. Cherchez-vous du poisson frais grillé ou des mezzés de la mer ?",
     placeholder: "Écrivez votre message...",
     send: "Envoyer",
-    contact: "Appeler Maslak 1453 : 0212 813 57 57",
+    contact: "Appeler Maslak 1453 : +90 212 813 57 57",
     loading: "En train d'écrire..."
   },
   de: {
     greeting: "Hallo! Willkommen bei Ulaş Balıkçılık. Suchen Sie frischen Fisch vom Grill oder Meeresfrüchte-Mezze?",
     placeholder: "Nachricht eingeben...",
     send: "Senden",
-    contact: "Maslak 1453 anrufen: 0212 813 57 57",
+    contact: "Maslak 1453 anrufen: +90 212 813 57 57",
     loading: "Schreibt..."
   },
   it: {
     greeting: "Ciao! Benvenuto da Ulaş Balıkçılık. Cerchi pesce fresco alla griglia o antipasti di mare?",
     placeholder: "Scrivi un messaggio...",
     send: "Invia",
-    contact: "Chiama Maslak 1453: 0212 813 57 57",
+    contact: "Chiama Maslak 1453: +90 212 813 57 57",
     loading: "Sta scrivendo..."
   },
   es: {
     greeting: "¡Hola! Bienvenido a Ulaş Balıkçılık. ¿Buscas pescado fresco a la parrilla o entrantes marinos?",
     placeholder: "Escribe un mensaje...",
     send: "Enviar",
-    contact: "Llamar a Maslak 1453: 0212 813 57 57",
+    contact: "Llamar a Maslak 1453: +90 212 813 57 57",
     loading: "Escribiendo..."
   },
   zh: {
     greeting: "您好！欢迎光临 Ulaş Balıkçılık 鱼餐厅。您想品尝新鲜黑海烤鱼还是海鲜前菜？",
     placeholder: "请输入您的消息...",
     send: "发送",
-    contact: "致电 Maslak 分店：0212 813 57 57",
+    contact: "致电 Maslak 分店：+90 212 813 57 57",
     loading: "正在输入..."
   },
   en: {
     greeting: "Hi there! Welcome to Ulaş Balıkçılık. Looking for daily fresh grilled fish, crispy pans, or seafood mezze?",
     placeholder: "Type a message...",
     send: "Send",
-    contact: "Call Maslak 1453: 0212 813 57 57",
+    contact: "Call Maslak 1453: +90 212 813 57 57",
     loading: "Typing..."
   }
 };

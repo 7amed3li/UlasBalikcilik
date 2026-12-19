@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { DISH_IDS } from "./data/dishIds";
 
 const locales = ['tr', 'en', 'ar', 'ru', 'fa', 'fr', 'de', 'it', 'es', 'zh'];
 const defaultLocale = 'tr'; // unprefixed routes are the Turkish site
@@ -108,16 +109,30 @@ export function proxy(request) {
     "about-us", "iletisim", "contact-us", "bize-ulasin", "wp-admin",
     "wp-content", "fonts", "images", "opt", "videos", "sitemap.xml",
     "robots.txt", "llms.txt", "manifest.webmanifest", "favicon.ico",
+    "0241fada8c5793d9e1af17225cb10351.txt", "apple-icon.png",
+    "icon-192.png", "icon-512.png", "icon.svg", "file.svg",
+    "globe.svg", "next.svg", "vercel.svg", "window.svg",
+    "logo.webp", "ulas-logo.webp", "ulas-logo-transparent.webp",
+    "ulas-fish-icon.webp", "ulas-fish-icon-transparent.webp",
   ]);
   const firstSegment = pathname.split("/")[1] || "";
-  if (
-    firstSegment &&
-    !KNOWN_ROOTS.has(firstSegment) &&
-    !firstSegment.includes(".")
-  ) {
+  const rewriteNotFound = (locale) => {
     const notFoundUrl = url.clone();
-    notFoundUrl.pathname = "/en/__notfound";
-    return NextResponse.rewrite(notFoundUrl);
+    notFoundUrl.pathname = `/${locale}/__notfound`;
+    const headers = new Headers(request.headers);
+    headers.set("x-locale", locale);
+    headers.set("x-pathname", pathname);
+    return NextResponse.rewrite(notFoundUrl, { request: { headers } });
+  };
+  if (firstSegment && !KNOWN_ROOTS.has(firstSegment)) {
+    return rewriteNotFound("en");
+  }
+
+  // 3c. Unknown dish slug: real localized 404, not a soft-404 200
+  // streamed behind the root loading boundary.
+  const dishMatch = pathname.match(/^(?:\/(tr|en|ar|ru|fa|fr|de|it|es|zh))?\/dish\/([^/]+)\/?$/);
+  if (dishMatch && !DISH_IDS.has(decodeURIComponent(dishMatch[2]))) {
+    return rewriteNotFound(dishMatch[1] || "tr");
   }
 
   // 4. Inject locale for dynamic routing

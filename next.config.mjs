@@ -43,11 +43,13 @@ const nextConfig = {
       { source: "/prices", destination: "/menu", permanent: true },
       { source: "/:lang(en|ar|ru|fa|fr|de|it|es|zh)/order", destination: "/:lang/siparis", permanent: true },
       { source: "/:lang(en|ar|ru|fa|fr|de|it|es|zh)/reservation", destination: "/:lang/contact", permanent: true },
+      { source: "/tr/order", destination: "/tr/siparis", permanent: true },
+      { source: "/tr/reservation", destination: "/tr/contact", permanent: true },
       { source: "/tr/iletisim", destination: "/contact", permanent: true },
       { source: "/tr/subeler", destination: "/branches", permanent: true },
       { source: "/tr/hakkimizda", destination: "/about", permanent: true },
-      { source: "/cihangir", destination: "/branches", permanent: true },
-      { source: "/maslak", destination: "/branches", permanent: true },
+      { source: "/cihangir", destination: "/tr/guide/cihangir-fish-restaurant", permanent: true },
+      { source: "/maslak", destination: "/tr/guide/maslak-fish-restaurant", permanent: true },
       // Domain Canonicalization: non-www to www
       {
         source: '/:path*',

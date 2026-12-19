@@ -1,6 +1,6 @@
 export const metadata = {
   title: "İletişim ve Rezervasyon | Ulaş Balıkçılık Cihangir ve Maslak 1453",
-  description: "Rezervasyon ve WhatsApp siparişi için Cihangir şubesi 0212 434 25 02, Maslak 1453 şubesi 0212 813 57 57. Adresler: Liva Sokak No: 15/A Beyoğlu ve Ağaoğlu Maslak 1453 Sarıyer. İki şube de 00.00'a kadar açık.",
+  description: "Rezervasyon ve WhatsApp siparişi için Cihangir şubesi +90 212 434 25 02, Maslak 1453 şubesi +90 212 813 57 57. Adresler: Liva Sokak No: 15/A Beyoğlu ve Ağaoğlu Maslak 1453 Sarıyer. İki şube de 00.00'a kadar açık.",
   alternates: {
     canonical: "https://www.ulasbalikcilik.com/contact",
     languages: {

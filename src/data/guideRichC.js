@@ -1,6 +1,6 @@
 // Rich extra guide content, locales it/es/zh, authored natively per language.
 // Facts: Cihangir Liva Sk. 15/A Beyoğlu, 4.8, Mon-Sat 11:00-00:00, Sun 13:00-00:00,
-// 0212 434 25 02; Maslak 1453 Sarıyer, 4.9, daily 09:00-00:00, 0212 813 57 57;
+// +90 212 434 25 02; Maslak 1453 Sarıyer, 4.9, daily 09:00-00:00, +90 212 813 57 57;
 // alcohol-free family restaurant, 136-item menu, WhatsApp order and reservation.
 // No prices are written here; the live menu page is the price source.
 
@@ -14,7 +14,7 @@ export const GUIDE_RICH_C = {
       ],
       faq: [
         ["Quale pesce conviene ordinare la prima volta?", "Se è la prima visita, levrek o çipura alla griglia sono la scelta più semplice da apprezzare: polpa bianca, poche spine fastidiose e cottura sulla brace. Chi ama i sapori decisi può provare le hamsi in padella quando sono di stagione."],
-        ["Meglio prenotare o presentarsi direttamente?", "Nei fine settimana la prenotazione su WhatsApp è consigliata, soprattutto la sera. A Cihangir si prenota allo 0212 434 25 02, a Maslak 1453 allo 0212 813 57 57, indicando giorno, ora e numero di persone."],
+        ["Meglio prenotare o presentarsi direttamente?", "Nei fine settimana la prenotazione su WhatsApp è consigliata, soprattutto la sera. A Cihangir si prenota allo +90 212 434 25 02, a Maslak 1453 allo +90 212 813 57 57, indicando giorno, ora e numero di persone."],
       ],
     },
     es: {
@@ -45,33 +45,33 @@ export const GUIDE_RICH_C = {
       sections: [
         ["Cihangir, il quartiere tranquillo sopra Taksim", "Cihangir è una delle zone più amate di Beyoğlu: strade in salita, caffè con tavolini fuori, gatti ovunque e un'atmosfera da quartiere vero, a pochi minuti dal rumore di Taksim. Chi soggiorna o passeggia da queste parti cerca spesso un posto dove mangiare pesce senza la confusione delle vie più turistiche. La nostra filiale in Liva Sokak 15/A, valutata 4.8, sta proprio in questo tessuto: si arriva a piedi, si cena con calma e si rientra passeggiando tra le stradine illuminate."],
         ["Come arrivare senza stress", "Il riferimento più semplice è piazza Taksim: da lì si scende a piedi verso Cihangir seguendo le strade del quartiere, una passeggiata breve e piacevole soprattutto verso sera. Chi preferisce non camminare può prendere un taxi e farsi lasciare in Liva Sokak 15/A, Beyoğlu, evitando di cercare parcheggio nelle vie strette. Per orientarsi prima di partire conviene salvare l'indirizzo sul telefono e, se si è in gruppo, scrivere su WhatsApp per tenere il tavolo pronto all'arrivo."],
-        ["Per chi è perfetta e quando venire", "Questa filiale piace a coppie che vogliono una cena tranquilla, a famiglie che cercano un ambiente senza alcol e a chi visita Beyoğlu e desidera pesce cucinato come a casa. Dal lunedì al sabato apriamo alle 11:00, la domenica alle 13:00, e restiamo aperti fino a mezzanotte. Il pranzo feriale è il momento più rilassato, mentre il venerdì e il sabato sera la sala si riempie: in quei giorni una prenotazione allo 0212 434 25 02 evita attese inutili."],
+        ["Per chi è perfetta e quando venire", "Questa filiale piace a coppie che vogliono una cena tranquilla, a famiglie che cercano un ambiente senza alcol e a chi visita Beyoğlu e desidera pesce cucinato come a casa. Dal lunedì al sabato apriamo alle 11:00, la domenica alle 13:00, e restiamo aperti fino a mezzanotte. Il pranzo feriale è il momento più rilassato, mentre il venerdì e il sabato sera la sala si riempie: in quei giorni una prenotazione allo +90 212 434 25 02 evita attese inutili."],
       ],
       faq: [
         ["La filiale di Cihangir è adatta ai bambini?", "Sì, è un ristorante familiare senza alcol, quindi l'ambiente resta tranquillo anche con bambini piccoli. Per le famiglie numerose consigliamo di prenotare su WhatsApp indicando quanti siete, così prepariamo un tavolo comodo."],
-        ["Posso ordinare da asporto a Cihangir?", "Certo, gli ordini si fanno su WhatsApp o al telefono 0212 434 25 02. Scrivi cosa desideri e a che ora passi a ritirare, oppure chiedi la consegna indicando l'indirizzo completo."],
+        ["Posso ordinare da asporto a Cihangir?", "Certo, gli ordini si fanno su WhatsApp o al telefono +90 212 434 25 02. Scrivi cosa desideri e a che ora passi a ritirare, oppure chiedi la consegna indicando l'indirizzo completo."],
       ],
     },
     es: {
       sections: [
         ["Cihangir, el barrio tranquilo junto a Taksim", "Cihangir es de esos rincones de Beyoğlu donde todavía se siente la vida de barrio: cuestas, cafés con mesas en la calle, gatos en cada esquina y mucha menos prisa que en la plaza Taksim, que queda a un paseo. Para quien se aloja por la zona, cenar pescado aquí evita el bullicio de las calles más turísticas. Nuestra sucursal de Liva Sokak 15/A, con valoración de 4.8, encaja en ese ambiente: se llega andando y se vuelve paseando entre calles iluminadas."],
         ["Llegar sin complicarse la vida", "La referencia más fácil es la plaza Taksim. Desde allí se baja caminando hacia Cihangir por las calles del barrio, un trayecto corto que al atardecer resulta muy agradable. Si prefieres no andar, un taxi te deja en la puerta, en Liva Sokak 15/A, Beyoğlu, y te ahorras buscar aparcamiento en calles estrechas. Antes de salir guarda la dirección en el móvil y, si venís varios, escribe por WhatsApp para que la mesa esté lista al llegar."],
-        ["Para quién encaja y a qué hora venir", "Esta sucursal gusta a parejas que buscan una cena tranquila, a familias que prefieren un ambiente sin alcohol y a visitantes de Beyoğlu con ganas de pescado casero. Abrimos de lunes a sábado a las 11:00 y el domingo a las 13:00, hasta medianoche. El almuerzo entre semana es lo más relajado; el viernes y el sábado por la noche se llena, así que reservar en el 0212 434 25 02 ahorra esperas."],
+        ["Para quién encaja y a qué hora venir", "Esta sucursal gusta a parejas que buscan una cena tranquila, a familias que prefieren un ambiente sin alcohol y a visitantes de Beyoğlu con ganas de pescado casero. Abrimos de lunes a sábado a las 11:00 y el domingo a las 13:00, hasta medianoche. El almuerzo entre semana es lo más relajado; el viernes y el sábado por la noche se llena, así que reservar en el +90 212 434 25 02 ahorra esperas."],
       ],
       faq: [
         ["¿Cihangir es buena opción con niños?", "Sí, es un restaurante familiar sin alcohol y el ambiente se mantiene tranquilo incluso con niños pequeños. Si sois muchos, reserva por WhatsApp indicando el número de personas y preparamos una mesa amplia."],
-        ["¿Puedo pedir para llevar desde Cihangir?", "Claro, pide por WhatsApp o llamando al 0212 434 25 02. Indica qué quieres y a qué hora recoges, o deja tu dirección completa si prefieres entrega a domicilio."],
+        ["¿Puedo pedir para llevar desde Cihangir?", "Claro, pide por WhatsApp o llamando al +90 212 434 25 02. Indica qué quieres y a qué hora recoges, o deja tu dirección completa si prefieres entrega a domicilio."],
       ],
     },
     zh: {
       sections: [
         ["Cihangir是Taksim旁的安静街区", "Cihangir位于Beyoğlu，街道起伏，路边咖啡馆多，猫随处可见，离热闹的Taksim广场步行不远，却安静许多。住在附近或逛累的人，常想找一家不吵的鱼餐厅。我们在Liva Sokak 15/A的分店评分4.8，适合慢慢吃一顿，再散步回去。"],
         ["怎样到达最省事", "最容易记的参照点是Taksim广场，从那里步行下坡进入Cihangir，路程不长，傍晚很舒服。不想走路可坐出租车到Beyoğlu的Liva Sokak 15/A，省去在窄街找车位。出门前存好地址，人多先用WhatsApp订桌，到店就能坐下。"],
-        ["适合谁，什么时候来最好", "这家店适合想安静吃饭的情侣、带孩子的家庭，以及逛Beyoğlu想吃家常鱼菜的游客。周一至周六11:00开门，周日13:00开门，营业到午夜。工作日午餐最清静，周五周六晚上较满，建议打0212 434 25 02提前订位。"],
+        ["适合谁，什么时候来最好", "这家店适合想安静吃饭的情侣、带孩子的家庭，以及逛Beyoğlu想吃家常鱼菜的游客。周一至周六11:00开门，周日13:00开门，营业到午夜。工作日午餐最清静，周五周六晚上较满，建议打+90 212 434 25 02提前订位。"],
       ],
       faq: [
         ["Cihangir分店适合带孩子吗？", "适合，这里是无酒精家庭餐厅，环境安静。人数多时请用WhatsApp说明人数，我们会准备宽敞的桌子。"],
-        ["Cihangir可以打包带走吗？", "可以，用WhatsApp或打0212 434 25 02下单，说明菜品和取餐时间；需要送餐请留下完整地址。"],
+        ["Cihangir可以打包带走吗？", "可以，用WhatsApp或打+90 212 434 25 02下单，说明菜品和取餐时间；需要送餐请留下完整地址。"],
       ],
     },
   },
@@ -80,33 +80,33 @@ export const GUIDE_RICH_C = {
       sections: [
         ["Maslak, dove Istanbul lavora e pranza", "Maslak è uno dei cuori degli affari di Istanbul, tra uffici, torri residenziali e il complesso Maslak 1453 a Sarıyer. In un quartiere così il pranzo deve essere buono ma anche puntuale: chi ha un'ora di pausa non può permettersi attese lunghe né piatti pesanti che rovinano il pomeriggio. La nostra filiale, valutata 4.9 e aperta ogni giorno dalle 09:00 a mezzanotte, risponde proprio a questo ritmo, con pesce alla griglia leggero, zuppe calde e un servizio abituato ai tempi dell'ufficio."],
         ["Colazione dalle 09:00 e tavoli per i colleghi", "A Maslak la giornata comincia presto e noi apriamo alle 09:00 tutti i giorni, colazione compresa: un vantaggio raro per chi vuole iniziare con qualcosa di caldo prima delle riunioni o nel fine settimana con la famiglia. A pranzo i gruppi di colleghi trovano tavoli capienti e un menu di 136 voci che accontenta gusti diversi, dal levrek alla griglia alle hamsi in padella. Scrivere su WhatsApp prima di uscire dall'ufficio aiuta a trovare tutto pronto e a rispettare l'orario di rientro."],
-        ["Giorni feriali pieni, fine settimana più lenti", "Dal lunedì al venerdì Maslak vive di pranzi di lavoro e cene dopo l'ufficio, con il picco nelle ore centrali. Il sabato e la domenica il quartiere cambia faccia: meno traffico da ufficio, più famiglie e residenti di Maslak 1453 che si godono una cena senza fretta fino a mezzanotte. In entrambi i casi l'ambiente resta senza alcol e adatto a tutti. Per gruppi numerosi conviene prenotare allo 0212 813 57 57, indicando ora e numero di ospiti."],
+        ["Giorni feriali pieni, fine settimana più lenti", "Dal lunedì al venerdì Maslak vive di pranzi di lavoro e cene dopo l'ufficio, con il picco nelle ore centrali. Il sabato e la domenica il quartiere cambia faccia: meno traffico da ufficio, più famiglie e residenti di Maslak 1453 che si godono una cena senza fretta fino a mezzanotte. In entrambi i casi l'ambiente resta senza alcol e adatto a tutti. Per gruppi numerosi conviene prenotare allo +90 212 813 57 57, indicando ora e numero di ospiti."],
       ],
       faq: [
         ["A Maslak si può fare colazione?", "Sì, la filiale di Maslak 1453 apre ogni giorno alle 09:00 e serve anche la colazione, oltre a pranzo e cena fino a mezzanotte. È comoda sia prima del lavoro sia nel fine settimana con la famiglia."],
-        ["Accettate gruppi di colleghi a pranzo?", "Volentieri. Scrivici su WhatsApp o chiama lo 0212 813 57 57 indicando quanti siete e a che ora arrivate: prepariamo il tavolo e, se vuoi, raccogliamo le ordinazioni in anticipo per farvi rientrare in tempo."],
+        ["Accettate gruppi di colleghi a pranzo?", "Volentieri. Scrivici su WhatsApp o chiama lo +90 212 813 57 57 indicando quanti siete e a che ora arrivate: prepariamo il tavolo e, se vuoi, raccogliamo le ordinazioni in anticipo per farvi rientrare in tempo."],
       ],
     },
     es: {
       sections: [
         ["Maslak, el distrito donde Estambul trabaja", "Maslak es uno de los centros de negocios de Estambul, entre oficinas, torres residenciales y el complejo Maslak 1453, en Sarıyer. Aquí el almuerzo tiene que ser bueno y puntual: quien dispone de una hora no puede perderla esperando ni volver pesado a la oficina. Nuestra sucursal, valorada con 4.9 y abierta cada día de 09:00 a medianoche, sigue ese ritmo con pescado a la parrilla ligero, sopas calientes y un servicio acostumbrado a los horarios de oficina."],
         ["Desayuno desde las 09:00 y mesas para compañeros", "En Maslak el día empieza temprano y nosotros abrimos a las 09:00 todos los días, desayuno incluido, algo poco común que viene bien antes de las reuniones o el fin de semana en familia. Al mediodía los grupos de compañeros encuentran mesas amplias y una carta de 136 platos que contenta a todos, del levrek a la brasa al hamsi en sartén. Escribir por WhatsApp antes de salir de la oficina ayuda a que todo esté listo y a volver a tiempo."],
-        ["Entre semana ajetreo, fin de semana con calma", "De lunes a viernes Maslak se mueve a ritmo de almuerzos de trabajo y cenas al salir, con el pico a mediodía. El sábado y el domingo el barrio cambia: menos oficinas y más familias y vecinos de Maslak 1453 cenando sin prisa hasta medianoche. En ambos casos el ambiente es sin alcohol y apto para todos. Para grupos grandes reserva en el 0212 813 57 57 indicando hora y número de comensales."],
+        ["Entre semana ajetreo, fin de semana con calma", "De lunes a viernes Maslak se mueve a ritmo de almuerzos de trabajo y cenas al salir, con el pico a mediodía. El sábado y el domingo el barrio cambia: menos oficinas y más familias y vecinos de Maslak 1453 cenando sin prisa hasta medianoche. En ambos casos el ambiente es sin alcohol y apto para todos. Para grupos grandes reserva en el +90 212 813 57 57 indicando hora y número de comensales."],
       ],
       faq: [
         ["¿En Maslak se puede desayunar?", "Sí, la sucursal de Maslak 1453 abre cada día a las 09:00 y sirve desayuno, además de almuerzo y cena hasta medianoche. Viene bien antes del trabajo y también el fin de semana en familia."],
-        ["¿Aceptáis grupos de oficina al mediodía?", "Por supuesto. Escribe por WhatsApp o llama al 0212 813 57 57 con el número de personas y la hora: preparamos la mesa y, si queréis, tomamos los pedidos antes para que volváis puntuales."],
+        ["¿Aceptáis grupos de oficina al mediodía?", "Por supuesto. Escribe por WhatsApp o llama al +90 212 813 57 57 con el número de personas y la hora: preparamos la mesa y, si queréis, tomamos los pedidos antes para que volváis puntuales."],
       ],
     },
     zh: {
       sections: [
         ["Maslak是伊斯坦布尔的商务区", "Maslak有许多写字楼和住宅塔楼，我们位于Sarıyer的Maslak 1453。这里午餐要好吃也准时，一小时休息不能久等，也不能吃太撑。本店评分4.9，每天09:00营业到午夜，炭烤鱼清淡，热汤暖胃，服务熟悉上班族节奏。"],
         ["09:00早餐和同事聚餐", "Maslak一天开始得早，我们每天09:00开门供应早餐，开会前或周末带家人来都方便。午间同事聚餐有宽敞桌位，136道菜选择很多，从炭烤levrek到煎hamsi都有。出办公室前用WhatsApp留言，到店就能上菜，不耽误返回。"],
-        ["工作日忙碌，周末放慢", "周一至周五以工作午餐和下班晚餐为主，中午最忙。周六周日商务人流减少，更多是Maslak 1453居民和家庭慢慢吃到午夜。无论哪天都是无酒精环境，适合所有人。人数多请打0212 813 57 57订位，说明时间和人数。"],
+        ["工作日忙碌，周末放慢", "周一至周五以工作午餐和下班晚餐为主，中午最忙。周六周日商务人流减少，更多是Maslak 1453居民和家庭慢慢吃到午夜。无论哪天都是无酒精环境，适合所有人。人数多请打+90 212 813 57 57订位，说明时间和人数。"],
       ],
       faq: [
         ["Maslak可以吃早餐吗？", "可以，Maslak 1453分店每天09:00开门供应早餐，午餐晚餐营业到午夜，上班前和周末家庭聚餐都方便。"],
-        ["中午接受同事团体吗？", "接受。请用WhatsApp或打0212 813 57 57说明人数和到达时间，我们提前备桌，也可先点菜保证准时返回。"],
+        ["中午接受同事团体吗？", "接受。请用WhatsApp或打+90 212 813 57 57说明人数和到达时间，我们提前备桌，也可先点菜保证准时返回。"],
       ],
     },
   },
@@ -119,7 +119,7 @@ export const GUIDE_RICH_C = {
       ],
       faq: [
         ["Quali piatti consigliate per i bambini piccoli?", "Levrek e çipura alla griglia hanno polpa morbida e poche spine, la zuppa di pesce è delicata e i calamari dorati piacciono quasi a tutti. Dite al personale l'età del bambino e vi aiutiamo a comporre la porzione giusta."],
-        ["Possiamo festeggiare un compleanno in famiglia?", "Sì, entrambe le filiali accolgono gruppi numerosi in ambiente senza alcol fino a mezzanotte. Prenotate su WhatsApp con anticipo indicando ospiti e orario: Cihangir risponde allo 0212 434 25 02, Maslak allo 0212 813 57 57."],
+        ["Possiamo festeggiare un compleanno in famiglia?", "Sì, entrambe le filiali accolgono gruppi numerosi in ambiente senza alcol fino a mezzanotte. Prenotate su WhatsApp con anticipo indicando ospiti e orario: Cihangir risponde allo +90 212 434 25 02, Maslak allo +90 212 813 57 57."],
       ],
     },
     es: {
@@ -130,7 +130,7 @@ export const GUIDE_RICH_C = {
       ],
       faq: [
         ["¿Qué platos van bien para niños pequeños?", "Levrek y çipura a la parrilla tienen carne suave y pocas espinas, la sopa de pescado es delicada y los calamares dorados gustan a casi todos. Cuéntanos la edad del niño y te ayudamos a montar la ración adecuada."],
-        ["¿Podemos celebrar un cumpleaños familiar?", "Sí, ambas sucursales reciben grupos grandes en ambiente sin alcohol hasta medianoche. Reserva por WhatsApp con antelación indicando invitados y hora: Cihangir en el 0212 434 25 02 y Maslak en el 0212 813 57 57."],
+        ["¿Podemos celebrar un cumpleaños familiar?", "Sí, ambas sucursales reciben grupos grandes en ambiente sin alcohol hasta medianoche. Reserva por WhatsApp con antelación indicando invitados y hora: Cihangir en el +90 212 434 25 02 y Maslak en el +90 212 813 57 57."],
       ],
     },
     zh: {
@@ -141,7 +141,7 @@ export const GUIDE_RICH_C = {
       ],
       faq: [
         ["小孩子适合点什么？", "炭烤levrek和çipura肉质柔软刺少，鱼汤清淡，金黄鱿鱼也受欢迎。告诉我们孩子年龄，我们帮您搭配合适分量。"],
-        ["可以办家庭生日聚餐吗？", "可以，两家店无酒精环境可接待大桌到午夜。请提前WhatsApp订位说明人数时间，Cihangir电话0212 434 25 02，Maslak电话0212 813 57 57。"],
+        ["可以办家庭生日聚餐吗？", "可以，两家店无酒精环境可接待大桌到午夜。请提前WhatsApp订位说明人数时间，Cihangir电话+90 212 434 25 02，Maslak电话+90 212 813 57 57。"],
       ],
     },
   },
@@ -218,34 +218,34 @@ export const GUIDE_RICH_C = {
   "fish-restaurant-reservation": {
     it: {
       sections: [
-        ["Prenotare su WhatsApp in quattro righe", "La prenotazione su WhatsApp funziona meglio se il messaggio contiene già tutto: filiale scelta, Cihangir o Maslak 1453, giorno e ora di arrivo, numero di persone e un nome per il tavolo. Se ci sono bambini, una carrozzina o un ospite che arriva in ritardo, scrivilo subito, così prepariamo il posto giusto. Cihangir risponde allo 0212 434 25 02 e apre dal lunedì al sabato alle 11:00, la domenica alle 13:00. Maslak risponde allo 0212 813 57 57 ed è aperta ogni giorno dalle 09:00 a mezzanotte."],
+        ["Prenotare su WhatsApp in quattro righe", "La prenotazione su WhatsApp funziona meglio se il messaggio contiene già tutto: filiale scelta, Cihangir o Maslak 1453, giorno e ora di arrivo, numero di persone e un nome per il tavolo. Se ci sono bambini, una carrozzina o un ospite che arriva in ritardo, scrivilo subito, così prepariamo il posto giusto. Cihangir risponde allo +90 212 434 25 02 e apre dal lunedì al sabato alle 11:00, la domenica alle 13:00. Maslak risponde allo +90 212 813 57 57 ed è aperta ogni giorno dalle 09:00 a mezzanotte."],
         ["Gruppi, famiglie e sere di punta", "Per i gruppi numerosi la prenotazione anticipata fa la differenza: tavolate di colleghi a Maslak a pranzo, famiglie allargate e compleanni nel fine settimana chiedono tavoli uniti e personale avvisato. Le sere più richieste sono il venerdì e il sabato, quando entrambe le filiali si riempiono verso l'ora di cena e restano aperte fino a mezzanotte. Scrivere uno o due giorni prima su WhatsApp, indicando quanti siete e se qualcuno ha esigenze particolari, evita attese in piedi e discussioni all'ingresso."],
         ["Consegna a casa o ritiro al banco", "Chi non viene al ristorante ha due strade. Per la consegna, scrivi su WhatsApp l'ordine completo e l'indirizzo esatto, con nome sul citofono e un numero raggiungibile: il pesce alla griglia e le padelle viaggiano meglio se ordinati poco prima di mangiare. Per il ritiro, ordina in anticipo indicando l'ora in cui passi in filiale, così trovi tutto caldo e pronto senza aspettare. In entrambi i casi controlla prima il menu aggiornato sul sito, perché disponibilità e prezzi seguono la stagione."],
       ],
       faq: [
-        ["Cosa devo scrivere per prenotare un tavolo?", "Scrivi filiale, giorno, ora, numero di persone e nome per il tavolo. Se ci sono bambini o arrivi in ritardo, aggiungilo nel messaggio: Cihangir 0212 434 25 02, Maslak 1453 0212 813 57 57."],
+        ["Cosa devo scrivere per prenotare un tavolo?", "Scrivi filiale, giorno, ora, numero di persone e nome per il tavolo. Se ci sono bambini o arrivi in ritardo, aggiungilo nel messaggio: Cihangir +90 212 434 25 02, Maslak 1453 +90 212 813 57 57."],
         ["Con quanto anticipo conviene prenotare nel fine settimana?", "Per il venerdì e il sabato sera consigliamo uno o due giorni di anticipo, soprattutto per gruppi e famiglie numerose. Nei giorni feriali a pranzo spesso basta scrivere qualche ora prima su WhatsApp."],
       ],
     },
     es: {
       sections: [
-        ["Reservar por WhatsApp en cuatro líneas", "La reserva por WhatsApp funciona mejor si el mensaje ya lo trae todo: sucursal elegida, Cihangir o Maslak 1453, día y hora de llegada, número de personas y un nombre para la mesa. Si hay niños, carrito de bebé o alguien que llegará tarde, dilo desde el principio y preparamos el sitio adecuado. Cihangir atiende en el 0212 434 25 02 y abre de lunes a sábado a las 11:00 y el domingo a las 13:00. Maslak atiende en el 0212 813 57 57, cada día de 09:00 a medianoche."],
+        ["Reservar por WhatsApp en cuatro líneas", "La reserva por WhatsApp funciona mejor si el mensaje ya lo trae todo: sucursal elegida, Cihangir o Maslak 1453, día y hora de llegada, número de personas y un nombre para la mesa. Si hay niños, carrito de bebé o alguien que llegará tarde, dilo desde el principio y preparamos el sitio adecuado. Cihangir atiende en el +90 212 434 25 02 y abre de lunes a sábado a las 11:00 y el domingo a las 13:00. Maslak atiende en el +90 212 813 57 57, cada día de 09:00 a medianoche."],
         ["Grupos, familias y noches de máxima demanda", "Para grupos grandes reservar con tiempo marca la diferencia: mesas de compañeros en Maslak al mediodía, familias numerosas y cumpleaños de fin de semana necesitan mesas unidas y equipo avisado. Las noches más pedidas son el viernes y el sábado, cuando ambas sucursales se llenan a la hora de cenar y siguen hasta medianoche. Escribir uno o dos días antes por WhatsApp, indicando cuántos sois y cualquier necesidad especial, evita esperas de pie y discusiones en la puerta."],
         ["Entrega a domicilio o recogida en el local", "Quien no viene al restaurante tiene dos caminos. Para entrega, escribe por WhatsApp el pedido completo y la dirección exacta, con nombre del timbre y un teléfono localizable: el pescado a la parrilla y las sartenes viajan mejor si se piden poco antes de comer. Para recoger, encarga con antelación indicando la hora en que pasas por la sucursal y lo tendrás caliente y listo sin esperar. En ambos casos revisa antes la carta actualizada de la web, porque disponibilidad y precios siguen la temporada."],
       ],
       faq: [
-        ["¿Qué escribo para reservar una mesa?", "Escribe sucursal, día, hora, número de personas y nombre para la mesa. Si hay niños o llegadas tardías, añádelo al mensaje: Cihangir 0212 434 25 02, Maslak 1453 0212 813 57 57."],
+        ["¿Qué escribo para reservar una mesa?", "Escribe sucursal, día, hora, número de personas y nombre para la mesa. Si hay niños o llegadas tardías, añádelo al mensaje: Cihangir +90 212 434 25 02, Maslak 1453 +90 212 813 57 57."],
         ["¿Con cuánta antelación reservo el fin de semana?", "Para el viernes y el sábado por la noche recomendamos uno o dos días, sobre todo con grupos y familias grandes. Entre semana al mediodía suele bastar escribir unas horas antes por WhatsApp."],
       ],
     },
     zh: {
       sections: [
-        ["WhatsApp订位写清四点", "用WhatsApp订位时一次写全：选Cihangir还是Maslak 1453，日期时间，人数，订桌姓名。有孩子、婴儿车或有人晚到也提前说明，我们好安排座位。Cihangir电话0212 434 25 02，Maslak电话0212 813 57 57。Cihangir周一至周六11:00开门，周日13:00开门；Maslak每天09:00营业到午夜。"],
+        ["WhatsApp订位写清四点", "用WhatsApp订位时一次写全：选Cihangir还是Maslak 1453，日期时间，人数，订桌姓名。有孩子、婴儿车或有人晚到也提前说明，我们好安排座位。Cihangir电话+90 212 434 25 02，Maslak电话+90 212 813 57 57。Cihangir周一至周六11:00开门，周日13:00开门；Maslak每天09:00营业到午夜。"],
         ["团体、家庭和高峰夜晚", "人数多时提前订位差别很大：Maslak午间同事聚餐、大家庭和周末生日都需要拼桌并提前通知店员。周五周六晚上最抢手，两家店晚餐时段容易满座，营业到午夜。提前一两天WhatsApp留言，说明人数和特殊需求，就不用在门口久等。"],
         ["送餐上门还是到店自取", "不来店里有两种方式。送餐请用WhatsApp写全菜品和准确地址，包括门铃姓名和电话；炭烤鱼和煎鱼临吃前下单口感最好。自取提前下单说明到店时间，食物热好备齐不用等。两种方式都先看网站更新菜单，供应价格随季节变。"],
       ],
       faq: [
-        ["订桌时要写什么？", "写清分店、日期、时间、人数和订桌姓名。有孩子或晚到也请注明。Cihangir电话0212 434 25 02，Maslak 1453电话0212 813 57 57。"],
+        ["订桌时要写什么？", "写清分店、日期、时间、人数和订桌姓名。有孩子或晚到也请注明。Cihangir电话+90 212 434 25 02，Maslak 1453电话+90 212 813 57 57。"],
         ["周末提前多久订位？", "周五周六晚上建议提前一两天，团体和大家庭尤其如此。工作日午餐通常提前几小时WhatsApp留言即可。"],
       ],
     },

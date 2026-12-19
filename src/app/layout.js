@@ -247,7 +247,7 @@ const globalSchemaGraph = {
           name: "Ulaş Balıkçılık şubeleri nerede ve telefon numaraları nedir?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Cihangir şubesi Kuloğlu, Liva Sk. No: 15/A Beyoğlu/İstanbul adresindedir (0212 434 25 02). Maslak 1453 şubesi Ağaoğlu Maslak 1453 Sarıyer/İstanbul adresindedir (0212 813 57 57).",
+            text: "Cihangir şubesi Kuloğlu, Liva Sk. No: 15/A Beyoğlu/İstanbul adresindedir (+90 212 434 25 02). Maslak 1453 şubesi Ağaoğlu Maslak 1453 Sarıyer/İstanbul adresindedir (+90 212 813 57 57).",
           },
         },
         {

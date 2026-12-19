@@ -173,7 +173,7 @@ export default function Footer({ lang = "tr", t = {} }) {
                 className="inline-flex items-center gap-2.5 min-h-[44px] text-sm font-bold text-white hover:text-[#0C96DF] transition-colors"
               >
                 <Phone size={15} className="text-[#0C96DF] shrink-0" />
-                <span>{cihangir.confirmedPhone || "0212 434 25 02"}</span>
+                <span>{cihangir.confirmedPhone || "+90 212 434 25 02"}</span>
               </a>
 
               <a
@@ -199,9 +199,12 @@ export default function Footer({ lang = "tr", t = {} }) {
             {/* 3. Maslak 1453 Branch */}
             <div className="flex flex-col items-start">
               <div className="flex items-center justify-between w-full mb-4 pb-2.5 border-b border-white/10">
-                <h3 className="text-xs font-bold text-white tracking-[0.18em] uppercase">
-                  Maslak 1453
-                </h3>
+                <div className="flex items-center gap-2">
+                  <h3 className="text-xs font-bold text-white tracking-[0.18em] uppercase">
+                    Maslak 1453
+                  </h3>
+                  <OpenNowBadge lang={lang} branch="maslak" />
+                </div>
                 <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#F4F9FB]">
                   <FaStar size={11} className="text-[#EE7B3F]" />
                   <span>4.9 (363 Google)</span>
@@ -235,7 +238,7 @@ export default function Footer({ lang = "tr", t = {} }) {
                 className="inline-flex items-center gap-2.5 min-h-[44px] text-sm font-bold text-white hover:text-[#0C96DF] transition-colors"
               >
                 <Phone size={15} className="text-[#0C96DF] shrink-0" />
-                <span>{maslak.confirmedPhoneDisplay || "0212 813 57 57"}</span>
+                <span>{maslak.confirmedPhoneDisplay || "+90 212 813 57 57"}</span>
               </a>
 
               <a

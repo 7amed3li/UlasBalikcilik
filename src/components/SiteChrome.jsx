@@ -16,7 +16,7 @@ export default function SiteChrome({ children, lang = "tr", t = {}, isHome = fal
         {children}
       </main>
       <Footer lang={lang} t={t} />
-      <MobileStickyCTA />
+      <MobileStickyCTA lang={lang} />
       <OrderFlowWrapper />
     </>
   );

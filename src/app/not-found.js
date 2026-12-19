@@ -20,6 +20,8 @@ export async function generateMetadata() {
   return { title: titles[locale] || titles.en };
 }
 
-export default function NotFound() {
-  return <NotFoundContent />;
+export default async function NotFound() {
+  const headersList = await headers();
+  const locale = headersList.get("x-locale") || "tr";
+  return <NotFoundContent initialLang={locale} />;
 }
