@@ -29,7 +29,7 @@ export default function OfferPopup({ lang = "tr" }) {
   const rtl = lang === "ar" || lang === "fa";
   const menuHref = lang === "tr" ? "/menu" : `/${lang}/menu`;
 
-  const dismiss = useCallback((rememberDays = 7) => {
+  const dismiss = useCallback((rememberDays = 14) => {
     setOpen(false);
     try {
       sessionStorage.setItem(SESSION_KEY, "1");
@@ -56,10 +56,10 @@ export default function OfferPopup({ lang = "tr" }) {
       try { sessionStorage.setItem(SESSION_KEY, "1"); } catch {}
       setOpen(true);
     };
-    const timer = window.setTimeout(show, 6000);
+    const timer = window.setTimeout(show, 12000);
     const onScroll = () => {
       const max = document.documentElement.scrollHeight - window.innerHeight;
-      if (max > 0 && window.scrollY / max >= 0.35) show();
+      if (max > 0 && window.scrollY / max >= 0.5) show();
     };
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => {
