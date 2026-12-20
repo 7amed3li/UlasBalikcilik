@@ -82,7 +82,7 @@ export default function OfferPopup({ lang = "tr" }) {
 
   return (
     <div
-      className="fixed inset-0 z-[90] flex items-end justify-center p-3 sm:items-center sm:p-6"
+      className="fixed inset-0 z-[99995] flex items-end justify-center p-3 sm:items-center sm:p-6"
       role="dialog"
       aria-modal="true"
       aria-label={`${copy.percent} ${copy.word}`}
