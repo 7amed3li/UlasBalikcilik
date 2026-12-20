@@ -93,7 +93,7 @@ export default function Footer({ lang = "tr", t = {} }) {
                 />
                 <Link
                   prefetch={false}
-                  href={`${prefix}/siparis`}
+                  href={`${prefix}/menu`}
                   className="inline-flex items-center justify-center gap-2 min-h-[46px] px-7 py-3 rounded-lg border border-white/40 hover:border-white hover:bg-white/10 text-white font-bold text-xs uppercase tracking-[0.2em] transition-colors duration-300"
                 >
                   <span>{t?.orderOnline || "Online Sipariş"}</span>
@@ -280,15 +280,6 @@ export default function Footer({ lang = "tr", t = {} }) {
                   >
                     <ArrowIcon size={13} className="text-[#0C96DF]" />
                     <span>{fc.menu || "Dijital Menü"}</span>
-                  </Link>
-                </li>
-                <li>
-                  <Link prefetch={false}
-                    href={`${prefix}/siparis`}
-                    className="text-white hover:text-[#0C96DF] transition-colors inline-flex items-center gap-1.5 min-h-[40px] font-semibold"
-                  >
-                    <ArrowIcon size={13} className="text-[#0C96DF]" />
-                    <span>{t?.orderOnline || "Online Sipariş"}</span>
                   </Link>
                 </li>
                 <li>

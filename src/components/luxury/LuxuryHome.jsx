@@ -203,7 +203,7 @@ function Hero({ h, lang, offerText }) {
         {offerText && (
           <Link
             prefetch={false}
-            href={`${prefix}/siparis`}
+            href={`${prefix}/menu`}
             className="lux-sans mt-6 inline-block max-w-xl border border-[#25D366]/70 bg-[#082A3A]/80 px-4 py-3 text-[13px] font-semibold leading-relaxed text-[#D9F99D] transition-colors duration-300 hover:border-[#25D366]"
           >
             {offerText}

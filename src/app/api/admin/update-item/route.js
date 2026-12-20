@@ -130,7 +130,6 @@ export async function POST(request) {
     revalidateTag('menu-prices', { expire: 0 });
     revalidatePath('/menu');
     revalidatePath('/[lang]/menu', 'page');
-    revalidatePath('/siparis');
     revalidatePath('/dish/[id]', 'page');
 
     return NextResponse.json({

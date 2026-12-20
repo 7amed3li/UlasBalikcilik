@@ -13,7 +13,6 @@ export default function Header({ lang = "tr", t = {} }) {
     about: lang === "ar" ? "من نحن" : lang === "tr" ? "Hakkımızda" : t.about || "About Us",
     branches: lang === "ar" ? "فروعنا" : lang === "tr" ? "Şubelerimiz" : t.branchesNav || "Our Branches",
     contact: lang === "ar" ? "الفروع والتواصل" : lang === "tr" ? "Şubeler & İletişim" : t.contact || "Branches & Contact",
-    order: t.orderOnline || "Online Sipariş",
     navigationMenu: t?.aria?.navigationMenu || "Gezinme menüsü",
   };
 

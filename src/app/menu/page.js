@@ -11,6 +11,7 @@ const DishModal = dynamic(() => import("@/components/DishModal"), { ssr: false }
 import { TbChevronRight as CaretRight } from "react-icons/tb";
 import { CategoryIcon } from "@/components/BrandIcons";
 import { trackViewItemList } from "@/lib/analytics";
+import { formatWhatsAppDiscountOffer } from "@/lib/whatsappDiscount";
 
 // ─── Ulaş Balıkçılık Signature "GÜNÜN AVI" Showcase ───
 const featuredDishes = [
@@ -389,6 +390,11 @@ export default function MenuPage() {
         >
           {menuHeadings[lang] || t?.menu || menuHeadings.tr}
         </h1>
+        {t?.orderUi?.whatsappDiscountOffer && (
+          <p className="mt-4 rounded-2xl border border-[#25D366]/50 bg-white px-4 py-3 text-sm font-extrabold leading-relaxed text-[#14532D]">
+            {formatWhatsAppDiscountOffer(t.orderUi.whatsappDiscountOffer, lang)}
+          </p>
+        )}
       </div>
       {/* ═══════════════════════════════════════════
           GÜNÜN AVI — COMPACT HORIZONTAL STRIP

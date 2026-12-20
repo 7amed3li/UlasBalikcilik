@@ -253,9 +253,6 @@ export default async function GuidePage({ params }) {
             <Link href={`${prefix}/branches`} className="rounded-full border border-[#0C96DF] px-5 py-2.5 font-semibold text-[#0C96DF]">
               {ui.branches}
             </Link>
-            <Link href={`${prefix}/siparis`} className="rounded-full border border-[#0C96DF] px-5 py-2.5 font-semibold text-[#0C96DF]">
-              {ui.order}
-            </Link>
           </div>
         </section>
 

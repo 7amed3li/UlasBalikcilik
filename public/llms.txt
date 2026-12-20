@@ -38,14 +38,13 @@ Current prices are published on the live menu at https://www.ulasbalikcilik.com/
 - **Cold Mezze:** Ahtapot Salatası (Octopus Salad), Lakerda, Çiroz, İsli Midye, Şakşuka, Haydari.
 
 ## Ordering and Reservations
-- **WhatsApp order:** Build a basket on the menu or order page and send it to the chosen branch on WhatsApp.
+- **WhatsApp order:** Build a basket on the menu page and send it to the chosen branch on WhatsApp.
 - **Reservation:** Book a table from the homepage reservation form or by phone.
 
 ## Site Directory and Multilingual Support
 Available in 10 languages: Turkish (`/`), English (`/en`), Arabic (`/ar`), Russian (`/ru`), Persian (`/fa`), French (`/fr`), German (`/de`), Italian (`/it`), Spanish (`/es`), Chinese (`/zh`).
 - [Homepage](https://www.ulasbalikcilik.com/)
 - [Full Digital Menu (136 items across 11 categories)](https://www.ulasbalikcilik.com/menu)
-- [Online Order](https://www.ulasbalikcilik.com/siparis)
 - [About and Sourcing Story](https://www.ulasbalikcilik.com/about)
 - [Branches and Directions](https://www.ulasbalikcilik.com/branches)
 - [Contact](https://www.ulasbalikcilik.com/contact)

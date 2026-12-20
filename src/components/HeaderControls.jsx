@@ -11,7 +11,6 @@ import {
   TbInfoCircle as Info,
   TbPhone as Phone,
   TbMapPin as MapPin,
-  TbShoppingBag as ShoppingBag,
 } from "react-icons/tb";
 
 // Interactive header island: currency, language and the hamburger menu.
@@ -34,7 +33,6 @@ export default function HeaderControls({ lang, labels }) {
   const links = [
     { href: prefix || "/", label: labels.home, Icon: House },
     { href: `${prefix}/menu`, label: labels.menu, Icon: BookOpen },
-    { href: `${prefix}/siparis`, label: labels.order, Icon: ShoppingBag },
     { href: `${prefix}/about`, label: labels.about, Icon: Info },
     { href: `${prefix}/branches`, label: labels.branches, Icon: MapPin },
     { href: `${prefix}/contact`, label: labels.contact, Icon: Phone },

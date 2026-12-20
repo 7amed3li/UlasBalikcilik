@@ -33,17 +33,18 @@ const nextConfig = {
   // 301 Permanent Redirects for legacy WordPress / WooCommerce URLs
   async redirects() {
     return [
-      { source: "/order", destination: "/siparis", permanent: true },
-      { source: "/online-siparis", destination: "/siparis", permanent: true },
+      { source: "/siparis", destination: "/menu", permanent: true },
+      { source: "/order", destination: "/menu", permanent: true },
+      { source: "/online-siparis", destination: "/menu", permanent: true },
       { source: "/rezervasyon", destination: "/contact", permanent: true },
       { source: "/reservation", destination: "/contact", permanent: true },
       { source: "/subeler", destination: "/branches", permanent: true },
       { source: "/konum", destination: "/branches", permanent: true },
       { source: "/fiyatlar", destination: "/menu", permanent: true },
       { source: "/prices", destination: "/menu", permanent: true },
-      { source: "/:lang(en|ar|ru|fa|fr|de|it|es|zh)/order", destination: "/:lang/siparis", permanent: true },
+      { source: "/:lang(tr|en|ar|ru|fa|fr|de|it|es|zh)/siparis", destination: "/:lang/menu", permanent: true },
+      { source: "/:lang(tr|en|ar|ru|fa|fr|de|it|es|zh)/order", destination: "/:lang/menu", permanent: true },
       { source: "/:lang(en|ar|ru|fa|fr|de|it|es|zh)/reservation", destination: "/:lang/contact", permanent: true },
-      { source: "/tr/order", destination: "/tr/siparis", permanent: true },
       { source: "/tr/reservation", destination: "/tr/contact", permanent: true },
       { source: "/tr/iletisim", destination: "/contact", permanent: true },
       { source: "/tr/subeler", destination: "/branches", permanent: true },

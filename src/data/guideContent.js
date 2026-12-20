@@ -1007,7 +1007,7 @@ export const GUIDE_CONTENT = {
       h1: "Balık Restoranı Rezervasyonu: WhatsApp ile Masa Ayırtın",
       intro: "Hafta sonu akşamı ya da kalabalık aile sofrası için balık restoranı rezervasyon işini önceden halletmek, kapıda beklemekten iyidir. Ulaş Balıkçılık'ta iki şube için de WhatsApp üzerinden veya telefonla masa ayırtabilirsiniz.",
       sections: [
-        ["WhatsApp ile rezervasyon", "Sipariş ve rezervasyon sayfamızdan WhatsApp'a geçip şube, gün, saat ve kişi sayısını yazmanız yeterli. Ekibimiz masanızı onaylayıp size dönüş yapar."],
+        ["WhatsApp ile rezervasyon", "WhatsApp'a geçip şube, gün, saat ve kişi sayısını yazmanız yeterli. Ekibimiz masanızı onaylayıp size dönüş yapar."],
         ["Telefonla rezervasyon", "Cihangir şubesi için +90 212 434 25 02, Maslak 1453 şubesi için +90 212 813 57 57 numaralarını arayabilirsiniz. Cihangir pazartesi cumartesi 11.00, pazar 13.00; Maslak her gün 09.00 açılır, ikisi de 00.00'a kadar açıktır."],
         ["Rezervasyonda belirtmeniz gerekenler", "Kişi sayısı, çocuk sandalyesi ihtiyacı ve varsa özel gün notunuzu iletin. Menüyü önceden canlı menü sayfasından inceleyip hamsi, levrek, çipura gibi seçimlerinizi hazır edebilirsiniz."],
       ],
@@ -1023,7 +1023,7 @@ export const GUIDE_CONTENT = {
       h1: "Fish Restaurant Reservation: Book Your Table on WhatsApp",
       intro: "For a weekend evening or a large family table, sorting your fish restaurant reservation ahead beats waiting at the door. At Ulaş Balıkçılık you can book either branch on WhatsApp or by phone.",
       sections: [
-        ["Booking on WhatsApp", "From our order and reservation page, step into WhatsApp and send the branch, day, time and party size. Our team confirms your table and replies."],
+        ["Booking on WhatsApp", "Step into WhatsApp and send the branch, day, time and party size. Our team confirms your table and replies."],
         ["Booking by phone", "Call Cihangir on +90 212 434 25 02 or Maslak 1453 on +90 212 813 57 57. Cihangir opens 11:00 Monday to Saturday and 13:00 Sunday; Maslak opens 09:00 daily; both serve until midnight."],
         ["What to mention when booking", "Party size, any highchair need and a special-occasion note if you have one. Browse the live menu first so anchovies, sea bass or sea bream choices are ready."],
       ],
@@ -1039,7 +1039,7 @@ export const GUIDE_CONTENT = {
       h1: "حجز مطعم سمك: احجز طاولتك عبر واتساب",
       intro: "لمساء نهاية الأسبوع أو طاولة عائلية كبيرة، ترتيب حجز مطعم السمك مسبقاً أفضل من الانتظار عند الباب. في أولاش باليك يمكنك حجز أي فرع عبر واتساب أو الهاتف.",
       sections: [
-        ["الحجز عبر واتساب", "من صفحة الطلب والحجز انتقل إلى واتساب وأرسل الفرع واليوم والساعة وعدد الأشخاص. فريقنا يؤكد طاولتك ويرد عليك."],
+        ["الحجز عبر واتساب", "انتقل إلى واتساب وأرسل الفرع واليوم والساعة وعدد الأشخاص. فريقنا يؤكد طاولتك ويرد عليك."],
         ["الحجز بالهاتف", "اتصل بجيهانغير على +90 212 434 25 02 أو مسلك 1453 على +90 212 813 57 57. جيهانغير يفتح 11:00 من الاثنين إلى السبت و13:00 الأحد؛ مسلك يفتح 09:00 يومياً؛ وكلاهما حتى منتصف الليل."],
         ["ما تذكره عند الحجز", "عدد الأشخاص وحاجة كرسي أطفال وملاحظة مناسبة خاصة إن وجدت. تصفح القائمة المباشرة أولاً لتجهز اختيارات الهمسي أو القاروص أو الدنيس."],
       ],
@@ -1055,7 +1055,7 @@ export const GUIDE_CONTENT = {
       h1: "Бронь рыбного ресторана: забронируйте стол в WhatsApp",
       intro: "Для вечера выходного дня или большого семейного стола бронь рыбного ресторана заранее лучше ожидания у двери. В Ulaş Balıkçılık любой филиал бронируется в WhatsApp или по телефону.",
       sections: [
-        ["Бронь в WhatsApp", "Со страницы заказа и брони перейдите в WhatsApp и отправьте филиал, день, время и число гостей. Команда подтвердит стол и ответит."],
+        ["Бронь в WhatsApp", "Перейдите в WhatsApp и отправьте филиал, день, время и число гостей. Команда подтвердит стол и ответит."],
         ["Бронь по телефону", "Джихангир +90 212 434 25 02, Маслак 1453 +90 212 813 57 57. Джихангир открыт с 11:00 с понедельника по субботу и с 13:00 в воскресенье; Маслак ежедневно с 09:00; оба до полуночи."],
         ["Что указать при брони", "Число гостей, нужен ли детский стул и заметку об особом поводе. Сначала посмотрите живое меню, чтобы выбор хамсы, сибаса или дорады был готов."],
       ],
@@ -1071,7 +1071,7 @@ export const GUIDE_CONTENT = {
       h1: "رزرو رستوران ماهی: میزتان را با واتس‌اپ بگیرید",
       intro: "برای شب آخر هفته یا میز بزرگ خانوادگی، رزرو رستوران ماهی از پیش بهتر از انتظار دم در است. در اولاش بالیک هر شعبه را با واتس‌اپ یا تلفن رزرو می‌کنید.",
       sections: [
-        ["رزرو با واتس‌اپ", "از صفحه سفارش و رزرو وارد واتس‌اپ شوید و شعبه و روز و ساعت و تعداد نفرات را بفرستید. تیم ما میزتان را تأیید و پاسخ می‌دهد."],
+        ["رزرو با واتس‌اپ", "وارد واتس‌اپ شوید و شعبه و روز و ساعت و تعداد نفرات را بفرستید. تیم ما میزتان را تأیید و پاسخ می‌دهد."],
         ["رزرو تلفنی", "جیهانگیر +90 212 434 25 02 و مسلک ۱۴۵۳ +90 212 813 57 57. جیهانگیر دوشنبه تا شنبه ۱۱:۰۰ و یکشنبه ۱۳:۰۰ باز می‌شود؛ مسلک هر روز ۰۹:۰۰؛ هر دو تا نیمه‌شب."],
         ["هنگام رزرو چه بگویید", "تعداد نفرات، نیاز صندلی کودک و یادداشت مناسبت خاص اگر دارید. اول منوی زنده را ببینید تا انتخاب همسی یا سی‌باس یا شانک آماده باشد."],
       ],
@@ -1087,7 +1087,7 @@ export const GUIDE_CONTENT = {
       h1: "Réservation restaurant de poisson : votre table sur WhatsApp",
       intro: "Pour un soir de week-end ou une grande table familiale, régler votre réservation de restaurant de poisson à l'avance vaut mieux qu'attendre à la porte. Chez Ulaş Balıkçılık, les deux succursales se réservent sur WhatsApp ou par téléphone.",
       sections: [
-        ["Réserver sur WhatsApp", "Depuis notre page commande et réservation, passez sur WhatsApp et envoyez succursale, jour, heure et nombre de convives. Notre équipe confirme votre table et répond."],
+        ["Réserver sur WhatsApp", "Passez sur WhatsApp et envoyez succursale, jour, heure et nombre de convives. Notre équipe confirme votre table et répond."],
         ["Réserver par téléphone", "Cihangir au +90 212 434 25 02, Maslak 1453 au +90 212 813 57 57. Cihangir ouvre à 11h00 du lundi au samedi et 13h00 le dimanche ; Maslak à 09h00 tous les jours ; service jusqu'à minuit."],
         ["Que préciser à la réservation", "Nombre de convives, chaise haute éventuelle et note d'occasion spéciale. Parcourez d'abord le menu en direct pour préparer anchois, bar ou daurade."],
       ],
@@ -1103,7 +1103,7 @@ export const GUIDE_CONTENT = {
       h1: "Fischrestaurant reservieren: Ihr Tisch per WhatsApp",
       intro: "Für einen Wochenendabend oder eine große Familientafel ist eine Reservierung im Fischrestaurant vorab besser als Warten an der Tür. Bei Ulaş Balıkçılık buchen Sie beide Filialen per WhatsApp oder Telefon.",
       sections: [
-        ["Per WhatsApp reservieren", "Von unserer Bestell- und Reservierungsseite geht es in WhatsApp: Filiale, Tag, Uhrzeit und Personenzahl senden. Unser Team bestätigt Ihren Tisch und antwortet."],
+        ["Per WhatsApp reservieren", "In WhatsApp geht es so: Filiale, Tag, Uhrzeit und Personenzahl senden. Unser Team bestätigt Ihren Tisch und antwortet."],
         ["Telefonisch reservieren", "Cihangir unter +90 212 434 25 02, Maslak 1453 unter +90 212 813 57 57. Cihangir öffnet Montag bis Samstag um 11:00 und sonntags um 13:00; Maslak täglich um 09:00; beide bis Mitternacht."],
         ["Was Sie bei der Reservierung angeben", "Personenzahl, Kinderstuhl-Bedarf und eine Notiz zum besonderen Anlass. Sehen Sie sich vorher das Live-Menü an, damit Sardellen, Wolfsbarsch oder Dorade bereitstehen."],
       ],
@@ -1119,7 +1119,7 @@ export const GUIDE_CONTENT = {
       h1: "Prenotazione ristorante di pesce: il tuo tavolo su WhatsApp",
       intro: "Per una sera del weekend o una grande tavolata familiare, sistemare la prenotazione del ristorante di pesce in anticipo batte l'attesa alla porta. Da Ulaş Balıkçılık entrambe le filiali si prenotano su WhatsApp o per telefono.",
       sections: [
-        ["Prenotare su WhatsApp", "Dalla pagina ordini e prenotazioni passa a WhatsApp e invia filiale, giorno, ora e numero di persone. Il team conferma il tavolo e risponde."],
+        ["Prenotare su WhatsApp", "Passa a WhatsApp e invia filiale, giorno, ora e numero di persone. Il team conferma il tavolo e risponde."],
         ["Prenotare per telefono", "Cihangir al +90 212 434 25 02, Maslak 1453 al +90 212 813 57 57. Cihangir apre alle 11:00 dal lunedì al sabato e alle 13:00 la domenica; Maslak alle 09:00 ogni giorno; servizio fino a mezzanotte."],
         ["Cosa indicare alla prenotazione", "Numero di persone, eventuale seggiolone e nota per un'occasione speciale. Sfoglia prima il menu in diretta per preparare alici, branzino o orata."],
       ],
@@ -1135,7 +1135,7 @@ export const GUIDE_CONTENT = {
       h1: "Reserva en restaurante de pescado: tu mesa por WhatsApp",
       intro: "Para una noche de fin de semana o una mesa familiar grande, dejar la reserva del restaurante de pescado hecha supera esperar en la puerta. En Ulaş Balıkçılık ambas sucursales se reservan por WhatsApp o teléfono.",
       sections: [
-        ["Reservar por WhatsApp", "Desde nuestra página de pedidos y reservas pasa a WhatsApp y envía sucursal, día, hora y número de personas. Nuestro equipo confirma tu mesa y responde."],
+        ["Reservar por WhatsApp", "Pasa a WhatsApp y envía sucursal, día, hora y número de personas. Nuestro equipo confirma tu mesa y responde."],
         ["Reservar por teléfono", "Cihangir en el +90 212 434 25 02, Maslak 1453 en el +90 212 813 57 57. Cihangir abre a las 11:00 de lunes a sábado y 13:00 el domingo; Maslak a las 09:00 a diario; servicio hasta medianoche."],
         ["Qué indicar al reservar", "Número de personas, trona si hace falta y nota de ocasión especial. Revisa antes el menú en directo para preparar boquerones, lubina o dorada."],
       ],
@@ -1151,7 +1151,7 @@ export const GUIDE_CONTENT = {
       h1: "海鲜餐厅订桌：通过 WhatsApp 预订您的餐桌",
       intro: "周末晚上或大家庭聚餐，提前订好海鲜餐厅比在门口等更好。在 Ulaş Balıkçılık，两家分店都可通过 WhatsApp 或电话订桌。",
       sections: [
-        ["通过 WhatsApp 订桌", "从订餐订桌页面进入 WhatsApp，发送分店、日期、时间和人数。我们的团队会确认餐桌并回复。"],
+        ["通过 WhatsApp 订桌", "进入 WhatsApp，发送分店、日期、时间和人数。我们的团队会确认餐桌并回复。"],
         ["电话订桌", "Cihangir +90 212 434 25 02，Maslak 1453 +90 212 813 57 57。Cihangir 周一至周六 11:00、周日 13:00 开门；Maslak 每天 09:00 开门；均营业至午夜。"],
         ["订桌时说明什么", "人数、是否需要儿童椅，以及特殊场合备注。先浏览实时菜单，准备好凤尾鱼、海鲈鱼或海鲷的选择。"],
       ],

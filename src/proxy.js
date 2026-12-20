@@ -101,7 +101,7 @@ export function proxy(request) {
   // invented slug renders the homepage with status 200 (soft 404).
   const KNOWN_ROOTS = new Set([
     ...locales,
-    "menu", "about", "contact", "branches", "siparis", "dish",
+    "menu", "about", "contact", "branches", "dish",
     "tasarim-gelistirme", "design-development", "guide", "admin", "api",
     "urun", "urun-etiketi", "product", "urun-kategori", "product-category",
     "product-tag", "kategori", "category", "shop", "magaza", "cart",
