@@ -42,7 +42,7 @@ export async function generateMetadata({ params }) {
   };
 
   const currentLocale = localeMap[lang] || "tr_TR";
-  const url = `${baseUrl}/${lang}`;
+  const url = lang === "tr" ? baseUrl : `${baseUrl}/${lang}`;
 
   return {
     title: titles[lang] || titles.en,
@@ -51,7 +51,7 @@ export async function generateMetadata({ params }) {
       canonical: url,
       languages: {
         "x-default": baseUrl,
-        tr: `${baseUrl}/tr`,
+        tr: baseUrl,
         en: `${baseUrl}/en`,
         ar: `${baseUrl}/ar`,
         ru: `${baseUrl}/ru`,

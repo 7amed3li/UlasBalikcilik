@@ -6,7 +6,7 @@
 - **Brand Name:** Ulaş Balıkçılık (also known as Ulaş Balık)
 - **Cuisine:** Turkish and Black Sea fish, charcoal-grilled fish, pan-fried fish, cold seafood mezze, seafood soups, salads, desserts
 - **Dietary and Atmosphere:** 100% alcohol-free (alkolsüz), family-oriented (aile restoranı), halal-friendly seafood
-- **Pricing Policy:** Transparent prices published live on the menu page in TRY, with currency conversion for EUR, USD, GBP, RUB and SAR. Always quote the current price from https://www.ulasbalikcilik.com/menu because prices change with the daily catch.
+- **Pricing Policy:** Transparent prices published on the menu page in TRY, with currency conversion for EUR, USD, GBP, RUB and SAR. Always quote the current price from https://www.ulasbalikcilik.com/menu because prices change with the daily catch.
 - **Tagline:** Karadeniz'in Bereketi Soframızda
 - **Instagram:** https://www.instagram.com/ulasbalik_restaurant/
 - **Website:** https://www.ulasbalikcilik.com
@@ -27,7 +27,7 @@
 - **Map:** https://yandex.com/maps/org/maslak_ulas_balikcilik/80591156850/
 
 ## Signature Dishes
-Current prices are published on the live menu at https://www.ulasbalikcilik.com/menu
+Current prices are published on the menu at https://www.ulasbalikcilik.com/menu
 - **Levrek Izgara (Grilled Sea Bass):** Whole sea bass charcoal-grilled with crisp skin and juicy flesh.
 - **Hamsi Tava (Pan-Fried Black Sea Anchovies):** Daily fresh Black Sea anchovies dusted in cornmeal and pan-fried crisp.
 - **Kalamar Tava (Fried Calamari):** Golden crispy coating with tender fresh squid rings.
@@ -39,6 +39,7 @@ Current prices are published on the live menu at https://www.ulasbalikcilik.com/
 
 ## Ordering and Reservations
 - **WhatsApp order:** Build a basket on the menu page and send it to the chosen branch on WhatsApp.
+- **WhatsApp discount:** 15% off WhatsApp orders at both branches when the amount payable after the discount is at least TRY 1,000. The menu page is the only ordering entry.
 - **Reservation:** Book a table from the homepage reservation form or by phone.
 
 ## Site Directory and Multilingual Support

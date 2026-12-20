@@ -11,7 +11,7 @@ export const metadata = {
     canonical: "https://www.ulasbalikcilik.com/menu",
     languages: {
       "x-default": "https://www.ulasbalikcilik.com/menu",
-      tr: "https://www.ulasbalikcilik.com/tr/menu",
+      tr: "https://www.ulasbalikcilik.com/menu",
       en: "https://www.ulasbalikcilik.com/en/menu",
       ar: "https://www.ulasbalikcilik.com/ar/menu",
       ru: "https://www.ulasbalikcilik.com/ru/menu",

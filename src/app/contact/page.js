@@ -230,7 +230,7 @@ export default function ContactPage() {
               className="text-xl font-black text-[#2E3B44]"
               style={{ fontFamily: "var(--font-cairo)" }}
             >
-              Cihangir Şube Haritası
+              {c.cihangirMapTitle || "Cihangir Şube Haritası"}
             </h2>
             <Link
               href={`${prefix}/menu`}

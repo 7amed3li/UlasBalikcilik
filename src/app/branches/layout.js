@@ -5,7 +5,7 @@ export const metadata = {
     canonical: "https://www.ulasbalikcilik.com/branches",
     languages: {
         "x-default": "https://www.ulasbalikcilik.com/branches",
-        "tr": `https://www.ulasbalikcilik.com/tr/branches`,
+        "tr": `https://www.ulasbalikcilik.com/branches`,
         "en": `https://www.ulasbalikcilik.com/en/branches`,
         "ar": `https://www.ulasbalikcilik.com/ar/branches`,
         "ru": `https://www.ulasbalikcilik.com/ru/branches`,

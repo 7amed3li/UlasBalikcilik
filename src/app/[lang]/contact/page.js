@@ -35,10 +35,10 @@ export async function generateMetadata({ params }) {
     title,
     description,
     alternates: {
-      canonical: `${siteUrl}/${lang}/contact`,
+      canonical: lang === "tr" ? `${siteUrl}/contact` : `${siteUrl}/${lang}/contact`,
       languages: {
         "x-default": `${siteUrl}/contact`,
-        tr: `${siteUrl}/tr/contact`,
+        tr: `${siteUrl}/contact`,
         en: `${siteUrl}/en/contact`,
         ar: `${siteUrl}/ar/contact`,
         ru: `${siteUrl}/ru/contact`,
