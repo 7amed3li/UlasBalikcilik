@@ -114,7 +114,9 @@
     "whatsapp": "Telefonla Sipariş",
     "directions": "Yol Tarifi Al",
     "findUs": "Bizi Bulun",
-    "cihangirMapTitle": "Cihangir Şube Haritası"
+    "cihangirMapTitle": "Cihangir Şube Haritası",
+    "discountLine": "WhatsApp siparişlerinde %15 indirim: indirim sonrası ödenecek tutar en az 1.000 TL olduğunda geçerlidir, iki şubede de.",
+    "discountCta": "Menüden Sipariş Ver"
   },
   "vegan": "Vegan",
   "storyBadge": "Taze Deniz Ürünleri • Cihangir & Maslak 1453",

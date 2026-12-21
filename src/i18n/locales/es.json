@@ -115,7 +115,9 @@
     "whatsapp": "Pedido telefónico",
     "directions": "Obtener Direcciones",
     "findUs": "Encuéntranos",
-    "cihangirMapTitle": "Mapa de la sucursal de Cihangir"
+    "cihangirMapTitle": "Mapa de la sucursal de Cihangir",
+    "discountLine": "15% de descuento en pedidos por WhatsApp en ambas sucursales cuando el importe a pagar tras el descuento sea de al menos 1.000 TL.",
+    "discountCta": "Pedir desde el menú"
   },
   "allMenuCta": "Ver Menú Completo",
   "statsDishes": "PLATOS",

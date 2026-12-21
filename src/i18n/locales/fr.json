@@ -102,7 +102,9 @@
     "whatsapp": "Commande par téléphone",
     "directions": "Itinéraire",
     "findUs": "Trouvez-nous",
-    "cihangirMapTitle": "Carte de la succursale de Cihangir"
+    "cihangirMapTitle": "Carte de la succursale de Cihangir",
+    "discountLine": "15 % de réduction sur les commandes WhatsApp dans les deux restaurants lorsque le montant à payer après réduction est d’au moins 1 000 TL.",
+    "discountCta": "Commander depuis le menu"
   },
   "vegan": "Végétalien",
   "signatureDishes": "Sélections du Chef",

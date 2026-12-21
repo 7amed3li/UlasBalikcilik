@@ -114,7 +114,9 @@
     "whatsapp": "Call to Order",
     "directions": "Get Directions",
     "findUs": "Find Us",
-    "cihangirMapTitle": "Cihangir Branch Map"
+    "cihangirMapTitle": "Cihangir Branch Map",
+    "discountLine": "15% off WhatsApp orders at both branches when the amount payable after the discount is at least TRY 1,000.",
+    "discountCta": "Order from the Menu"
   },
   "vegan": "Vegan",
   "allMenuCta": "Explore Full Menu",

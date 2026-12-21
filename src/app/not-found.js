@@ -17,7 +17,11 @@ const titles = {
 export async function generateMetadata() {
   const headersList = await headers();
   const locale = headersList.get("x-locale") || "tr";
-  return { title: titles[locale] || titles.en };
+  return {
+    title: titles[locale] || titles.en,
+    robots: { index: false, follow: true },
+    alternates: { canonical: null },
+  };
 }
 
 export default async function NotFound() {

@@ -32,16 +32,16 @@ const RESERVE_STRIP = {
 
 // Branch WhatsApp chat label and greeting in every locale.
 const WHATSAPP_CHAT = {
-  tr: { label: "WhatsApp ile Yaz", hello: "Merhaba, bilgi almak istiyorum." },
-  en: { label: "Chat on WhatsApp", hello: "Hello, I would like some information." },
-  ar: { label: "راسلنا على واتساب", hello: "مرحباً، أريد بعض المعلومات." },
-  de: { label: "Per WhatsApp schreiben", hello: "Hallo, ich hätte gern eine Auskunft." },
-  fr: { label: "Écrire sur WhatsApp", hello: "Bonjour, je voudrais un renseignement." },
-  ru: { label: "Написать в WhatsApp", hello: "Здравствуйте, хочу уточнить информацию." },
-  es: { label: "Escribir por WhatsApp", hello: "Hola, quiero pedir información." },
-  it: { label: "Scrivere su WhatsApp", hello: "Buongiorno, vorrei un'informazione." },
-  fa: { label: "پیام در واتس‌اپ", hello: "سلام، اطلاعاتی می‌خواهم." },
-  zh: { label: "WhatsApp 联系我们", hello: "您好，我想咨询一下。" },
+  tr: { label: "WhatsApp ile Yaz", hello: "Merhaba, {branch} şubeniz hakkında bilgi almak istiyorum." },
+  en: { label: "Chat on WhatsApp", hello: "Hello, I would like some information about your {branch} branch." },
+  ar: { label: "راسلنا على واتساب", hello: "مرحباً، أريد معلومات عن فرع {branch}." },
+  de: { label: "Per WhatsApp schreiben", hello: "Hallo, ich hätte gern eine Auskunft zu Ihrer Filiale {branch}." },
+  fr: { label: "Écrire sur WhatsApp", hello: "Bonjour, je voudrais un renseignement sur votre restaurant {branch}." },
+  ru: { label: "Написать в WhatsApp", hello: "Здравствуйте, хочу уточнить информацию о филиале {branch}." },
+  es: { label: "Escribir por WhatsApp", hello: "Hola, quiero información sobre su sucursal {branch}." },
+  it: { label: "Scrivere su WhatsApp", hello: "Buongiorno, vorrei un'informazione sulla sede {branch}." },
+  fa: { label: "پیام در واتس‌اپ", hello: "سلام، درباره شعبه {branch} اطلاعاتی می‌خواهم." },
+  zh: { label: "WhatsApp 联系我们", hello: "您好，我想咨询 {branch} 分店。" },
 };
 
 // Server-rendered footer. Back-to-top, reservation, open-now badge and
@@ -177,7 +177,7 @@ export default function Footer({ lang = "tr", t = {} }) {
               </a>
 
               <a
-                href={buildWhatsAppContactUrl("cihangir", waChat.hello)}
+                href={buildWhatsAppContactUrl("cihangir", waChat.hello.replace("{branch}", "Cihangir"))}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="lux-link inline-flex items-center gap-1.5 min-h-[40px] text-xs font-semibold text-[#5FB6E8] hover:text-[#D6EBF5] transition-colors"
@@ -242,7 +242,7 @@ export default function Footer({ lang = "tr", t = {} }) {
               </a>
 
               <a
-                href={buildWhatsAppContactUrl("maslak", waChat.hello)}
+                href={buildWhatsAppContactUrl("maslak", waChat.hello.replace("{branch}", "Maslak 1453"))}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="lux-link inline-flex items-center gap-1.5 min-h-[40px] text-xs font-semibold text-[#5FB6E8] hover:text-[#D6EBF5] transition-colors"

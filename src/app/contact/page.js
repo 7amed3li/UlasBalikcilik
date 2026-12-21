@@ -50,6 +50,18 @@ export default function ContactPage() {
           </p>
         </section>
 
+        {c.discountLine ? (
+          <section className="rounded-2xl bg-[#06384E] text-white px-5 py-4 flex flex-col sm:flex-row items-center justify-between gap-3 border border-[#D6EBF5]/30 shadow-xs">
+            <p className="text-sm font-bold text-center sm:text-start">{c.discountLine}</p>
+            <Link
+              href={`${prefix}/menu`}
+              className="shrink-0 rounded-full bg-[#25D366] text-[#06384E] px-4 py-2 text-sm font-extrabold hover:bg-[#1eb85a] transition-colors"
+            >
+              {c.discountCta || "Menüden Sipariş Ver"}
+            </Link>
+          </section>
+        ) : null}
+
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
           {/* Cihangir Branch Card */}
           <div className="bg-[#F4F9FB] border border-[#D6EBF5] rounded-2xl p-6 shadow-xs space-y-4 flex flex-col justify-between">

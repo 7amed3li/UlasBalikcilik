@@ -115,7 +115,9 @@
     "whatsapp": "Telefonische Bestellung",
     "directions": "Route Abrufen",
     "findUs": "Finden Sie Uns",
-    "cihangirMapTitle": "Karte der Filiale Cihangir"
+    "cihangirMapTitle": "Karte der Filiale Cihangir",
+    "discountLine": "15 % Rabatt auf WhatsApp-Bestellungen in beiden Filialen, wenn der Zahlbetrag nach dem Rabatt mindestens 1.000 Türkische Lira beträgt.",
+    "discountCta": "Aus dem Menü bestellen"
   },
   "allMenuCta": "Gesamte Speisekarte ansehen",
   "statsDishes": "GERICHTE",

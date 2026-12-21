@@ -115,7 +115,9 @@
     "whatsapp": "Ordine telefonico",
     "directions": "Ottieni Indicazioni",
     "findUs": "Trovaci",
-    "cihangirMapTitle": "Mappa della sede di Cihangir"
+    "cihangirMapTitle": "Mappa della sede di Cihangir",
+    "discountLine": "15% di sconto sugli ordini WhatsApp in entrambe le sedi quando l’importo da pagare dopo lo sconto è di almeno 1.000 TL.",
+    "discountCta": "Ordina dal menu"
   },
   "allMenuCta": "Consulta il Menu Completo",
   "statsDishes": "VARIETÀ",

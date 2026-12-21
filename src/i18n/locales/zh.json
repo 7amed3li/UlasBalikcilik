@@ -115,7 +115,9 @@
     "whatsapp": "电话订购",
     "directions": "查看地图导航",
     "findUs": "餐厅地址",
-    "cihangirMapTitle": "Cihangir 分店地图"
+    "cihangirMapTitle": "Cihangir 分店地图",
+    "discountLine": "两家分店 WhatsApp 订餐享 15% 优惠：折扣后应付金额至少为 1,000 土耳其里拉时适用。",
+    "discountCta": "从菜单订餐"
   },
   "allMenuCta": "查看完整菜单",
   "statsDishes": "道经典美馔",
