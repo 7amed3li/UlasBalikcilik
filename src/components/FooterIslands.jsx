@@ -38,7 +38,7 @@ export function FooterReserveButton({ label, isRTL }) {
   );
 }
 
-function isBranchOpenIstanbul(branch) {
+function branchStatusIstanbul(branch) {
   try {
     const now = new Date(new Date().toLocaleString("en-US", { timeZone: "Europe/Istanbul" }));
     const day = now.getDay();
@@ -46,28 +46,37 @@ function isBranchOpenIstanbul(branch) {
     // Both branches close at midnight. Cihangir opens 11:00 (Sun 13:00),
     // Maslak opens 09:00 every day.
     const openMins = branch === "maslak" ? 9 * 60 : day === 0 ? 13 * 60 : 11 * 60;
-    return mins >= openMins;
+    const hh = String(Math.floor(openMins / 60)).padStart(2, "0");
+    return { isOpen: mins >= openMins, opensAt: `${hh}:00` };
   } catch {
-    return true;
+    return { isOpen: true, opensAt: "11:00" };
   }
 }
 
 export function OpenNowBadge({ lang, branch = "cihangir" }) {
   // Initial state is computed during SSR too, so crawlers and no-JS
   // visitors never read "Open" before opening time.
-  const [isOpenNow, setIsOpenNow] = useState(() => isBranchOpenIstanbul(branch));
+  const [status, setStatus] = useState(() => branchStatusIstanbul(branch));
   useEffect(() => {
-    const id = requestAnimationFrame(() => setIsOpenNow(isBranchOpenIstanbul(branch)));
+    const id = requestAnimationFrame(() => setStatus(branchStatusIstanbul(branch)));
     return () => cancelAnimationFrame(id);
   }, [branch]);
   const OPEN_LABELS = {
-    tr: ["Açık", "Kapalı"], en: ["Open", "Closed"], ar: ["مفتوح", "مغلق"],
-    de: ["Geöffnet", "Geschlossen"], fr: ["Ouvert", "Fermé"], ru: ["Открыто", "Закрыто"],
-    es: ["Abierto", "Cerrado"], it: ["Aperto", "Chiuso"], fa: ["باز است", "بسته است"],
-    zh: ["营业中", "已打烊"],
+    tr: ["Açık", "Kapalı", "00:00'a kadar", "bugün {t} açılır"],
+    en: ["Open", "Closed", "until 00:00", "opens today at {t}"],
+    ar: ["مفتوح", "مغلق", "حتى 00:00", "يفتح اليوم {t}"],
+    de: ["Geöffnet", "Geschlossen", "bis 00:00 Uhr", "öffnet heute um {t} Uhr"],
+    fr: ["Ouvert", "Fermé", "jusqu'à 00:00", "ouvre aujourd'hui à {t}"],
+    ru: ["Открыто", "Закрыто", "до 00:00", "откроется сегодня в {t}"],
+    es: ["Abierto", "Cerrado", "hasta las 00:00", "abre hoy a las {t}"],
+    it: ["Aperto", "Chiuso", "fino alle 00:00", "apre oggi alle {t}"],
+    fa: ["باز است", "بسته است", "تا ۰۰:۰۰", "امروز ساعت {t} باز می‌شود"],
+    zh: ["营业中", "已打烊", "营业至00:00", "今天{t}开门"],
   };
   const labels = OPEN_LABELS[lang] || OPEN_LABELS.tr;
-  const text = isOpenNow ? labels[0] : labels[1];
+  const isOpenNow = status.isOpen;
+  const detail = isOpenNow ? labels[2] : labels[3].replace("{t}", status.opensAt);
+  const text = `${isOpenNow ? labels[0] : labels[1]} · ${detail}`;
   return (
     <span className={`inline-flex items-center gap-1 text-[10px] font-semibold ${isOpenNow ? "text-[#90C6DF]" : "text-[#D6EBF5]/60"}`}>
       <span className={`w-1.5 h-1.5 rounded-full ${isOpenNow ? "bg-[#0C96DF]" : "bg-white/30"}`} />
