@@ -65,6 +65,7 @@ function restaurantSchema(branch, lang) {
   const isCihangir = branch.id === "cihangir";
   return {
     "@type": "Restaurant",
+    "@id": `${siteUrl}/#restaurant-${branch.id}`,
     name: `Ulaş Balıkçılık ${branch.name[lang] || branch.name.en}`,
     url: `${siteUrl}/${lang}/branches`,
     telephone: branch.confirmedPhoneDisplay,
@@ -77,11 +78,6 @@ function restaurantSchema(branch, lang) {
       addressLocality: isCihangir ? "Beyoğlu" : "Sarıyer",
       addressRegion: "İstanbul",
       addressCountry: "TR",
-    },
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: branch.rating,
-      reviewCount: branch.reviewsCount,
     },
     openingHoursSpecification: isCihangir
       ? [

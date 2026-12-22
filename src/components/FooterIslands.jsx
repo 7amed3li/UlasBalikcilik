@@ -75,7 +75,8 @@ export function OpenNowBadge({ lang, branch = "cihangir" }) {
   };
   const labels = OPEN_LABELS[lang] || OPEN_LABELS.tr;
   const isOpenNow = status.isOpen;
-  const detail = isOpenNow ? labels[2] : labels[3].replace("{t}", status.opensAt);
+  const opensAt = lang === "fa" ? status.opensAt.replace(/\d/g, (d) => "۰۱۲۳۴۵۶۷۸۹"[d]) : status.opensAt;
+  const detail = isOpenNow ? labels[2] : labels[3].replace("{t}", opensAt);
   const text = `${isOpenNow ? labels[0] : labels[1]} · ${detail}`;
   return (
     <span className={`inline-flex items-center gap-1 text-[10px] font-semibold ${isOpenNow ? "text-[#90C6DF]" : "text-[#D6EBF5]/60"}`}>

@@ -172,13 +172,6 @@ const globalSchemaGraph = {
       menu: `${siteUrl}/menu`,
       currenciesAccepted: "TRY",
       paymentAccepted: "Cash, Credit Card",
-      aggregateRating: {
-        "@type": "AggregateRating",
-        ratingValue: "4.8",
-        reviewCount: "604",
-        bestRating: "5",
-        worstRating: "1",
-      },
       hasMenu: {
         "@type": "Menu",
         name: "Ulaş Balıkçılık Menü",
@@ -213,13 +206,6 @@ const globalSchemaGraph = {
             addressLocality: "Sarıyer",
             addressRegion: "İstanbul",
             addressCountry: "TR",
-          },
-          aggregateRating: {
-            "@type": "AggregateRating",
-            ratingValue: "4.9",
-            reviewCount: "363",
-            bestRating: "5",
-            worstRating: "1",
           },
           servesCuisine: ["Seafood", "Fish", "Turkish", "Black Sea"],
           priceRange: "₺₺",
