@@ -61,50 +61,6 @@ export async function generateMetadata({ params }) {
   };
 }
 
-function restaurantSchema(branch, lang) {
-  const isCihangir = branch.id === "cihangir";
-  return {
-    "@type": "Restaurant",
-    "@id": `${siteUrl}/#restaurant-${branch.id}`,
-    name: `Ulaş Balıkçılık ${branch.name[lang] || branch.name.en}`,
-    url: `${siteUrl}/${lang}/branches`,
-    telephone: branch.confirmedPhoneDisplay,
-    servesCuisine: ["Seafood", "Turkish"],
-    priceRange: "$$",
-    image: `${siteUrl}${isCihangir ? CIHANGIR_BRANCH_PHOTO : MASLAK_BRANCH_PHOTO}`,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: branch.address,
-      addressLocality: isCihangir ? "Beyoğlu" : "Sarıyer",
-      addressRegion: "İstanbul",
-      addressCountry: "TR",
-    },
-    openingHoursSpecification: isCihangir
-      ? [
-          {
-            "@type": "OpeningHoursSpecification",
-            dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-            opens: "11:00",
-            closes: "00:00",
-          },
-          {
-            "@type": "OpeningHoursSpecification",
-            dayOfWeek: ["Sunday"],
-            opens: "13:00",
-            closes: "00:00",
-          },
-        ]
-      : [
-          {
-            "@type": "OpeningHoursSpecification",
-            dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-            opens: "09:00",
-            closes: "00:00",
-          },
-        ],
-  };
-}
-
 export default async function GuidePage({ params }) {
   const { lang, slug } = await params;
   if (!LOCALES.includes(lang) || !GUIDE_SLUGS.includes(slug)) notFound();
@@ -145,8 +101,6 @@ export default async function GuidePage({ params }) {
           acceptedAnswer: { "@type": "Answer", text: a },
         })),
       },
-      restaurantSchema(cihangir, lang),
-      restaurantSchema(maslak, lang),
     ],
   };
 
@@ -243,6 +197,9 @@ export default async function GuidePage({ params }) {
             ))}
           </div>
           <div className="mt-6 flex flex-wrap gap-3">
+            <Link href={lang === "tr" ? "/" : `/${lang}`} className="rounded-full border border-[#0C96DF] px-5 py-2.5 font-semibold text-[#0C96DF]">
+              Ulaş Balıkçılık
+            </Link>
             <Link href={`${prefix}/menu`} className="rounded-full bg-[#0C96DF] px-5 py-2.5 font-semibold text-white">
               {ui.menu}
             </Link>

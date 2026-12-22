@@ -53,7 +53,7 @@ export async function generateMetadata({ params }) {
     openGraph: {
       title,
       description,
-      url: `${siteUrl}/${lang}/branches`,
+      url: lang === "tr" ? `${siteUrl}/branches` : `${siteUrl}/${lang}/branches`,
       type: "website",
     },
   };

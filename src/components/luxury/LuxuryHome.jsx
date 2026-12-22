@@ -177,13 +177,15 @@ function Hero({ h, lang, offerText }) {
       />
 
       <div className="relative z-10 mx-auto w-full max-w-6xl px-5 pt-44 pb-28 sm:px-6 md:pt-20 md:pb-20">
-        <p className="lux-sans mb-4 text-[11px] font-semibold uppercase tracking-[0.22em] drop-shadow-[0_1px_8px_rgba(0,0,0,0.5)] md:mb-8" style={{ color: C.tint1 }}>
-          {h.eyebrow || "Ulaş Balıkçılık · Cihangir ve Maslak 1453"}
-        </p>
-        <h1 className="lux-serif text-[clamp(2.6rem,11vw,8rem)] leading-[0.96] tracking-tight text-white drop-shadow-[0_4px_24px_rgba(0,0,0,0.45)]">
-          {h.titleLine1 || "Karadeniz'in"}
-          <br />
-          {h.titleLine2 || "Bereketi Soframızda"}
+        <h1>
+          <span className="lux-sans mb-4 block text-[11px] font-semibold uppercase tracking-[0.22em] drop-shadow-[0_1px_8px_rgba(0,0,0,0.5)] md:mb-8" style={{ color: C.tint1 }}>
+            {h.eyebrow || "Ulaş Balıkçılık · Cihangir ve Maslak 1453"}
+          </span>
+          <span className="lux-serif block text-[clamp(2.6rem,11vw,8rem)] leading-[0.96] tracking-tight text-white drop-shadow-[0_4px_24px_rgba(0,0,0,0.45)]">
+            {h.titleLine1 || "Karadeniz'in"}
+            <br />
+            {h.titleLine2 || "Bereketi Soframızda"}
+          </span>
         </h1>
 
         <div className="mt-8 flex max-w-sm flex-col gap-3 sm:max-w-none sm:flex-row sm:items-center md:mt-10">

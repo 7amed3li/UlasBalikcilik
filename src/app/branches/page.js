@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import {
   TbMapPin as MapPin,
   TbPhone as Phone,
@@ -169,6 +170,11 @@ export default function BranchesPage() {
           </h1>
           <p className="text-[#53636E] text-sm sm:text-base mt-3 max-w-2xl mx-auto">
             {bp.subtitle}
+          </p>
+          <p className="mt-3 text-sm sm:text-base">
+            <Link href={lang === "tr" ? "/" : `/${lang}`} className="font-semibold text-[#0C96DF] underline underline-offset-4">
+              Ulaş Balıkçılık
+            </Link>
           </p>
         </div>
 

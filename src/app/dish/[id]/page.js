@@ -100,7 +100,7 @@ export async function generateMetadata({ params }) {
     openGraph: {
       title: `${itemName} | Ulaş Balıkçılık`,
       description,
-      url: `${siteUrl}/dish/${id}`,
+      url: `${siteUrl}${canonicalPath}`,
       images: itemData.image ? [{ url: `${siteUrl}${itemData.image}` }] : [],
     },
   };
