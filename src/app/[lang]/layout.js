@@ -1,4 +1,5 @@
 import { HOME_TITLES, HOME_DESCRIPTIONS } from "@/data/homeMeta";
+import { OG_IMAGE } from "@/data/pageMeta";
 
 export async function generateMetadata({ params }) {
   const { lang } = await params;
@@ -47,7 +48,16 @@ export async function generateMetadata({ params }) {
       title: titles[lang] || titles.en,
       description: descriptions[lang] || descriptions.en,
       url: url,
+      siteName: "Ulaş Balıkçılık",
       locale: currentLocale,
+      type: "website",
+      images: [OG_IMAGE],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: titles[lang] || titles.en,
+      description: descriptions[lang] || descriptions.en,
+      images: [OG_IMAGE.url],
     },
   };
 }

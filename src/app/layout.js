@@ -13,6 +13,7 @@ import {
 } from "next/font/google";
 import { ULAS_CONFIG } from "@/data/ulasConfig";
 import { HOME_TITLES, HOME_DESCRIPTIONS } from "@/data/homeMeta";
+import { OG_IMAGE } from "@/data/pageMeta";
 import { MASLAK_BRANCH_PHOTO } from "@/data/branchPhotos";
 import "./globals.css";
 
@@ -82,20 +83,13 @@ export const metadata = {
     siteName: "Ulaş Balıkçılık",
     locale: "tr_TR",
     type: "website",
-    images: [
-      {
-        url: "/ulas-logo.webp",
-        width: 1024,
-        height: 675,
-        alt: "Ulaş Balıkçılık, Fish Restaurant Logo",
-      },
-    ],
+    images: [OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
     title: HOME_TITLES.tr,
     description: HOME_DESCRIPTIONS.tr,
-    images: ["/ulas-logo.webp"],
+    images: [OG_IMAGE.url],
   },
   robots: {
     index: true,

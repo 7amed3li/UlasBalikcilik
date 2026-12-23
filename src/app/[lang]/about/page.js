@@ -1,4 +1,5 @@
 import AboutPage from "@/app/about/page";
+import { OG_IMAGE } from "@/data/pageMeta";
 import { RESTAURANT_INFO } from "@/data/breakfastConfig";
 
 const siteUrl = RESTAURANT_INFO.siteUrl;
@@ -54,7 +55,9 @@ export async function generateMetadata({ params }) {
       title,
       description,
       url: `${siteUrl}/${lang}/about`,
+      siteName: "Ulaş Balıkçılık",
       type: "website",
+      images: [OG_IMAGE],
     },
   };
 }

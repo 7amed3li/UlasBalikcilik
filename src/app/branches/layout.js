@@ -1,3 +1,5 @@
+import { OG_IMAGE } from "@/data/pageMeta";
+
 export const metadata = {
   title: "Şubelerimiz | Cihangir ve Maslak 1453 Balık Restoranı, Ulaş Balıkçılık",
   description: "Cihangir (Beyoğlu, Liva Sokak, 4.8) ve Maslak 1453 (Sarıyer, 4.9) şubelerimizin adresleri, çalışma saatleri ve telefonları. İki şube de gece 00.00'a kadar açık, rezervasyon ve WhatsApp siparişi alınır.",
@@ -8,6 +10,7 @@ export const metadata = {
     siteName: "Ulaş Balıkçılık",
     locale: "tr_TR",
     type: "website",
+    images: [OG_IMAGE],
   },
   alternates: {
     canonical: "https://www.ulasbalikcilik.com/branches",

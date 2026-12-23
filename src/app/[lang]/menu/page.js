@@ -1,5 +1,6 @@
 import MenuPage from "@/app/menu/page";
 import { RESTAURANT_INFO } from "@/data/breakfastConfig";
+import { MENU_DESCRIPTIONS, OG_IMAGE } from "@/data/pageMeta";
 
 const siteUrl = RESTAURANT_INFO.siteUrl;
 
@@ -17,18 +18,7 @@ export async function generateMetadata({ params }) {
     es: "Menú | Restaurante de Pescado Ulaş Balıkçılık",
     zh: "菜单 | Ulaş Balıkçılık 海鲜与鲜鱼餐厅",
   };
-  const descriptions = {
-    tr: "136 kalemlik balık menüsü: hamsi tava, levrek ızgara, çipura ızgara, kalamar tava, midye dolma, balık çorbası, ekmek arası balık, deniz mezeleri ve fırında sıcak helva. Cihangir ve Maslak 1453 şubelerinde aynı menü.",
-    en: "A 136-item fish menu: pan-fried anchovies, grilled sea bass and sea bream, fried calamari, stuffed mussels, fish soup, fish sandwiches, seafood meze and warm baked halva, served in Cihangir and Maslak 1453.",
-    ar: "منيو أسماك من 136 صنفاً: همسي مقلي، قاروص ودنيس مشويان، كالاماري مقلي، محار محشي، شوربة سمك، سندويشات سمك، مقبلات بحرية وحلاوة ساخنة بالفرن، في فرعي جيهانغير ومسلك 1453.",
-    fa: "منوی ماهی ۱۳۶ قلمی: همسی تابه‌ای، سی‌باس و چوپورای کبابی، کالاماری سوخاری، صدف شکم‌پر، سوپ ماهی، ساندویچ ماهی، مزه‌های دریایی و حلوای داغ، در شعبه‌های جیهانگیر و مسلک ۱۴۵۳.",
-    ru: "Рыбное меню из 136 позиций: жареная хамса, сибас и дорада на гриле, жареные кальмары, фаршированные мидии, рыбный суп, рыбные сэндвичи, морские мезе и горячая халва в Джихангире и Маслак 1453.",
-    fr: "Un menu de poisson de 136 articles : anchois poêlés, bar et daurade grillés, calamars frits, moules farcies, soupe de poisson, sandwichs au poisson, mezzés de la mer et halva chaud, à Cihangir et Maslak 1453.",
-    de: "Eine Fischkarte mit 136 Positionen: gebratene Sardellen, gegrillter Wolfsbarsch und Goldbrasse, frittierte Calamari, gefüllte Muscheln, Fischsuppe, Fischsandwiches, Meeresfrüchte-Meze und warmes Halva in Cihangir und Maslak 1453.",
-    it: "Un menu di pesce di 136 voci: alici in padella, branzino e orata alla griglia, calamari fritti, cozze ripiene, zuppa di pesce, panini al pesce, antipasti di mare e halva calda, a Cihangir e Maslak 1453.",
-    es: "Un menú de pescado de 136 artículos: boquerones en sartén, lubina y dorada a la parrilla, calamares fritos, mejillones rellenos, sopa de pescado, bocadillos de pescado, mezze marinero y halva caliente en Cihangir y Maslak 1453.",
-    zh: "136 道菜的海鲜菜单：香煎凤尾鱼、炭烤海鲈鱼和海鲷、炸鱿鱼、酿贻贝、鱼汤、鱼肉三明治、海鲜前菜和热烤哈尔瓦，Cihangir 与 Maslak 1453 两家分店供应。",
-  };
+  const descriptions = MENU_DESCRIPTIONS;
 
   const currentTitle = titles[lang] || titles.en;
   const currentDesc = descriptions[lang] || descriptions.en;
@@ -55,8 +45,10 @@ export async function generateMetadata({ params }) {
     openGraph: {
       title: currentTitle,
       description: currentDesc,
-      url: `${siteUrl}/${lang}/menu`,
+      url: lang === "tr" ? `${siteUrl}/menu` : `${siteUrl}/${lang}/menu`,
+      siteName: "Ulaş Balıkçılık",
       type: "website",
+      images: [OG_IMAGE],
     },
   };
 }
