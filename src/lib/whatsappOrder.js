@@ -135,19 +135,34 @@ export function buildWhatsAppOrderUrl({ cart, getItemName, getPrice, branch, pay
   return waUrl(number, message);
 }
 
-// Table reservation link: same house rules as the order message —
-// always fully Turkish, routed to the chosen branch's own WhatsApp
-// number, browsing language marked once as the last line ("Dil: …").
-// The reservation arrives from the customer's own WhatsApp, so no
-// phone line is emitted. Returns null when a required field is
-// missing so the caller can keep the submit button disabled.
+// Direct reservation link with no form at all: booking has no
+// conditions (owner ruling, confirmed by Hamed 2026-12-23), so the
+// guest can message the branch on WhatsApp and book right away.
+// Same house rules: always Turkish, branch's own number, browsing
+// language marked once as the last line ("Dil: …").
+export function buildWhatsAppDirectReservationUrl(branch, langLabel) {
+  const number = BRANCH_WHATSAPP_NUMBERS[branch];
+  if (!number) return null;
+  const message = [
+    `Merhaba, ${BRANCH_NAMES_TR[branch]} şubenizde masa rezervasyonu yapmak istiyorum.`,
+    ...(langLabel ? [`Dil: ${langLabel}`] : []),
+  ].join("\n");
+  return waUrl(number, message);
+}
+
+// Table reservation link from the optional form: same house rules
+// as the order message — always fully Turkish, routed to the chosen
+// branch's own WhatsApp number, browsing language marked once as
+// the last line ("Dil: …"). The reservation arrives from the
+// customer's own WhatsApp, so no phone line is emitted. Every form
+// field is optional (booking has no conditions); only the fields
+// the guest actually filled are included in the message.
 export function buildWhatsAppReservationUrl({ branch, name, date, time, guests, notes, langLabel }) {
   const number = BRANCH_WHATSAPP_NUMBERS[branch];
   if (!number) return null;
   const cleanName = (name || "").trim();
-  if (!cleanName || !date || !time || !guests) return null;
 
-  const [y, m, d] = date.split("-");
+  const [y, m, d] = (date || "").split("-");
   const dateTr = y && m && d ? `${d}.${m}.${y}` : date;
 
   const divider = "———————————";
@@ -155,10 +170,10 @@ export function buildWhatsAppReservationUrl({ branch, name, date, time, guests, 
     `*Yeni Rezervasyon — Ulaş Balıkçılık*`,
     `${LABELS_TR.branch}: ${BRANCH_NAMES_TR[branch]}`,
     divider,
-    `${LABELS_TR.name}: ${cleanName}`,
-    `Tarih: ${dateTr}`,
-    `Saat: ${time}`,
-    `Kişi Sayısı: ${guests}`,
+    ...(cleanName ? [`${LABELS_TR.name}: ${cleanName}`] : []),
+    ...(dateTr ? [`Tarih: ${dateTr}`] : []),
+    ...(time ? [`Saat: ${time}`] : []),
+    ...(guests ? [`Kişi Sayısı: ${guests}`] : []),
     ...(notes && notes.trim() ? [`${LABELS_TR.note}: ${notes.trim()}`] : []),
     ...(langLabel ? [`Dil: ${langLabel}`] : []),
   ].join("\n");

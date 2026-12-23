@@ -12,7 +12,8 @@ import {
   TbMapPin as MapPin,
 } from "react-icons/tb";
 import { ULAS_CONFIG } from "../data/ulasConfig";
-import { buildWhatsAppReservationUrl } from "../lib/whatsappOrder";
+import { buildWhatsAppReservationUrl, buildWhatsAppDirectReservationUrl } from "../lib/whatsappOrder";
+import { reservationCopy, RESERVATION_LANG_LABELS_TR } from "../data/reservationCopy";
 
 const reservationTranslations = {
   tr: {
@@ -157,20 +158,6 @@ const reservationTranslations = {
   },
 };
 
-// Turkish name of each UI language, appended to the WhatsApp message
-// as its last line ("Dil: …"), same convention as the order message.
-const LANG_LABELS_TR = {
-  tr: "Türkçe",
-  en: "İngilizce",
-  ar: "Arapça",
-  ru: "Rusça",
-  fa: "Farsça",
-  fr: "Fransızca",
-  de: "Almanca",
-  it: "İtalyanca",
-  es: "İspanyolca",
-  zh: "Çince",
-};
 
 const inputClass =
   "w-full rounded-lg border border-[#90C6DF]/40 bg-white px-3.5 py-2.5 text-sm text-[#2E3B44] placeholder:text-[#8AA5B5] focus:outline-none focus:border-[#0C96DF] focus:ring-2 focus:ring-[#0C96DF]/25 transition";
@@ -180,6 +167,7 @@ const labelClass =
 export default function ReservationModal({ isOpen, onClose, initialBranch = "cihangir" }) {
   const { lang, isRtl, t: appT } = useAppContext();
   const t = reservationTranslations[lang] || reservationTranslations.en;
+  const rc = reservationCopy(lang);
 
   const [branch, setBranch] = useState(initialBranch);
 
@@ -207,7 +195,7 @@ export default function ReservationModal({ isOpen, onClose, initialBranch = "cih
     time,
     guests,
     notes,
-    langLabel: LANG_LABELS_TR[lang] || null,
+    langLabel: RESERVATION_LANG_LABELS_TR[lang] || null,
   });
 
   const today = new Date().toLocaleDateString("en-CA", {
@@ -241,6 +229,19 @@ export default function ReservationModal({ isOpen, onClose, initialBranch = "cih
           <p className="text-[#53636E] text-xs sm:text-sm mt-1" style={{ fontFamily: "var(--font-inter)" }}>
             {t.subtitle}
           </p>
+          <p className="text-[#06384E] text-sm font-bold mt-3" style={{ fontFamily: "var(--font-inter)" }}>
+            {rc.line}
+          </p>
+          <a
+            href={buildWhatsAppDirectReservationUrl(branch, RESERVATION_LANG_LABELS_TR[lang])}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-[#25D366] hover:bg-[#1DA851] text-white font-bold text-base py-3.5 px-6 transition-colors shadow-lg"
+          >
+            <MessageCircle size={20} />
+            <span>{rc.whatsappReserve} · {branchCfg?.name?.[lang] || branchCfg?.name?.tr}</span>
+          </a>
+          <p className="text-[#53636E] text-xs mt-3">{rc.formOptional}</p>
         </div>
 
         {/* Form */}
@@ -282,7 +283,6 @@ export default function ReservationModal({ isOpen, onClose, initialBranch = "cih
               onChange={(e) => setName(e.target.value)}
               placeholder={t.namePlaceholder}
               className={inputClass}
-              required
             />
           </div>
 
@@ -299,8 +299,7 @@ export default function ReservationModal({ isOpen, onClose, initialBranch = "cih
                 min={today}
                 onChange={(e) => setDate(e.target.value)}
                 className={inputClass}
-                required
-              />
+                />
             </div>
             <div>
               <label htmlFor="res-time" className={labelClass}>
@@ -313,8 +312,7 @@ export default function ReservationModal({ isOpen, onClose, initialBranch = "cih
                 value={time}
                 onChange={(e) => setTime(e.target.value)}
                 className={inputClass}
-                required
-              />
+                />
             </div>
           </div>
 

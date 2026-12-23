@@ -5,6 +5,8 @@ import { ULAS_CONFIG } from "@/data/ulasConfig";
 import { HeroMedia, ReserveButton, PriceText } from "./HomeIslands";
 import { CIHANGIR_BRANCH_PHOTO, CIHANGIR_BRANCH_PHOTO_ALT } from "@/data/branchPhotos";
 import { formatWhatsAppDiscountOffer } from "@/lib/whatsappDiscount";
+import { reservationCopy, RESERVATION_LANG_LABELS_TR } from "@/data/reservationCopy";
+import { buildWhatsAppDirectReservationUrl } from "@/lib/whatsappOrder";
 
 // Server component: the whole homepage renders on the server in the
 // route language. Only the hero video, reservation button and live
@@ -201,6 +203,28 @@ function Hero({ h, lang, offerText }) {
             className="lux-sans inline-flex min-h-[46px] w-full cursor-pointer items-center justify-center border px-8 py-3.5 text-xs font-semibold uppercase tracking-[0.22em] text-[#F4F9FB] transition-colors duration-300 hover:border-[#F2A65A] hover:text-[#F2A65A] sm:w-auto sm:min-w-[210px]"
             style={{ background: C.abyss, borderColor: "rgba(244,249,251,0.5)" }}
           />
+        </div>
+        <p className="lux-sans mt-6 max-w-xl text-[13px] font-semibold leading-relaxed text-[#F4F9FB] drop-shadow-[0_1px_8px_rgba(0,0,0,0.6)]">
+          {reservationCopy(lang).line}
+        </p>
+        <div className="mt-3 flex max-w-sm flex-col gap-2 sm:max-w-none sm:flex-row">
+          {[
+            ["cihangir", "Cihangir"],
+            ["maslak", "Maslak 1453"],
+          ].map(([branchId, branchName]) => (
+            <a
+              key={branchId}
+              href={buildWhatsAppDirectReservationUrl(branchId, RESERVATION_LANG_LABELS_TR[lang])}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`${reservationCopy(lang).whatsappReserve} · ${branchName}`}
+              className="lux-sans inline-flex min-h-[42px] items-center justify-center gap-2 bg-[#25D366] px-5 py-2.5 text-xs font-bold tracking-wide text-[#082A3A] transition-colors duration-300 hover:bg-[#1DA851] hover:text-white"
+            >
+              <span>{branchName}</span>
+              <span aria-hidden="true">·</span>
+              <span>WhatsApp</span>
+            </a>
+          ))}
         </div>
         {offerText && (
           <Link

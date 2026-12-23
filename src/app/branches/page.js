@@ -18,6 +18,8 @@ import RestaurantMap from "@/components/RestaurantMap";
 import ReservationModal from "@/components/ReservationModal";
 import FaqAccordion from "@/components/FaqAccordion";
 import { ULAS_CONFIG } from "@/data/ulasConfig";
+import { reservationCopy, RESERVATION_LANG_LABELS_TR } from "@/data/reservationCopy";
+import { buildWhatsAppDirectReservationUrl } from "@/lib/whatsappOrder";
 import {
   CIHANGIR_BRANCH_PHOTO,
   CIHANGIR_BRANCH_PHOTO_ALT,
@@ -96,6 +98,17 @@ function BranchSection({ branchId, bp, lang, directionsLabel, onReserve }) {
           </div>
 
           <RestaurantMap branch={branchId} heightClass="h-64 sm:h-80" className="mb-0" showDirectionsButton={false} />
+
+          <p className="text-sm font-bold text-[#06384E]">{reservationCopy(lang).line}</p>
+          <a
+            href={buildWhatsAppDirectReservationUrl(branchId, RESERVATION_LANG_LABELS_TR[lang])}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#25D366] hover:bg-[#1DA851] text-white font-extrabold text-sm tracking-wide py-3.5 px-4 transition-colors shadow-sm"
+          >
+            <CalendarCheck size={18} />
+            <span>{reservationCopy(lang).whatsappReserve} · {cfg.name[lang] || cfg.name.tr}</span>
+          </a>
 
           <div className="grid grid-cols-2 gap-3">
             <a
