@@ -95,7 +95,7 @@ export default function ContactPage() {
                       {c.hoursLabel || "Çalışma Saatleri"}
                     </div>
                     <div className="text-[#53636E]">
-                      {cihangir.hours[lang] || cihangir.hours.tr}
+                      <bdi>{cihangir.hours[lang] || cihangir.hours.tr}</bdi>
                     </div>
                   </div>
                 </div>
@@ -105,7 +105,7 @@ export default function ContactPage() {
                   className="flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-[#0C96DF] text-white font-bold text-sm"
                 >
                   <Phone size={16} />
-                  <span>{cihangir.confirmedPhone}</span>
+                  <span dir="ltr">{cihangir.confirmedPhone}</span>
                 </a>
               </div>
             </div>
@@ -152,7 +152,7 @@ export default function ContactPage() {
                       href={maslak.phoneHref}
                       className="text-base font-black text-[#0C96DF] hover:underline"
                     >
-                      {maslak.confirmedPhone}
+                      <span dir="ltr">{maslak.confirmedPhone}</span>
                     </a>
                   </div>
                 </div>
@@ -164,7 +164,7 @@ export default function ContactPage() {
                       {c.hoursLabel || "Çalışma Saatleri"}
                     </div>
                     <div className="text-xs text-[#53636E]">
-                      {maslak.hours[lang] || maslak.hours.tr}
+                      <bdi>{maslak.hours[lang] || maslak.hours.tr}</bdi>
                     </div>
                   </div>
                 </div>
@@ -178,7 +178,7 @@ export default function ContactPage() {
               >
                 <Phone size={15} />
                 <span>
-                  {t.callNow || "Hemen Ara"} ({maslak.confirmedPhone})
+                  {t.callNow || "Hemen Ara"} (<span dir="ltr">{maslak.confirmedPhone}</span>)
                 </span>
               </a>
               <a
