@@ -84,7 +84,7 @@ function BranchSection({ branchId, bp, lang, directionsLabel, onReserve }) {
             {hours ? (
               <div className="flex items-start gap-2.5 rounded-xl bg-[#F4F9FB] border border-[#D6EBF5] px-4 py-3">
                 <Clock size={18} className="text-[#0C96DF] shrink-0 mt-0.5" />
-                <span className="font-semibold text-[#2E3B44]">{hours}</span>
+                <span className="font-semibold text-[#2E3B44]"><bdi>{hours}</bdi></span>
               </div>
             ) : cfg.confirmedPhoneDisplay ? (
               <a
@@ -92,7 +92,7 @@ function BranchSection({ branchId, bp, lang, directionsLabel, onReserve }) {
                 className="flex items-start gap-2.5 rounded-xl bg-[#F4F9FB] border border-[#D6EBF5] px-4 py-3 hover:border-[#0C96DF] transition-colors"
               >
                 <Phone size={18} className="text-[#0C96DF] shrink-0 mt-0.5" />
-                <span className="font-semibold text-[#2E3B44]">{cfg.confirmedPhoneDisplay}</span>
+                <span dir="ltr" className="font-semibold text-[#2E3B44]">{cfg.confirmedPhoneDisplay}</span>
               </a>
             ) : null}
           </div>
@@ -142,7 +142,7 @@ function BranchSection({ branchId, bp, lang, directionsLabel, onReserve }) {
                 className="py-3.5 px-4 rounded-xl bg-white border-2 border-[#0C96DF] text-[#0C96DF] hover:bg-[#E7F3F9] font-extrabold text-sm tracking-wide flex items-center justify-center gap-2 transition-colors"
               >
                 <Phone size={18} />
-                <span>{cfg.confirmedPhoneDisplay}</span>
+                <span dir="ltr">{cfg.confirmedPhoneDisplay}</span>
               </a>
             )}
           </div>

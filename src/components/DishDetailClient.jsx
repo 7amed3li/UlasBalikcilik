@@ -250,7 +250,7 @@ export default function DishDetailClient({ itemId, livePrice, initialName, initi
             className="shrink-0 inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#0C96DF] hover:bg-[#06384E] text-white font-extrabold text-xs uppercase tracking-wider transition-colors"
           >
             <Phone size={14} />
-            <span>Maslak: {maslak.confirmedPhone}</span>
+            <span>Maslak: <span dir="ltr">{maslak.confirmedPhone}</span></span>
           </a>
         </section>
 

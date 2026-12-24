@@ -165,7 +165,7 @@ export default function Footer({ lang = "tr", t = {} }) {
 
               <div className="flex items-start gap-2.5 mb-2 text-[#D6EBF5]/80">
                 <Clock size={15} className="text-[#90C6DF] mt-0.5 shrink-0" />
-                <span className="text-xs leading-relaxed">{cihangirHoursText}</span>
+                <span className="text-xs leading-relaxed"><bdi>{cihangirHoursText}</bdi></span>
               </div>
 
               <a
@@ -173,7 +173,7 @@ export default function Footer({ lang = "tr", t = {} }) {
                 className="inline-flex items-center gap-2.5 min-h-[44px] text-sm font-bold text-white hover:text-[#0C96DF] transition-colors"
               >
                 <Phone size={15} className="text-[#0C96DF] shrink-0" />
-                <span>{cihangir.confirmedPhone || "+90 212 434 25 02"}</span>
+                <span dir="ltr">{cihangir.confirmedPhone || "+90 212 434 25 02"}</span>
               </a>
 
               <a
@@ -229,7 +229,7 @@ export default function Footer({ lang = "tr", t = {} }) {
               {maslakHoursText ? (
                 <div className="flex items-start gap-2.5 mb-2 text-[#D6EBF5]/80">
                   <Clock size={15} className="text-[#90C6DF] mt-0.5 shrink-0" />
-                  <span className="text-xs leading-relaxed">{maslakHoursText}</span>
+                  <span className="text-xs leading-relaxed"><bdi>{maslakHoursText}</bdi></span>
                 </div>
               ) : null}
 
@@ -238,7 +238,7 @@ export default function Footer({ lang = "tr", t = {} }) {
                 className="inline-flex items-center gap-2.5 min-h-[44px] text-sm font-bold text-white hover:text-[#0C96DF] transition-colors"
               >
                 <Phone size={15} className="text-[#0C96DF] shrink-0" />
-                <span>{maslak.confirmedPhoneDisplay || "+90 212 813 57 57"}</span>
+                <span dir="ltr">{maslak.confirmedPhoneDisplay || "+90 212 813 57 57"}</span>
               </a>
 
               <a

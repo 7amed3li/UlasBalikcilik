@@ -368,7 +368,7 @@ export default function ReservationModal({ isOpen, onClose, initialBranch = "cih
 
         <p className="text-center text-[11px] text-[#53636E] mt-4">
           <span>{branchCfg?.address}</span>
-          {branchHours && <span> • {branchHours}</span>}
+          {branchHours && <span> • <bdi>{branchHours}</bdi></span>}
         </p>
       </div>
     </div>

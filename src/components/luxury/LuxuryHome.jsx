@@ -145,7 +145,7 @@ export function LuxHeader({ extra = null }) {
             style={{ background: C.azure }}
           >
             <span className="text-[11px] font-semibold uppercase tracking-[0.22em]">Rezervasyon</span>
-            <span className="text-[11px] opacity-90 tabular-nums">{PHONE_MASLAK.display}</span>
+            <span dir="ltr" className="text-[11px] opacity-90 tabular-nums">{PHONE_MASLAK.display}</span>
           </a>
         </div>
       </div>
@@ -424,9 +424,9 @@ function Branches({ h, lang }) {
                 Kuloğlu, Liva Sk. No: 15/A, Beyoğlu
               </p>
               <p className="lux-sans mt-2 text-[13px] leading-relaxed tabular-nums" style={{ color: C.soft }}>
-                {h.cihangirHours || "Pzt–Cmt 11:00–00:00, Paz 13:00–00:00"}
+                <bdi>{h.cihangirHours || "Pzt–Cmt 11:00–00:00, Paz 13:00–00:00"}</bdi>
               </p>
-              <a href={PHONE_CIHANGIR.href} className="lux-serif mt-6 block text-3xl tabular-nums" style={{ color: C.ink }}>{PHONE_CIHANGIR.display}</a>
+              <a href={PHONE_CIHANGIR.href} className="lux-serif mt-6 block text-3xl tabular-nums" style={{ color: C.ink }}><span dir="ltr">{PHONE_CIHANGIR.display}</span></a>
               <a href={cihMap} target="_blank" rel="noopener noreferrer" className="lux-link lux-sans mt-8 inline-block pb-1 text-[12px] font-semibold uppercase tracking-[0.25em]" style={{ color: C.azure }}>
                 {h.directions || "Yol Tarifi"}
               </a>
@@ -439,9 +439,9 @@ function Branches({ h, lang }) {
               <p className="lux-sans mt-2 text-[11px] uppercase tracking-[0.25em]" style={{ color: C.soft }}>{h.maslakBadge || "Yeni Şube"}</p>
               <p className="lux-sans mt-8 text-[14px] leading-relaxed" style={{ color: C.ink }}>Ağaoğlu Maslak 1453, Sarıyer</p>
               <p className="lux-sans mt-2 text-[13px] leading-relaxed tabular-nums" style={{ color: C.soft }}>
-                {h.maslakHours || "Her gün 09:00–00:00"}
+                <bdi>{h.maslakHours || "Her gün 09:00–00:00"}</bdi>
               </p>
-              <a href={PHONE_MASLAK.href} className="lux-serif mt-6 block text-3xl tabular-nums" style={{ color: C.ink }}>{PHONE_MASLAK.display}</a>
+              <a href={PHONE_MASLAK.href} className="lux-serif mt-6 block text-3xl tabular-nums" style={{ color: C.ink }}><span dir="ltr">{PHONE_MASLAK.display}</span></a>
               <a href={masMap} target="_blank" rel="noopener noreferrer" className="lux-link lux-sans mt-8 inline-block pb-1 text-[12px] font-semibold uppercase tracking-[0.25em]" style={{ color: C.azure }}>
                 {h.directions || "Yol Tarifi"}
               </a>
@@ -474,9 +474,9 @@ function Facts({ h }) {
           <div className="grid gap-2 border-t py-8 sm:grid-cols-[180px_1fr] sm:gap-8" style={{ borderColor: C.tint1 }}>
             <p className="font-mono text-[11px] font-medium uppercase tracking-[0.18em]" style={{ color: C.soft }}>{h.reservationLabel || "Rezervasyon"}</p>
             <p className="lux-sans text-[15px] leading-relaxed" style={{ color: C.ink }}>
-              Cihangir <a href={PHONE_CIHANGIR.href} className="lux-link tabular-nums" style={{ color: C.azure }}>{PHONE_CIHANGIR.display}</a>
+              Cihangir <a dir="ltr" href={PHONE_CIHANGIR.href} className="lux-link tabular-nums" style={{ color: C.azure }}>{PHONE_CIHANGIR.display}</a>
               {" · "}
-              Maslak 1453 <a href={PHONE_MASLAK.href} className="lux-link tabular-nums" style={{ color: C.azure }}>{PHONE_MASLAK.display}</a>
+              Maslak 1453 <a dir="ltr" href={PHONE_MASLAK.href} className="lux-link tabular-nums" style={{ color: C.azure }}>{PHONE_MASLAK.display}</a>
             </p>
           </div>
         </div>
@@ -492,7 +492,7 @@ export function Colophon() {
         <div className="mx-auto inline-flex items-center justify-center p-4" style={{ background: C.foam }}>
           <Image src="/ulas-logo.webp" alt="Ulaş Balıkçılık" width={140} height={52} className="h-12 w-auto" />
         </div>
-        <a href={PHONE_MASLAK.href} className="lux-serif mt-14 block text-[clamp(2.6rem,7vw,5rem)] leading-none tabular-nums">{PHONE_MASLAK.display}</a>
+        <a href={PHONE_MASLAK.href} className="lux-serif mt-14 block text-[clamp(2.6rem,7vw,5rem)] leading-none tabular-nums"><span dir="ltr">{PHONE_MASLAK.display}</span></a>
         <a
           href="https://www.instagram.com/ulasbalik_restaurant/"
           target="_blank"

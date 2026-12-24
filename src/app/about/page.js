@@ -279,12 +279,12 @@ export default function AboutPage() {
                 </div>
                 <div className="flex items-start gap-2.5">
                   <Clock size={16} className="text-[#0C96DF] shrink-0 mt-0.5" />
-                  <span>{cihangir.hours[lang] || cihangir.hours.tr}</span>
+                  <span><bdi>{cihangir.hours[lang] || cihangir.hours.tr}</bdi></span>
                 </div>
                 <div className="flex items-center gap-2.5">
                   <Phone size={16} className="text-[#0C96DF] shrink-0" />
                   <a href={cihangir.phoneHref} className="font-bold text-[#2E3B44]">
-                    {cihangir.confirmedPhone}
+                    <span dir="ltr">{cihangir.confirmedPhone}</span>
                   </a>
                 </div>
               </div>
@@ -320,12 +320,12 @@ export default function AboutPage() {
                     href={maslak.phoneHref}
                     className="font-extrabold text-[#2E3B44] hover:text-[#0C96DF]"
                   >
-                    {maslak.confirmedPhone}
+                    <span dir="ltr">{maslak.confirmedPhone}</span>
                   </a>
                 </div>
                 <div className="flex items-start gap-2.5">
                   <Clock size={16} className="text-[#0C96DF] shrink-0 mt-0.5" />
-                  <span>{maslak.hours[lang] || maslak.hours.tr}</span>
+                  <span><bdi>{maslak.hours[lang] || maslak.hours.tr}</bdi></span>
                 </div>
               </div>
             </div>
