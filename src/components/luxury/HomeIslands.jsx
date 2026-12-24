@@ -67,9 +67,9 @@ export function ReserveButton({ label, className, style }) {
 // Live price from the database feed, converted to the chosen currency.
 // The server renders the current database price first; this island keeps
 // it in sync after mount and when the currency changes.
-export function PriceText({ id, fallback, initial }) {
+export function PriceText({ id, initial }) {
   const { getLivePrice, convertPrice, getCurrencySymbol, currency } = useAppContext();
-  const raw = getLivePrice({ id, price: initial ?? fallback });
+  const raw = getLivePrice({ id }) ?? (Number(initial) > 0 ? Number(initial) : null);
   if (raw == null) return "-";
   const symbol = getCurrencySymbol();
   const val = currency === "TRY" ? Number(raw).toLocaleString("tr-TR") : convertPrice(raw);

@@ -71,7 +71,7 @@ export default async function GuidePage({ params }) {
   const dishes = (GUIDE_DISHES[slug] || []).map((id) => {
     const item = MENU_ITEMS[id];
     const loc = MENU_I18N[lang]?.items?.[id] || MENU_I18N.en.items[id] || {};
-    return { id, image: item?.image, name: loc.name || id, desc: loc.desc || "", price: livePrices[id] ?? item?.price };
+    return { id, image: item?.image, name: loc.name || id, desc: loc.desc || "", price: livePrices[id] };
   }).filter((d) => d.price);
   const allFaq = [...content.faq, ...rich.faq];
   const monthName = (i) => new Intl.DateTimeFormat(INTL_LOCALE[lang] || "en-GB", { month: "long" }).format(new Date(2026, i, 1));

@@ -36,14 +36,12 @@ const SIGNATURE = [
   {
     id: "levrek_izgara",
     name: "Levrek Izgara",
-    fallbackPrice: 700,
     line: "Kömür ateşinde derisi çıtır, içi sulu, bütün levrek.",
     src: "/images/ulas_photos/levrek-izgara.webp",
   },
   {
     id: "hamsi_tava",
     name: "Hamsi Tava",
-    fallbackPrice: 600,
     line: "Mısır ununa bulanıp tavada çıtırdayan Karadeniz hamsisi.",
     src: "/images/ulas_photos/KL20-hamsi-tava.webp",
     lead: true,
@@ -51,26 +49,25 @@ const SIGNATURE = [
   {
     id: "kalamar_tava",
     name: "Kalamar Tava",
-    fallbackPrice: 600,
     line: "Altın sarısı çıtır kaplama, içi yumuşacık taze kalamar.",
     src: "/images/ulas_photos/kalamar-tava.webp",
   },
 ];
 
 const MORE = [
-  { id: "cipura_izgara", name: "Çipura Izgara", fallbackPrice: 700, line: "Zeytinyağı ve deniz tuzuyla, ızgarada tam kıvamında." },
-  { id: "fener_kavurma", name: "Fener Kavurma", fallbackPrice: 900, line: "Sebze ve özel sosla sotelenir, güveçte sıcak servis edilir." },
-  { id: "jumbo_karides", name: "Jumbo Karides", fallbackPrice: 1100, line: "Izgara ateşinde, sarımsak ve tereyağı dokunuşuyla." },
-  { id: "midye_dolma", name: "Midye Dolma", fallbackPrice: 20, line: "Baharatlı iç pilavla doldurulur, limonla servis edilir; adet fiyatıdır." },
+  { id: "cipura_izgara", name: "Çipura Izgara", line: "Zeytinyağı ve deniz tuzuyla, ızgarada tam kıvamında." },
+  { id: "fener_kavurma", name: "Fener Kavurma", line: "Sebze ve özel sosla sotelenir, güveçte sıcak servis edilir." },
+  { id: "jumbo_karides", name: "Jumbo Karides", line: "Izgara ateşinde, sarımsak ve tereyağı dokunuşuyla." },
+  { id: "midye_dolma", name: "Midye Dolma", line: "Baharatlı iç pilavla doldurulur, limonla servis edilir; adet fiyatıdır." },
 ];
 
 const MEZE = [
-  { id: "ahtapot_salatasi", name: "Ahtapot Salatası", fallbackPrice: 600 },
-  { id: "isli_midye", name: "İsli Midye", fallbackPrice: 600 },
-  { id: "lekarda", name: "Lakerda", fallbackPrice: 550 },
-  { id: "ciroz", name: "Çiroz", fallbackPrice: 550 },
-  { id: "saksuka_ulas", name: "Şakşuka", fallbackPrice: 350 },
-  { id: "haydari", name: "Haydari", fallbackPrice: 300 },
+  { id: "ahtapot_salatasi", name: "Ahtapot Salatası" },
+  { id: "isli_midye", name: "İsli Midye" },
+  { id: "lekarda", name: "Lakerda" },
+  { id: "ciroz", name: "Çiroz" },
+  { id: "saksuka_ulas", name: "Şakşuka" },
+  { id: "haydari", name: "Haydari" },
 ];
 
 const CHAPTERS = [
@@ -296,7 +293,7 @@ function Signature({ h, lang, menuT, prices }) {
                   />
                 </div>
                 <figcaption className="mt-6">
-                  <Leader name={dishName} price={<PriceText id={d.id} fallback={d.fallbackPrice} initial={prices[d.id]} />} big={d.lead} />
+                  <Leader name={dishName} price={<PriceText id={d.id} initial={prices[d.id]} />} big={d.lead} />
                   <p className="lux-sans mt-3 text-[13px] leading-relaxed" style={{ color: C.soft }}>{getDishLine(d)}</p>
                 </figcaption>
               </figure>
@@ -308,7 +305,7 @@ function Signature({ h, lang, menuT, prices }) {
         <div className="mx-auto mt-32 grid max-w-5xl grid-cols-1 gap-x-20 gap-y-12 md:grid-cols-2">
           {MORE.map((d) => (
             <div key={d.id}>
-              <Leader name={getDishName(d)} price={<PriceText id={d.id} fallback={d.fallbackPrice} initial={prices[d.id]} />} />
+              <Leader name={getDishName(d)} price={<PriceText id={d.id} initial={prices[d.id]} />} />
               <p className="lux-sans mt-3 text-[13px] leading-relaxed" style={{ color: C.soft }}>{getDishLine(d)}</p>
             </div>
           ))}
@@ -374,7 +371,7 @@ function Meze({ h, menuT, prices }) {
               <span className="lux-serif text-2xl sm:text-3xl">{menuT?.items?.[m.id]?.name || m.name}</span>
               <span className="flex-1 translate-y-[-4px] border-b border-dotted" style={{ borderColor: "rgba(144,198,223,0.5)" }} />
               <span className="lux-sans text-sm font-semibold tabular-nums sm:text-base" style={{ color: C.amber }}>
-                <PriceText id={m.id} fallback={m.fallbackPrice} initial={prices[m.id]} />
+                <PriceText id={m.id} initial={prices[m.id]} />
               </span>
             </div>
           ))}
@@ -383,7 +380,7 @@ function Meze({ h, menuT, prices }) {
           {noteParts.length > 1 ? (
             <>
               {noteParts[0]}
-              <PriceText id="midye_dolma" fallback={20} initial={prices.midye_dolma} />
+              <PriceText id="midye_dolma" initial={prices.midye_dolma} />
               {noteParts[1]}
             </>
           ) : (

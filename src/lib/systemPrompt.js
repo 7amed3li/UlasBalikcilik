@@ -1,6 +1,6 @@
 import { menuData } from "@/data/menuData";
 
-export function buildSystemInstruction() {
+export function buildSystemInstruction(prices = {}) {
   let menuString = "";
   for (const cat of menuData) {
     const catName = cat.category?.tr || cat.id;
@@ -12,7 +12,7 @@ export function buildSystemInstruction() {
       let line = `${nameTr}`;
       if (nameEn && nameEn !== nameTr) line += ` (${nameEn})`;
       if (nameAr && nameAr !== nameTr) line += ` / ${nameAr}`;
-      line += ` — ₺${item.price}`;
+      if (Number(prices[item.id]) > 0) line += ` — ₺${prices[item.id]}`;
       menuString += `- ${line}\n`;
     }
   }

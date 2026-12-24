@@ -73,7 +73,7 @@ export default function DishDetailClient({ itemId, livePrice, initialName, initi
     );
   }
 
-  const effectivePrice = livePrice !== undefined && livePrice !== null ? livePrice : itemData.price;
+  const effectivePrice = Number(livePrice) > 0 ? Number(livePrice) : null;
   const itemWithLivePrice = { ...itemData, price: effectivePrice };
 
   const itemName =

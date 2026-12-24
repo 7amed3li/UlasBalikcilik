@@ -108,7 +108,7 @@ export async function POST(request) {
         .insert({
           id: itemId,
           category_id: category.id,
-          price: menuItem.price ?? null,
+          price: null,
           image_url: menuItem.image || null,
           tags: menuItem.tags || [],
           is_trending: Boolean(menuItem.trending),

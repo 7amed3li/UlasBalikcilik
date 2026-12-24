@@ -9,7 +9,7 @@ export function includeUnstoredNewMenuItems(items = []) {
       .map((item) => ({
         id: item.id,
         category_id: category.id,
-        price: item.price ?? null,
+        price: null,
         image_url: item.image || null,
         tags: item.tags || [],
         is_trending: Boolean(item.trending),

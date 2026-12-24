@@ -15,7 +15,6 @@ export const menuData = [
       {
         "id": "levrek_izgara",
         "categoryId": "izgaralar",
-        "price": 700,
         "image": "/images/ulas_photos/levrek-izgara.webp",
         "tags": [
           "signature"
@@ -31,7 +30,6 @@ export const menuData = [
       {
         "id": "cipura_izgara",
         "categoryId": "izgaralar",
-        "price": 700,
         "image": "/images/ulas_photos/cipura-izgara.webp",
         "tags": [
           "signature"
@@ -47,7 +45,6 @@ export const menuData = [
       {
         "id": "levrek_deniz_izgara",
         "categoryId": "izgaralar",
-        "price": 1100,
         "image": "/images/ulas_photos/levrek-deniz-izgara.webp",
         "tags": [
           "signature"
@@ -63,7 +60,6 @@ export const menuData = [
       {
         "id": "cipura_deniz_izgara",
         "categoryId": "izgaralar",
-        "price": 1100,
         "image": "/images/ulas_photos/cipura-deniz-izgara.webp",
         "tags": [
           "signature"
@@ -79,7 +75,6 @@ export const menuData = [
       {
         "id": "levrek_sis_izgara",
         "categoryId": "izgaralar",
-        "price": 750,
         "image": "/images/ulas_photos/levrek-sis-izgara.webp",
         "tags": [],
         "trending": false,
@@ -93,7 +88,6 @@ export const menuData = [
       {
         "id": "somon_dilim_izgara",
         "categoryId": "izgaralar",
-        "price": 675,
         "image": "/images/ulas_photos/KL12-somon-dilim-izgara.webp",
         "tags": [],
         "trending": false,
@@ -107,7 +101,6 @@ export const menuData = [
       {
         "id": "somon_fileto_izgara",
         "categoryId": "izgaralar",
-        "price": 700,
         "image": "/images/ulas_photos/KL07-somon-fileto-izgara.webp",
         "tags": [],
         "trending": false,
@@ -121,7 +114,6 @@ export const menuData = [
       {
         "id": "somon_sis_izgara",
         "categoryId": "izgaralar",
-        "price": 725,
         "image": "/images/ulas_photos/KL34-somon-sis-izgara.webp",
         "tags": [],
         "trending": false,
@@ -135,7 +127,6 @@ export const menuData = [
       {
         "id": "lufer_izgara",
         "categoryId": "izgaralar",
-        "price": 1600,
         "image": "/images/ulas_photos/lufer-izgara.webp",
         "tags": [
           "signature"
@@ -151,7 +142,6 @@ export const menuData = [
       {
         "id": "sari_kanat_izgara",
         "categoryId": "izgaralar",
-        "price": 1200,
         "image": "/images/ulas_photos/KL29-sari-kanat-izgara.webp",
         "tags": [
           "signature"
@@ -167,7 +157,6 @@ export const menuData = [
       {
         "id": "fener_sis_izgara",
         "categoryId": "izgaralar",
-        "price": 900,
         "image": "/images/ulas_photos/KL35-fener-sis-izgara.webp",
         "tags": [],
         "trending": false,
@@ -181,7 +170,6 @@ export const menuData = [
       {
         "id": "minekop_izgara",
         "categoryId": "izgaralar",
-        "price": 750,
         "image": "/images/ulas_photos/minekop-izgara.webp",
         "tags": [],
         "trending": false,
@@ -195,7 +183,6 @@ export const menuData = [
       {
         "id": "citir_levrek",
         "categoryId": "izgaralar",
-        "price": 750,
         "image": "/images/ulas_photos/citir-levrek.webp",
         "tags": [],
         "trending": false,
@@ -209,7 +196,6 @@ export const menuData = [
       {
         "id": "palamut_izgara",
         "categoryId": "izgaralar",
-        "price": 750,
         "image": "/images/ulas_photos/KL14-palamut-izgara.webp",
         "tags": [],
         "trending": false,
@@ -223,7 +209,6 @@ export const menuData = [
       {
         "id": "sardalya_izgara",
         "categoryId": "izgaralar",
-        "price": 600,
         "image": "/images/ulas_photos/KL26-sardalya-izgara.webp",
         "tags": [],
         "trending": false,
@@ -237,7 +222,6 @@ export const menuData = [
       {
         "id": "uskumru_izgara",
         "categoryId": "izgaralar",
-        "price": 600,
         "image": "/images/ulas_photos/KL13-uskumru-izgara.webp",
         "tags": [],
         "trending": false,
@@ -251,7 +235,6 @@ export const menuData = [
       {
         "id": "alabalik_izgara",
         "categoryId": "izgaralar",
-        "price": 600,
         "image": "/images/ulas_photos/alabalik-izgara.webp",
         "tags": [],
         "trending": false,
@@ -265,7 +248,6 @@ export const menuData = [
       {
         "id": "jumbo_karides",
         "categoryId": "izgaralar",
-        "price": 1100,
         "image": "/images/ulas_photos/KL27-jumbo-karides.webp",
         "tags": [
           "signature"
@@ -281,7 +263,6 @@ export const menuData = [
       {
         "id": "karides_sis",
         "categoryId": "izgaralar",
-        "price": 1100,
         "image": "/images/ulas_photos/KL16-karides-sis.webp",
         "tags": [],
         "trending": false,
@@ -303,7 +284,6 @@ export const menuData = [
       {
         "id": "hamsi_tava",
         "categoryId": "tavalar",
-        "price": 600,
         "image": "/images/ulas_photos/KL20-hamsi-tava.webp",
         "tags": [
           "signature"
@@ -319,7 +299,6 @@ export const menuData = [
       {
         "id": "istavrit_tava",
         "categoryId": "tavalar",
-        "price": 600,
         "image": "/images/ulas_photos/KL18-i-stavrit-tava.webp",
         "tags": [],
         "trending": false,
@@ -333,7 +312,6 @@ export const menuData = [
       {
         "id": "sardalya_tava",
         "categoryId": "tavalar",
-        "price": 600,
         "image": "/images/ulas_photos/sardalya-tava.webp",
         "tags": [],
         "trending": false,
@@ -347,7 +325,6 @@ export const menuData = [
       {
         "id": "mezgit_tava",
         "categoryId": "tavalar",
-        "price": 750,
         "image": "/images/ulas_photos/mezgit-tava.webp",
         "tags": [],
         "trending": false,
@@ -361,7 +338,6 @@ export const menuData = [
       {
         "id": "tekir_tava",
         "categoryId": "tavalar",
-        "price": 800,
         "image": "/images/ulas_photos/tekir-tava.webp",
         "tags": [],
         "trending": false,
@@ -375,7 +351,6 @@ export const menuData = [
       {
         "id": "barbun_tava",
         "categoryId": "tavalar",
-        "price": 900,
         "image": "/images/ulas_photos/barbun-tava.webp",
         "tags": [
           "signature"
@@ -391,7 +366,6 @@ export const menuData = [
       {
         "id": "alabalik_tava",
         "categoryId": "tavalar",
-        "price": 600,
         "image": "/images/ulas_photos/alabalik-tava.webp",
         "tags": [],
         "trending": false,
@@ -405,7 +379,6 @@ export const menuData = [
       {
         "id": "dil_tava",
         "categoryId": "tavalar",
-        "price": 600,
         "image": "/images/ulas_photos/KL49-dil-tava.webp",
         "tags": [],
         "trending": false,
@@ -419,7 +392,6 @@ export const menuData = [
       {
         "id": "dil_sis_tava",
         "categoryId": "tavalar",
-        "price": 600,
         "image": "/images/ulas_photos/dil-sis-tava.webp",
         "tags": [],
         "trending": false,
@@ -433,7 +405,6 @@ export const menuData = [
       {
         "id": "karides_tava",
         "categoryId": "tavalar",
-        "price": 600,
         "image": "/images/ulas_photos/karides-tava.webp",
         "tags": [],
         "trending": false,
@@ -447,7 +418,6 @@ export const menuData = [
       {
         "id": "kalamar_tava",
         "categoryId": "tavalar",
-        "price": 600,
         "image": "/images/ulas_photos/kalamar-tava.webp",
         "tags": [
           "signature"
@@ -463,7 +433,6 @@ export const menuData = [
       {
         "id": "palamut_tava",
         "categoryId": "tavalar",
-        "price": 750,
         "image": "/images/ulas_photos/palamut-tava.webp",
         "tags": [],
         "trending": false,
@@ -477,7 +446,6 @@ export const menuData = [
       {
         "id": "balik_kokorec",
         "categoryId": "tavalar",
-        "price": 600,
         "image": "/images/ulas_photos/KL37-balik-kokorec.webp",
         "tags": [
           "spicy"
@@ -493,7 +461,6 @@ export const menuData = [
       {
         "id": "zargana_tava",
         "categoryId": "tavalar",
-        "price": 600,
         "image": "/images/ulas_photos/zargana-tava.webp",
         "tags": [],
         "trending": false,
@@ -507,7 +474,6 @@ export const menuData = [
       {
         "id": "balik_koftesi",
         "categoryId": "tavalar",
-        "price": 600,
         "image": "/images/ulas_photos/KL28-balik-koftesi.webp",
         "tags": [],
         "trending": false,
@@ -521,7 +487,6 @@ export const menuData = [
       {
         "id": "okyanus_lokumu",
         "categoryId": "tavalar",
-        "price": 600,
         "image": "/images/ulas_photos/BA04-okyanus-lokumu.webp",
         "tags": [],
         "trending": false,
@@ -535,7 +500,6 @@ export const menuData = [
       {
         "id": "fener_kavurma",
         "categoryId": "tavalar",
-        "price": 900,
         "image": "/images/ulas_photos/fener-kavurma.webp",
         "tags": [
           "signature"
@@ -551,7 +515,6 @@ export const menuData = [
       {
         "id": "levrek_kavurma",
         "categoryId": "tavalar",
-        "price": 750,
         "image": "/images/ulas_photos/KL31-fener-kavurma.webp",
         "tags": [],
         "trending": false,
@@ -565,7 +528,6 @@ export const menuData = [
       {
         "id": "hamsili_pilav",
         "categoryId": "tavalar",
-        "price": 700,
         "image": "/images/ulas_photos/BA11-hamsili-pilav.webp",
         "tags": [
           "signature"
@@ -581,7 +543,6 @@ export const menuData = [
       {
         "id": "midye_tava",
         "categoryId": "tavalar",
-        "price": 500,
         "image": "/images/ulas_photos/midye-tava.webp",
         "tags": [],
         "trending": false,
@@ -603,7 +564,6 @@ export const menuData = [
       {
         "id": "midye_dolma",
         "categoryId": "mezeler",
-        "price": 20,
         "image": "/images/ulas_photos/KL30-midye-dolma.webp",
         "tags": [
           "signature"
@@ -619,7 +579,6 @@ export const menuData = [
       {
         "id": "ahtapot_salatasi",
         "categoryId": "mezeler",
-        "price": 600,
         "image": "/images/ulas_photos/ahtapot-salatasi.webp",
         "tags": [
           "signature"
@@ -635,7 +594,6 @@ export const menuData = [
       {
         "id": "deniz_urunleri_salatasi",
         "categoryId": "mezeler",
-        "price": 600,
         "image": "/images/ulas_photos/deniz-urunleri-salatasi.webp",
         "tags": [
           "signature"
@@ -651,7 +609,6 @@ export const menuData = [
       {
         "id": "isli_midye",
         "categoryId": "mezeler",
-        "price": 600,
         "image": "/images/ulas_photos/KL46-i-sli-midye.webp",
         "tags": [],
         "trending": false,
@@ -665,7 +622,6 @@ export const menuData = [
       {
         "id": "lekarda",
         "categoryId": "mezeler",
-        "price": 550,
         "image": "/images/ulas_photos/lekarda.webp",
         "tags": [
           "signature"
@@ -681,7 +637,6 @@ export const menuData = [
       {
         "id": "ciroz",
         "categoryId": "mezeler",
-        "price": 550,
         "image": "/images/ulas_photos/KL44-ciroz.webp",
         "tags": [],
         "trending": false,
@@ -695,7 +650,6 @@ export const menuData = [
       {
         "id": "karides_sogus",
         "categoryId": "mezeler",
-        "price": 550,
         "image": "/images/menu_photos/salatalar-mezeler/salatalar-mezeler__karides-sogus-200-gr__3535471.webp",
         "tags": [
           "signature"
@@ -715,7 +669,6 @@ export const menuData = [
       {
         "id": "hamsi_soslu",
         "categoryId": "mezeler",
-        "price": 400,
         "image": "/images/ulas_photos/KL43-hamsi-soslu.webp",
         "tags": [],
         "trending": false,
@@ -729,7 +682,6 @@ export const menuData = [
       {
         "id": "arnavut_cigeri",
         "categoryId": "mezeler",
-        "price": 350,
         "image": "/images/ulas_photos/KL51-arnavut-cigeri.webp",
         "tags": [],
         "trending": false,
@@ -743,7 +695,6 @@ export const menuData = [
       {
         "id": "peynir_dolgulu_kirmizi_biber",
         "categoryId": "mezeler",
-        "price": 500,
         "image": "/images/ulas_photos/KL45-peynir-dolgulu-kirmizi-biber.webp",
         "tags": [
           "vegetarian",
@@ -760,7 +711,6 @@ export const menuData = [
       {
         "id": "saksuka_ulas",
         "categoryId": "mezeler",
-        "price": 350,
         "image": "/images/ulas_photos/KL05-saksuka.webp",
         "tags": [
           "vegetarian",
@@ -777,7 +727,6 @@ export const menuData = [
       {
         "id": "acili_ezme",
         "categoryId": "mezeler",
-        "price": 300,
         "image": "/images/ulas_photos/KL02-acili-ezme.webp",
         "tags": [
           "vegetarian",
@@ -795,7 +744,6 @@ export const menuData = [
       {
         "id": "haydari",
         "categoryId": "mezeler",
-        "price": 300,
         "image": "/images/ulas_photos/haydari.webp",
         "tags": [
           "vegetarian"
@@ -811,7 +759,6 @@ export const menuData = [
       {
         "id": "patlican_ezmesi",
         "categoryId": "mezeler",
-        "price": 300,
         "image": "/images/ulas_photos/patlican-ezmesi.webp",
         "tags": [
           "vegetarian",
@@ -828,7 +775,6 @@ export const menuData = [
       {
         "id": "rus_salatasi",
         "categoryId": "mezeler",
-        "price": 300,
         "image": "/images/ulas_photos/rus-salatasi.webp",
         "tags": [
           "vegetarian"
@@ -844,7 +790,6 @@ export const menuData = [
       {
         "id": "humus_ulas",
         "categoryId": "mezeler",
-        "price": 300,
         "image": "/images/ulas_photos/KL06-humus.webp",
         "tags": [
           "vegetarian",
@@ -861,7 +806,6 @@ export const menuData = [
       {
         "id": "havuc_tarator_ulas",
         "categoryId": "mezeler",
-        "price": 300,
         "image": "/images/ulas_photos/KL01-havuc-tarator.webp",
         "tags": [
           "vegetarian"
@@ -877,7 +821,6 @@ export const menuData = [
       {
         "id": "patates_ulas",
         "categoryId": "mezeler",
-        "price": 250,
         "image": "/images/ulas_photos/KL41-patates-kizartmasi.webp",
         "tags": [
           "vegetarian",
@@ -894,7 +837,6 @@ export const menuData = [
       {
         "id": "sigara_boregi_ulas",
         "categoryId": "mezeler",
-        "price": 250,
         "image": "/images/ulas_photos/KL42-sigara-boregi.webp",
         "tags": [
           "vegetarian"
@@ -910,7 +852,6 @@ export const menuData = [
       {
         "id": "icli_kofte",
         "categoryId": "mezeler",
-        "price": 350,
         "image": "/images/ulas_photos/KL25-i-cli-kofte.webp",
         "tags": [],
         "trending": false,
@@ -932,7 +873,6 @@ export const menuData = [
       {
         "id": "balik_corbasi",
         "categoryId": "corbalar",
-        "price": 275,
         "image": "/images/ulas_photos/KL38-balik-corbasi.webp",
         "tags": [
           "signature"
@@ -948,7 +888,6 @@ export const menuData = [
       {
         "id": "mercimek_corbasi",
         "categoryId": "corbalar",
-        "price": 250,
         "image": "/images/ulas_photos/KL39-mercimek-corbasi.webp",
         "tags": [
           "vegetarian",
@@ -973,7 +912,6 @@ export const menuData = [
       {
         "id": "mevsim_salata",
         "categoryId": "salatalar",
-        "price": 350,
         "image": "/images/ulas_photos/KL11-mevsim-salata.webp",
         "tags": [
           "vegetarian",
@@ -990,7 +928,6 @@ export const menuData = [
       {
         "id": "roka_salata",
         "categoryId": "salatalar",
-        "price": 350,
         "image": "/images/ulas_photos/roka-salata.webp",
         "tags": [
           "vegetarian",
@@ -1007,7 +944,6 @@ export const menuData = [
       {
         "id": "coban_salata_ulas",
         "categoryId": "salatalar",
-        "price": 350,
         "image": "/images/ulas_photos/coban-salata.webp",
         "tags": [
           "vegetarian",
@@ -1032,7 +968,6 @@ export const menuData = [
       {
         "id": "ekmek_arasi_hamsi",
         "categoryId": "ekmek_arasi",
-        "price": 350,
         "image": "/images/ulas_photos/KL10-ekmek-arasi-uskumru.webp",
         "tags": [
           "signature"
@@ -1048,7 +983,6 @@ export const menuData = [
       {
         "id": "ekmek_arasi_uskumru",
         "categoryId": "ekmek_arasi",
-        "price": 350,
         "image": "/images/ulas_photos/KL10-ekmek-arasi-uskumru.webp",
         "tags": [],
         "trending": false,
@@ -1070,7 +1004,6 @@ export const menuData = [
       {
         "id": "tereyagli_pilav",
         "categoryId": "pilav",
-        "price": 350,
         "image": "/images/ulas_photos/tereyagli-pilav.webp",
         "tags": [
           "vegetarian"
@@ -1094,7 +1027,6 @@ export const menuData = [
       {
         "id": "kabak_tatlisi",
         "categoryId": "tatlilar",
-        "price": 250,
         "image": "/images/ulas_photos/kabak-tatlisi.webp",
         "tags": [
           "signature",
@@ -1112,7 +1044,6 @@ export const menuData = [
       {
         "id": "sicak_helva",
         "categoryId": "tatlilar",
-        "price": 250,
         "image": "/images/ulas_photos/sicak-helva.webp",
         "tags": [
           "signature",
@@ -1129,7 +1060,6 @@ export const menuData = [
       {
         "id": "irmik_tatlisi",
         "categoryId": "tatlilar",
-        "price": 200,
         "image": "/images/ulas_photos/irmik-tatlisi.webp",
         "tags": [
           "vegetarian"
@@ -1145,7 +1075,6 @@ export const menuData = [
       {
         "id": "dondurmali_irmik_tatlisi",
         "categoryId": "tatlilar",
-        "price": 250,
         "image": "/images/ulas_photos/dondurmali-irmik-tatlisi.webp",
         "tags": [
           "vegetarian"
@@ -1169,7 +1098,6 @@ export const menuData = [
       {
         "id": "su_ulas",
         "categoryId": "icecekler",
-        "price": 50,
         "image": "/images/menu_photos/icecekler/icecekler__su-33-cl__3535508.webp",
         "tags": [],
         "trending": false,
@@ -1183,7 +1111,6 @@ export const menuData = [
       {
         "id": "sade_soda",
         "categoryId": "icecekler",
-        "price": 50,
         "image": "/images/menu_photos/icecekler/icecekler__soda-20-cl__3535507.webp",
         "tags": [],
         "trending": false,
@@ -1197,7 +1124,6 @@ export const menuData = [
       {
         "id": "limonlu_soda",
         "categoryId": "icecekler",
-        "price": 65,
         "image": "/images/menu_photos/icecekler/icecekler__meyveli-soda-20-cl__3535506.webp",
         "tags": [],
         "trending": false,
@@ -1211,7 +1137,6 @@ export const menuData = [
       {
         "id": "salgam_ulas",
         "categoryId": "icecekler",
-        "price": 90,
         "image": "/images/menu_photos/icecekler/icecekler__salgam-suyu-30-cl__3535505.webp",
         "tags": [
           "spicy",
@@ -1229,7 +1154,6 @@ export const menuData = [
       {
         "id": "coco_cola",
         "categoryId": "icecekler",
-        "price": 90,
         "image": "/images/menu_photos/icecekler/icecekler__coca-cola-33-cl__3535498.webp",
         "tags": [],
         "trending": false,
@@ -1243,7 +1167,6 @@ export const menuData = [
       {
         "id": "coco_cola_zero",
         "categoryId": "icecekler",
-        "price": 90,
         "image": "/images/menu_photos/icecekler/icecekler__coca-cola-zero-sugar-33-cl__3535497.webp",
         "tags": [],
         "trending": false,
@@ -1257,7 +1180,6 @@ export const menuData = [
       {
         "id": "coco_cola_light",
         "categoryId": "icecekler",
-        "price": 90,
         "image": "/images/menu_photos/icecekler/icecekler__coca-cola-light-33-cl__3535499.webp",
         "tags": [],
         "trending": false,
@@ -1271,7 +1193,6 @@ export const menuData = [
       {
         "id": "coco_cola_sekersiz",
         "categoryId": "icecekler",
-        "price": 90,
         "image": "/images/menu_photos/icecekler/icecekler__coca-cola-sekersiz-33-cl__3535500.webp",
         "tags": [],
         "trending": false,
@@ -1289,7 +1210,6 @@ export const menuData = [
       {
         "id": "fanta_ulas",
         "categoryId": "icecekler",
-        "price": 90,
         "image": "/images/menu_photos/icecekler/icecekler__fanta-33-cl__3535501.webp",
         "tags": [],
         "trending": false,
@@ -1303,7 +1223,6 @@ export const menuData = [
       {
         "id": "sprite_ulas",
         "categoryId": "icecekler",
-        "price": 90,
         "image": "/images/menu_photos/icecekler/icecekler__sprite-33-cl__3535502.webp",
         "tags": [],
         "trending": false,
@@ -1317,7 +1236,6 @@ export const menuData = [
       {
         "id": "pepsi",
         "categoryId": "icecekler",
-        "price": 90,
         "image": "/images/menu_photos/icecekler/icecekler__pepsi-33-cl__79431452.webp",
         "tags": [],
         "trending": false,
@@ -1331,7 +1249,6 @@ export const menuData = [
       {
         "id": "pepsi_max",
         "categoryId": "icecekler",
-        "price": 90,
         "image": "/images/menu_photos/icecekler/icecekler__pepsi-zero-sugar-33-cl__79431465.webp",
         "tags": [],
         "trending": false,
@@ -1345,7 +1262,6 @@ export const menuData = [
       {
         "id": "yedigun",
         "categoryId": "icecekler",
-        "price": 90,
         "image": "/images/menu_photos/icecekler/icecekler__yedigun-33-cl__79436066.webp",
         "tags": [],
         "trending": false,
@@ -1359,7 +1275,6 @@ export const menuData = [
       {
         "id": "cappy_meyve_suyu",
         "categoryId": "icecekler",
-        "price": 90,
         "image": "/images/menu_photos/icecekler/icecekler__cappy-33-cl__3535503.webp",
         "tags": [],
         "trending": false,
@@ -1373,7 +1288,6 @@ export const menuData = [
       {
         "id": "tropicana",
         "categoryId": "icecekler",
-        "price": 90,
         "image": "/images/menu_photos/icecekler/icecekler__tropicana-33-cl__79436630.webp",
         "tags": [],
         "trending": false,
@@ -1387,7 +1301,6 @@ export const menuData = [
       {
         "id": "ice_tea_seftali",
         "categoryId": "icecekler",
-        "price": 90,
         "image": "/images/menu_photos/icecekler/icecekler__fuse-tea-33-cl__3535504.webp",
         "tags": [],
         "trending": false,
@@ -1401,7 +1314,6 @@ export const menuData = [
       {
         "id": "ice_tea_limon",
         "categoryId": "icecekler",
-        "price": 90,
         "image": "/images/menu_photos/icecekler/icecekler__fuse-tea-33-cl__3535504.webp",
         "tags": [],
         "trending": false,
@@ -1415,7 +1327,6 @@ export const menuData = [
       {
         "id": "lipton",
         "categoryId": "icecekler",
-        "price": 90,
         "image": "/images/menu_photos/icecekler/icecekler__lipton-ice-tea-33-cl__79436624.webp",
         "tags": [],
         "trending": false,
@@ -1429,7 +1340,6 @@ export const menuData = [
       {
         "id": "coco_cola_1lt",
         "categoryId": "icecekler",
-        "price": 120,
         "image": "/images/menu_photos/icecekler/icecekler__coca-cola-1-l__3535509.webp",
         "tags": [],
         "trending": false,
@@ -1443,7 +1353,6 @@ export const menuData = [
       {
         "id": "coco_cola_zero_1lt",
         "categoryId": "icecekler",
-        "price": 120,
         "image": "/images/menu_photos/icecekler/icecekler__coca-cola-zero-sugar-1-l__3535512.webp",
         "tags": [],
         "trending": false,
@@ -1457,7 +1366,6 @@ export const menuData = [
       {
         "id": "coco_cola_light_1lt",
         "categoryId": "icecekler",
-        "price": 120,
         "image": "/images/menu_photos/icecekler/icecekler__coca-cola-light-1-l__3535510.webp",
         "tags": [],
         "trending": false,
@@ -1475,7 +1383,6 @@ export const menuData = [
       {
         "id": "coco_cola_sekersiz_1lt",
         "categoryId": "icecekler",
-        "price": 120,
         "image": "/images/menu_photos/icecekler/icecekler__coca-cola-sekersiz-1-l__3535511.webp",
         "tags": [],
         "trending": false,
@@ -1493,7 +1400,6 @@ export const menuData = [
       {
         "id": "fanta_1lt",
         "categoryId": "icecekler",
-        "price": 120,
         "image": "/images/menu_photos/icecekler/icecekler__fanta-1-l__3535513.webp",
         "tags": [],
         "trending": false,
@@ -1507,7 +1413,6 @@ export const menuData = [
       {
         "id": "sprite_1lt",
         "categoryId": "icecekler",
-        "price": 120,
         "image": "/images/menu_photos/icecekler/icecekler__sprite-1-l__3535514.webp",
         "tags": [],
         "trending": false,
@@ -1525,7 +1430,6 @@ export const menuData = [
       {
         "id": "pepsi_1lt",
         "categoryId": "icecekler",
-        "price": 120,
         "image": "/images/menu_photos/icecekler/icecekler__pepsi-1-l__79432798.webp",
         "tags": [],
         "trending": false,
@@ -1539,7 +1443,6 @@ export const menuData = [
       {
         "id": "pepsi_max_1lt",
         "categoryId": "icecekler",
-        "price": 120,
         "image": "/images/menu_photos/icecekler/icecekler__pepsi-zero-sugar-1-l__79432801.webp",
         "tags": [],
         "trending": false,
@@ -1553,7 +1456,6 @@ export const menuData = [
       {
         "id": "yedigun_1lt",
         "categoryId": "icecekler",
-        "price": 120,
         "image": "/images/menu_photos/icecekler/icecekler__yedigun-1-l__79436068.webp",
         "tags": [],
         "trending": false,
@@ -1567,7 +1469,6 @@ export const menuData = [
       {
         "id": "seven_up_1lt",
         "categoryId": "icecekler",
-        "price": 120,
         "image": "/images/menu_photos/icecekler/icecekler__7up-1-l__79436069.webp",
         "tags": [],
         "trending": false,
@@ -1581,7 +1482,6 @@ export const menuData = [
       {
         "id": "nane_limonata",
         "categoryId": "icecekler",
-        "price": 300,
         "image": "/images/ulas_photos/IC01-nane-limonata.webp",
         "tags": [
           "vegetarian"
@@ -1597,7 +1497,6 @@ export const menuData = [
       {
         "id": "cilek_limonata",
         "categoryId": "icecekler",
-        "price": 300,
         "image": "/images/ulas_photos/IC02-cilek-limonata.webp",
         "tags": [
           "vegetarian"
@@ -1613,7 +1512,6 @@ export const menuData = [
       {
         "id": "iced_mocha",
         "categoryId": "icecekler",
-        "price": 300,
         "image": "/images/ulas_photos/IC03-iced-mocha.webp",
         "tags": [],
         "trending": false,
@@ -1627,7 +1525,6 @@ export const menuData = [
       {
         "id": "iced_latte_americano",
         "categoryId": "icecekler",
-        "price": 300,
         "image": "/images/ulas_photos/IC04-iced-latte-ve-iced-americano.webp",
         "tags": [],
         "trending": false,
@@ -1641,7 +1538,6 @@ export const menuData = [
       {
         "id": "redbull_mojito_alkolsuz",
         "categoryId": "icecekler",
-        "price": 300,
         "image": "/images/ulas_photos/IC05-redbull-mojito.webp",
         "tags": [
           "vegetarian"
@@ -1657,7 +1553,6 @@ export const menuData = [
       {
         "id": "misket_limonlu_mojito_alkolsuz",
         "categoryId": "icecekler",
-        "price": 300,
         "image": "/images/ulas_photos/IC06-taze-misket-limonlu-mojito.webp",
         "tags": [
           "vegetarian"
@@ -1673,7 +1568,6 @@ export const menuData = [
       {
         "id": "caramel_vanilla_iced_latte",
         "categoryId": "icecekler",
-        "price": 300,
         "image": "/images/ulas_photos/IC07-caramel-iced-latte-ve-iced-vanilla-latte.webp",
         "tags": [],
         "trending": false,
@@ -1687,7 +1581,6 @@ export const menuData = [
       {
         "id": "cikolatali_milkshake",
         "categoryId": "icecekler",
-        "price": 300,
         "image": "/images/ulas_photos/IC08-cikolatali-milkshake.webp",
         "tags": [],
         "trending": false,
@@ -1701,7 +1594,6 @@ export const menuData = [
       {
         "id": "cilekli_milkshake",
         "categoryId": "icecekler",
-        "price": 300,
         "image": "/images/ulas_photos/IC09-cilekli-milkshake.webp",
         "tags": [],
         "trending": false,
@@ -1725,7 +1617,6 @@ export const menuData = [
       {
         "id": "coca_cola_firsati_cipura",
         "categoryId": "ekonomik_menuler",
-        "price": 720,
         "image": "/images/menu_photos/coca-cola-f-rsat-menuleri/coca-cola-f-rsat-menuleri__coca-cola-f-rsat-izgara-cipura__39172111.webp",
         "tags": [
           "signature"
@@ -1745,7 +1636,6 @@ export const menuData = [
       {
         "id": "menu_1",
         "categoryId": "ekonomik_menuler",
-        "price": 800,
         "image": "/images/menu_photos/ekonomik-menuler/ekonomik-menuler__menu-1__3535403.webp",
         "tags": [],
         "trending": false,
@@ -1763,7 +1653,6 @@ export const menuData = [
       {
         "id": "menu_2",
         "categoryId": "ekonomik_menuler",
-        "price": 800,
         "image": "/images/menu_photos/ekonomik-menuler/ekonomik-menuler__menu-2__3535404.webp",
         "tags": [
           "signature"
@@ -1783,7 +1672,6 @@ export const menuData = [
       {
         "id": "menu_4",
         "categoryId": "ekonomik_menuler",
-        "price": 900,
         "image": "/images/menu_photos/ekonomik-menuler/ekonomik-menuler__menu-4__3535406.webp",
         "tags": [
           "signature"
@@ -1803,7 +1691,6 @@ export const menuData = [
       {
         "id": "menu_5",
         "categoryId": "ekonomik_menuler",
-        "price": 900,
         "image": "/images/menu_photos/ekonomik-menuler/ekonomik-menuler__menu-5__3535407.webp",
         "tags": [],
         "trending": false,
@@ -1821,7 +1708,6 @@ export const menuData = [
       {
         "id": "menu_6",
         "categoryId": "ekonomik_menuler",
-        "price": 900,
         "image": "/images/menu_photos/ekonomik-menuler/ekonomik-menuler__menu-6__3535408.webp",
         "tags": [],
         "trending": false,
@@ -1839,7 +1725,6 @@ export const menuData = [
       {
         "id": "menu_7",
         "categoryId": "ekonomik_menuler",
-        "price": 900,
         "image": "/images/menu_photos/ekonomik-menuler/ekonomik-menuler__menu-7__3535409.webp",
         "tags": [],
         "trending": false,
@@ -1857,7 +1742,6 @@ export const menuData = [
       {
         "id": "menu_8",
         "categoryId": "ekonomik_menuler",
-        "price": 1600,
         "image": "/images/menu_photos/ekonomik-menuler/ekonomik-menuler__menu-8__3535410.webp",
         "tags": [
           "signature"
@@ -1877,7 +1761,6 @@ export const menuData = [
       {
         "id": "menu_9",
         "categoryId": "ekonomik_menuler",
-        "price": 1600,
         "image": "/images/menu_photos/ekonomik-menuler/ekonomik-menuler__menu-9__3535411.webp",
         "tags": [
           "signature"
@@ -1897,7 +1780,6 @@ export const menuData = [
       {
         "id": "menu_10",
         "categoryId": "ekonomik_menuler",
-        "price": 1750,
         "image": "/images/menu_photos/ekonomik-menuler/ekonomik-menuler__menu-10__3535412.webp",
         "tags": [
           "signature"
@@ -1917,7 +1799,6 @@ export const menuData = [
       {
         "id": "menu_13",
         "categoryId": "ekonomik_menuler",
-        "price": 1600,
         "image": "/images/menu_photos/ekonomik-menuler/ekonomik-menuler__menu-13__3535415.webp",
         "tags": [
           "signature"
@@ -1937,7 +1818,6 @@ export const menuData = [
       {
         "id": "menu_14",
         "categoryId": "ekonomik_menuler",
-        "price": 900,
         "image": "/images/menu_photos/ekonomik-menuler/ekonomik-menuler__menu-14__67288279.webp",
         "tags": [],
         "trending": false,
@@ -1963,7 +1843,6 @@ export const menuData = [
       {
         "id": "serpme_kahvalti_ulas",
         "categoryId": "kahvalti",
-        "price": 1750,
         "image": "/images/ulas_photos/KA01-serpme-kahvalti.webp",
         "tags": [
           "signature"
@@ -1979,7 +1858,6 @@ export const menuData = [
       {
         "id": "kahvalti_tabagi",
         "categoryId": "kahvalti",
-        "price": 750,
         "image": null,
         "tags": [],
         "trending": false,
@@ -1993,7 +1871,6 @@ export const menuData = [
       {
         "id": "menemen",
         "categoryId": "kahvalti",
-        "price": 300,
         "image": null,
         "tags": [
           "vegetarian"
@@ -2009,7 +1886,6 @@ export const menuData = [
       {
         "id": "omlet",
         "categoryId": "kahvalti",
-        "price": 300,
         "image": null,
         "tags": [
           "vegetarian"
@@ -2025,7 +1901,6 @@ export const menuData = [
       {
         "id": "pisi",
         "categoryId": "kahvalti",
-        "price": 250,
         "image": null,
         "tags": [
           "vegetarian"
@@ -2041,7 +1916,6 @@ export const menuData = [
       {
         "id": "sigara_boregi_kahvalti",
         "categoryId": "kahvalti",
-        "price": 250,
         "image": null,
         "tags": [
           "vegetarian"
@@ -2057,7 +1931,6 @@ export const menuData = [
       {
         "id": "gozleme",
         "categoryId": "kahvalti",
-        "price": 300,
         "image": null,
         "tags": [
           "vegetarian"
@@ -2073,7 +1946,6 @@ export const menuData = [
       {
         "id": "patates_tava_kahvalti",
         "categoryId": "kahvalti",
-        "price": 250,
         "image": null,
         "tags": [
           "vegetarian",
@@ -2090,7 +1962,6 @@ export const menuData = [
       {
         "id": "hellim_peynir",
         "categoryId": "kahvalti",
-        "price": 300,
         "image": null,
         "tags": [
           "vegetarian"
@@ -2106,7 +1977,6 @@ export const menuData = [
       {
         "id": "mihlama",
         "categoryId": "kahvalti",
-        "price": 400,
         "image": null,
         "tags": [
           "vegetarian",
@@ -2123,7 +1993,6 @@ export const menuData = [
       {
         "id": "peynir_tabagi",
         "categoryId": "kahvalti",
-        "price": 350,
         "image": null,
         "tags": [
           "vegetarian"
@@ -2139,7 +2008,6 @@ export const menuData = [
       {
         "id": "haslanmis_yumurta",
         "categoryId": "kahvalti",
-        "price": 50,
         "image": null,
         "tags": [
           "vegetarian"
@@ -2155,7 +2023,6 @@ export const menuData = [
       {
         "id": "sucuklu_yumurta",
         "categoryId": "kahvalti",
-        "price": 300,
         "image": null,
         "tags": [],
         "trending": false,
@@ -2169,7 +2036,6 @@ export const menuData = [
       {
         "id": "kavurmali_yumurta",
         "categoryId": "kahvalti",
-        "price": 300,
         "image": null,
         "tags": [],
         "trending": false,
@@ -2183,7 +2049,6 @@ export const menuData = [
       {
         "id": "peynirli_yumurta",
         "categoryId": "kahvalti",
-        "price": 300,
         "image": null,
         "tags": [
           "vegetarian"
@@ -2199,7 +2064,6 @@ export const menuData = [
       {
         "id": "sogus_tabagi_kahvalti",
         "categoryId": "kahvalti",
-        "price": 150,
         "image": null,
         "tags": [
           "vegetarian",

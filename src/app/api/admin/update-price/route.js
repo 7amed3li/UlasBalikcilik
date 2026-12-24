@@ -96,7 +96,7 @@ export async function POST(request) {
       return NextResponse.json({ error: 'Item not found' }, { status: 404 });
     }
 
-    const oldPrice = currentItem?.price ?? menuItem.price ?? newPrice;
+    const oldPrice = currentItem?.price ?? newPrice;
 
     // 4. Update an existing row, or provision a missing menu item on first save.
     let updateError;

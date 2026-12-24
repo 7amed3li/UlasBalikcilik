@@ -103,7 +103,7 @@ export async function POST(request) {
         continue;
       }
 
-      const oldPrice = currentItem?.price ?? menuItem.price ?? newPrice;
+      const oldPrice = currentItem?.price ?? newPrice;
 
       let updateError;
       if (currentItem) {

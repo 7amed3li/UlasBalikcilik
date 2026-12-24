@@ -1,4 +1,5 @@
 import { GoogleGenAI } from "@google/genai";
+import { getLivePricesMap } from "@/lib/services/priceService";
 import { buildSystemInstruction } from "@/lib/systemPrompt";
 
 export const runtime = "nodejs";
@@ -123,7 +124,7 @@ export async function POST(req) {
       return Response.json({ error: "Invalid message" }, { status: 400 });
     }
 
-    const systemInstruction = buildSystemInstruction();
+    const systemInstruction = buildSystemInstruction(await getLivePricesMap().catch(() => ({})));
     const contents = [...history, { role: "user", parts: [{ text: message }] }];
 
     const result = await callWithFallback(contents, systemInstruction);

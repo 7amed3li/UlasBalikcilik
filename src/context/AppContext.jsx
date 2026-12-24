@@ -2,7 +2,6 @@
 
 import React, { createContext, useContext, useState, useEffect, useCallback, useRef, useMemo } from "react";
 import SaudiRiyalIcon from "../components/SaudiRiyalIcon";
-import { MENU_FALLBACK_PRICES, ORDER_FALLBACK } from "../data/fallbackPrices";
 import { ULAS_CONFIG } from "../data/ulasConfig";
 
 // Only the active locale dictionary ships with the page (passed from the
@@ -197,7 +196,7 @@ export function AppProvider({ children, initialLang = "tr", initialDicts = null 
           setLivePrices(result.data);
         }
       } catch (e) {
-        console.warn("Live prices fallback to menuData:", e.message);
+        console.warn("Live prices unavailable from database:", e.message);
       } finally {
         setPricesLoading(false);
       }
@@ -243,18 +242,19 @@ export function AppProvider({ children, initialLang = "tr", initialDicts = null 
     localStorage.setItem("app_currency", newCurrency);
   };
 
+  // Database is the only price source. No static fallback: when the
+  // database has no price for an item, the UI shows no price instead
+  // of a stale hard-coded one.
   const getLivePrice = useCallback(
     (item) => {
       if (!item) return null;
-      if (livePrices[item.id] !== undefined && livePrices[item.id] !== null) {
-        return livePrices[item.id];
+      const direct = Number(livePrices[item.id]);
+      if (direct > 0) return direct;
+      if (item.legacyId) {
+        const legacy = Number(livePrices[item.legacyId]);
+        if (legacy > 0) return legacy;
       }
-      const legacyId = item.legacyId || ORDER_FALLBACK[item.id]?.legacyId;
-      if (legacyId && livePrices[legacyId] !== undefined && livePrices[legacyId] !== null) {
-        return livePrices[legacyId];
-      }
-      if (item.price) return item.price;
-      return MENU_FALLBACK_PRICES[item.id] ?? (legacyId ? MENU_FALLBACK_PRICES[legacyId] : undefined) ?? ORDER_FALLBACK[item.id]?.price ?? null;
+      return null;
     },
     [livePrices]
   );
@@ -322,7 +322,7 @@ export function AppProvider({ children, initialLang = "tr", initialDicts = null 
           ...prev,
           {
             id: item.id,
-            legacyId: item.legacyId || ORDER_FALLBACK[item.id]?.legacyId,
+            legacyId: item.legacyId || null,
             image: item.image,
             price,
             qty: 1,

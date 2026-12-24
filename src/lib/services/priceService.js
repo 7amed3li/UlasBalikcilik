@@ -1,33 +1,28 @@
 import { createClient } from "@supabase/supabase-js";
 import { unstable_cache } from "next/cache";
 
-// Fetch directly from supabase if configured
-async function fetchPricesFromDb() {
-  try {
-    if (
-      !process.env.NEXT_PUBLIC_SUPABASE_URL ||
-      !process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
-    ) {
-      return [];
-    }
-    const supabase = createClient(
-      process.env.NEXT_PUBLIC_SUPABASE_URL,
-      process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
-    );
-    const { data, error } = await supabase.from("items").select("id, price");
+// Prices live ONLY in the database (public.items). The anon key is the
+// publishable browser key: row-level security allows public SELECT on
+// items/categories and nothing else, so it is safe to ship as the public
+// config fallback when the deployment env vars are missing (production
+// /api/prices returned an empty map for days because of that). Env vars
+// still win when set; set them in Vercel and this fallback is unused.
+const PUBLIC_SUPABASE_URL = "https://oszyqmjmzuwfdhvmqabd.supabase.co";
+const PUBLIC_SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9zenlxbWptenV3ZmRodm1xYWJkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY1NTY3NDgsImV4cCI6MjExMjEzMjc0OH0.KrGTVS-PXK8bx_pKSGengVM7cCXSzK7P1I0RWyERG4Y";
 
-    if (error) {
-      return [];
-    }
-    return data || [];
-  } catch (_) {
-    return [];
-  }
+async function fetchPricesFromDb() {
+  const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL || PUBLIC_SUPABASE_URL;
+  const supabaseAnonKey =
+    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || PUBLIC_SUPABASE_ANON_KEY;
+  const supabase = createClient(supabaseUrl, supabaseAnonKey);
+  const { data, error } = await supabase.from("items").select("id, price");
+  if (error) throw error;
+  return (data || []).filter((item) => Number(item.price) > 0);
 }
 
 export const getCurrentMenuItems = unstable_cache(
   fetchPricesFromDb,
-  ["menu-prices-v2"],
+  ["menu-prices-v3"],
   { tags: ["menu-prices"], revalidate: 60 }
 );
 
@@ -35,7 +30,7 @@ export async function getLivePricesMap() {
   const items = await getCurrentMenuItems();
   const pricesMap = {};
   items.forEach((item) => {
-    pricesMap[item.id] = item.price;
+    pricesMap[item.id] = Number(item.price);
   });
   return pricesMap;
 }

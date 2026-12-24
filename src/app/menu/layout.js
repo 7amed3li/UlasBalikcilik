@@ -56,19 +56,19 @@ export default async function MenuLayout({ children }) {
       hasMenuItem: (cat.items || []).map((item) => {
         const trItem = trMenu.items?.[item.id] || {};
         const itemName = trItem.name || item.name?.tr || item.id;
-        const itemPrice = livePrices[item.id] ?? item.price ?? 0;
+        const itemPrice = livePrices[item.id];
 
         return {
           "@type": "MenuItem",
           name: itemName,
           description: trItem.desc || item.description?.tr || itemName,
-          offers: {
+          ...(itemPrice > 0 ? { offers: {
             "@type": "Offer",
             price: itemPrice,
             priceCurrency: "TRY",
             availability: "https://schema.org/InStock",
             url: `${siteUrl}/menu#${cat.id}`,
-          },
+          } } : {}),
         };
       }),
     };
