@@ -4,15 +4,15 @@
 // 192 to 248 characters in most locales and were cut off in results,
 // losing the branch names and phone numbers at the end.
 export const MENU_DESCRIPTIONS = {
-  tr: "136 kalemlik balık menüsü: hamsi tava, levrek ve çipura ızgara, kalamar, midye dolma, balık çorbası, sıcak helva. Cihangir ve Maslak 1453, WhatsApp siparişi açık.",
-  en: "136-item fish menu: pan-fried anchovies, grilled sea bass and bream, calamari, stuffed mussels, fish soup, warm halva. Cihangir and Maslak 1453, order on WhatsApp.",
-  ar: "منيو سمك من 136 صنفاً: همسي مقلي، قاروص ودنيس مشويان، كالاماري، محار محشي، شوربة سمك وحلاوة ساخنة في جيهانغير ومسلك 1453. اطلب على واتساب.",
+  tr: "136 kalem balık menüsü: hamsi tava, levrek ve çipura ızgara, kalamar, midye dolma, balık çorbası, sıcak helva. Cihangir ve Maslak 1453, WhatsApp siparişi açık.",
+  en: "136-item fish menu: fried anchovies, grilled sea bass and bream, calamari, stuffed mussels, fish soup, warm halva. Cihangir and Maslak 1453, order on WhatsApp.",
+  ar: "منيو سمك من 136 صنفاً: همسي مقلي، قاروص ودنيس مشويان، كالاماري، محار محشي، شوربة سمك وحلاوة ساخنة في جيهانغير ومسلك 1453. اطلب الآن على واتساب.",
   fa: "منوی ماهی ۱۳۶ قلمی: همسی تابه‌ای، سی‌باس و چوپورای کبابی، کالاماری، صدف شکم‌پر، سوپ ماهی و حلوای داغ در جیهانگیر و مسلک ۱۴۵۳. در واتس‌اپ سفارش دهید.",
-  ru: "Меню из 136 позиций: жареная хамса, сибас и дорада на гриле, кальмары, фаршированные мидии, рыбный суп, горячая халва. Джихангир и Маслак 1453, заказ в WhatsApp.",
-  fr: "Menu de 136 plats : anchois poêlés, bar et daurade grillés, calamars, moules farcies, soupe de poisson, halva chaud à Cihangir et Maslak 1453. Commande WhatsApp.",
+  ru: "Меню, 136 позиций: жареная хамса, сибас и дорада на гриле, кальмары, фаршированные мидии, рыбный суп, горячая халва. Джихангир и Маслак 1453, заказ в WhatsApp.",
+  fr: "Menu, 136 plats : anchois poêlés, bar et daurade grillés, calamars, moules farcies, soupe de poisson, halva chaud à Cihangir et Maslak 1453. Commande WhatsApp.",
   de: "Fischkarte mit 136 Positionen: Sardellen, Wolfsbarsch und Goldbrasse vom Grill, Calamari, gefüllte Muscheln, Fischsuppe, warmes Halva. Cihangir und Maslak 1453.",
-  it: "Menu con 136 voci: alici in padella, branzino e orata alla griglia, calamari, cozze ripiene, zuppa di pesce, halva calda a Cihangir e Maslak 1453. Ordina su WhatsApp.",
-  es: "Menú de 136 platos: boquerones en sartén, lubina y dorada a la parrilla, calamares, mejillones rellenos, sopa de pescado, halva caliente. Cihangir y Maslak 1453.",
+  it: "Menu, 136 voci: alici fritte, branzino e orata alla griglia, calamari, cozze ripiene, zuppa di pesce, halva calda a Cihangir e Maslak 1453. Ordini WhatsApp.",
+  es: "Menú, 136 platos: boquerones en sartén, lubina y dorada a la parrilla, calamares, mejillones rellenos, sopa de pescado, halva caliente. Cihangir y Maslak 1453.",
   zh: "136 道菜海鲜菜单：香煎凤尾鱼、炭烤海鲈鱼和海鲷、炸鱿鱼、酿贻贝、鱼汤与热哈尔瓦。Cihangir 与 Maslak 1453 两家分店，可通过 WhatsApp 下单。",
 };
 

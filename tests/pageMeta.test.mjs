@@ -8,8 +8,10 @@ test("menu and contact meta cover all 10 locales at snippet length", () => {
   for (const descs of [MENU_DESCRIPTIONS, CONTACT_DESCRIPTIONS]) {
     assert.deepEqual(Object.keys(descs).sort(), [...LOCALES].sort());
     for (const lang of LOCALES) {
-      const max = lang === "zh" ? 110 : 170;
+      const max = lang === "zh" ? 110 : 160;
+      const min = lang === "zh" ? 50 : 140;
       assert.ok(descs[lang].length <= max, `${lang}: ${descs[lang].length}`);
+      assert.ok(descs[lang].length >= min, `${lang}: ${descs[lang].length}`);
       assert.ok(!descs[lang].includes("—"), `${lang} em dash`);
     }
   }
