@@ -15,6 +15,7 @@ import { ULAS_CONFIG } from "@/data/ulasConfig";
 import { HOME_TITLES, HOME_DESCRIPTIONS } from "@/data/homeMeta";
 import { OG_IMAGE } from "@/data/pageMeta";
 import { MASLAK_BRANCH_PHOTO } from "@/data/branchPhotos";
+import { getLivePricesMap } from "@/lib/services/priceService";
 import "./globals.css";
 
 // Font diet: only the two text families preload. Alexandria (Arabic and
@@ -267,6 +268,18 @@ export default async function RootLayout({ children }) {
   const isHome = /^\/([a-z]{2})?\/?$/.test(pathname);
   const dir = locale === "ar" || locale === "fa" ? "rtl" : "ltr";
 
+  // Server-send the database prices with the first HTML so menu cards
+  // show real prices immediately in every language. Same single source
+  // as /api/prices (60s cache); the browser still refreshes after load.
+  // On a database error, fall back to the previous browser-only fetch
+  // instead of failing the whole page. No price is ever hard-coded.
+  let initialPrices = {};
+  try {
+    initialPrices = await getLivePricesMap();
+  } catch (_) {
+    initialPrices = {};
+  }
+
   return (
     <html
       lang={locale}
@@ -290,6 +303,7 @@ export default async function RootLayout({ children }) {
         <DeferredAnalytics gtmId="GTM-5F97RSDR" gaId={process.env.NEXT_PUBLIC_GA4_ID} />
         <Analytics />
         <AppProvider
+          initialPrices={initialPrices}
           initialLang={locale}
           initialDicts={{ ui: translations[locale] || translations.tr, menu: menuTranslations[locale] || menuTranslations.tr }}
         >

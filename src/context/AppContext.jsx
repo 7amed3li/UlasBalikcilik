@@ -66,7 +66,7 @@ function saveRatesToStorage(rates, source, lastUpdated) {
   }
 }
 
-export function AppProvider({ children, initialLang = "tr", initialDicts = null }) {
+export function AppProvider({ children, initialLang = "tr", initialDicts = null, initialPrices = null }) {
   const [lang, setLang] = useState(
     LOCALES.includes(initialLang) ? initialLang : "tr"
   );
@@ -90,7 +90,10 @@ export function AppProvider({ children, initialLang = "tr", initialDicts = null 
   const [exchangeRates, setExchangeRates] = useState(HARDCODED_FALLBACK);
   const [ratesSource, setRatesSource] = useState("fallback");
   const [ratesLastUpdated, setRatesLastUpdated] = useState(null);
-  const [livePrices, setLivePrices] = useState({});
+  // Seed with the server-rendered database prices so the first HTML
+  // already shows real prices; the browser fetch below still refreshes
+  // them from /api/prices after load.
+  const [livePrices, setLivePrices] = useState(initialPrices || {});
   const [pricesLoading, setPricesLoading] = useState(false);
   const [pricesError, setPricesError] = useState(null);
 
@@ -192,7 +195,7 @@ export function AppProvider({ children, initialLang = "tr", initialDicts = null 
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const result = await res.json();
 
-        if (result.success && result.data) {
+        if (result.success && result.data && Object.keys(result.data).length > 0) {
           setLivePrices(result.data);
         }
       } catch (e) {
