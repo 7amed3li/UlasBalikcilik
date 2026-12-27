@@ -71,7 +71,11 @@ export default function AboutPage() {
 
           <p
             className="text-lg sm:text-2xl text-[#0C96DF] font-semibold -rotate-2 mb-3"
-            style={{ fontFamily: "var(--font-caveat), cursive" }}
+            style={{
+              fontFamily: ["ar", "fa", "zh"].includes(lang)
+                ? "var(--font-cairo), sans-serif"
+                : "var(--font-caveat), cursive",
+            }}
           >
             {content.heroLine}
           </p>
