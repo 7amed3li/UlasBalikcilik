@@ -101,7 +101,19 @@
     "followUs": "Bizi Takip Edin",
     "whatsapp": "Telefonla Sipariş",
     "findUs": "Bizi Bulun",
-    "storyEyebrow": "Hikayemiz & Mutfak Kültürümüz"
+    "storyEyebrow": "Hikayemiz & Mutfak Kültürümüz",
+    "heroLine": "Karadeniz'in Bereketi Soframızda",
+    "badge": "Ulaş Balıkçılık • Balık Restoranı",
+    "q1t": "Günlük Taze Balık Seçimi",
+    "q1d": "Karadeniz, Marmara ve Ege'den mevsimine göre her sabah taze seçilen balıklar.",
+    "q2t": "Usta Pişirme Teknikleri",
+    "q2d": "Mısır ununda çıtır tava ve suyunu kaybetmeden tam kıvamında pişirilen ızgara çeşitleri.",
+    "q3t": "Cihangir & Maslak 1453 Güvencesi",
+    "q3d": "Beyoğlu Cihangir'deki köklü şubemiz ve Sarıyer Maslak 1453'teki yeni şubemizde standart kalite.",
+    "categories": "Mutfak Kategorilerimiz ({count} Çeşit)",
+    "items": "çeşit",
+    "newBranch": "Yeni Şube • Sarıyer",
+    "mapTitle": "Cihangir Şube Konumu"
   },
   "contactPage": {
     "title": "İletişim",

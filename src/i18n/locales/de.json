@@ -102,7 +102,19 @@
     "followUs": "Folgen Sie Uns",
     "whatsapp": "Telefonische Bestellung",
     "findUs": "Finden Sie Uns",
-    "storyEyebrow": "Unsere Geschichte & Küchenkultur"
+    "storyEyebrow": "Unsere Geschichte & Küchenkultur",
+    "heroLine": "Die Fülle des Schwarzen Meeres auf unserem Tisch",
+    "badge": "Ulaş Balıkçılık • Fischrestaurant",
+    "q1t": "Täglich frische Fischauswahl",
+    "q1d": "Jeden Morgen frisch ausgewählt, je nach Saison aus dem Schwarzen Meer, dem Marmarameer und der Ägäis.",
+    "q2t": "Meisterhafte Zubereitung",
+    "q2d": "Knusprig in Maismehl gebraten oder saftig und genau richtig gegrillt.",
+    "q3t": "Cihangir & Maslak 1453, gleiche Qualität",
+    "q3d": "Dieselbe Qualität in unserer Stammfiliale in Cihangir, Beyoğlu, und in der neuen Filiale Maslak 1453 in Sarıyer.",
+    "categories": "Unsere Küchenkategorien ({count} Gerichte)",
+    "items": "Gerichte",
+    "newBranch": "Neue Filiale • Sarıyer",
+    "mapTitle": "Standort der Filiale Cihangir"
   },
   "contactPage": {
     "title": "Kontakt",
@@ -126,14 +138,14 @@
   "callToOrder": "TELEFONISCH BESTELLEN",
   "orderBreakfastCta": "FRÜHSTÜCK BESTELLEN",
   "adanaBadge": "Black Sea & Aegean Catch",
-  "adanaTitle": "Daily Pans & Charcoal Grills",
-  "adanaDesc": "Anchovies, whiting, horse mackerel, sea bream, sea bass, and salmon cooked to perfection on the grill or in the pan.",
+  "adanaTitle": "Täglich Pfanne & Grill",
+  "adanaDesc": "Sardellen, Wittling, Stöcker, Goldbrasse, Wolfsbarsch und Lachs, frisch nach Saison gegrillt oder in der Pfanne gebraten.",
   "pideBadge": "Cold & Hot Starters",
-  "pideTitle": "Coastal Mezze Selection",
-  "pideDesc": "Octopus salad, lakerda, smoked mussels, haydari, şakşuka, and daily house-made appetizers.",
+  "pideTitle": "Reiche Meeres-Mezze",
+  "pideDesc": "Oktopussalat, Lakerda, geräucherte Miesmuscheln, Haydari, Şakşuka und täglich frisch zubereitete Mezze.",
   "breakfastBadge": "Classic Finale",
-  "breakfastTitle": "Pumpkin Dessert & Warm Halva",
-  "breakfastDesc": "Complete your seafood feast with warm baked halva, candied pumpkin with tahini & walnuts, or semolina dessert.",
+  "breakfastTitle": "Kürbisdessert & warmes Halva",
+  "breakfastDesc": "Zum Abschluss warmes Halva aus dem Ofen oder Kürbisdessert mit Tahini und Walnuss.",
   "galleryBadge": "Atmosphäre & Geschmack",
   "galleryTitle": "Fotogalerie",
   "locationHours": "Mon–Sat: 11:00–00:00 | Sun: 13:00–00:00 (Cihangir)",
@@ -209,7 +221,7 @@
       {
         "n": "02",
         "title": "Fischmarkt",
-        "text": "Unser Küchenchef wählt jeden Nacht um 01:00 Uhr jeden Fisch persönlich aus."
+        "text": "Unser Küchenchef wählt jede Nacht um 01:00 Uhr jeden Fisch persönlich aus."
       },
       {
         "n": "03",

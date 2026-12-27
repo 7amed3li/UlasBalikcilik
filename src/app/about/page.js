@@ -31,69 +31,15 @@ export default function AboutPage() {
   const totalDishes = menuData.reduce((sum, cat) => sum + cat.items.length, 0);
 
   const highlights = [
-    {
-      cat: "izgaralar",
-      title:
-        lang === "ar"
-          ? "أسماك البحر الأسود الطازجة يومياً"
-          : t.adanaTitle || "Günlük Taze Karadeniz Balıkları",
-      desc:
-        lang === "ar"
-          ? "نختار يومياً أجود أسماك الموسم من الهمسي واللوفر والدنيس والقاروص لتُطهى طازجة على الشواية أو المقلاة."
-          : t.adanaDesc ||
-          "Mevsiminde günlük seçilen hamsi, lüfer, çipura, levrek ve somon çeşitlerimiz ızgara ve tavada ustalıkla hazırlanır.",
-    },
-    {
-      cat: "mezeler",
-      title:
-        lang === "ar"
-          ? "مقبلات بحرية تقليدية"
-          : t.pideTitle || "Özel Deniz Mezeleri & Ara Sıcaklar",
-      desc:
-        lang === "ar"
-          ? "تشكيلة غنية من المقبلات الباردة والساخنة تشمل الكاليماري والمحار المحشي والجمبري بالفخار."
-          : t.pideDesc ||
-          "Lakerda, deniz börülcesi, fava, midye dolma, kalamar tava ve tereyağlı karides güveç ile eksiksiz bir balık sofrası.",
-    },
-    {
-      cat: "tatlilar",
-      title:
-        lang === "ar"
-          ? "حلوى اليقطين والحلاوة الساخنة بالفرن"
-          : t.breakfastTitle || "Fırında Sıcak Helva & Tatlılar",
-      desc:
-        lang === "ar"
-          ? "نختتم مائدتنا البحرية بالحلاوة الساخنة في الفرن وحلوى اليقطين بالطحينة والجوز."
-          : t.breakfastDesc ||
-          "Balık ziyafetinin ardından fırında sıcak helva, tahinli cevizli kabak tatlısı ve irmik tatlısı.",
-    },
+    { cat: "izgaralar", title: t.adanaTitle, desc: t.adanaDesc },
+    { cat: "mezeler", title: t.pideTitle, desc: t.pideDesc },
+    { cat: "tatlilar", title: t.breakfastTitle, desc: t.breakfastDesc },
   ];
 
   const qualityPromises = [
-    {
-      icon: Fish,
-      title: lang === "ar" ? "صيد يومي طازج 100%" : "Günlük Taze Balık Seçimi",
-      desc:
-        lang === "ar"
-          ? "يتم اختيار الأسماك والمأكولات البحرية يومياً حسب موسم الصيد في البحر الأسود ومرمرة وبحر إيجة."
-          : "Karadeniz, Marmara ve Ege'den mevsimine göre her sabah taze seçilen balıklar.",
-    },
-    {
-      icon: Flame,
-      title: lang === "ar" ? "شواء وقلي على الأصول" : "Usta Pişirme Teknikleri",
-      desc:
-        lang === "ar"
-          ? "نحافظ على العصارة والنكهة الأصلية للسمك سواء على الفحم أو في مقلاة الذرة المقرمشة."
-          : "Mısır ununda çıtır tava ve suyunu kaybetmeden tam kıvamında pişirilen ızgara çeşitleri.",
-    },
-    {
-      icon: ShieldCheck,
-      title: lang === "ar" ? "ضيافة أصيلة في فرعين" : "Cihangir & Maslak 1453 Güvencesi",
-      desc:
-        lang === "ar"
-          ? "نفس الجودة والمذاق الأصيل في فرع جيهانغير وفرع مسلك 1453 الجديد."
-          : "Beyoğlu Cihangir'deki köklü şubemiz ve Sarıyer Maslak 1453'teki yeni şubemizde standart kalite.",
-    },
+    { icon: Fish, title: content.q1t, desc: content.q1d },
+    { icon: Flame, title: content.q2t, desc: content.q2d },
+    { icon: ShieldCheck, title: content.q3t, desc: content.q3d },
   ];
 
   return (
@@ -113,26 +59,25 @@ export default function AboutPage() {
 
           <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white/10 border border-[#D6EBF5]/30 text-[#D6EBF5] text-[11px] font-extrabold uppercase tracking-widest mb-3">
             <Anchor size={12} />
-            <span>Ulaş Balıkçılık • Fish Restaurant</span>
+            <span>{content.badge}</span>
           </div>
 
           <h1
             className="text-3xl sm:text-4xl font-black text-white mb-2"
             style={{ fontFamily: "var(--font-cairo)" }}
           >
-            {t.about || "Hakkımızda"}
+            {t.about}
           </h1>
 
           <p
             className="text-lg sm:text-2xl text-[#0C96DF] font-semibold -rotate-2 mb-3"
             style={{ fontFamily: "var(--font-caveat), cursive" }}
           >
-            Karadeniz&apos;in Bereketi Soframızda
+            {content.heroLine}
           </p>
 
           <p className="text-xs sm:text-sm text-[#E7F3F9]/90 max-w-2xl mx-auto leading-relaxed">
-            {t.subtitle ||
-              "Ulaş Balıkçılık olarak Cihangir ve Maslak 1453 şubelerimizde denizden sofraya günlük taze balık, ızgara, tava ve geleneksel mezelerimizi sunuyoruz."}
+            {t.subtitle}
           </p>
         </section>
 
@@ -167,13 +112,13 @@ export default function AboutPage() {
         <section className="bg-[#F4F9FB] border border-[#D6EBF5] rounded-2xl p-6 sm:p-8 shadow-xs">
           <div className="flex items-center gap-2 text-[#0C96DF] text-xs font-extrabold uppercase tracking-wider mb-2">
             <PiFishSimpleDuotone size={16} />
-            <span>{content.storyEyebrow || (lang === "ar" ? "قصتنا وتراثنا البحري" : "Hikayemiz & Mutfak Kültürümüz")}</span>
+            <span>{content.storyEyebrow}</span>
           </div>
           <h2
             className="text-xl sm:text-2xl font-black text-[#2E3B44] mb-3"
             style={{ fontFamily: "var(--font-cairo)" }}
           >
-            {content.storyTitle || "Biz Kimiz?"}
+            {content.storyTitle}
           </h2>
           <p className="text-[#2E3B44] leading-relaxed mb-3.5 text-base sm:text-lg font-semibold">
             {content.storyP1}
@@ -205,7 +150,7 @@ export default function AboutPage() {
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#0C96DF] hover:bg-[#104760] text-white font-extrabold text-xs uppercase tracking-wider transition-colors shadow-xs"
             >
               <Utensils size={15} />
-              <span>{t.allMenuCta || "Menüyü İncele"}</span>
+              <span>{t.allMenuCta}</span>
             </Link>
           </div>
         </section>
@@ -217,13 +162,13 @@ export default function AboutPage() {
               className="text-xl font-black text-[#2E3B44]"
               style={{ fontFamily: "var(--font-cairo)" }}
             >
-              {lang === "ar" ? `أقسام مطبخنا البحري (${totalDishes} صنف)` : `Mutfak Kategorilerimiz (${totalDishes} Çeşit)`}
+              {content.categories.replace("{count}", totalDishes)}
             </h2>
             <Link
               href={`${prefix}/menu`}
               className="text-xs font-extrabold text-[#0C96DF] hover:underline flex items-center gap-1"
             >
-              <span>{t.menu || "Menü"}</span>
+              <span>{t.menu}</span>
               <ArrowRight size={13} />
             </Link>
           </div>
@@ -243,7 +188,7 @@ export default function AboutPage() {
                     {cat.category[lang] || cat.category.tr}
                   </div>
                   <div className="text-[10px] font-bold text-[#53636E]">
-                    {cat.items.length} {lang === "ar" ? "صنف" : "çeşit"}
+                    {cat.items.length} {content.items}
                   </div>
                 </div>
               </Link>
@@ -296,7 +241,7 @@ export default function AboutPage() {
             <div>
               <div className="flex items-center justify-between gap-2 mb-3">
                 <span className="inline-block px-3 py-1 rounded-full bg-[#0C96DF] text-white text-[11px] font-extrabold uppercase tracking-wider">
-                  Yeni Şube • Sarıyer
+                  {content.newBranch}
                 </span>
                 <span className="text-xs font-bold text-[#53636E]">Ağaoğlu Maslak 1453</span>
               </div>
@@ -338,7 +283,7 @@ export default function AboutPage() {
             className="text-xl font-black text-[#2E3B44] mb-4"
             style={{ fontFamily: "var(--font-cairo)" }}
           >
-            Cihangir Şube Konumu
+            {content.mapTitle}
           </h2>
           <RestaurantMap heightClass="h-56 sm:h-72" className="mb-0" showDirectionsButton={true} />
         </section>

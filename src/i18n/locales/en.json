@@ -101,7 +101,19 @@
     "followUs": "Follow Us",
     "whatsapp": "Call to Order",
     "findUs": "Find Us",
-    "storyEyebrow": "Our Story & Culinary Heritage"
+    "storyEyebrow": "Our Story & Culinary Heritage",
+    "heroLine": "The Bounty of the Black Sea on Our Table",
+    "badge": "Ulaş Balıkçılık • Fish Restaurant",
+    "q1t": "Daily Fresh Fish Selection",
+    "q1d": "Fish chosen fresh every morning, in season, from the Black Sea, Marmara and the Aegean.",
+    "q2t": "Master Cooking Techniques",
+    "q2d": "Crisp pan-fried fish in cornmeal and grilled fish cooked exactly right, still juicy.",
+    "q3t": "Cihangir & Maslak 1453, Same Standard",
+    "q3d": "The same quality at our long-standing Cihangir branch in Beyoğlu and our new Maslak 1453 branch in Sarıyer.",
+    "categories": "Our Kitchen Categories ({count} Items)",
+    "items": "items",
+    "newBranch": "New Branch • Sarıyer",
+    "mapTitle": "Cihangir Branch Location"
   },
   "contactPage": {
     "title": "Contact",
