@@ -1,7 +1,6 @@
 import React from "react";
-import { menuData } from "@/data/menuData";
-import trMenu from "@/i18n/menu/tr.json";
 import { getLivePricesMap } from "@/lib/services/priceService";
+import { buildMenuSchema } from "@/lib/menuSchema";
 import { MENU_DESCRIPTIONS, OG_IMAGE } from "@/data/pageMeta";
 
 export const metadata = {
@@ -44,45 +43,15 @@ export const metadata = {
 };
 
 export default async function MenuLayout({ children }) {
-  const siteUrl = "https://www.ulasbalikcilik.com";
-  const livePrices = await getLivePricesMap();
-
-  const menuSections = menuData.map((cat) => {
-    const catNameTr = trMenu.categories?.[cat.id] || cat.category?.tr || cat.id;
-
-    return {
-      "@type": "MenuSection",
-      name: catNameTr,
-      hasMenuItem: (cat.items || []).map((item) => {
-        const trItem = trMenu.items?.[item.id] || {};
-        const itemName = trItem.name || item.name?.tr || item.id;
-        const itemPrice = livePrices[item.id];
-
-        return {
-          "@type": "MenuItem",
-          name: itemName,
-          description: trItem.desc || item.description?.tr || itemName,
-          ...(itemPrice > 0 ? { offers: {
-            "@type": "Offer",
-            price: itemPrice,
-            priceCurrency: "TRY",
-            availability: "https://schema.org/InStock",
-            url: `${siteUrl}/menu#${cat.id}`,
-          } } : {}),
-        };
-      }),
-    };
-  });
-
-  const menuSchema = {
-    "@context": "https://schema.org",
-    "@type": "Menu",
-    name: "Ulaş Balıkçılık Dijital Menü",
-    url: `${siteUrl}/menu`,
-    mainEntityOfPage: `${siteUrl}/menu`,
-    inLanguage: ["tr", "en", "ar", "ru", "fa", "fr", "de", "it", "es", "zh"],
-    hasMenuSection: menuSections,
-  };
+  let livePrices = {};
+  try {
+    livePrices = await getLivePricesMap();
+  } catch {
+    // Database failure must not fail the page; the schema then
+    // carries names only and the browser refreshes prices itself.
+    livePrices = {};
+  }
+  const menuSchema = buildMenuSchema("tr", livePrices);
 
   return (
     <>
