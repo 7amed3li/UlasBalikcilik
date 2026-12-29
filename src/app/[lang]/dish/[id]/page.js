@@ -1,4 +1,4 @@
-import DishPage, { generateMetadata as baseMetadata } from "@/app/dish/[id]/page";
+import DishPage, { generateMetadata as baseMetadata } from "@/app/(tr)/dish/[id]/page";
 import { menuData } from "@/data/menuData";
 
 export { baseMetadata as generateMetadata };

@@ -20,7 +20,7 @@ test("about page copy exists in all 10 locales", () => {
 });
 
 test("about page has no hardcoded Turkish copy", () => {
-  const src = readFileSync("src/app/about/page.js", "utf8");
+  const src = readFileSync("src/app/(tr)/about/page.js", "utf8");
   for (const s of ["Günlük Taze Balık Seçimi", "Mutfak Kategorilerimiz", "Yeni Şube", "Şube Konumu", "Karadeniz'in Bereketi", "Fish Restaurant"]) {
     assert.ok(!src.includes(s), `hardcoded in about page: ${s}`);
   }

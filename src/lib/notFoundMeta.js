@@ -1,6 +1,3 @@
-import { headers } from "next/headers";
-import NotFoundContent from "@/components/NotFoundContent";
-
 const titles = {
   tr: "Sayfa Bulunamadı | Ulaş Balıkçılık",
   en: "Page Not Found | Ulaş Balıkçılık",
@@ -14,18 +11,10 @@ const titles = {
   zh: "页面未找到 | Ulaş Balıkçılık",
 };
 
-export async function generateMetadata() {
-  const headersList = await headers();
-  const locale = headersList.get("x-locale") || "tr";
+export function notFoundMetadata(locale) {
   return {
     title: titles[locale] || titles.en,
     robots: { index: false, follow: true },
     alternates: { canonical: null },
   };
-}
-
-export default async function NotFound() {
-  const headersList = await headers();
-  const locale = headersList.get("x-locale") || "tr";
-  return <NotFoundContent initialLang={locale} />;
 }

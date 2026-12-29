@@ -42,6 +42,10 @@ export const metadata = {
   },
 };
 
+// Menu revalidates daily as a safety net; an admin price edit
+// invalidates the menu-prices tag and this path immediately.
+export const revalidate = 86400;
+
 export default async function MenuLayout({ children }) {
   let livePrices = {};
   try {

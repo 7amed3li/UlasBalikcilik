@@ -12,7 +12,7 @@ const builder = readFileSync(
   "utf8"
 );
 const trLayout = readFileSync(
-  new URL("../src/app/menu/layout.js", import.meta.url),
+  new URL("../src/app/(tr)/menu/layout.js", import.meta.url),
   "utf8"
 );
 const langLayout = readFileSync(

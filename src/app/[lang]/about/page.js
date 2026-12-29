@@ -1,4 +1,4 @@
-import AboutPage from "@/app/about/page";
+import AboutPage from "@/app/(tr)/about/page";
 import { OG_IMAGE, ABOUT_DESCRIPTIONS } from "@/data/pageMeta";
 import { RESTAURANT_INFO } from "@/data/breakfastConfig";
 

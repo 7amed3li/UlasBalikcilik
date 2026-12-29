@@ -128,9 +128,13 @@ export async function POST(request) {
 
     // 4. Refresh cached menu data across the site
     revalidateTag('menu-prices', { expire: 0 });
+    revalidatePath('/');
+    revalidatePath('/[lang]', 'page');
+    revalidatePath('/api/prices');
     revalidatePath('/menu');
     revalidatePath('/[lang]/menu', 'page');
     revalidatePath('/dish/[id]', 'page');
+    revalidatePath('/[lang]/dish/[id]', 'page');
 
     return NextResponse.json({
       success: true,

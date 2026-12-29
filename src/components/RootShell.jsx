@@ -2,7 +2,6 @@ import { AppProvider } from "@/context/AppContext";
 import SiteChrome from "@/components/SiteChrome";
 import DeferredAnalytics from "@/components/DeferredAnalytics";
 import { Analytics } from "@vercel/analytics/next";
-import { headers } from "next/headers";
 import { translations, menuTranslations } from "@/i18n/translations";
 import {
   Alexandria,
@@ -16,7 +15,7 @@ import { HOME_TITLES, HOME_DESCRIPTIONS } from "@/data/homeMeta";
 import { OG_IMAGE } from "@/data/pageMeta";
 import { MASLAK_BRANCH_PHOTO } from "@/data/branchPhotos";
 import { getLivePricesMap } from "@/lib/services/priceService";
-import "./globals.css";
+import "@/app/globals.css";
 
 // Font diet: only the two text families preload. Alexandria (Arabic and
 // Persian pages) and Caveat (dish detail accent) download on demand
@@ -29,7 +28,7 @@ const cormorant = Cormorant_Garamond({ subsets: ["latin", "latin-ext"], weight: 
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.ulasbalikcilik.com";
 
-export const metadata = {
+export const rootMetadata = {
   metadataBase: new URL(siteUrl),
   title: HOME_TITLES.tr,
   description: HOME_DESCRIPTIONS.tr,
@@ -261,16 +260,21 @@ function schemaGraphForLocale(locale) {
   return graph;
 }
 
-export default async function RootLayout({ children }) {
-  const headersList = await headers();
-  const locale = headersList.get("x-locale") || "tr";
-  const pathname = headersList.get("x-pathname") || "/";
-  const isHome = /^\/([a-z]{2})?\/?$/.test(pathname);
+// Shared root shell for the three root layouts: (tr) for the unprefixed
+// Turkish site, [lang] for the ten prefixed locales, and admin. The
+// locale comes from the route segment, never from request headers:
+// reading them in the root layout opted every page into dynamic
+// rendering (Cache-Control private, no-store on the whole site), so
+// nothing was ever served from the CDN. With the locale in the route,
+// pages prerender and revalidate on the segment schedule instead.
+export default async function RootShell({ children, locale = "tr" }) {
   const dir = locale === "ar" || locale === "fa" ? "rtl" : "ltr";
 
   // Server-send the database prices with the first HTML so menu cards
   // show real prices immediately in every language. Same single source
-  // as /api/prices (60s cache); the browser still refreshes after load.
+  // as /api/prices; the browser still refreshes after load. An admin
+  // price edit invalidates the menu-prices tag immediately, so the
+  // long cache window never delays a real price change.
   // On a database error, fall back to the previous browser-only fetch
   // instead of failing the whole page. No price is ever hard-coded.
   let initialPrices = {};
@@ -307,7 +311,7 @@ export default async function RootLayout({ children }) {
           initialLang={locale}
           initialDicts={{ ui: translations[locale] || translations.tr, menu: menuTranslations[locale] || menuTranslations.tr }}
         >
-          <SiteChrome lang={locale} t={translations[locale] || translations.tr} isHome={isHome}>{children}</SiteChrome>
+          <SiteChrome lang={locale} t={translations[locale] || translations.tr}>{children}</SiteChrome>
         </AppProvider>
       </body>
     </html>

@@ -1,5 +1,8 @@
 import { platforms as initialPlatforms, reviewsList as initialReviews } from "@/data/reviewsData";
 
+// Verified summary data from a local file; refresh daily, not per request.
+export const revalidate = 86400;
+
 export async function GET() {
   return Response.json(
     {
@@ -13,7 +16,7 @@ export async function GET() {
     },
     {
       headers: {
-        "Cache-Control": "public, max-age=3600",
+        "Cache-Control": "public, max-age=0, s-maxage=86400, stale-while-revalidate=86400",
       },
     }
   );

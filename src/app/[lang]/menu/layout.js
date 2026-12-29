@@ -6,6 +6,10 @@ import { buildMenuSchema } from "@/lib/menuSchema";
 // Turkish page, in their own language, with offers priced from the
 // live database map. Before this layout existed, the nine localized
 // menus had no menu schema at all.
+// Menu revalidates daily as a safety net; an admin price edit
+// invalidates the menu-prices tag and this path immediately.
+export const revalidate = 86400;
+
 export default async function LocalizedMenuLayout({ children, params }) {
   const { lang } = await params;
   let livePrices = {};

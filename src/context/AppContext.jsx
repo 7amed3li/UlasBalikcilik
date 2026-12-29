@@ -191,7 +191,7 @@ export function AppProvider({ children, initialLang = "tr", initialDicts = null,
     // Fetch live prices from unified API
     async function fetchPrices() {
       try {
-        const res = await fetch("/api/prices", { cache: "no-store" });
+        const res = await fetch("/api/prices");
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const result = await res.json();
 

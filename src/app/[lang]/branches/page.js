@@ -1,4 +1,4 @@
-import BranchesPage from "@/app/branches/page";
+import BranchesPage from "@/app/(tr)/branches/page";
 import { OG_IMAGE, BRANCHES_DESCRIPTIONS } from "@/data/pageMeta";
 import { RESTAURANT_INFO } from "@/data/breakfastConfig";
 

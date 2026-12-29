@@ -1,4 +1,5 @@
 import { HOME_TITLES, HOME_DESCRIPTIONS } from "@/data/homeMeta";
+import RootShell, { rootMetadata } from "@/components/RootShell";
 import { OG_IMAGE } from "@/data/pageMeta";
 
 export async function generateMetadata({ params }) {
@@ -26,6 +27,7 @@ export async function generateMetadata({ params }) {
   const url = lang === "tr" ? baseUrl : `${baseUrl}/${lang}`;
 
   return {
+    ...rootMetadata,
     title: titles[lang] || titles.en,
     description: descriptions[lang] || descriptions.en,
     alternates: {
@@ -68,12 +70,20 @@ const LOCALES = ["tr", "en", "ar", "ru", "fa", "fr", "de", "it", "es", "zh"];
 
 export const dynamicParams = false;
 
+// Prefixed locales prerender per language and revalidate weekly; home
+// and menu override with a daily window, and an admin price edit
+// invalidates the menu-prices tag immediately either way.
+export const revalidate = 604800;
+
 export function generateStaticParams() {
   return LOCALES.map((lang) => ({ lang }));
 }
 
-export default async function LangLayout({ children, params }) {
+// Root layout for the ten prefixed locales: html lang/dir, chrome and
+// dictionaries all come from the [lang] segment, so every language
+// prerenders instead of rendering per request.
+export default async function LangRootLayout({ children, params }) {
   const { lang } = await params;
   if (!LOCALES.includes(lang)) notFound();
-  return children;
+  return <RootShell locale={lang}>{children}</RootShell>;
 }

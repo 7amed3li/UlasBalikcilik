@@ -11,6 +11,9 @@ const nextConfig = {
     root: __dirname,
   },
   experimental: {
+    // Three root layouts ((tr), [lang], admin) leave unmatched routes
+    // without a layout; global-not-found.js renders those 404s.
+    globalNotFound: true,
     optimizePackageImports: [
       "@phosphor-icons/react",
       "lucide-react",

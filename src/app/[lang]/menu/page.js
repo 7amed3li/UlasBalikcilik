@@ -1,4 +1,4 @@
-import MenuPage from "@/app/menu/page";
+import MenuPage from "@/app/(tr)/menu/page";
 import { RESTAURANT_INFO } from "@/data/breakfastConfig";
 import { MENU_DESCRIPTIONS, OG_IMAGE } from "@/data/pageMeta";
 

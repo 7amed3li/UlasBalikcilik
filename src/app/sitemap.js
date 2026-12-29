@@ -1,6 +1,9 @@
 import { menuData } from "@/data/menuData";
 import { GUIDE_SLUGS } from "@/data/guideLinks";
 
+// Regenerate daily so lastModified dates do not freeze at deploy time.
+export const revalidate = 86400;
+
 export default async function sitemap() {
   const baseUrl = "https://www.ulasbalikcilik.com";
   const currentDate = new Date();

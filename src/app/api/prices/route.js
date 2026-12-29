@@ -1,6 +1,12 @@
 import { NextResponse } from 'next/server';
 import { getLivePricesMap } from '@/lib/services/priceService';
 
+// Prices change only through the admin panel, which revalidates this
+// path and the menu-prices tag immediately. Between edits the CDN
+// serves this response for an hour instead of hitting the origin (and
+// the database cache) on every visitor's price refresh.
+export const revalidate = 3600;
+
 export async function GET() {
   try {
     const pricesMap = await getLivePricesMap();
@@ -8,7 +14,8 @@ export async function GET() {
       { success: true, data: pricesMap },
       {
         headers: {
-          'Cache-Control': 'no-store',
+          'Cache-Control':
+            'public, max-age=0, s-maxage=3600, stale-while-revalidate=86400',
         },
       }
     );

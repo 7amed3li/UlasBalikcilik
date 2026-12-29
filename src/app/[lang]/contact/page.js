@@ -1,4 +1,4 @@
-import ContactPage from "@/app/contact/page";
+import ContactPage from "@/app/(tr)/contact/page";
 import { RESTAURANT_INFO } from "@/data/breakfastConfig";
 import { CONTACT_DESCRIPTIONS, OG_IMAGE } from "@/data/pageMeta";
 

@@ -20,10 +20,14 @@ async function fetchPricesFromDb() {
   return (data || []).filter((item) => Number(item.price) > 0);
 }
 
+// One-week window: an admin price edit invalidates the menu-prices
+// tag immediately (update-price, bulk-prices, update-item), so a real
+// change never waits for this window. The old 60s window forced every
+// page embedding prices to regenerate about once a minute under load.
 export const getCurrentMenuItems = unstable_cache(
   fetchPricesFromDb,
   ["menu-prices-v3"],
-  { tags: ["menu-prices"], revalidate: 60 }
+  { tags: ["menu-prices"], revalidate: 604800 }
 );
 
 export async function getLivePricesMap() {
