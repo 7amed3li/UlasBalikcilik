@@ -93,9 +93,9 @@
   "aboutPage": {
     "storyTitle": "我们是谁？",
     "storyP1": "我们将最新鲜的海味经由匠心巧手与恰当的烹饪技艺呈献到您的餐桌。秉承对品质与风味的坚持，我们很高兴能成为您惬意时光的一部分。",
-    "storyP2": "除了位于 Cihangir 的经典门店外，我们如今也在 Ağaoğlu Maslak 1453 新店欢迎各位宾客，为您呈献黑海凤尾鱼、炭烤海鲈鱼与鲷鱼、丰富开胃前菜以及热烤哈瓦酥。",
+    "storyP2": "除了位于 Cihangir 的经典门店外，我们如今也在 Yeni Ağaoğlu Maslak 1453 新店欢迎各位宾客，为您呈献黑海凤尾鱼、炭烤海鲈鱼与鲷鱼、丰富开胃前菜以及热烤哈瓦酥。",
     "contactTitle": "联系方式与营业时间",
-    "address": "Cihangir: Kuloğlu, Liva Sk. No: 15/A, Beyoğlu • Maslak: Ağaoğlu Maslak 1453, Sarıyer",
+    "address": "Cihangir: Kuloğlu, Liva Sk. No: 15/A, Beyoğlu • Maslak: Yeni Ağaoğlu Maslak 1453, Sarıyer",
     "orderLine": "订餐热线",
     "workHoursLabel": "营业时间",
     "workHours": "Cihangir: Mon–Sat 11:00–00:00 | Sunday 13:00–00:00",
@@ -236,7 +236,7 @@
     "branchesTitle": "Cihangir 与 Maslak 1453",
     "cihangirHours": "周一至周六 11:00–00:00，周日 13:00–00:00",
     "maslakHours": "每天 09:00–00:00",
-    "maslakBadge": "新开门店",
+    "maslakBadge": "Yeni Ağaoğlu Maslak 1453",
     "directions": "路线导航",
     "factsMarker": "05 / 用餐须知",
     "factsTitle": "用餐须知",
@@ -264,7 +264,7 @@
     "storyCihangirTitle": "吉汉吉尔 · 我们的第一家店",
     "storyCihangir": "Ulaş Balıkçılık 的第一家店位于贝伊奥卢历史街区吉汉吉尔的 Liva 街。每天夜里，主厨亲自前往伊斯坦布尔鱼市挑选当日新鲜的黑海鱼；炭烤、香煎和冷热开胃菜都以同样的用心烹制。我们是一家无酒精的家庭餐厅，餐桌旁为每个人都留有座位。",
     "storyMaslakTitle": "Maslak 1453 · 我们的新店",
-    "storyMaslak": "随着家庭壮大，我们在萨勒耶尔的 Ağaoğlu Maslak 1453 开了第二家店。规矩不变：每天新鲜鱼、同样的菜单、同样的用心。在 Maslak 1453，您能品尝到与吉汉吉尔餐桌相同的味道。",
+    "storyMaslak": "随着家庭壮大，我们在萨勒耶尔的 Yeni Ağaoğlu Maslak 1453 开了第二家店。规矩不变：每天新鲜鱼、同样的菜单、同样的用心。在 Maslak 1453，您能品尝到与吉汉吉尔餐桌相同的味道。",
     "reserve": "预订餐位",
     "googleReviews": "条 Google 评价",
     "faqTitle": "常见问题",
@@ -275,7 +275,7 @@
       },
       {
         "q": "Sarıyer 的 Maslak 1453 分店在哪里，营业时间是什么？",
-        "a": "Maslak 1453 分店位于 Sarıyer 的 Ağaoğlu Maslak 1453 综合体内。每天 09:00 至 00:00 营业。我们的 Google 评分是 4.9。"
+        "a": "Maslak 1453 分店位于 Sarıyer 的 Yeni Ağaoğlu Maslak 1453 综合体内。每天 09:00 至 00:00 营业。我们的 Google 评分是 4.9。"
       },
       {
         "q": "可以通过 WhatsApp 订餐或订桌吗？",

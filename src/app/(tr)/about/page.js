@@ -247,7 +247,7 @@ export default function AboutPage() {
                 <span className="inline-block px-3 py-1 rounded-full bg-[#0C96DF] text-white text-[11px] font-extrabold uppercase tracking-wider">
                   {content.newBranch}
                 </span>
-                <span className="text-xs font-bold text-[#53636E]">Ağaoğlu Maslak 1453</span>
+                <span className="text-xs font-bold text-[#53636E]">Yeni Ağaoğlu Maslak 1453</span>
               </div>
               <h3
                 className="text-xl font-black text-[#2E3B44] mb-3"

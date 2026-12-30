@@ -8,6 +8,10 @@ import { menuData } from "@/data/menuData";
 import { ULAS_CONFIG } from "@/data/ulasConfig";
 import { CategoryIcon } from "@/components/BrandIcons";
 import FoodCard from "@/components/FoodCard";
+import DishWhatsAppActions from "@/components/DishWhatsAppActions";
+import OfferBanner from "@/components/OfferBanner";
+import ContextualGuideLinks from "@/components/ContextualGuideLinks";
+import menuTr from "@/i18n/menu/tr.json";
 import {
   TbChevronLeft as ChevronLeft,
   TbPlus as Plus,
@@ -76,12 +80,7 @@ export default function DishDetailClient({ itemId, livePrice, initialName, initi
   const effectivePrice = Number(livePrice) > 0 ? Number(livePrice) : null;
   const itemWithLivePrice = { ...itemData, price: effectivePrice };
 
-  const itemName =
-    t.items?.[itemData.id]?.name ||
-    initialName ||
-    itemData.name?.[lang] ||
-    itemData.name?.tr ||
-    itemData.id;
+  const itemName = menuTr?.items?.[itemData.id]?.name || initialName || itemData.id;
   const itemDesc =
     t.items?.[itemData.id]?.desc ||
     initialDesc ||
@@ -188,6 +187,8 @@ export default function DishDetailClient({ itemId, livePrice, initialName, initi
               )}
             </div>
 
+            <DishWhatsAppActions itemId={itemData.id} priceTRY={effectivePrice} lang={lang} />
+
             {/* Interactive Basket Controls */}
             <div className="pt-4 border-t border-[#D6EBF5] flex flex-wrap items-center justify-between gap-3">
               {quantity === 0 ? (
@@ -232,6 +233,8 @@ export default function DishDetailClient({ itemId, livePrice, initialName, initi
           </div>
         </section>
 
+        <OfferBanner lang={lang} placement="dish" />
+
         {/* Quick Branch Order Bar */}
         <section className="bg-[#F4F9FB] border border-[#D6EBF5] rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div className="flex items-start gap-3">
@@ -253,6 +256,8 @@ export default function DishDetailClient({ itemId, livePrice, initialName, initi
             <span>Maslak: <span dir="ltr">{maslak.confirmedPhone}</span></span>
           </a>
         </section>
+
+        <ContextualGuideLinks lang={lang} slugs={["fish-menu-and-prices", "whatsapp-fish-order-discount", "how-to-choose-fish-istanbul", "seasonal-fish-istanbul", "fish-restaurant-reservation"]} />
 
         {/* Related Items in the Same Category */}
         {relatedItems.length > 0 && (

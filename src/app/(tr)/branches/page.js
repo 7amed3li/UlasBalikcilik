@@ -17,6 +17,8 @@ import { useAppContext } from "@/context/AppContext";
 import RestaurantMap from "@/components/RestaurantMap";
 import ReservationModal from "@/components/ReservationModal";
 import FaqAccordion from "@/components/FaqAccordion";
+import OfferBanner from "@/components/OfferBanner";
+import ContextualGuideLinks from "@/components/ContextualGuideLinks";
 import { ULAS_CONFIG } from "@/data/ulasConfig";
 import { reservationCopy, RESERVATION_LANG_LABELS_TR } from "@/data/reservationCopy";
 import { buildWhatsAppDirectReservationUrl } from "@/lib/whatsappOrder";
@@ -65,13 +67,13 @@ function BranchSection({ branchId, bp, lang, directionsLabel, onReserve }) {
             >
               {cfg.name[lang] || cfg.name.tr}
             </h3>
-            <div className="flex items-center gap-1.5 mt-1.5 text-white/95 text-sm font-bold">
+            <a href={cfg.googleMapsUrl || mapsUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 mt-1.5 text-white/95 text-sm font-bold hover:underline underline-offset-4">
               <Star size={16} className="text-amber-400" />
               <span>{cfg.rating}</span>
               <span className="text-white/70 font-semibold">
                 • {cfg.reviewsCount} {bp.googleReviews}
               </span>
-            </div>
+            </a>
           </div>
         </div>
 
@@ -191,6 +193,8 @@ export default function BranchesPage() {
           </p>
         </div>
 
+        <OfferBanner lang={lang} placement="branches" className="mb-12" />
+
         {/* Story */}
         <section className="mb-12">
           <h2
@@ -230,6 +234,10 @@ export default function BranchesPage() {
         </div>
 
         {/* Branch questions, answered in the visitor's own language */}
+        <div className="mt-14">
+          <ContextualGuideLinks lang={lang} slugs={["cihangir-fish-restaurant", "maslak-fish-restaurant", "taksim-beyoglu-fish-restaurant", "fish-menu-and-prices", "whatsapp-fish-order-discount", "alcohol-free-family-fish-restaurant", "fish-restaurant-reservation"]} />
+        </div>
+
         {Array.isArray(bp.faq) && bp.faq.length > 0 && (
           <section className="mt-14">
             <h2

@@ -7,6 +7,8 @@ import { CIHANGIR_BRANCH_PHOTO, CIHANGIR_BRANCH_PHOTO_ALT } from "@/data/branchP
 import { formatWhatsAppDiscountOffer } from "@/lib/whatsappDiscount";
 import { reservationCopy, RESERVATION_LANG_LABELS_TR } from "@/data/reservationCopy";
 import { buildWhatsAppDirectReservationUrl } from "@/lib/whatsappOrder";
+import OfferBanner from "@/components/OfferBanner";
+import ContextualGuideLinks from "@/components/ContextualGuideLinks";
 
 // Server component: the whole homepage renders on the server in the
 // route language. Only the hero video, reservation button and live
@@ -250,9 +252,9 @@ function Manifesto({ h }) {
           {h.manifestoSub || "Kalite ve lezzet anlayışımızla, keyifli anlarınızın bir parçası olmaktan mutluluk duyuyoruz."}
         </p>
         <p className="lux-sans mt-14 flex flex-wrap items-center gap-x-3 gap-y-2 text-[12px] tracking-[0.1em]" style={{ color: C.soft }}>
-          <span className="inline-flex items-center gap-2"><Stars n={1} size={10} /> Cihangir <span className="tabular-nums">4.8</span></span>
+          <a href={ULAS_CONFIG.branches.cihangir.googleMapsUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 hover:underline underline-offset-4"><Stars n={1} size={10} /> Cihangir <span className="tabular-nums">4.8 Google</span></a>
           <span aria-hidden="true">·</span>
-          <span className="inline-flex items-center gap-2"><Stars n={1} size={10} /> Maslak 1453 <span className="tabular-nums">4.9</span></span>
+          <a href={ULAS_CONFIG.branches.maslak.googleMapsUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 hover:underline underline-offset-4"><Stars n={1} size={10} /> Maslak 1453 <span className="tabular-nums">4.9 Google</span></a>
         </p>
       </div>
     </section>
@@ -264,7 +266,7 @@ function Signature({ h, lang, menuT, prices }) {
   const countNote = (h.sigCountNote || "Menü, mevsimin avına göre her gün yeniden şekillenir. {cats} kategoride {items} çeşit.")
     .replace("{cats}", "11")
     .replace("{items}", "136");
-  const getDishName = (d) => menuT?.items?.[d.id]?.name || d.name;
+  const getDishName = (d) => d.name; // dish names stay Turkish in every language
   const getDishLine = (d) => h.sigLines?.[d.id] || menuT?.items?.[d.id]?.desc || d.line;
 
   return (
@@ -368,7 +370,7 @@ function Meze({ h, menuT, prices }) {
         <div className="mt-20 grid grid-cols-1 gap-x-16 sm:grid-cols-2">
           {MEZE.map((m) => (
             <div key={m.id} className="flex items-baseline gap-3 border-b py-6" style={{ borderColor: "rgba(144,198,223,0.35)" }}>
-              <span className="lux-serif text-2xl sm:text-3xl">{menuT?.items?.[m.id]?.name || m.name}</span>
+              <span className="lux-serif text-2xl sm:text-3xl">{m.name}</span>
               <span className="flex-1 translate-y-[-4px] border-b border-dotted" style={{ borderColor: "rgba(144,198,223,0.5)" }} />
               <span className="lux-sans text-sm font-semibold tabular-nums sm:text-base" style={{ color: C.amber }}>
                 <PriceText id={m.id} initial={prices[m.id]} />
@@ -394,7 +396,7 @@ function Meze({ h, menuT, prices }) {
 
 function Branches({ h, lang }) {
   const cihMap = ULAS_CONFIG?.branches?.cihangir?.googleMapsUrl || ULAS_CONFIG?.branches?.cihangir?.mapUrl;
-  const masMap = ULAS_CONFIG?.branches?.maslak?.mapUrl;
+  const masMap = ULAS_CONFIG?.branches?.maslak?.googleMapsUrl || ULAS_CONFIG?.branches?.maslak?.mapUrl;
   return (
     <section id="subeler" className="px-6 py-28 sm:px-10 sm:py-40" style={{ background: C.foam }}>
       <div className="mx-auto max-w-7xl">
@@ -416,7 +418,7 @@ function Branches({ h, lang }) {
             </div>
             <div style={{ background: C.tint1 }} className="p-10 sm:p-14">
               <p className="lux-sans mb-6 text-[11px] font-semibold uppercase tracking-[0.22em]" style={{ color: C.soft }}>Cihangir</p>
-              <p className="lux-serif text-6xl tabular-nums" style={{ color: C.ink }}>4.8</p>
+              <a href={cihMap} target="_blank" rel="noopener noreferrer" className="lux-serif block text-6xl tabular-nums hover:underline underline-offset-8" style={{ color: C.ink }}>4.8 <span className="lux-sans align-middle text-sm font-bold">Google</span></a>
               <p className="lux-sans mt-8 text-[14px] leading-relaxed" style={{ color: C.ink }}>
                 Kuloğlu, Liva Sk. No: 15/A, Beyoğlu
               </p>
@@ -432,9 +434,9 @@ function Branches({ h, lang }) {
           <div className="md:col-span-5 md:mt-32">
             <div style={{ background: C.tint2 }} className="p-10 sm:p-14">
               <p className="lux-sans mb-6 text-[11px] font-semibold uppercase tracking-[0.22em]" style={{ color: C.soft }}>Maslak 1453</p>
-              <p className="lux-serif text-6xl tabular-nums" style={{ color: C.ink }}>4.9</p>
+              <a href={masMap} target="_blank" rel="noopener noreferrer" className="lux-serif block text-6xl tabular-nums hover:underline underline-offset-8" style={{ color: C.ink }}>4.9 <span className="lux-sans align-middle text-sm font-bold">Google</span></a>
               <p className="lux-sans mt-2 text-[11px] uppercase tracking-[0.25em]" style={{ color: C.soft }}>{h.maslakBadge || "Yeni Şube"}</p>
-              <p className="lux-sans mt-8 text-[14px] leading-relaxed" style={{ color: C.ink }}>Ağaoğlu Maslak 1453, Sarıyer</p>
+              <p className="lux-sans mt-8 text-[14px] leading-relaxed" style={{ color: C.ink }}>Yeni Ağaoğlu Maslak 1453, Sarıyer</p>
               <p className="lux-sans mt-2 text-[13px] leading-relaxed tabular-nums" style={{ color: C.soft }}>
                 <bdi>{h.maslakHours || "Her gün 09:00–00:00"}</bdi>
               </p>
@@ -514,11 +516,17 @@ export default function LuxuryHome({ lang = "tr", dicts, prices = {} }) {
   return (
     <div dir={isRtl ? "rtl" : "ltr"} className="lux-sans luxury-home" style={{ background: C.foam, color: C.ink }}>
       <Hero h={h} lang={lang} offerText={formatWhatsAppDiscountOffer(dicts?.ui?.orderUi?.whatsappDiscountOffer, lang)} />
+      <div className="mx-auto max-w-6xl px-5 pt-10 sm:px-6">
+        <OfferBanner lang={lang} placement="home" />
+      </div>
       <Manifesto h={h} />
       <Signature h={h} lang={lang} menuT={menuT} prices={prices} />
       <Journey h={h} />
       <Meze h={h} menuT={menuT} prices={prices} />
       <Branches h={h} lang={lang} />
+      <div className="mx-auto max-w-5xl px-6 pb-4 sm:px-10">
+        <ContextualGuideLinks lang={lang} slugs={["alcohol-free-family-fish-restaurant", "fish-menu-and-prices", "cihangir-fish-restaurant", "maslak-fish-restaurant", "taksim-beyoglu-fish-restaurant", "whatsapp-fish-order-discount", "fish-restaurant-reservation"]} />
+      </div>
       <Facts h={h} />
     </div>
   );

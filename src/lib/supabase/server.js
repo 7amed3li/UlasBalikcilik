@@ -1,7 +1,18 @@
 import { createServerClient } from '@supabase/ssr'
 import { cookies } from 'next/headers'
 
+export function isSupabaseConfigured() {
+  return Boolean(
+    process.env.NEXT_PUBLIC_SUPABASE_URL &&
+      process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
+  )
+}
+
+// Returns null when the public Supabase env vars are absent. Admin
+// pages and API routes must fail closed (redirect or 503) on null;
+// authentication is never bypassed.
 export async function createClient() {
+  if (!isSupabaseConfigured()) return null
   const cookieStore = await cookies()
 
   return createServerClient(

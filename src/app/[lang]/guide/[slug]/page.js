@@ -2,6 +2,9 @@ import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { GUIDE_CONTENT, GUIDE_IMAGES, GUIDE_UI } from "@/data/guideContent";
+import { GUIDE_EXPANSION, GUIDE_EXPANSION_IMAGES } from "@/data/guideExpansion";
+import OfferBanner from "@/components/OfferBanner";
+import ReservationWhatsAppActions from "@/components/ReservationWhatsAppActions";
 import { GUIDE_LABELS, GUIDE_SLUGS } from "@/data/guideLinks";
 import {
   CIHANGIR_BRANCH_PHOTO,
@@ -41,7 +44,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }) {
   const { lang, slug } = await params;
-  const content = GUIDE_CONTENT[slug]?.[lang] || GUIDE_CONTENT[slug]?.en;
+  const content = GUIDE_CONTENT[slug]?.[lang] || GUIDE_EXPANSION[slug]?.[lang] || GUIDE_CONTENT[slug]?.en || GUIDE_EXPANSION[slug]?.en;
   if (!content) return {};
   const languages = { "x-default": `${siteUrl}/tr/guide/${slug}` };
   LOCALES.forEach((loc) => {
@@ -56,7 +59,7 @@ export async function generateMetadata({ params }) {
       description: content.description,
       url: `${siteUrl}/${lang}/guide/${slug}`,
       type: "article",
-      images: [{ url: GUIDE_IMAGES[slug][0] }],
+      images: [{ url: (GUIDE_IMAGES[slug] || GUIDE_EXPANSION_IMAGES[slug])[0] }],
     },
   };
 }
@@ -64,19 +67,19 @@ export async function generateMetadata({ params }) {
 export default async function GuidePage({ params }) {
   const { lang, slug } = await params;
   if (!LOCALES.includes(lang) || !GUIDE_SLUGS.includes(slug)) notFound();
-  const content = GUIDE_CONTENT[slug][lang];
+  const content = GUIDE_CONTENT[slug]?.[lang] || GUIDE_EXPANSION[slug][lang];
   const rich = GUIDE_RICH_A[slug]?.[lang] || GUIDE_RICH_B[slug]?.[lang] || GUIDE_RICH_C[slug]?.[lang] || { sections: [], faq: [] };
   const richUi = GUIDE_RICH_UI[lang] || GUIDE_RICH_UI.en;
   const livePrices = await getLivePricesMap().catch(() => ({}));
   const dishes = (GUIDE_DISHES[slug] || []).map((id) => {
     const item = MENU_ITEMS[id];
     const loc = MENU_I18N[lang]?.items?.[id] || MENU_I18N.en.items[id] || {};
-    return { id, image: item?.image, name: loc.name || id, desc: loc.desc || "", price: livePrices[id] };
+    return { id, image: item?.image, name: menuTr.items?.[id]?.name || id, desc: loc.desc || "", price: livePrices[id] };
   }).filter((d) => d.price);
   const allFaq = [...content.faq, ...rich.faq];
   const monthName = (i) => new Intl.DateTimeFormat(INTL_LOCALE[lang] || "en-GB", { month: "long" }).format(new Date(2026, i, 1));
   const ui = GUIDE_UI[lang] || GUIDE_UI.en;
-  const images = GUIDE_IMAGES[slug];
+  const images = GUIDE_IMAGES[slug] || GUIDE_EXPANSION_IMAGES[slug];
   const imageAlt = (src, fallback) =>
     src === CIHANGIR_BRANCH_PHOTO
       ? CIHANGIR_BRANCH_PHOTO_ALT[lang] || CIHANGIR_BRANCH_PHOTO_ALT.en
@@ -93,6 +96,16 @@ export default async function GuidePage({ params }) {
   const schema = {
     "@context": "https://schema.org",
     "@graph": [
+      {
+        "@type": "Article",
+        headline: content.h1,
+        description: content.description,
+        inLanguage: lang,
+        mainEntityOfPage: `${siteUrl}/${lang}/guide/${slug}`,
+        image: `${siteUrl}${images[0]}`,
+        author: { "@type": "Organization", name: "Ulaş Balıkçılık", url: siteUrl },
+        publisher: { "@type": "Organization", name: "Ulaş Balıkçılık", url: siteUrl },
+      },
       {
         "@type": "FAQPage",
         mainEntity: allFaq.map(([q, a]) => ({
@@ -114,6 +127,9 @@ export default async function GuidePage({ params }) {
         <div className="relative mt-8 aspect-[16/9] overflow-hidden rounded-2xl">
           <Image src={images[0]} alt={imageAlt(images[0], content.h1)} fill className={imageClass(images[0])} priority sizes="(max-width: 896px) 100vw, 896px" />
         </div>
+
+        <OfferBanner lang={lang} placement="guide" className="mt-8" />
+        <ReservationWhatsAppActions lang={lang} className="mt-4" />
 
         {content.sections.map(([heading, body], i) => (
           <section key={heading} className="mt-10">
@@ -187,7 +203,9 @@ export default async function GuidePage({ params }) {
           <div className="mt-4 grid gap-6 sm:grid-cols-2">
             {[cihangir, maslak].map((branch) => (
               <div key={branch.id}>
-                <h3 className="font-bold">{branch.name[lang] || branch.name.en} ★ {branch.rating}</h3>
+                <h3 className="font-bold">{branch.name[lang] || branch.name.en}{" "}
+                  <a href={branch.googleMapsUrl} target="_blank" rel="noopener noreferrer" className="text-[#0C96DF] underline underline-offset-4">★ {branch.rating} Google</a>
+                </h3>
                 <p className="mt-1 text-sm leading-6">{branch.address}</p>
                 <p className="text-sm leading-6">{branch.hours[lang] || branch.hours.en}</p>
                 <a href={branch.phoneHref} className="mt-1 inline-block text-sm font-semibold text-[#0C96DF] underline underline-offset-4">

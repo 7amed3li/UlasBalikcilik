@@ -26,7 +26,7 @@ const alexandria = Alexandria({ subsets: ["arabic", "latin", "latin-ext"], varia
 const caveat = Caveat({ subsets: ["latin", "latin-ext"], weight: ["700"], variable: "--font-caveat", display: "swap", preload: false });
 const cormorant = Cormorant_Garamond({ subsets: ["latin", "latin-ext"], weight: ["500"], variable: "--font-cormorant", display: "swap" });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.ulasbalikcilik.com";
+const siteUrl = "https://www.ulasbalikcilik.com";
 
 export const rootMetadata = {
   metadataBase: new URL(siteUrl),
@@ -50,22 +50,6 @@ export const rootMetadata = {
     "أولاش باليك جيهانغير",
     "مطعم مأكولات بحرية مسلك 1453",
   ],
-  alternates: {
-    canonical: "/",
-    languages: {
-      "x-default": "/",
-      tr: "/",
-      en: "/en",
-      ar: "/ar",
-      ru: "/ru",
-      fa: "/fa",
-      fr: "/fr",
-      de: "/de",
-      it: "/it",
-      es: "/es",
-      zh: "/zh",
-    },
-  },
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "16x16 32x32 48x48 64x64", type: "image/x-icon" },
@@ -214,7 +198,7 @@ const globalSchemaGraph = {
           ],
           address: {
             "@type": "PostalAddress",
-            streetAddress: "Ağaoğlu Maslak 1453, Maslak Mahallesi",
+            streetAddress: "Yeni Ağaoğlu Maslak 1453, Maslak Mahallesi",
             addressLocality: "Sarıyer",
             addressRegion: "İstanbul",
             addressCountry: "TR",

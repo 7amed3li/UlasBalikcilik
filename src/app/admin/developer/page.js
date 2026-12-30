@@ -1,5 +1,5 @@
 import { createClient } from "@/lib/supabase/server";
-import { createAdminClient } from "@/lib/supabase/admin";
+import { createAdminClient, isAdminSupabaseConfigured } from "@/lib/supabase/admin";
 import { redirect } from "next/navigation";
 import UserManagementClient from "./UserManagementClient";
 import OwnerDashboardClient from "../owner/OwnerDashboardClient";
@@ -7,6 +7,7 @@ import { includeUnstoredNewMenuItems } from "@/lib/adminMenuItems";
 
 export default async function DeveloperPage() {
   const supabase = await createClient();
+  if (!supabase) redirect("/admin");
   const {
     data: { user },
   } = await supabase.auth.getUser();
@@ -27,6 +28,9 @@ export default async function DeveloperPage() {
     .order("category_id");
   const adminItems = includeUnstoredNewMenuItems(items || []);
 
+  if (!isAdminSupabaseConfigured()) {
+    return <div className="p-8 text-[#0C96DF]">Yönetim paneli yapılandırması eksik.</div>;
+  }
   const adminAuth = createAdminClient().auth.admin;
   const {
     data: { users },

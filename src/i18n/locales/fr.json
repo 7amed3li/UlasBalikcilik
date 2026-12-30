@@ -80,9 +80,9 @@
   "aboutPage": {
     "storyTitle": "Qui sommes-nous ?",
     "storyP1": "Nous apportons le meilleur et le plus frais de la mer à votre table, préparé par des mains expertes avec les techniques de cuisson justes. Fidèles à notre exigence de qualité et de saveur, nous sommes heureux de partager vos moments de plaisir.",
-    "storyP2": "Aux côtés de notre adresse historique de Cihangir, nous accueillons désormais nos convives dans notre nouvelle succursale à Ağaoğlu Maslak 1453, avec anchois de la mer Noire, bar et dorade grillés, mezzés variés et halva chaud au four.",
+    "storyP2": "Aux côtés de notre adresse historique de Cihangir, nous accueillons désormais nos convives dans notre nouvelle succursale à Yeni Ağaoğlu Maslak 1453, avec anchois de la mer Noire, bar et dorade grillés, mezzés variés et halva chaud au four.",
     "contactTitle": "Contact & Horaires",
-    "address": "Cihangir: Kuloğlu, Liva Sk. No: 15/A, Beyoğlu • Maslak: Ağaoğlu Maslak 1453, Sarıyer",
+    "address": "Cihangir: Kuloğlu, Liva Sk. No: 15/A, Beyoğlu • Maslak: Yeni Ağaoğlu Maslak 1453, Sarıyer",
     "orderLine": "Ligne de commande",
     "workHoursLabel": "Horaires d'ouverture",
     "workHours": "Cihangir: Mon–Sat 11:00–00:00 | Sunday 13:00–00:00",
@@ -236,7 +236,7 @@
     "branchesTitle": "Cihangir & Maslak 1453",
     "cihangirHours": "Lun–Sam 11h00–00h00, Dim 13h00–00h00",
     "maslakHours": "Tous les jours 09h00–00h00",
-    "maslakBadge": "Nouvelle Adresse",
+    "maslakBadge": "Yeni Ağaoğlu Maslak 1453",
     "directions": "Itinéraire",
     "factsMarker": "05 / À Savoir",
     "factsTitle": "Bon à savoir",
@@ -264,7 +264,7 @@
     "storyCihangirTitle": "Cihangir · Notre première maison",
     "storyCihangir": "La première maison d'Ulaş Balıkçılık se trouve rue Liva, à Cihangir, quartier historique de Beyoğlu. Chaque nuit, notre chef choisit lui-même les poissons frais de la mer Noire au marché aux poissons d'Istanbul ; grillades, poêlées et mezzés chauds et froids sont préparés avec le même soin. Restaurant familial sans alcool, notre table a une place pour chacun.",
     "storyMaslakTitle": "Maslak 1453 · Notre nouvelle maison",
-    "storyMaslak": "Quand la famille a grandi, nous avons ouvert notre deuxième maison à Ağaoğlu Maslak 1453, à Sarıyer. La règle reste la même : du poisson frais chaque jour, le même menu, le même soin. À Maslak 1453, vous retrouverez les saveurs de la table de Cihangir.",
+    "storyMaslak": "Quand la famille a grandi, nous avons ouvert notre deuxième maison à Yeni Ağaoğlu Maslak 1453, à Sarıyer. La règle reste la même : du poisson frais chaque jour, le même menu, le même soin. À Maslak 1453, vous retrouverez les saveurs de la table de Cihangir.",
     "reserve": "Réserver une table",
     "googleReviews": "avis Google",
     "faqTitle": "Questions fréquentes",
@@ -275,7 +275,7 @@
       },
       {
         "q": "Où se trouve votre succursale Maslak 1453 à Sarıyer, et quels sont ses horaires ?",
-        "a": "La succursale Maslak 1453 est dans le complexe Ağaoğlu Maslak 1453 à Sarıyer. Nous servons tous les jours de 09h00 à 00h00. Notre note Google est de 4,9."
+        "a": "La succursale Maslak 1453 est dans le complexe Yeni Ağaoğlu Maslak 1453 à Sarıyer. Nous servons tous les jours de 09h00 à 00h00. Notre note Google est de 4,9."
       },
       {
         "q": "Puis-je commander sur WhatsApp ou réserver une table ?",

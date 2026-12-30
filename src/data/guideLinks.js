@@ -8,6 +8,9 @@ export const GUIDE_SLUGS = [
   "seasonal-fish-istanbul",
   "fish-menu-and-prices",
   "fish-restaurant-reservation",
+  "taksim-beyoglu-fish-restaurant",
+  "whatsapp-fish-order-discount",
+  "how-to-choose-fish-istanbul",
 ];
 
 export const GUIDE_HEADING = {
@@ -107,5 +110,42 @@ export const GUIDE_LABELS = {
     it: "Prenotazione ristorante di pesce",
     es: "Reserva en restaurante de pescado",
     zh: "海鲜餐厅订桌",
+  },
+
+  "taksim-beyoglu-fish-restaurant": {
+    tr: "Taksim ve Beyoğlu Balık Restoranı",
+    en: "Fish Restaurant near Taksim and Beyoğlu",
+    ar: "مطعم سمك قرب تقسيم وبي أوغلو",
+    ru: "Рыбный ресторан у Таксима и Бейоглу",
+    fa: "رستوران ماهی نزدیک تکسیم و بی‌اوغلو",
+    fr: "Restaurant de poisson près de Taksim et Beyoğlu",
+    de: "Fischrestaurant bei Taksim und Beyoğlu",
+    it: "Ristorante di pesce vicino a Taksim e Beyoğlu",
+    es: "Restaurante de pescado cerca de Taksim y Beyoğlu",
+    zh: "塔克西姆与贝伊奥卢附近的海鲜餐厅",
+  },
+  "whatsapp-fish-order-discount": {
+    tr: "WhatsApp Balık Siparişi ve %15 İndirim",
+    en: "WhatsApp Fish Order and 15% Discount",
+    ar: "طلب السمك على واتساب وخصم 15%",
+    ru: "Заказ рыбы в WhatsApp и скидка 15%",
+    fa: "سفارش ماهی در واتس‌اپ و تخفیف ۱۵٪",
+    fr: "Commande de poisson WhatsApp et 15 % de réduction",
+    de: "Fischbestellung per WhatsApp und 15 % Rabatt",
+    it: "Ordine di pesce su WhatsApp e sconto del 15%",
+    es: "Pedido de pescado por WhatsApp y 15% de descuento",
+    zh: "WhatsApp 海鲜订餐与 15% 优惠",
+  },
+  "how-to-choose-fish-istanbul": {
+    tr: "İstanbul'da Balık Nasıl Seçilir",
+    en: "How to Choose Fish in Istanbul",
+    ar: "كيف تختار السمك في اسطنبول",
+    ru: "Как выбрать рыбу в Стамбуле",
+    fa: "چطور در استانبول ماهی انتخاب کنیم",
+    fr: "Comment choisir son poisson à Istanbul",
+    de: "Fisch in Istanbul richtig wählen",
+    it: "Come scegliere il pesce a Istanbul",
+    es: "Cómo elegir pescado en Estambul",
+    zh: "在伊斯坦布尔如何选鱼",
   },
 };

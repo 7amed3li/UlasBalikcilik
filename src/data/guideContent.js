@@ -40,7 +40,7 @@ export const GUIDE_CONTENT = {
         ["Alkolsüz aile ortamı", "Her iki şube de alkolsüz balık restoranı olarak hizmet verir; çocuklu aileler ve kalabalık sofralar için rahat bir ortam sunar. Cihangir pazartesi cumartesi 11.00, pazar 13.00 açılışı ile gece 00.00'a kadar, Maslak her gün 09.00'dan 00.00'a kadar açıktır."],
       ],
       faq: [
-        ["Ulaş Balıkçılık'ın şubeleri nerede?", "Cihangir şubesi Kuloğlu, Liva Sokak No 15/A, Beyoğlu adresindedir. Maslak 1453 şubesi Ağaoğlu Maslak 1453, Sarıyer adresindedir."],
+        ["Ulaş Balıkçılık'ın şubeleri nerede?", "Cihangir şubesi Kuloğlu, Liva Sokak No 15/A, Beyoğlu adresindedir. Maslak 1453 şubesi Yeni Ağaoğlu Maslak 1453, Sarıyer adresindedir."],
         ["Rezervasyon nasıl yapılır?", "WhatsApp üzerinden veya telefonla rezervasyon yapabilirsiniz. Cihangir için +90 212 434 25 02, Maslak için +90 212 813 57 57 numaralarını arayabilirsiniz."],
         ["Menü fiyatlarını nereden görebilirim?", "Güncel balık menü fiyatları sitemizdeki canlı menü sayfasında yayınlanır; sipariş öncesi oradan kontrol edebilirsiniz."],
       ],
@@ -56,7 +56,7 @@ export const GUIDE_CONTENT = {
         ["Alcohol-free and family friendly", "Both branches run as an alcohol-free family fish restaurant, comfortable for children and large tables alike. Cihangir opens 11:00 Monday to Saturday and 13:00 on Sunday, Maslak opens 09:00 daily, and both close at midnight."],
       ],
       faq: [
-        ["Where are the Ulaş Balıkçılık branches?", "Cihangir is at Kuloğlu, Liva Sokak No 15/A, Beyoğlu. Maslak 1453 is at Ağaoğlu Maslak 1453, Sarıyer."],
+        ["Where are the Ulaş Balıkçılık branches?", "Cihangir is at Kuloğlu, Liva Sokak No 15/A, Beyoğlu. Maslak 1453 is at Yeni Ağaoğlu Maslak 1453, Sarıyer."],
         ["How do I book a table?", "Book on WhatsApp or by phone: +90 212 434 25 02 for Cihangir and +90 212 813 57 57 for Maslak."],
         ["Where can I see menu prices?", "Current fish menu prices are published on the live menu page of this site, so you can check before ordering."],
       ],
@@ -120,7 +120,7 @@ export const GUIDE_CONTENT = {
         ["Familial et sans alcool", "Les deux succursales sont des restaurants de poisson familiaux sans alcool, à l'aise pour les enfants et les grandes tables. Cihangir ouvre à 11h00 du lundi au samedi et 13h00 le dimanche, Maslak à 09h00 tous les jours, fermeture à minuit."],
       ],
       faq: [
-        ["Où sont les succursales Ulaş Balıkçılık ?", "Cihangir : Kuloğlu, rue Liva n° 15/A, Beyoğlu. Maslak 1453 : Ağaoğlu Maslak 1453, Sarıyer."],
+        ["Où sont les succursales Ulaş Balıkçılık ?", "Cihangir : Kuloğlu, rue Liva n° 15/A, Beyoğlu. Maslak 1453 : Yeni Ağaoğlu Maslak 1453, Sarıyer."],
         ["Comment réserver une table ?", "Sur WhatsApp ou par téléphone : +90 212 434 25 02 pour Cihangir, +90 212 813 57 57 pour Maslak."],
         ["Où voir les prix du menu ?", "Les prix actuels du menu poisson sont publiés sur la page menu en direct de notre site."],
       ],
@@ -136,7 +136,7 @@ export const GUIDE_CONTENT = {
         ["Alkoholfrei und familienfreundlich", "Beide Filialen sind alkoholfreie Familien-Fischrestaurants, bequem für Kinder und große Tafeln. Cihangir öffnet Montag bis Samstag um 11:00 und sonntags um 13:00, Maslak täglich um 09:00, beide schließen um Mitternacht."],
       ],
       faq: [
-        ["Wo sind die Filialen von Ulaş Balıkçılık?", "Cihangir: Kuloğlu, Liva Sokak Nr. 15/A, Beyoğlu. Maslak 1453: Ağaoğlu Maslak 1453, Sarıyer."],
+        ["Wo sind die Filialen von Ulaş Balıkçılık?", "Cihangir: Kuloğlu, Liva Sokak Nr. 15/A, Beyoğlu. Maslak 1453: Yeni Ağaoğlu Maslak 1453, Sarıyer."],
         ["Wie reserviere ich einen Tisch?", "Per WhatsApp oder Telefon: +90 212 434 25 02 für Cihangir und +90 212 813 57 57 für Maslak."],
         ["Wo sehe ich die Menüpreise?", "Die aktuellen Fischmenü-Preise stehen auf der Live-Menüseite unserer Website."],
       ],
@@ -152,7 +152,7 @@ export const GUIDE_CONTENT = {
         ["Per famiglie e senza alcol", "Entrambe le filiali sono ristoranti di pesce per famiglie senza alcol, comodi per bambini e tavolate numerose. Cihangir apre alle 11:00 dal lunedì al sabato e alle 13:00 la domenica, Maslak alle 09:00 ogni giorno, chiusura a mezzanotte."],
       ],
       faq: [
-        ["Dove sono le filiali Ulaş Balıkçılık?", "Cihangir: Kuloğlu, Liva Sokak n. 15/A, Beyoğlu. Maslak 1453: Ağaoğlu Maslak 1453, Sarıyer."],
+        ["Dove sono le filiali Ulaş Balıkçılık?", "Cihangir: Kuloğlu, Liva Sokak n. 15/A, Beyoğlu. Maslak 1453: Yeni Ağaoğlu Maslak 1453, Sarıyer."],
         ["Come prenoto un tavolo?", "Su WhatsApp o per telefono: +90 212 434 25 02 per Cihangir e +90 212 813 57 57 per Maslak."],
         ["Dove vedo i prezzi del menu?", "I prezzi attuali del menu di pesce sono pubblicati sulla pagina menu in diretta del nostro sito."],
       ],
@@ -168,7 +168,7 @@ export const GUIDE_CONTENT = {
         ["Familiar y sin alcohol", "Ambas sucursales son restaurantes de pescado familiares sin alcohol, cómodos para niños y mesas grandes. Cihangir abre a las 11:00 de lunes a sábado y 13:00 el domingo, Maslak a las 09:00 a diario, cierre a medianoche."],
       ],
       faq: [
-        ["¿Dónde están las sucursales de Ulaş Balıkçılık?", "Cihangir: Kuloğlu, Liva Sokak n.º 15/A, Beyoğlu. Maslak 1453: Ağaoğlu Maslak 1453, Sarıyer."],
+        ["¿Dónde están las sucursales de Ulaş Balıkçılık?", "Cihangir: Kuloğlu, Liva Sokak n.º 15/A, Beyoğlu. Maslak 1453: Yeni Ağaoğlu Maslak 1453, Sarıyer."],
         ["¿Cómo reservo una mesa?", "Por WhatsApp o teléfono: +90 212 434 25 02 para Cihangir y +90 212 813 57 57 para Maslak."],
         ["¿Dónde veo los precios del menú?", "Los precios actuales del menú de pescado se publican en la página de menú en directo de nuestro sitio."],
       ],
@@ -184,7 +184,7 @@ export const GUIDE_CONTENT = {
         ["无酒精家庭餐厅", "两家分店均为无酒精家庭海鲜餐厅，适合孩子和大桌聚餐。Cihangir 周一至周六 11:00、周日 13:00 开门，Maslak 每天 09:00 开门，两家均营业至午夜。"],
       ],
       faq: [
-        ["Ulaş Balıkçılık 分店在哪里？", "Cihangir 分店位于 Beyoğlu 区 Kuloğlu, Liva Sokak 15/A；Maslak 1453 分店位于 Sarıyer 区 Ağaoğlu Maslak 1453。"],
+        ["Ulaş Balıkçılık 分店在哪里？", "Cihangir 分店位于 Beyoğlu 区 Kuloğlu, Liva Sokak 15/A；Maslak 1453 分店位于 Sarıyer 区 Yeni Ağaoğlu Maslak 1453。"],
         ["如何订桌？", "通过 WhatsApp 或电话：Cihangir +90 212 434 25 02，Maslak +90 212 813 57 57。"],
         ["在哪里看菜单价格？", "当前海鲜菜单价格发布在本网站的实时菜单页面，点餐前可查看。"],
       ],
@@ -355,9 +355,9 @@ export const GUIDE_CONTENT = {
   "maslak-fish-restaurant": {
     tr: {
       title: "Maslak Balık Restoranı | Maslak 1453'te Ulaş Balıkçılık",
-      description: "Maslak balık restoranı arayanlara Ağaoğlu Maslak 1453'te 4.9 puanlı Ulaş Balıkçılık: her gün 09.00-00.00, çipura, levrek, kalamar, karides, alkolsüz aile ortamı, WhatsApp sipariş ve rezervasyon.",
+      description: "Maslak balık restoranı arayanlara Yeni Ağaoğlu Maslak 1453'te 4.9 puanlı Ulaş Balıkçılık: her gün 09.00-00.00, çipura, levrek, kalamar, karides, alkolsüz aile ortamı, WhatsApp sipariş ve rezervasyon.",
       h1: "Maslak Balık Restoranı: Maslak 1453 Şubemiz",
-      intro: "Maslak'ta iş çıkışı ya da hafta sonu aile sofrası için balık restoranı arayanlar, Ağaoğlu Maslak 1453 içindeki şubemizde 4.9 puanlı bir adres bulur. Her gün 09.00'dan gece 00.00'a kadar açık olması, kahvaltıdan geç akşam yemeğine kadar geniş bir zaman aralığı sunar.",
+      intro: "Maslak'ta iş çıkışı ya da hafta sonu aile sofrası için balık restoranı arayanlar, Yeni Ağaoğlu Maslak 1453 içindeki şubemizde 4.9 puanlı bir adres bulur. Her gün 09.00'dan gece 00.00'a kadar açık olması, kahvaltıdan geç akşam yemeğine kadar geniş bir zaman aralığı sunar.",
       sections: [
         ["Sarıyer'de gün boyu açık", "Maslak 1453 şubesi her gün 09.00 açılış ve 00.00 kapanış ile çalışır. Öğle arasında hızlı bir balık çorbası da, akşam uzun bir aile sofrası da aynı mutfaktan çıkar."],
         ["Menüden öne çıkanlar", "Çipura ızgara, levrek ızgara, hamsi tava, kalamar tava, karides şiş, midye dolma ve balık çorbası 136 kalemlik menünün en çok istenenleridir; deniz mezeleri ve sıcak helva sofrayı tamamlar."],
@@ -366,14 +366,14 @@ export const GUIDE_CONTENT = {
       faq: [
         ["Maslak şubesi saat kaçta açılıyor?", "Her gün 09.00'da açılır, gece 00.00'a kadar hizmet verir."],
         ["Maslak şubesi alkollü mü?", "Hayır, alkolsüz aile balık restoranı olarak hizmet veriyoruz."],
-        ["Adres tam olarak neresi?", "Ağaoğlu Maslak 1453, Maslak Mahallesi, Sarıyer, İstanbul."],
+        ["Adres tam olarak neresi?", "Yeni Ağaoğlu Maslak 1453, Maslak Mahallesi, Sarıyer, İstanbul."],
       ],
     },
     en: {
       title: "Fish Restaurant in Maslak | Ulaş Balıkçılık Maslak 1453",
-      description: "A fish restaurant in Maslak at Ağaoğlu Maslak 1453 rated 4.9: open daily 09:00 to midnight, sea bream, sea bass, calamari and shrimp, alcohol-free family setting, WhatsApp orders and booking.",
+      description: "A fish restaurant in Maslak at Yeni Ağaoğlu Maslak 1453 rated 4.9: open daily 09:00 to midnight, sea bream, sea bass, calamari and shrimp, alcohol-free family setting, WhatsApp orders and booking.",
       h1: "Fish Restaurant in Maslak: Our Maslak 1453 Branch",
-      intro: "Whether it is lunch after meetings or a weekend family table, anyone looking for a fish restaurant in Maslak finds a 4.9-rated address inside Ağaoğlu Maslak 1453. Opening daily at 09:00 and closing at midnight stretches from breakfast to a late dinner.",
+      intro: "Whether it is lunch after meetings or a weekend family table, anyone looking for a fish restaurant in Maslak finds a 4.9-rated address inside Yeni Ağaoğlu Maslak 1453. Opening daily at 09:00 and closing at midnight stretches from breakfast to a late dinner.",
       sections: [
         ["Open all day in Sarıyer", "The Maslak 1453 branch runs 09:00 to midnight every day. A quick fish soup at lunch and a long family dinner in the evening come from the same kitchen."],
         ["Menu highlights", "Grilled sea bream, grilled sea bass, pan-fried anchovies, fried calamari, shrimp skewers, stuffed mussels and fish soup lead the 136-item menu, with seafood meze and warm halva to finish."],
@@ -382,7 +382,7 @@ export const GUIDE_CONTENT = {
       faq: [
         ["What time does the Maslak branch open?", "09:00 every day, serving until midnight."],
         ["Is alcohol served in Maslak?", "No, we run an alcohol-free family fish restaurant."],
-        ["What is the exact address?", "Ağaoğlu Maslak 1453, Maslak Mahallesi, Sarıyer, Istanbul."],
+        ["What is the exact address?", "Yeni Ağaoğlu Maslak 1453, Maslak Mahallesi, Sarıyer, Istanbul."],
       ],
     },
     ar: {
@@ -435,9 +435,9 @@ export const GUIDE_CONTENT = {
     },
     fr: {
       title: "Restaurant de poisson à Maslak | Ulaş Balıkçılık Maslak 1453",
-      description: "Restaurant de poisson à Maslak, Ağaoğlu Maslak 1453, noté 4,9 : ouvert tous les jours de 09h00 à minuit, daurade, bar, calamars et crevettes, familial sans alcool, commande et réservation WhatsApp.",
+      description: "Restaurant de poisson à Maslak, Yeni Ağaoğlu Maslak 1453, noté 4,9 : ouvert tous les jours de 09h00 à minuit, daurade, bar, calamars et crevettes, familial sans alcool, commande et réservation WhatsApp.",
       h1: "Restaurant de poisson à Maslak : notre succursale Maslak 1453",
-      intro: "Déjeuner après des rendez-vous ou table familiale le week-end, qui cherche un restaurant de poisson à Maslak trouve une adresse notée 4,9 dans Ağaoğlu Maslak 1453. Ouvert chaque jour de 09h00 à minuit, du petit-déjeuner au dîner tardif.",
+      intro: "Déjeuner après des rendez-vous ou table familiale le week-end, qui cherche un restaurant de poisson à Maslak trouve une adresse notée 4,9 dans Yeni Ağaoğlu Maslak 1453. Ouvert chaque jour de 09h00 à minuit, du petit-déjeuner au dîner tardif.",
       sections: [
         ["Ouvert toute la journée à Sarıyer", "La succursale Maslak 1453 fonctionne de 09h00 à minuit chaque jour. Une soupe de poisson rapide le midi et un long dîner familial le soir sortent de la même cuisine."],
         ["Les stars du menu", "Daurade grillée, bar grillé, anchois poêlés, calamars frits, brochettes de crevettes, moules farcies et soupe de poisson mènent un menu de 136 plats, avec mezzés de la mer et halva chaud."],
@@ -446,14 +446,14 @@ export const GUIDE_CONTENT = {
       faq: [
         ["À quelle heure ouvre Maslak ?", "09h00 tous les jours, service jusqu'à minuit."],
         ["Servez-vous de l'alcool à Maslak ?", "Non, restaurant de poisson familial sans alcool."],
-        ["Quelle est l'adresse exacte ?", "Ağaoğlu Maslak 1453, quartier Maslak, Sarıyer, Istanbul."],
+        ["Quelle est l'adresse exacte ?", "Yeni Ağaoğlu Maslak 1453, quartier Maslak, Sarıyer, Istanbul."],
       ],
     },
     de: {
       title: "Fischrestaurant in Maslak | Ulaş Balıkçılık Maslak 1453",
-      description: "Fischrestaurant in Maslak im Ağaoğlu Maslak 1453 mit 4,9 bewertet: täglich 09:00 bis Mitternacht, Dorade, Wolfsbarsch, Calamari und Garnelen, alkoholfreies Familienrestaurant, WhatsApp-Bestellung und Reservierung.",
+      description: "Fischrestaurant in Maslak im Yeni Ağaoğlu Maslak 1453 mit 4,9 bewertet: täglich 09:00 bis Mitternacht, Dorade, Wolfsbarsch, Calamari und Garnelen, alkoholfreies Familienrestaurant, WhatsApp-Bestellung und Reservierung.",
       h1: "Fischrestaurant in Maslak: unsere Filiale Maslak 1453",
-      intro: "Mittagessen nach Terminen oder Familientafel am Wochenende: Wer ein Fischrestaurant in Maslak sucht, findet eine mit 4,9 bewertete Adresse im Ağaoğlu Maslak 1453. Täglich von 09:00 bis Mitternacht geöffnet, vom Frühstück bis zum späten Abendessen.",
+      intro: "Mittagessen nach Terminen oder Familientafel am Wochenende: Wer ein Fischrestaurant in Maslak sucht, findet eine mit 4,9 bewertete Adresse im Yeni Ağaoğlu Maslak 1453. Täglich von 09:00 bis Mitternacht geöffnet, vom Frühstück bis zum späten Abendessen.",
       sections: [
         ["Ganztägig in Sarıyer geöffnet", "Die Filiale Maslak 1453 arbeitet täglich von 09:00 bis Mitternacht. Eine schnelle Fischsuppe mittags und ein langes Familienessen abends kommen aus derselben Küche."],
         ["Höhepunkte der Karte", "Gegrillte Dorade, gegrillter Wolfsbarsch, gebratene Sardellen, frittierte Calamari, Garnelenspieße, gefüllte Muscheln und Fischsuppe führen eine Karte mit 136 Positionen, dazu Meeresfrüchte-Meze und warmes Halva."],
@@ -462,14 +462,14 @@ export const GUIDE_CONTENT = {
       faq: [
         ["Wann öffnet die Filiale Maslak?", "Täglich um 09:00, Service bis Mitternacht."],
         ["Wird in Maslak Alkohol serviert?", "Nein, alkoholfreies Familien-Fischrestaurant."],
-        ["Wie lautet die genaue Adresse?", "Ağaoğlu Maslak 1453, Stadtteil Maslak, Sarıyer, Istanbul."],
+        ["Wie lautet die genaue Adresse?", "Yeni Ağaoğlu Maslak 1453, Stadtteil Maslak, Sarıyer, Istanbul."],
       ],
     },
     it: {
       title: "Ristorante di pesce a Maslak | Ulaş Balıkçılık Maslak 1453",
-      description: "Ristorante di pesce a Maslak, Ağaoğlu Maslak 1453, valutazione 4,9: aperto ogni giorno dalle 09:00 a mezzanotte, orata, branzino, calamari e gamberi, per famiglie senza alcol, ordini e prenotazioni WhatsApp.",
+      description: "Ristorante di pesce a Maslak, Yeni Ağaoğlu Maslak 1453, valutazione 4,9: aperto ogni giorno dalle 09:00 a mezzanotte, orata, branzino, calamari e gamberi, per famiglie senza alcol, ordini e prenotazioni WhatsApp.",
       h1: "Ristorante di pesce a Maslak: la nostra filiale Maslak 1453",
-      intro: "Pranzo dopo gli appuntamenti o tavolata familiare nel weekend: chi cerca un ristorante di pesce a Maslak trova un indirizzo da 4,9 dentro Ağaoğlu Maslak 1453. Aperto ogni giorno dalle 09:00 a mezzanotte, dalla colazione alla cena tardi.",
+      intro: "Pranzo dopo gli appuntamenti o tavolata familiare nel weekend: chi cerca un ristorante di pesce a Maslak trova un indirizzo da 4,9 dentro Yeni Ağaoğlu Maslak 1453. Aperto ogni giorno dalle 09:00 a mezzanotte, dalla colazione alla cena tardi.",
       sections: [
         ["Aperto tutto il giorno a Sarıyer", "La filiale Maslak 1453 lavora dalle 09:00 a mezzanotte ogni giorno. Una zuppa di pesce veloce a pranzo e una lunga cena familiare la sera escono dalla stessa cucina."],
         ["I protagonisti del menu", "Orata alla griglia, branzino alla griglia, alici in padella, calamari fritti, spiedini di gamberi, cozze ripiene e zuppa di pesce guidano un menu di 136 piatti, con antipasti di mare e halva calda."],
@@ -478,14 +478,14 @@ export const GUIDE_CONTENT = {
       faq: [
         ["A che ora apre Maslak?", "Alle 09:00 ogni giorno, servizio fino a mezzanotte."],
         ["Servite alcol a Maslak?", "No, ristorante di pesce per famiglie senza alcol."],
-        ["Qual è l'indirizzo esatto?", "Ağaoğlu Maslak 1453, quartiere Maslak, Sarıyer, Istanbul."],
+        ["Qual è l'indirizzo esatto?", "Yeni Ağaoğlu Maslak 1453, quartiere Maslak, Sarıyer, Istanbul."],
       ],
     },
     es: {
       title: "Restaurante de pescado en Maslak | Ulaş Balıkçılık Maslak 1453",
-      description: "Restaurante de pescado en Maslak, Ağaoğlu Maslak 1453, con 4,9: abierto a diario de 09:00 a medianoche, dorada, lubina, calamares y gambas, familiar sin alcohol, pedidos y reserva por WhatsApp.",
+      description: "Restaurante de pescado en Maslak, Yeni Ağaoğlu Maslak 1453, con 4,9: abierto a diario de 09:00 a medianoche, dorada, lubina, calamares y gambas, familiar sin alcohol, pedidos y reserva por WhatsApp.",
       h1: "Restaurante de pescado en Maslak: nuestra sucursal Maslak 1453",
-      intro: "Almuerzo tras reuniones o mesa familiar el fin de semana: quien busca un restaurante de pescado en Maslak encuentra una dirección con 4,9 dentro de Ağaoğlu Maslak 1453. Abierto a diario de 09:00 a medianoche, del desayuno a la cena tardía.",
+      intro: "Almuerzo tras reuniones o mesa familiar el fin de semana: quien busca un restaurante de pescado en Maslak encuentra una dirección con 4,9 dentro de Yeni Ağaoğlu Maslak 1453. Abierto a diario de 09:00 a medianoche, del desayuno a la cena tardía.",
       sections: [
         ["Abierto todo el día en Sarıyer", "La sucursal Maslak 1453 trabaja de 09:00 a medianoche cada día. Una sopa de pescado rápida al mediodía y una larga cena familiar por la noche salen de la misma cocina."],
         ["Lo mejor del menú", "Dorada a la parrilla, lubina a la parrilla, boquerones en sartén, calamares fritos, brochetas de gambas, mejillones rellenos y sopa de pescado lideran un menú de 136 platos, con mezze marinero y halva caliente."],
@@ -494,14 +494,14 @@ export const GUIDE_CONTENT = {
       faq: [
         ["¿A qué hora abre Maslak?", "A las 09:00 cada día, servicio hasta medianoche."],
         ["¿Sirven alcohol en Maslak?", "No, restaurante de pescado familiar sin alcohol."],
-        ["¿Cuál es la dirección exacta?", "Ağaoğlu Maslak 1453, barrio Maslak, Sarıyer, Estambul."],
+        ["¿Cuál es la dirección exacta?", "Yeni Ağaoğlu Maslak 1453, barrio Maslak, Sarıyer, Estambul."],
       ],
     },
     zh: {
       title: "Maslak 海鲜餐厅 | Ulaş Balıkçılık Maslak 1453",
-      description: "Maslak 海鲜餐厅位于 Ağaoğlu Maslak 1453，评分 4.9：每天 09:00 至午夜，海鲷、海鲈鱼、鱿鱼和虾，无酒精家庭餐厅，WhatsApp 订餐订桌。",
+      description: "Maslak 海鲜餐厅位于 Yeni Ağaoğlu Maslak 1453，评分 4.9：每天 09:00 至午夜，海鲷、海鲈鱼、鱿鱼和虾，无酒精家庭餐厅，WhatsApp 订餐订桌。",
       h1: "Maslak 海鲜餐厅：我们的 Maslak 1453 分店",
-      intro: "无论是会后午餐还是周末家庭聚餐，在 Maslak 找海鲜餐厅的人会在 Ağaoğlu Maslak 1453 里找到评分 4.9 的地址。每天 09:00 开门、午夜关门，从早餐到深夜晚餐都覆盖。",
+      intro: "无论是会后午餐还是周末家庭聚餐，在 Maslak 找海鲜餐厅的人会在 Yeni Ağaoğlu Maslak 1453 里找到评分 4.9 的地址。每天 09:00 开门、午夜关门，从早餐到深夜晚餐都覆盖。",
       sections: [
         ["在 Sarıyer 全天营业", "Maslak 1453 分店每天 09:00 至午夜营业。午间一碗快捷鱼汤和晚上一顿悠长的家庭晚餐出自同一个厨房。"],
         ["菜单招牌", "炭烤海鲷、炭烤海鲈鱼、香煎凤尾鱼、炸鱿鱼、烤虾串、酿贻贝和鱼汤领衔 136 道菜菜单，配海鲜前菜和热烤哈尔瓦。"],
@@ -510,7 +510,7 @@ export const GUIDE_CONTENT = {
       faq: [
         ["Maslak 分店几点开门？", "每天 09:00 开门，营业至午夜。"],
         ["Maslak 供应酒精吗？", "不供应，我们是无酒精家庭海鲜餐厅。"],
-        ["确切地址是什么？", "伊斯坦布尔 Sarıyer 区 Maslak 街区 Ağaoğlu Maslak 1453。"],
+        ["确切地址是什么？", "伊斯坦布尔 Sarıyer 区 Maslak 街区 Yeni Ağaoğlu Maslak 1453。"],
       ],
     },
   },

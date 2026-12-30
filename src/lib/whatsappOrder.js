@@ -145,6 +145,9 @@ export function buildWhatsAppDirectReservationUrl(branch, langLabel) {
   if (!number) return null;
   const message = [
     `Merhaba, ${BRANCH_NAMES_TR[branch]} şubenizde masa rezervasyonu yapmak istiyorum.`,
+    "Tarih:",
+    "Saat:",
+    "Kişi Sayısı:",
     ...(langLabel ? [`Dil: ${langLabel}`] : []),
   ].join("\n");
   return waUrl(number, message);
@@ -178,5 +181,24 @@ export function buildWhatsAppReservationUrl({ branch, name, date, time, guests, 
     ...(langLabel ? [`Dil: ${langLabel}`] : []),
   ].join("\n");
 
+  return waUrl(number, message);
+}
+
+// Dish-level order link from a menu card or dish page. Same house
+// rules: always Turkish, routed to the branch's own WhatsApp number,
+// browsing language marked once as the last line. The price is the
+// database price at render time; when it is unavailable the price
+// line is omitted instead of inventing a value.
+export function buildWhatsAppDishUrl({ branch, dishNameTr, priceTRY, langLabel }) {
+  const number = BRANCH_WHATSAPP_NUMBERS[branch];
+  if (!number || !dishNameTr) return null;
+  const price = Number(priceTRY);
+  const message = [
+    `Merhaba, ${BRANCH_NAMES_TR[branch]} şubenizden sipariş vermek istiyorum.`,
+    `Ürün: ${dishNameTr}`,
+    "Adet:",
+    ...(price > 0 ? [`Birim Fiyat: ${formatTRY(price)}`] : []),
+    ...(langLabel ? [`Dil: ${langLabel}`] : []),
+  ].join("\n");
   return waUrl(number, message);
 }

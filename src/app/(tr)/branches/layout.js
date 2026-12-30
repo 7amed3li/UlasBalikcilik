@@ -1,10 +1,10 @@
-import { OG_IMAGE, BRANCHES_DESCRIPTIONS } from "@/data/pageMeta";
+import { OG_IMAGE, BRANCHES_DESCRIPTIONS, BRANCHES_TITLES } from "@/data/pageMeta";
 
 export const metadata = {
-  title: "Şubelerimiz | Cihangir ve Maslak 1453 Balık Restoranı, Ulaş Balıkçılık",
+  title: BRANCHES_TITLES.tr,
   description: BRANCHES_DESCRIPTIONS.tr,
   openGraph: {
-    title: "Şubelerimiz | Cihangir ve Maslak 1453 Balık Restoranı, Ulaş Balıkçılık",
+    title: BRANCHES_TITLES.tr,
     description: BRANCHES_DESCRIPTIONS.tr,
     url: "https://www.ulasbalikcilik.com/branches",
     siteName: "Ulaş Balıkçılık",

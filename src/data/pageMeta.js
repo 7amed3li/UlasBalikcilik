@@ -4,16 +4,16 @@
 // 192 to 248 characters in most locales and were cut off in results,
 // losing the branch names and phone numbers at the end.
 export const MENU_DESCRIPTIONS = {
-  tr: "136 kalem balık menüsü: hamsi tava, levrek ve çipura ızgara, kalamar, midye dolma, balık çorbası, sıcak helva. Cihangir ve Maslak 1453, WhatsApp siparişi açık.",
-  en: "136-item fish menu: fried anchovies, grilled sea bass and bream, calamari, stuffed mussels, fish soup, warm halva. Cihangir and Maslak 1453, order on WhatsApp.",
-  ar: "منيو سمك من 136 صنفاً: همسي مقلي، قاروص ودنيس مشويان، كالاماري، محار محشي، شوربة سمك وحلاوة ساخنة في جيهانغير ومسلك 1453. اطلب الآن على واتساب.",
-  fa: "منوی ماهی ۱۳۶ قلمی: همسی تابه‌ای، سی‌باس و چوپورای کبابی، کالاماری، صدف شکم‌پر، سوپ ماهی و حلوای داغ در جیهانگیر و مسلک ۱۴۵۳. در واتس‌اپ سفارش دهید.",
-  ru: "Меню, 136 позиций: жареная хамса, сибас и дорада на гриле, кальмары, фаршированные мидии, рыбный суп, горячая халва. Джихангир и Маслак 1453, заказ в WhatsApp.",
-  fr: "Menu, 136 plats : anchois poêlés, bar et daurade grillés, calamars, moules farcies, soupe de poisson, halva chaud à Cihangir et Maslak 1453. Commande WhatsApp.",
-  de: "Fischkarte mit 136 Positionen: Sardellen, Wolfsbarsch und Goldbrasse vom Grill, Calamari, gefüllte Muscheln, Fischsuppe, warmes Halva. Cihangir und Maslak 1453.",
-  it: "Menu, 136 voci: alici fritte, branzino e orata alla griglia, calamari, cozze ripiene, zuppa di pesce, halva calda a Cihangir e Maslak 1453. Ordini WhatsApp.",
-  es: "Menú, 136 platos: boquerones en sartén, lubina y dorada a la parrilla, calamares, mejillones rellenos, sopa de pescado, halva caliente. Cihangir y Maslak 1453.",
-  zh: "136 道菜海鲜菜单：香煎凤尾鱼、炭烤海鲈鱼和海鲷、炸鱿鱼、酿贻贝、鱼汤与热哈尔瓦。Cihangir 与 Maslak 1453 两家分店，可通过 WhatsApp 下单。",
+  tr: "136 kalem balık menüsü ve fiyatları: hamsi tava, levrek ızgara, kalamar, midye dolma, balık çorbası. Cihangir ve Maslak 1453, WhatsApp siparişi açık.",
+  en: "136-item fish menu and prices: fried anchovies, grilled sea bass, calamari, stuffed mussels, fish soup. Cihangir and Maslak 1453, order on WhatsApp.",
+  ar: "منيو سمك وأسعار 136 صنفاً: همسي مقلي، قاروص ودنيس مشويان، كالاماري، محار محشي، شوربة سمك وحلاوة ساخنة في جيهانغير ومسلك 1453. اطلب الآن على واتساب.",
+  fa: "منوی ماهی و قیمت‌های ۱۳۶ قلم: همسی تابه‌ای، سی‌باس و چوپورای کبابی، کالاماری، صدف شکم‌پر، سوپ ماهی و حلوای داغ در جیهانگیر و مسلک ۱۴۵۳. در واتس‌اپ سفارش دهید.",
+  ru: "Меню и цены, 136 позиций: жареная хамса, сибас на гриле, кальмары, фаршированные мидии, рыбный суп. Джихангир и Маслак 1453, заказ в WhatsApp.",
+  fr: "Menu et prix, 136 plats : anchois poêlés, bar grillé, calamars, moules farcies, soupe de poisson à Cihangir et Maslak 1453. Commande WhatsApp.",
+  de: "Fischkarte und Preise, 136 Positionen: Sardellen, Wolfsbarsch vom Grill, Calamari, gefüllte Muscheln, Fischsuppe. Cihangir und Maslak 1453, WhatsApp.",
+  it: "Menu e prezzi, 136 voci: alici fritte, branzino alla griglia, calamari, cozze ripiene, zuppa di pesce a Cihangir e Maslak 1453. Ordini WhatsApp.",
+  es: "Menú y precios, 136 platos: boquerones en sartén, lubina a la parrilla, calamares, mejillones rellenos, sopa de pescado. Cihangir y Maslak 1453.",
+  zh: "136 道菜海鲜菜单与价格：香煎凤尾鱼、炭烤海鲈鱼和海鲷、炸鱿鱼、酿贻贝、鱼汤与热哈尔瓦。Cihangir 与 Maslak 1453 两家分店，可通过 WhatsApp 下单。",
 };
 
 export const CONTACT_DESCRIPTIONS = {
@@ -66,4 +66,59 @@ export const OG_IMAGE = {
   width: 1376,
   height: 768,
   alt: "Ulaş Balıkçılık, Cihangir ve Maslak 1453 balık restoranı",
+};
+
+// Page titles, single source for Turkish layouts and localized pages.
+// Menu titles carry the price intent; branches/contact carry the
+// reservation intent their pages now start directly on WhatsApp.
+export const MENU_TITLES = {
+  tr: "Balık Menüsü ve Fiyatları | Ulaş Balıkçılık, Cihangir & Maslak 1453",
+  en: "Fish Menu and Prices | Ulaş Balıkçılık, Cihangir & Maslak 1453",
+  ar: "منيو السمك والأسعار | أولاش باليك، جيهانغير ومسلك 1453",
+  fa: "منوی ماهی و قیمت‌ها | اولاش بالیک، جیهانگیر و مسلک ۱۴۵۳",
+  ru: "Рыбное меню и цены | Ulaş Balıkçılık, Джихангир и Маслак 1453",
+  fr: "Menu poisson et prix | Ulaş Balıkçılık, Cihangir et Maslak 1453",
+  de: "Fischmenü und Preise | Ulaş Balıkçılık, Cihangir und Maslak 1453",
+  it: "Menu di pesce e prezzi | Ulaş Balıkçılık, Cihangir e Maslak 1453",
+  es: "Menú de pescado y precios | Ulaş Balıkçılık, Cihangir y Maslak 1453",
+  zh: "海鲜菜单与价格 | Ulaş Balıkçılık，Cihangir 与 Maslak 1453",
+};
+
+export const BRANCHES_TITLES = {
+  tr: "Şubeler ve Rezervasyon | Cihangir ve Maslak 1453, Ulaş Balıkçılık",
+  en: "Branches and Reservations | Cihangir and Maslak 1453, Ulaş Balıkçılık",
+  ar: "الفروع والحجز | جيهانغير ومسلك 1453، أولاش باليك",
+  fa: "شعبه‌ها و رزرو | جیهانگیر و مسلک ۱۴۵۳، اولاش بالیک",
+  ru: "Филиалы и бронь | Джихангир и Маслак 1453, Ulaş Balıkçılık",
+  fr: "Succursales et réservation | Cihangir et Maslak 1453, Ulaş Balıkçılık",
+  de: "Filialen und Reservierung | Cihangir und Maslak 1453, Ulaş Balıkçılık",
+  it: "Filiali e prenotazioni | Cihangir e Maslak 1453, Ulaş Balıkçılık",
+  es: "Sucursales y reservas | Cihangir y Maslak 1453, Ulaş Balıkçılık",
+  zh: "分店与订桌 | Cihangir 与 Maslak 1453，Ulaş Balıkçılık",
+};
+
+export const CONTACT_TITLES = {
+  tr: "İletişim ve Rezervasyon | Ulaş Balıkçılık Cihangir ve Maslak 1453",
+  en: "Contact and Reservations | Ulaş Balıkçılık Cihangir and Maslak 1453",
+  ar: "التواصل والحجز | أولاش باليك جيهانغير ومسلك 1453",
+  fa: "تماس و رزرو | اولاش بالیک جیهانگیر و مسلک ۱۴۵۳",
+  ru: "Контакты и бронь | Ulaş Balıkçılık Джихангир и Маслак 1453",
+  fr: "Contact et réservations | Ulaş Balıkçılık Cihangir et Maslak 1453",
+  de: "Kontakt und Reservierung | Ulaş Balıkçılık Cihangir und Maslak 1453",
+  it: "Contatti e prenotazioni | Ulaş Balıkçılık Cihangir e Maslak 1453",
+  es: "Contacto y reservas | Ulaş Balıkçılık Cihangir y Maslak 1453",
+  zh: "联系与订桌 | Ulaş Balıkçılık Cihangir 与 Maslak 1453",
+};
+
+export const ABOUT_TITLES = {
+  tr: "Hakkımızda | Alkolsüz Ulaş Balıkçılık, Cihangir'den Maslak 1453'e",
+  en: "About Us | Alcohol-Free Ulaş Balıkçılık, Cihangir to Maslak 1453",
+  ar: "من نحن | أولاش باليك بدون كحول، من جيهانغير إلى مسلك 1453",
+  fa: "درباره ما | اولاش بالیک بدون الکل، از جیهانگیر تا مسلک ۱۴۵۳",
+  ru: "О нас | Ulaş Balıkçılık без алкоголя, Джихангир и Маслак 1453",
+  fr: "À propos | Ulaş Balıkçılık sans alcool, Cihangir à Maslak 1453",
+  de: "Über uns | Alkoholfreies Ulaş Balıkçılık, Cihangir bis Maslak 1453",
+  it: "Chi siamo | Ulaş Balıkçılık senza alcol, Cihangir e Maslak 1453",
+  es: "Nosotros | Ulaş Balıkçılık sin alcohol, Cihangir y Maslak 1453",
+  zh: "关于我们 | 无酒精 Ulaş Balıkçılık，从 Cihangir 到 Maslak 1453",
 };

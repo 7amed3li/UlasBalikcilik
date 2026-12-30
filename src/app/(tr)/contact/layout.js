@@ -1,10 +1,10 @@
-import { CONTACT_DESCRIPTIONS, OG_IMAGE } from "@/data/pageMeta";
+import { CONTACT_DESCRIPTIONS, CONTACT_TITLES, OG_IMAGE } from "@/data/pageMeta";
 
 export const metadata = {
-  title: "İletişim ve Rezervasyon | Ulaş Balıkçılık Cihangir ve Maslak 1453",
+  title: CONTACT_TITLES.tr,
   description: CONTACT_DESCRIPTIONS.tr,
   openGraph: {
-    title: "İletişim ve Rezervasyon | Ulaş Balıkçılık Cihangir ve Maslak 1453",
+    title: CONTACT_TITLES.tr,
     description: CONTACT_DESCRIPTIONS.tr,
     url: "https://www.ulasbalikcilik.com/contact",
     siteName: "Ulaş Balıkçılık",

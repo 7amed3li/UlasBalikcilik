@@ -12,6 +12,9 @@ export const GUIDE_DISHES = {
   "seasonal-fish-istanbul": ["hamsi_tava", "istavrit_tava", "sardalya_tava", "levrek_izgara", "cipura_izgara", "balik_corbasi"],
   "fish-menu-and-prices": ["levrek_izgara", "cipura_izgara", "hamsi_tava", "balik_corbasi", "ekmek_arasi_hamsi", "sicak_helva"],
   "fish-restaurant-reservation": ["levrek_deniz_izgara", "cipura_izgara", "hamsi_tava", "balik_corbasi", "midye_dolma", "sicak_helva"],
+  "taksim-beyoglu-fish-restaurant": ["hamsi_tava", "levrek_izgara", "cipura_izgara", "kalamar_tava", "balik_corbasi", "sicak_helva"],
+  "whatsapp-fish-order-discount": ["levrek_izgara", "cipura_izgara", "kalamar_tava", "karides_sis", "midye_dolma", "sicak_helva"],
+  "how-to-choose-fish-istanbul": ["hamsi_tava", "levrek_izgara", "cipura_izgara", "istavrit_tava", "sardalya_tava", "balik_corbasi"],
 };
 
 // Common culinary fish names per language, keyed by the Turkish name

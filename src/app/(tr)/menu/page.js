@@ -11,7 +11,9 @@ const DishModal = dynamic(() => import("@/components/DishModal"), { ssr: false }
 import { TbChevronRight as CaretRight } from "react-icons/tb";
 import { CategoryIcon } from "@/components/BrandIcons";
 import { trackViewItemList } from "@/lib/analytics";
-import { formatWhatsAppDiscountOffer } from "@/lib/whatsappDiscount";
+import OfferBanner from "@/components/OfferBanner";
+import ReservationWhatsAppActions from "@/components/ReservationWhatsAppActions";
+import ContextualGuideLinks from "@/components/ContextualGuideLinks";
 
 // ─── Ulaş Balıkçılık Signature "GÜNÜN AVI" Showcase ───
 const featuredDishes = [
@@ -390,11 +392,8 @@ export default function MenuPage() {
         >
           {menuHeadings[lang] || t?.menu || menuHeadings.tr}
         </h1>
-        {t?.orderUi?.whatsappDiscountOffer && (
-          <p className="mt-4 rounded-2xl border border-[#25D366]/50 bg-white px-4 py-3 text-sm font-extrabold leading-relaxed text-[#14532D]">
-            {formatWhatsAppDiscountOffer(t.orderUi.whatsappDiscountOffer, lang)}
-          </p>
-        )}
+        <OfferBanner lang={lang} placement="menu" className="mt-4" />
+        <ReservationWhatsAppActions lang={lang} className="mt-4" />
       </div>
       {/* ═══════════════════════════════════════════
           GÜNÜN AVI — COMPACT HORIZONTAL STRIP
@@ -492,6 +491,9 @@ export default function MenuPage() {
           );
         })}
       </section>
+      <div className="max-w-5xl mx-auto px-3 sm:px-5 pb-16">
+        <ContextualGuideLinks lang={lang} slugs={["fish-menu-and-prices", "whatsapp-fish-order-discount", "alcohol-free-family-fish-restaurant", "how-to-choose-fish-istanbul", "seasonal-fish-istanbul", "fish-restaurant-reservation"]} />
+      </div>
     </div>
   );
 }

@@ -14,6 +14,7 @@ import {
 import { ULAS_CONFIG } from "../data/ulasConfig";
 import { buildWhatsAppReservationUrl, buildWhatsAppDirectReservationUrl } from "../lib/whatsappOrder";
 import { reservationCopy, RESERVATION_LANG_LABELS_TR } from "../data/reservationCopy";
+import { trackEvent } from "../lib/trackingUtils";
 
 const reservationTranslations = {
   tr: {
@@ -28,7 +29,7 @@ const reservationTranslations = {
     notesLabel: "Özel İstek / Not (İsteğe bağlı)",
     notesPlaceholder: "Örn: Dış mekan masası, doğum günü vb.",
     submitWhatsApp: "WhatsApp ile Rezervasyon Yap",
-    instantConfirmation: "Anında onay & rezervasyon",
+    instantConfirmation: "WhatsApp açılır, şube onaylar",
   },
   en: {
     title: "Table Reservation",
@@ -42,7 +43,7 @@ const reservationTranslations = {
     notesLabel: "Special Requests / Notes (Optional)",
     notesPlaceholder: "e.g. Outdoor seating, celebration",
     submitWhatsApp: "Reserve via WhatsApp",
-    instantConfirmation: "Instant confirmation via WhatsApp",
+    instantConfirmation: "WhatsApp opens, the branch confirms",
   },
   ar: {
     title: "حجز طاولة",
@@ -56,7 +57,7 @@ const reservationTranslations = {
     notesLabel: "طلبات خاصة / ملاحظات (اختياري)",
     notesPlaceholder: "مثال: طاولة خارجية، مناسبة خاصة",
     submitWhatsApp: "تأكيد الحجز عبر واتساب",
-    instantConfirmation: "تأكيد فوري عبر واتساب",
+    instantConfirmation: "يفتح واتساب والفرع يؤكد الحجز",
   },
   ru: {
     title: "Бронирование Столика",
@@ -70,7 +71,7 @@ const reservationTranslations = {
     notesLabel: "Пожелания (необязательно)",
     notesPlaceholder: "например, столик на веранде",
     submitWhatsApp: "Забронировать в WhatsApp",
-    instantConfirmation: "Мгновенное подтверждение в WhatsApp",
+    instantConfirmation: "Откроется WhatsApp, филиал подтвердит",
   },
   fa: {
     title: "رزرو میز",
@@ -84,7 +85,7 @@ const reservationTranslations = {
     notesLabel: "درخواست خاص (اختیاری)",
     notesPlaceholder: "مثال: میز در فضای باز",
     submitWhatsApp: "رزرو از طریق واتس‌اپ",
-    instantConfirmation: "تایید فوری از طریق واتس‌اپ",
+    instantConfirmation: "واتس‌اپ باز می‌شود و شعبه تایید می‌کند",
   },
   fr: {
     title: "Réservation de Table",
@@ -98,7 +99,7 @@ const reservationTranslations = {
     notesLabel: "Demandes particulières (Optionnel)",
     notesPlaceholder: "ex: Terrasse, anniversaire",
     submitWhatsApp: "Réserver via WhatsApp",
-    instantConfirmation: "Confirmation instantanée par WhatsApp",
+    instantConfirmation: "WhatsApp s’ouvre, la succursale confirme",
   },
   de: {
     title: "Tischreservierung",
@@ -112,7 +113,7 @@ const reservationTranslations = {
     notesLabel: "Besondere Wünsche / Notizen (Optional)",
     notesPlaceholder: "z.B. Außensitzplatz, Geburtstag",
     submitWhatsApp: "Über WhatsApp reservieren",
-    instantConfirmation: "Sofortige Bestätigung über WhatsApp",
+    instantConfirmation: "WhatsApp öffnet sich, die Filiale bestätigt",
   },
   it: {
     title: "Prenotazione Tavolo",
@@ -126,7 +127,7 @@ const reservationTranslations = {
     notesLabel: "Richieste particolari / Note (Opzionale)",
     notesPlaceholder: "es: Tavolo all'aperto, festa",
     submitWhatsApp: "Prenota su WhatsApp",
-    instantConfirmation: "Conferma immediata via WhatsApp",
+    instantConfirmation: "Si apre WhatsApp, la sede conferma",
   },
   es: {
     title: "Reserva de Mesa",
@@ -140,7 +141,7 @@ const reservationTranslations = {
     notesLabel: "Peticiones especiales / Notas (Opcional)",
     notesPlaceholder: "ej: Mesa exterior, aniversario",
     submitWhatsApp: "Reservar por WhatsApp",
-    instantConfirmation: "Confirmación inmediata por WhatsApp",
+    instantConfirmation: "Se abre WhatsApp y la sucursal confirma",
   },
   zh: {
     title: "餐位预订",
@@ -154,7 +155,7 @@ const reservationTranslations = {
     notesLabel: "特殊要求 / 备注（选填）",
     notesPlaceholder: "例如：室外座位、生日聚会",
     submitWhatsApp: "通过 WhatsApp 预订",
-    instantConfirmation: "通过 WhatsApp 快速确认",
+    instantConfirmation: "将打开 WhatsApp，由分店确认",
   },
 };
 
@@ -171,9 +172,20 @@ export default function ReservationModal({ isOpen, onClose, initialBranch = "cih
 
   const [branch, setBranch] = useState(initialBranch);
 
-  useEffect(() => {
+  const [prevOpen, setPrevOpen] = useState(isOpen);
+  if (isOpen !== prevOpen) {
+    setPrevOpen(isOpen);
     if (isOpen) setBranch(initialBranch);
-  }, [isOpen, initialBranch]);
+  }
+
+  useEffect(() => {
+    if (!isOpen) return undefined;
+    const onKey = (event) => {
+      if (event.key === "Escape") onClose();
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [isOpen, onClose]);
   const [name, setName] = useState("");
   const [date, setDate] = useState("");
   const [time, setTime] = useState("");
@@ -203,7 +215,7 @@ export default function ReservationModal({ isOpen, onClose, initialBranch = "cih
   });
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-md animate-fadeIn">
+    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-md animate-fadeIn" role="dialog" aria-modal="true" aria-label={t.title}>
       <div
         className="relative w-full max-w-lg rounded-2xl bg-[#F4F9FB] border border-[#90C6DF]/30 shadow-xl p-6 sm:p-8 text-[#2E3B44] overflow-hidden max-h-[90vh] overflow-y-auto"
         dir={isRtl ? "rtl" : "ltr"}
@@ -248,7 +260,10 @@ export default function ReservationModal({ isOpen, onClose, initialBranch = "cih
         <form
           onSubmit={(e) => {
             e.preventDefault();
-            if (whatsappUrl) window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+            if (whatsappUrl) {
+              trackEvent("reservation_whatsapp_click", { language: lang, branch, source: "form" });
+              window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+            }
           }}
           className="space-y-4"
         >
@@ -282,6 +297,8 @@ export default function ReservationModal({ isOpen, onClose, initialBranch = "cih
               value={name}
               onChange={(e) => setName(e.target.value)}
               placeholder={t.namePlaceholder}
+              maxLength={80}
+              autoComplete="name"
               className={inputClass}
             />
           </div>
@@ -347,6 +364,7 @@ export default function ReservationModal({ isOpen, onClose, initialBranch = "cih
               onChange={(e) => setNotes(e.target.value)}
               placeholder={t.notesPlaceholder}
               rows={2}
+              maxLength={300}
               className={`${inputClass} resize-none`}
             />
           </div>

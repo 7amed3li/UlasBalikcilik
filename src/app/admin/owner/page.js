@@ -5,6 +5,7 @@ import { includeUnstoredNewMenuItems } from "@/lib/adminMenuItems";
 
 export default async function OwnerPage() {
   const supabase = await createClient();
+  if (!supabase) redirect("/admin");
   const {
     data: { user },
   } = await supabase.auth.getUser();

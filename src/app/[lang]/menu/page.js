@@ -1,23 +1,12 @@
 import MenuPage from "@/app/(tr)/menu/page";
 import { RESTAURANT_INFO } from "@/data/breakfastConfig";
-import { MENU_DESCRIPTIONS, OG_IMAGE } from "@/data/pageMeta";
+import { MENU_DESCRIPTIONS, OG_IMAGE, MENU_TITLES } from "@/data/pageMeta";
 
 const siteUrl = RESTAURANT_INFO.siteUrl;
 
 export async function generateMetadata({ params }) {
   const { lang } = await params;
-  const titles = {
-    tr: "Menü | Ulaş Balıkçılık | Cihangir & Maslak 1453",
-    en: "Menu | Ulaş Balıkçılık | Fish & Seafood Restaurant",
-    ar: "قائمة الطعام (المنيو) | مطعم أولاش باليك للأسماك والمأكولات البحرية",
-    fa: "منوی غذا | رستوران ماهی و غذاهای دریایی اولاش بالیک",
-    ru: "Меню | Рыбный ресторан Ulaş Balıkçılık",
-    fr: "Menu | Restaurant de Poisson Ulaş Balıkçılık",
-    de: "Speisekarte | Fischrestaurant Ulaş Balıkçılık",
-    it: "Menu | Ristorante di Pesce Ulaş Balıkçılık",
-    es: "Menú | Restaurante de Pescado Ulaş Balıkçılık",
-    zh: "菜单 | Ulaş Balıkçılık 海鲜与鲜鱼餐厅",
-  };
+  const titles = MENU_TITLES;
   const descriptions = MENU_DESCRIPTIONS;
 
   const currentTitle = titles[lang] || titles.en;

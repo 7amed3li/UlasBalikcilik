@@ -4,6 +4,7 @@ import React, { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { WHATSAPP_DISCOUNT } from "@/data/ulasConfig";
+import { trackEvent } from "@/lib/trackingUtils";
 
 const COPY = {
   tr: { tag: "ONLINE SİPARİŞE ÖZEL", percent: "%15", word: "İNDİRİM", slogan: "Sofranız büyüsün, hesabınız küçülsün.", condition: "İndirim sonrası ödenecek tutar en az 1.000 TL olmalıdır.", cta: "İndirimli Sipariş Ver", close: "Kapat", alt: "Ulaş Balıkçılık ızgara levrek ve mezeler" },
@@ -29,7 +30,7 @@ export default function OfferPopup({ lang = "tr" }) {
   const rtl = lang === "ar" || lang === "fa";
   const menuHref = lang === "tr" ? "/menu" : `/${lang}/menu`;
 
-  const dismiss = useCallback((rememberDays = 14) => {
+  const dismiss = useCallback((rememberDays = 7) => {
     setOpen(false);
     try {
       sessionStorage.setItem(SESSION_KEY, "1");
@@ -55,18 +56,19 @@ export default function OfferPopup({ lang = "tr" }) {
       done = true;
       try { sessionStorage.setItem(SESSION_KEY, "1"); } catch {}
       setOpen(true);
+      trackEvent("offer_popup_view", { language: lang });
     };
-    const timer = window.setTimeout(show, 12000);
+    const timer = window.setTimeout(show, 8000);
     const onScroll = () => {
       const max = document.documentElement.scrollHeight - window.innerHeight;
-      if (max > 0 && window.scrollY / max >= 0.5) show();
+      if (max > 0 && window.scrollY / max >= 0.4) show();
     };
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => {
       window.clearTimeout(timer);
       window.removeEventListener("scroll", onScroll);
     };
-  }, [pathname]);
+  }, [pathname, lang]);
 
   useEffect(() => {
     if (!open) return undefined;
@@ -140,7 +142,7 @@ export default function OfferPopup({ lang = "tr" }) {
         </div>
         <Link
           href={menuHref}
-          onClick={() => dismiss(0)}
+          onClick={() => { trackEvent("offer_popup_click", { language: lang }); dismiss(0); }}
           className="absolute bottom-[18px] left-[18px] right-[18px] z-10 flex h-[62px] items-center justify-center gap-2 rounded-[17px] bg-[#128c4a] text-[19px] font-black text-white shadow-[0_14px_32px_rgba(0,0,0,.32)] transition hover:bg-[#0f7a3f] focus:outline-none focus:ring-4 focus:ring-white/70"
         >
           {copy.cta}

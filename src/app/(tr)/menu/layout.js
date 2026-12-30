@@ -1,10 +1,10 @@
 import React from "react";
 import { getLivePricesMap } from "@/lib/services/priceService";
 import { buildMenuSchema } from "@/lib/menuSchema";
-import { MENU_DESCRIPTIONS, OG_IMAGE } from "@/data/pageMeta";
+import { MENU_DESCRIPTIONS, MENU_TITLES, OG_IMAGE } from "@/data/pageMeta";
 
 export const metadata = {
-  title: "Menü | Ulaş Balıkçılık, Cihangir & Maslak 1453 Balık Restoranı",
+  title: MENU_TITLES.tr,
   description: MENU_DESCRIPTIONS.tr,
   alternates: {
     canonical: "https://www.ulasbalikcilik.com/menu",
@@ -33,9 +33,8 @@ export const metadata = {
     "deniz mezeleri",
   ],
   openGraph: {
-    title: "Menü | Ulaş Balıkçılık, Cihangir & Maslak 1453",
-    description:
-      "Günlük taze balıklar, ızgaralar, tavalar, deniz mezeleri ve tatlılar.",
+    title: MENU_TITLES.tr,
+    description: MENU_DESCRIPTIONS.tr,
     url: "https://www.ulasbalikcilik.com/menu",
     siteName: "Ulaş Balıkçılık",
     images: [OG_IMAGE],

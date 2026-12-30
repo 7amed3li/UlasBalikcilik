@@ -1,4 +1,4 @@
-import { createAdminClient } from "@/lib/supabase/admin";
+import { createAdminClient, isAdminSupabaseConfigured } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 import { NextResponse } from "next/server";
 import { z } from "zod";
@@ -20,6 +20,8 @@ const updateUserSchema = z.object({
 export async function POST(request) {
   try {
     const supabase = await createClient();
+    if (!supabase) return NextResponse.json({ error: "Admin panel is not configured" }, { status: 503 });
+    if (!isAdminSupabaseConfigured()) return NextResponse.json({ error: "Admin panel is not configured" }, { status: 503 });
     const { data: { user } } = await supabase.auth.getUser();
 
     if (!user || user.user_metadata?.role !== "developer") {
@@ -56,6 +58,8 @@ export async function POST(request) {
 export async function PATCH(request) {
   try {
     const supabase = await createClient();
+    if (!supabase) return NextResponse.json({ error: "Admin panel is not configured" }, { status: 503 });
+    if (!isAdminSupabaseConfigured()) return NextResponse.json({ error: "Admin panel is not configured" }, { status: 503 });
     const { data: { user } } = await supabase.auth.getUser();
 
     if (!user || user.user_metadata?.role !== "developer") {
@@ -103,6 +107,8 @@ export async function PATCH(request) {
 export async function DELETE(request) {
   try {
     const supabase = await createClient();
+    if (!supabase) return NextResponse.json({ error: "Admin panel is not configured" }, { status: 503 });
+    if (!isAdminSupabaseConfigured()) return NextResponse.json({ error: "Admin panel is not configured" }, { status: 503 });
     const { data: { user } } = await supabase.auth.getUser();
 
     if (!user || user.user_metadata?.role !== "developer") {

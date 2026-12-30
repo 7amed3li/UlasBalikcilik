@@ -17,6 +17,9 @@ import { FaInstagram } from "react-icons/fa6";
 import { useAppContext } from "@/context/AppContext";
 import RestaurantMap from "@/components/RestaurantMap";
 import { ULAS_CONFIG } from "@/data/ulasConfig";
+import OfferBanner from "@/components/OfferBanner";
+import ReservationWhatsAppActions from "@/components/ReservationWhatsAppActions";
+import ContextualGuideLinks from "@/components/ContextualGuideLinks";
 
 export default function ContactPage() {
   const { t, lang } = useAppContext();
@@ -50,17 +53,8 @@ export default function ContactPage() {
           </p>
         </section>
 
-        {c.discountLine ? (
-          <section className="rounded-2xl bg-[#06384E] text-white px-5 py-4 flex flex-col sm:flex-row items-center justify-between gap-3 border border-[#D6EBF5]/30 shadow-xs">
-            <p className="text-sm font-bold text-center sm:text-start">{c.discountLine}</p>
-            <Link
-              href={`${prefix}/menu`}
-              className="shrink-0 rounded-full bg-[#25D366] text-[#06384E] px-4 py-2 text-sm font-extrabold hover:bg-[#1eb85a] transition-colors"
-            >
-              {c.discountCta || "Menüden Sipariş Ver"}
-            </Link>
-          </section>
-        ) : null}
+        <OfferBanner lang={lang} placement="contact" />
+        <ReservationWhatsAppActions lang={lang} />
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
           {/* Cihangir Branch Card */}
@@ -70,10 +64,10 @@ export default function ContactPage() {
                 <span className="px-3 py-1 rounded-full bg-[#0C96DF] text-white text-xs font-extrabold">
                   {cihangir.name[lang] || cihangir.name.tr}
                 </span>
-                <span className="text-xs font-extrabold text-[#0C96DF] inline-flex items-center gap-1">
+                <a href={cihangir.googleMapsUrl} target="_blank" rel="noopener noreferrer" className="text-xs font-extrabold text-[#0C96DF] inline-flex items-center gap-1 hover:underline underline-offset-4">
                   <Star size={12} className="fill-[#EE7B3F] text-[#EE7B3F]" />
-                  <span>{cihangir.rating} ({cihangir.reviewsCount})</span>
-                </span>
+                  <span>{cihangir.rating} ({cihangir.reviewsCount} Google)</span>
+                </a>
               </div>
 
               <div className="space-y-3 text-sm">
@@ -112,7 +106,7 @@ export default function ContactPage() {
 
             <div className="pt-2">
               <a
-                href={cihangir.mapUrl}
+                href={cihangir.googleMapsUrl || cihangir.mapUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-[#0C96DF] hover:bg-[#06384E] text-white font-extrabold text-xs uppercase tracking-wider transition-colors"
@@ -130,7 +124,10 @@ export default function ContactPage() {
                 <span className="px-3 py-1 rounded-full bg-[#0C96DF] text-white text-xs font-extrabold">
                   {maslak.name[lang] || maslak.name.tr}
                 </span>
-                <span className="text-xs font-bold text-[#53636E]">Sarıyer / İstanbul</span>
+                <a href={maslak.googleMapsUrl} target="_blank" rel="noopener noreferrer" className="text-xs font-extrabold text-[#0C96DF] inline-flex items-center gap-1 hover:underline underline-offset-4">
+                  <Star size={12} className="fill-[#EE7B3F] text-[#EE7B3F]" />
+                  <span>{maslak.rating} ({maslak.reviewsCount} Google)</span>
+                </a>
               </div>
 
               <div className="space-y-3 text-sm">
@@ -255,6 +252,8 @@ export default function ContactPage() {
           </div>
           <RestaurantMap showDirectionsButton={true} className="mb-0" />
         </div>
+
+        <ContextualGuideLinks lang={lang} slugs={["fish-restaurant-reservation", "fish-menu-and-prices", "whatsapp-fish-order-discount", "alcohol-free-family-fish-restaurant", "cihangir-fish-restaurant", "maslak-fish-restaurant", "taksim-beyoglu-fish-restaurant"]} />
       </div>
     </div>
   );

@@ -35,16 +35,15 @@ export function trackEvent(eventName, params = {}) {
     timestamp: new Date().toISOString(),
   };
 
-  // GTM dataLayer push
+  // One event, one destination: GTM's dataLayer when present,
+  // otherwise GA4 gtag directly. Sending to both double-counts
+  // every conversion when GTM also forwards to GA4.
   if (window.dataLayer) {
     window.dataLayer.push({
       event: eventName,
       ...enrichedParams,
     });
-  }
-
-  // GA4 gtag event
-  if (typeof window.gtag === "function") {
+  } else if (typeof window.gtag === "function") {
     window.gtag("event", eventName, enrichedParams);
   }
 }

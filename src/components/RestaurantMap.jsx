@@ -22,8 +22,8 @@ const BRANCH_MAP_META = {
   maslak: {
     short: "Maslak 1453",
     shortAr: "مسلك 1453",
-    address: "Ağaoğlu Maslak 1453, Sarıyer",
-    tag: "Ağaoğlu Maslak 1453 • Sarıyer",
+    address: "Yeni Ağaoğlu Maslak 1453, Sarıyer",
+    tag: "Yeni Ağaoğlu Maslak 1453 • Sarıyer",
   },
 };
 

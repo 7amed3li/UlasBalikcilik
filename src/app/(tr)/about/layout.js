@@ -1,10 +1,10 @@
-import { OG_IMAGE, ABOUT_DESCRIPTIONS } from "@/data/pageMeta";
+import { OG_IMAGE, ABOUT_DESCRIPTIONS, ABOUT_TITLES } from "@/data/pageMeta";
 
 export const metadata = {
-  title: "Hakkımızda | Ulaş Balıkçılık, Cihangir'den Maslak 1453'e Karadeniz Balığı",
+  title: ABOUT_TITLES.tr,
   description: ABOUT_DESCRIPTIONS.tr,
   openGraph: {
-    title: "Hakkımızda | Ulaş Balıkçılık, Cihangir'den Maslak 1453'e Karadeniz Balığı",
+    title: ABOUT_TITLES.tr,
     url: "https://www.ulasbalikcilik.com/about",
     siteName: "Ulaş Balıkçılık",
     locale: "tr_TR",

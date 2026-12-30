@@ -92,9 +92,9 @@
   "aboutPage": {
     "storyTitle": "Biz Kimiz?",
     "storyP1": "Denizin en tazesini, usta ellerde ve doğru pişirme teknikleriyle sofranıza getiriyoruz. Kalite ve lezzet anlayışımızla, keyifli anlarınızın bir parçası olmaktan mutluluk duyuyoruz.",
-    "storyP2": "Cihangir Kuloğlu Mahallesi Liva Sokak'taki köklü şubemizin yanı sıra Ağaoğlu Maslak 1453'teki yeni şubemizde de aynı tazelik ve özenle misafirlerimizi ağırlıyoruz. Karadeniz hamsisinden ızgara levrek ve çipuraya, zengin mezelerden sıcak helvaya kadar gerçek balık lokantası deneyimi sunuyoruz.",
+    "storyP2": "Cihangir Kuloğlu Mahallesi Liva Sokak'taki köklü şubemizin yanı sıra Yeni Ağaoğlu Maslak 1453'teki yeni şubemizde de aynı tazelik ve özenle misafirlerimizi ağırlıyoruz. Karadeniz hamsisinden ızgara levrek ve çipuraya, zengin mezelerden sıcak helvaya kadar gerçek balık lokantası deneyimi sunuyoruz.",
     "contactTitle": "İletişim & Çalışma Saatleri",
-    "address": "Cihangir: Kuloğlu, Liva Sk. No: 15/A, Beyoğlu • Maslak: Ağaoğlu Maslak 1453, Sarıyer",
+    "address": "Cihangir: Kuloğlu, Liva Sk. No: 15/A, Beyoğlu • Maslak: Yeni Ağaoğlu Maslak 1453, Sarıyer",
     "orderLine": "Sipariş Hattı",
     "workHoursLabel": "Çalışma Saatleri",
     "workHours": "Cihangir: Pzt–Cmt 11:00–00:00 | Pazar 13:00–00:00",
@@ -236,7 +236,7 @@
     "branchesTitle": "Cihangir ve Maslak 1453",
     "cihangirHours": "Pzt–Cmt 11:00–00:00, Paz 13:00–00:00",
     "maslakHours": "Her gün 09:00–00:00",
-    "maslakBadge": "Yeni Şube",
+    "maslakBadge": "Yeni Ağaoğlu Maslak 1453",
     "directions": "Yol Tarifi",
     "factsMarker": "05 / Bilmeniz Gerekenler",
     "factsTitle": "Bilmeniz gerekenler",
@@ -264,7 +264,7 @@
     "storyCihangirTitle": "Cihangir · İlk Evimiz",
     "storyCihangir": "Ulaş Balıkçılık'ın ilk evi, Beyoğlu'nun tarihi semti Cihangir'de, Liva Sokak'ta. Şefimiz her gece İstanbul balık halinden günün taze Karadeniz balıklarını bizzat seçer; ızgara ve tavalar, soğuk ve sıcak mezeler aynı özenle hazırlanır. Alkolsüz bir aile restoranıyız; soframızda herkese yer var.",
     "storyMaslakTitle": "Maslak 1453 · Yeni Evimiz",
-    "storyMaslak": "Ailemiz büyüyünce ikinci evimizi Sarıyer'deki Ağaoğlu Maslak 1453'te açtık. Kural aynı: her gün taze balık, aynı menü, aynı özen. Maslak 1453 şubemizde de Cihangir'deki sofranın lezzetini bulursunuz.",
+    "storyMaslak": "Ailemiz büyüyünce ikinci evimizi Sarıyer'deki Yeni Ağaoğlu Maslak 1453'te açtık. Kural aynı: her gün taze balık, aynı menü, aynı özen. Maslak 1453 şubemizde de Cihangir'deki sofranın lezzetini bulursunuz.",
     "reserve": "Rezervasyon Yap",
     "googleReviews": "Google yorumu",
     "faqTitle": "Sık Sorulan Sorular",
@@ -275,7 +275,7 @@
       },
       {
         "q": "Maslak 1453 şubeniz Sarıyer'de nerede, çalışma saatleri nedir?",
-        "a": "Maslak 1453 şubemiz Sarıyer'deki Ağaoğlu Maslak 1453 içinde. Her gün 09.00 ile 00.00 arasında hizmet veriyoruz. Google puanı 4.9."
+        "a": "Maslak 1453 şubemiz Sarıyer'deki Yeni Ağaoğlu Maslak 1453 içinde. Her gün 09.00 ile 00.00 arasında hizmet veriyoruz. Google puanı 4.9."
       },
       {
         "q": "WhatsApp ile sipariş verebilir veya masa ayırtabilir miyim?",

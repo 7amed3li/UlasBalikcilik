@@ -21,7 +21,7 @@ import {
 import { PiFishSimpleDuotone } from "react-icons/pi";
 import WhatsAppIcon from "./WhatsAppIcon";
 import { CategoryIcon, FishLineArt } from "./BrandIcons";
-import { ORDER_ITEMS_BY_ID, getOrderItemName } from "../data/orderMenu";
+import { ORDER_ITEMS_BY_ID } from "../data/orderMenu";
 import { buildWhatsAppOrderUrl } from "../lib/whatsappOrder";
 import {
   calculateWhatsAppDiscount,
@@ -588,9 +588,7 @@ export default function OrderFlow() {
                 ) : (
                   cart.map((item) => {
                     const orderItem = ORDER_ITEMS_BY_ID[item.id];
-                    const name = orderItem
-                      ? getOrderItemName(orderItem, lang, menuT, menuT)
-                      : menuT?.items?.[item.id]?.name || item.id;
+                    const name = menuTr?.items?.[item.id]?.name || orderItem?.name?.tr || item.id;
                     const unitPrice = getLivePrice(orderItem || item);
                     const itemSubtotal = unitPrice != null ? unitPrice * item.qty : null;
                     const image = orderItem?.image || item.image;
@@ -826,11 +824,31 @@ export default function OrderFlow() {
             {/* Basket Footer — Total & WhatsApp Order Action */}
             {cart.length > 0 && (
               <div className="px-4 py-4 border-t border-[#D6EBF5] bg-[#F4F9FB] space-y-2.5 shrink-0">
+                {offerText && (
+                  <p className="rounded-xl border border-[#25D366]/60 bg-white px-3.5 py-2.5 text-xs font-extrabold leading-relaxed text-[#14532D]">
+                    {offerText}
+                  </p>
+                )}
                 {/* Totals Box: subtotal, WhatsApp discount when the
                     payable total reaches the minimum, payable total.
                     Below the threshold it says exactly how much more
                     the basket needs before the discount. */}
                 <div className="rounded-xl bg-[#D6EBF5] border border-[#90C6DF] px-3.5 py-2.5 space-y-1.5">
+                  {discount && (
+                    <div
+                      role="progressbar"
+                      aria-valuemin={0}
+                      aria-valuemax={100}
+                      aria-valuenow={Math.min(100, Math.round((discount.subtotalTRY / discount.minimumSubtotalTRY) * 100))}
+                      aria-label={offerText}
+                      className="h-2 overflow-hidden rounded-full bg-white"
+                    >
+                      <div
+                        className="h-full rounded-full bg-[#25D366] transition-all duration-300"
+                        style={{ width: `${Math.min(100, (discount.subtotalTRY / discount.minimumSubtotalTRY) * 100)}%` }}
+                      />
+                    </div>
+                  )}
                   {discount?.qualifies ? (
                     <>
                       <div className="flex items-center justify-between text-xs font-bold text-[#2E3B44]">

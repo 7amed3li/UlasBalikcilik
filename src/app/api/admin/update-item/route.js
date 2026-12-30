@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
-import { createAdminClient } from '@/lib/supabase/admin';
+import { createAdminClient, isAdminSupabaseConfigured } from '@/lib/supabase/admin';
 import { menuData } from '@/data/menuData';
 import menuTr from '@/i18n/menu/tr.json';
 import { revalidatePath, revalidateTag } from 'next/cache';
@@ -43,6 +43,8 @@ function isRateLimited(userId) {
 export async function POST(request) {
   try {
     const supabase = await createClient();
+    if (!supabase) return NextResponse.json({ error: "Admin panel is not configured" }, { status: 503 });
+    if (!isAdminSupabaseConfigured()) return NextResponse.json({ error: "Admin panel is not configured" }, { status: 503 });
 
     // 1. Authenticate and authorize
     const { data: { user }, error: authError } = await supabase.auth.getUser();

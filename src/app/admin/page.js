@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { createClient } from "@/lib/supabase/client";
+import { createClient, isSupabaseConfigured } from "@/lib/supabase/client";
 import { useRouter } from "next/navigation";
 import Image from "next/image";
 
@@ -11,7 +11,7 @@ export default function AdminLogin() {
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
   const router = useRouter();
-  const supabase = createClient();
+  const configured = isSupabaseConfigured();
 
   const handleLogin = async (e) => {
     e.preventDefault();
@@ -19,6 +19,12 @@ export default function AdminLogin() {
     setError("");
 
     try {
+      const supabase = createClient();
+      if (!supabase) {
+        setError("Yönetim paneli yapılandırması eksik. Lütfen site yöneticisine bildirin.");
+        setLoading(false);
+        return;
+      }
       const rateRes = await fetch("/api/admin/login-rate-limit", { method: "POST" });
       if (!rateRes.ok) {
         const rateData = await rateRes.json();
@@ -78,6 +84,11 @@ export default function AdminLogin() {
           </p>
         </div>
 
+        {!configured && (
+          <div className="bg-[#0C96DF]/10 border border-[#90C6DF]/40 text-[#0C96DF] p-3 rounded-xl text-sm font-bold text-center mb-5">
+            Yönetim paneli yapılandırması eksik. Giriş şu anda kullanılamıyor.
+          </div>
+        )}
         <form onSubmit={handleLogin} className="space-y-5">
           {error && (
             <div className="bg-[#0C96DF]/10 border border-[#90C6DF]/40 text-[#0C96DF] p-3 rounded-xl text-sm font-bold text-center">
@@ -95,7 +106,7 @@ export default function AdminLogin() {
               className="w-full bg-white border border-[#D6EBF5] rounded-xl px-4 py-3 text-[#2E3B44] focus:outline-none focus:border-[#0C96DF] transition-colors"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              disabled={loading}
+              disabled={loading || !configured}
             />
           </div>
 
@@ -109,13 +120,13 @@ export default function AdminLogin() {
               className="w-full bg-white border border-[#D6EBF5] rounded-xl px-4 py-3 text-[#2E3B44] focus:outline-none focus:border-[#0C96DF] transition-colors"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              disabled={loading}
+              disabled={loading || !configured}
             />
           </div>
 
           <button
             type="submit"
-            disabled={loading}
+            disabled={loading || !configured}
             className="w-full bg-[#0C96DF] hover:bg-[#06384E] text-white font-extrabold py-3.5 rounded-xl shadow-md transition-all uppercase tracking-wider text-xs cursor-pointer disabled:opacity-50"
           >
             {loading ? "Giriş Yapılıyor..." : "Giriş Yap"}

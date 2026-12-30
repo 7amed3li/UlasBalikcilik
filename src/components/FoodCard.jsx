@@ -16,6 +16,8 @@ import {
 import Image from "next/image";
 import { CategoryIcon, FishLineArt } from "./BrandIcons";
 import { FaAward, FaLeaf, FaPepperHot } from "react-icons/fa6";
+import DishWhatsAppActions from "./DishWhatsAppActions";
+import menuTr from "@/i18n/menu/tr.json";
 
 function CartCounter({ item, compact = false }) {
   const { addToCart, removeFromCart, getItemQuantity, t } = useAppContext();
@@ -88,12 +90,9 @@ export default function FoodCard({ item, categoryId = "izgaralar", isVertical = 
   const isMounted = useMounted();
   const [isCopied, setIsCopied] = useState(false);
 
-  const name =
-    menuT?.items?.[item.id]?.name ||
-    item?.name?.[lang] ||
-    item?.name?.tr ||
-    item?.name?.en ||
-    "Balık Ürünü";
+  // Dish names stay Turkish in every language; the description below
+  // carries the page language.
+  const name = menuTr?.items?.[item.id]?.name || item?.name?.tr || "Balık Ürünü";
   const description =
     menuT?.items?.[item.id]?.desc ||
     item?.description?.[lang] ||
@@ -247,6 +246,9 @@ export default function FoodCard({ item, categoryId = "izgaralar", isVertical = 
               </div>
             </div>
           </div>
+          <div className="mt-3">
+            <DishWhatsAppActions itemId={item.id} priceTRY={rawPrice} lang={lang} compact />
+          </div>
         </div>
 
         {/* Quantity Badge Overlay */}
@@ -363,6 +365,8 @@ export default function FoodCard({ item, categoryId = "izgaralar", isVertical = 
                 <div className="mt-3 flex items-center justify-center">
                   <CartCounter item={item} compact={false} />
                 </div>
+
+                <DishWhatsAppActions itemId={item.id} priceTRY={rawPrice} lang={lang} />
 
                 <button
                   onClick={() => setIsModalOpen(false)}

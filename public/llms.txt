@@ -20,7 +20,7 @@
 - **Google Maps:** https://www.google.com/maps/place/Cihangir+Ula%C5%9F+Bal%C4%B1k%C3%A7%C4%B1l%C4%B1k/@41.0329702,28.9823786,17z
 
 ### 2. Maslak 1453 Branch (Sarıyer)
-- **Address:** Ağaoğlu Maslak 1453, Maslak Mahallesi, Sarıyer/İstanbul, Türkiye
+- **Address:** Yeni Ağaoğlu Maslak 1453, Maslak Mahallesi, Sarıyer/İstanbul, Türkiye
 - **Phone:** +90 212 813 57 57 (0212 813 57 57)
 - **Hours:** Every day 09:00 to 00:00
 - **Rating:** 4.9 / 5 on Google (363 reviews)
@@ -40,7 +40,7 @@ Current prices are published on the menu at https://www.ulasbalikcilik.com/menu
 ## Ordering and Reservations
 - **WhatsApp order:** Build a basket on the menu page and send it to the chosen branch on WhatsApp.
 - **WhatsApp discount:** 15% off WhatsApp orders at both branches when the amount payable after the discount is at least TRY 1,000. The menu page is the only ordering entry.
-- **Reservation:** Book a table from the homepage reservation form or by phone.
+- **Reservation:** Message the chosen branch on WhatsApp with date, time and party size, or use the optional reservation form. No booking conditions.
 
 ## Site Directory and Multilingual Support
 Available in 10 languages: Turkish (`/`), English (`/en`), Arabic (`/ar`), Russian (`/ru`), Persian (`/fa`), French (`/fr`), German (`/de`), Italian (`/it`), Spanish (`/es`), Chinese (`/zh`).
@@ -58,3 +58,6 @@ Available in 10 languages: Turkish (`/`), English (`/en`), Arabic (`/ar`), Russi
 - [Seasonal Fish in Istanbul](https://www.ulasbalikcilik.com/tr/guide/seasonal-fish-istanbul)
 - [Fish Menu and Prices](https://www.ulasbalikcilik.com/tr/guide/fish-menu-and-prices)
 - [Fish Restaurant Reservation](https://www.ulasbalikcilik.com/tr/guide/fish-restaurant-reservation)
+- [Fish Restaurant near Taksim and Beyoğlu](https://www.ulasbalikcilik.com/tr/guide/taksim-beyoglu-fish-restaurant)
+- [WhatsApp Fish Order and 15% Discount](https://www.ulasbalikcilik.com/tr/guide/whatsapp-fish-order-discount)
+- [How to Choose Fish in Istanbul](https://www.ulasbalikcilik.com/tr/guide/how-to-choose-fish-istanbul)

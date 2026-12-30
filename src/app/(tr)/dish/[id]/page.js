@@ -94,7 +94,8 @@ export async function generateMetadata({ params }) {
       canonical: `${siteUrl}${canonicalPath}`,
       languages: {
         "x-default": `${siteUrl}/dish/${id}`,
-        ...Object.fromEntries(dishLangs.map((l) => [l, `${siteUrl}/${l}/dish/${id}`])),
+        tr: `${siteUrl}/dish/${id}`,
+        ...Object.fromEntries(dishLangs.filter((l) => l !== "tr").map((l) => [l, `${siteUrl}/${l}/dish/${id}`])),
       },
     },
     openGraph: {
