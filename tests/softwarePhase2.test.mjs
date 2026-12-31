@@ -234,3 +234,14 @@ test("menu discount strip is the compact pill in all 10 languages", () => {
     assert.match(ui.whatsappDiscountStripPercent, /\{percent\}/, lang);
   }
 });
+
+test("home hero is variant 2 on the photo, no giant green branch bars", () => {
+  const home = read("../src/components/luxury/LuxuryHome.jsx");
+  assert.match(home, /heroDivider/);
+  assert.match(home, /rounded-full bg-\[#0773AC\]/);
+  assert.match(home, /bg-\[#082A3A\]\/75/);
+  assert.match(home, /whatsappDiscountStripTitle/);
+  assert.doesNotMatch(home, /bg-\[#25D366\] px-5/);
+  const copy = read("../src/data/reservationCopy.js");
+  assert.equal((copy.match(/heroDivider:/g) || []).length, 10);
+});

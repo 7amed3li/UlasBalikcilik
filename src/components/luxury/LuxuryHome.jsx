@@ -8,6 +8,7 @@ import { formatWhatsAppDiscountOffer } from "@/lib/whatsappDiscount";
 import { reservationCopy, RESERVATION_LANG_LABELS_TR } from "@/data/reservationCopy";
 import { buildWhatsAppDirectReservationUrl } from "@/lib/whatsappOrder";
 import OfferBanner from "@/components/OfferBanner";
+import WhatsAppIcon from "@/components/WhatsAppIcon";
 import ContextualGuideLinks from "@/components/ContextualGuideLinks";
 
 // Server component: the whole homepage renders on the server in the
@@ -159,7 +160,7 @@ export function LuxHeader({ extra = null }) {
   );
 }
 
-function Hero({ h, lang, offerText }) {
+function Hero({ h, lang, offer }) {
   const prefix = lang === "tr" ? "" : `/${lang}`;
   return (
     <section
@@ -177,7 +178,7 @@ function Hero({ h, lang, offerText }) {
         }}
       />
 
-      <div className="relative z-10 mx-auto w-full max-w-6xl px-5 pt-44 pb-28 sm:px-6 md:pt-20 md:pb-20">
+      <div className="relative z-10 mx-auto w-full max-w-6xl px-5 pt-36 pb-32 sm:px-6 md:pt-20 md:pb-20">
         <h1>
           <span className="lux-sans mb-4 block text-[11px] font-semibold uppercase tracking-[0.22em] drop-shadow-[0_1px_8px_rgba(0,0,0,0.5)] md:mb-8" style={{ color: C.tint1 }}>
             {h.eyebrow || "Ulaş Balıkçılık · Cihangir ve Maslak 1453"}
@@ -189,51 +190,69 @@ function Hero({ h, lang, offerText }) {
           </span>
         </h1>
 
-        <div className="mt-8 flex max-w-sm flex-col gap-3 sm:max-w-none sm:flex-row sm:items-center md:mt-10">
+        {/* Variant 2 (Hamed's pick): actions sit on the photo, one dominant
+            primary, reservation quiet, branches as dark pills, discount pill. */}
+        <div className="mt-6 max-w-[560px] md:mt-10">
           <Link
             prefetch={false}
             href={`${prefix}/menu`}
-            className="lux-sans inline-flex min-h-[46px] w-full items-center justify-center bg-[#0773AC] px-8 py-3.5 text-xs font-semibold uppercase tracking-[0.22em] text-white shadow-lg transition-colors duration-300 hover:bg-[#104760] sm:w-auto sm:min-w-[210px]"
+            className="lux-sans flex min-h-[54px] w-full items-center justify-center rounded-full bg-[#0773AC] px-8 py-3.5 text-[13px] font-extrabold uppercase tracking-[0.18em] text-white shadow-lg transition-colors duration-300 hover:bg-[#104760]"
           >
             {h.ctaMenu || "Menüyü Keşfet"}
           </Link>
           <ReserveButton
-            label={h.ctaReserve || "Rezervasyon Yap"}
-            className="lux-sans inline-flex min-h-[46px] w-full cursor-pointer items-center justify-center border px-8 py-3.5 text-xs font-semibold uppercase tracking-[0.22em] text-[#F4F9FB] transition-colors duration-300 hover:border-[#F2A65A] hover:text-[#F2A65A] sm:w-auto sm:min-w-[210px]"
-            style={{ background: C.abyss, borderColor: "rgba(244,249,251,0.5)" }}
+            label={
+              <>
+                {h.ctaReserve || "Rezervasyon Yap"}
+                <span aria-hidden="true" className="text-[17px] leading-none text-[#F2A65A] rtl:-scale-x-100">→</span>
+              </>
+            }
+            className="lux-sans mt-1.5 flex min-h-[48px] w-full cursor-pointer items-center justify-center gap-2 px-8 py-3 text-[13px] font-extrabold uppercase tracking-[0.14em] text-white drop-shadow-[0_1px_8px_rgba(0,0,0,0.65)] transition-colors duration-300 hover:text-[#F2A65A]"
           />
-        </div>
-        <p className="lux-sans mt-6 max-w-xl text-[13px] font-semibold leading-relaxed text-[#F4F9FB] drop-shadow-[0_1px_8px_rgba(0,0,0,0.6)]">
-          {reservationCopy(lang).line}
-        </p>
-        <div className="mt-3 flex max-w-sm flex-col gap-2 sm:max-w-none sm:flex-row">
-          {[
-            ["cihangir", "Cihangir"],
-            ["maslak", "Maslak 1453"],
-          ].map(([branchId, branchName]) => (
-            <a
-              key={branchId}
-              href={buildWhatsAppDirectReservationUrl(branchId, RESERVATION_LANG_LABELS_TR[lang])}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={`${reservationCopy(lang).whatsappReserve} · ${branchName}`}
-              className="lux-sans inline-flex min-h-[42px] items-center justify-center gap-2 bg-[#25D366] px-5 py-2.5 text-xs font-bold tracking-wide text-[#082A3A] transition-colors duration-300 hover:bg-[#1DA851] hover:text-white"
+          <div className="mt-2 mb-2.5 flex items-center gap-3" aria-hidden="true">
+            <span className="h-px flex-1 bg-[#D6EBF5]/45" />
+            <span className="lux-sans text-[10.5px] font-bold uppercase tracking-[0.16em] text-[#D6EBF5] drop-shadow-[0_1px_6px_rgba(0,0,0,0.7)]">
+              {reservationCopy(lang).heroDivider}
+            </span>
+            <span className="h-px flex-1 bg-[#D6EBF5]/45" />
+          </div>
+          <div className="flex gap-2.5">
+            {[
+              ["cihangir", "Cihangir"],
+              ["maslak", "Maslak 1453"],
+            ].map(([branchId, branchName]) => (
+              <a
+                key={branchId}
+                href={buildWhatsAppDirectReservationUrl(branchId, RESERVATION_LANG_LABELS_TR[lang])}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${reservationCopy(lang).whatsappReserve} · ${branchName}`}
+                className="lux-sans flex min-h-[48px] flex-1 items-center justify-center gap-[7px] rounded-full border border-[#D6EBF5]/55 bg-[#082A3A]/75 px-4 py-3 text-[13.5px] font-extrabold text-white transition-colors duration-300 hover:bg-[#082A3A]/90"
+              >
+                <span className="text-[#25D366]"><WhatsAppIcon size={17} /></span>
+                <span>{branchName}</span>
+              </a>
+            ))}
+          </div>
+          {offer?.title && (
+            <Link
+              prefetch={false}
+              href={`${prefix}/menu`}
+              className="lux-sans mt-3 flex items-center gap-[11px] rounded-full border-[1.5px] border-[#90C6DF] bg-white py-2 pe-2.5 ps-2 shadow-lg transition-colors duration-300 hover:border-[#0773AC]"
             >
-              <span>{branchName}</span>
-              <span aria-hidden="true">·</span>
-              <span>WhatsApp</span>
-            </a>
-          ))}
+              <span className="flex h-9 w-9 flex-none items-center justify-center rounded-full bg-[#25D366] text-white">
+                <WhatsAppIcon size={20} />
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block text-[15px] font-extrabold leading-tight text-[#12303D]">{offer.title}</span>
+                <span className="block text-[10.5px] leading-snug text-[#5C737C]">{offer.condition}</span>
+              </span>
+              <span className="ms-auto flex-none rounded-full bg-[#06384E] px-[13px] py-2 text-[17px] font-extrabold leading-none text-white">
+                {offer.percent}
+              </span>
+            </Link>
+          )}
         </div>
-        {offerText && (
-          <Link
-            prefetch={false}
-            href={`${prefix}/menu`}
-            className="lux-sans mt-6 inline-block max-w-xl border border-[#25D366]/70 bg-[#082A3A]/80 px-4 py-3 text-[13px] font-semibold leading-relaxed text-[#D9F99D] transition-colors duration-300 hover:border-[#25D366]"
-          >
-            {offerText}
-          </Link>
-        )}
       </div>
 
     </section>
@@ -515,7 +534,15 @@ export default function LuxuryHome({ lang = "tr", dicts, prices = {} }) {
   const isRtl = lang === "ar" || lang === "fa";
   return (
     <div dir={isRtl ? "rtl" : "ltr"} className="lux-sans luxury-home" style={{ background: C.foam, color: C.ink }}>
-      <Hero h={h} lang={lang} offerText={formatWhatsAppDiscountOffer(dicts?.ui?.orderUi?.whatsappDiscountOffer, lang)} />
+      <Hero
+        h={h}
+        lang={lang}
+        offer={{
+          title: dicts?.ui?.orderUi?.whatsappDiscountStripTitle,
+          condition: formatWhatsAppDiscountOffer(dicts?.ui?.orderUi?.whatsappDiscountStripCondition, lang),
+          percent: formatWhatsAppDiscountOffer(dicts?.ui?.orderUi?.whatsappDiscountStripPercent, lang),
+        }}
+      />
       <div className="mx-auto max-w-6xl px-5 pt-10 sm:px-6">
         <OfferBanner lang={lang} placement="home" />
       </div>
