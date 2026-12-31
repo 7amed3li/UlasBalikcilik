@@ -214,6 +214,12 @@ test("menu page is menu only with no marketing blocks or card WhatsApp buttons",
   assert.equal((card.match(/<DishWhatsAppActions/g) || []).length, 0);
 });
 
+test("menu heading word is not visible, H1 stays sr-only for SEO/a11y", () => {
+  const menu = read("../src/app/(tr)/menu/page.js");
+  assert.match(menu, /<h1 className="sr-only">/);
+  assert.doesNotMatch(menu, /text-2xl sm:text-3xl font-black/);
+});
+
 test("menu discount strip is the compact pill in all 10 languages", () => {
   const menu = read("../src/app/(tr)/menu/page.js");
   assert.match(menu, /rounded-full border-\[1\.5px\] border-\[#17809F\] bg-white/);

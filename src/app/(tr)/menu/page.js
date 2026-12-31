@@ -389,15 +389,12 @@ export default function MenuPage() {
 
   return (
     <div className="bg-[#E7F3F9] min-h-screen text-[#2E3B44] font-sans">
-      <div className="max-w-5xl mx-auto px-3 sm:px-5 pt-6 sm:pt-8">
-        <h1
-          className="text-2xl sm:text-3xl font-black text-[#2E3B44] tracking-wide"
-          style={{ fontFamily: "var(--font-cairo)" }}
-        >
+      <div className="max-w-5xl mx-auto px-3 sm:px-5 pt-4 sm:pt-6">
+        <h1 className="sr-only">
           {menuHeadings[lang] || t?.menu || menuHeadings.tr}
         </h1>
         {t?.orderUi?.whatsappDiscountStripTitle && (
-          <div className="mt-3.5 flex items-center gap-[11px] rounded-full border-[1.5px] border-[#17809F] bg-white py-2 pe-2.5 ps-2">
+          <div className="flex items-center gap-[11px] rounded-full border-[1.5px] border-[#17809F] bg-white py-2 pe-2.5 ps-2">
             <span className="flex h-9 w-9 flex-none items-center justify-center rounded-full bg-[#25D366] text-white">
               <WhatsAppIcon size={20} />
             </span>
