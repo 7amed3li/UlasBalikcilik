@@ -9,6 +9,66 @@ import { CategoryIcon } from "@/components/BrandIcons";
 import { trackViewItemList } from "@/lib/analytics";
 import { matchesMenuSearch } from "@/lib/menuSearch";
 
+const featuredDishIds = [
+  "levrek_izgara",
+  "midye_dolma",
+  "hamsili_pilav",
+  "cipura_izgara",
+  "kalamar_tava",
+  "hamsi_tava",
+  "fener_kavurma",
+  "jumbo_karides",
+  "balik_corbasi",
+  "kabak_tatlisi",
+];
+
+const bestsellerTitles = {
+  tr: "En Çok Satanlar",
+  en: "Bestsellers",
+  ar: "الأكثر مبيعًا",
+  fa: "پرفروش‌ترین‌ها",
+  ru: "Хиты продаж",
+  fr: "Meilleures ventes",
+  de: "Bestseller",
+  it: "Più venduti",
+  es: "Más vendidos",
+  zh: "热销菜品",
+};
+
+function FeaturedDishesShowcase() {
+  const { lang } = useAppContext();
+  const featured = featuredDishIds
+    .map((id) => {
+      for (const category of menuData) {
+        const item = category.items?.find((candidate) => candidate.id === id);
+        if (item) return { item, categoryId: category.id };
+      }
+      return null;
+    })
+    .filter(Boolean);
+
+  if (!featured.length) return null;
+
+  return (
+    <section aria-labelledby="menu-bestsellers" className="max-w-5xl mx-auto px-3 sm:px-5 pt-5">
+      <h2
+        id="menu-bestsellers"
+        className="text-lg sm:text-xl font-black text-[#2E3B44] tracking-wide"
+        style={{ fontFamily: "var(--font-cairo)" }}
+      >
+        {bestsellerTitles[lang] || bestsellerTitles.tr}
+      </h2>
+      <div className="mt-3 flex gap-3.5 overflow-x-auto pb-2 snap-x snap-mandatory no-scrollbar">
+        {featured.map(({ item, categoryId }, index) => (
+          <div key={item.id} className="w-[248px] sm:w-[272px] shrink-0 snap-start">
+            <FoodCard item={item} categoryId={categoryId} isVertical priority={index < 2} />
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 /**
  * Unified Category Navigation Bar matching `media_1794142386195_ac1f9251.jpg`
  */
@@ -206,6 +266,7 @@ export default function MenuPage() {
           {menuHeadings[lang] || t?.menu || menuHeadings.tr}
         </h1>
       </div>
+      {!searchQuery.trim() && !activeFilter && <FeaturedDishesShowcase />}
       {/* Anchor right above sticky bar */}
       <div ref={menuSectionRef} className="h-0 w-full" />
 

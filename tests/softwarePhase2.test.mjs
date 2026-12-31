@@ -207,6 +207,8 @@ test("menu schema keeps name/description/price without repeated fields", () => {
 test("menu page is menu only with no marketing blocks or card WhatsApp buttons", () => {
   const menu = read("../src/app/(tr)/menu/page.js");
   const card = read("../src/components/FoodCard.jsx");
-  assert.doesNotMatch(menu, /OfferBanner|ReservationWhatsAppActions|ContextualGuideLinks|FeaturedDishesShowcase/);
+  assert.doesNotMatch(menu, /OfferBanner|ReservationWhatsAppActions|ContextualGuideLinks/);
+  assert.match(menu, /FeaturedDishesShowcase/);
+  assert.match(menu, /الأكثر مبيعًا/);
   assert.equal((card.match(/<DishWhatsAppActions/g) || []).length, 1);
 });
