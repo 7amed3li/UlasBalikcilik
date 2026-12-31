@@ -54,9 +54,13 @@ function branchStatusIstanbul(branch) {
 }
 
 export function OpenNowBadge({ lang, branch = "cihangir" }) {
-  // Initial state is computed during SSR too, so crawlers and no-JS
-  // visitors never read "Open" before opening time.
-  const [status, setStatus] = useState(() => branchStatusIstanbul(branch));
+  // Pages are prerendered and cached, so a status computed during SSR
+  // would be baked at build time and stay wrong all day (cycle 313:
+  // static HTML said "Closed, opens today" at 22:10). Render nothing
+  // until mount, then compute from the visitor's clock in Istanbul
+  // time. Crawlers and no-JS visitors still get the hours lines in
+  // the footer, never a stale open/closed claim.
+  const [status, setStatus] = useState(null);
   useEffect(() => {
     const id = requestAnimationFrame(() => setStatus(branchStatusIstanbul(branch)));
     return () => cancelAnimationFrame(id);
@@ -74,6 +78,9 @@ export function OpenNowBadge({ lang, branch = "cihangir" }) {
     zh: ["营业中", "已打烊", "营业至00:00", "今天{t}开门"],
   };
   const labels = OPEN_LABELS[lang] || OPEN_LABELS.tr;
+  if (!status) {
+    return <span aria-hidden="true" className="inline-flex items-center gap-1 text-[10px] font-semibold min-h-[15px]" />;
+  }
   const isOpenNow = status.isOpen;
   const opensAt = lang === "fa" ? status.opensAt.replace(/\d/g, (d) => "۰۱۲۳۴۵۶۷۸۹"[d]) : status.opensAt;
   const detail = isOpenNow ? labels[2] : labels[3].replace("{t}", opensAt);

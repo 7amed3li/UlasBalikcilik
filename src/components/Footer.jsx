@@ -20,15 +20,15 @@ import { privacyCopy } from "../data/privacyCopy";
 // Reservation strip copy in every locale, authored per language.
 const RESERVE_STRIP = {
   tr: { kicker: "Ulaş Balıkçılık • İstanbul", heading: "Akşam sofranız için yerinizi ayırtın", button: "Rezervasyon Yap", top: "Yukarı", topLabel: "Yukarı çık", directions: "Yol Tarifi", newBadge: "Yeni" },
-  en: { kicker: "Ulaş Balıkçılık • Istanbul", heading: "Reserve your table by the Black Sea catch", button: "Reserve a Table", top: "Top", topLabel: "Back to top", directions: "Directions", newBadge: "Yeni" },
-  ar: { kicker: "أولاش باليكتشيليك • إسطنبول", heading: "احجز طاولتك لمائدة البحر الأسود", button: "احجز طاولة", top: "الأعلى", topLabel: "العودة إلى الأعلى", directions: "الاتجاهات", newBadge: "Yeni" },
-  de: { kicker: "Ulaş Balıkçılık • Istanbul", heading: "Reservieren Sie Ihren Tisch für den Fang aus dem Schwarzen Meer", button: "Tisch reservieren", top: "Nach oben", topLabel: "Nach oben", directions: "Route", newBadge: "Yeni" },
-  fr: { kicker: "Ulaş Balıkçılık • Istanbul", heading: "Réservez votre table autour de la pêche de la mer Noire", button: "Réserver une table", top: "Haut", topLabel: "Retour en haut", directions: "Itinéraire", newBadge: "Yeni" },
-  ru: { kicker: "Ulaş Balıkçılık • Стамбул", heading: "Забронируйте столик к улову Чёрного моря", button: "Забронировать столик", top: "Наверх", topLabel: "Наверх", directions: "Маршрут", newBadge: "Yeni" },
-  es: { kicker: "Ulaş Balıkçılık • Estambul", heading: "Reserve su mesa para la pesca del mar Negro", button: "Reservar una mesa", top: "Arriba", topLabel: "Volver arriba", directions: "Cómo llegar", newBadge: "Yeni" },
-  it: { kicker: "Ulaş Balıkçılık • Istanbul", heading: "Prenota il tuo tavolo per il pescato del Mar Nero", button: "Prenota un tavolo", top: "Su", topLabel: "Torna su", directions: "Indicazioni", newBadge: "Yeni" },
-  fa: { kicker: "اولاش بالیک • استانبول", heading: "میزتان را برای صید دریای سیاه رزرو کنید", button: "رزرو میز", top: "بالا", topLabel: "بازگشت به بالا", directions: "مسیریابی", newBadge: "Yeni" },
-  zh: { kicker: "Ulaş Balıkçılık • 伊斯坦布尔", heading: "预订您的餐桌，品尝黑海渔获", button: "预订餐桌", top: "顶部", topLabel: "回到顶部", directions: "路线", newBadge: "Yeni" },
+  en: { kicker: "Ulaş Balıkçılık • Istanbul", heading: "Reserve your table by the Black Sea catch", button: "Reserve a Table", top: "Top", topLabel: "Back to top", directions: "Directions", newBadge: "New" },
+  ar: { kicker: "أولاش باليكتشيليك • إسطنبول", heading: "احجز طاولتك لمائدة البحر الأسود", button: "احجز طاولة", top: "الأعلى", topLabel: "العودة إلى الأعلى", directions: "الاتجاهات", newBadge: "جديد" },
+  de: { kicker: "Ulaş Balıkçılık • Istanbul", heading: "Reservieren Sie Ihren Tisch für den Fang aus dem Schwarzen Meer", button: "Tisch reservieren", top: "Nach oben", topLabel: "Nach oben", directions: "Route", newBadge: "Neu" },
+  fr: { kicker: "Ulaş Balıkçılık • Istanbul", heading: "Réservez votre table autour de la pêche de la mer Noire", button: "Réserver une table", top: "Haut", topLabel: "Retour en haut", directions: "Itinéraire", newBadge: "Nouveau" },
+  ru: { kicker: "Ulaş Balıkçılık • Стамбул", heading: "Забронируйте столик к улову Чёрного моря", button: "Забронировать столик", top: "Наверх", topLabel: "Наверх", directions: "Маршрут", newBadge: "Новый" },
+  es: { kicker: "Ulaş Balıkçılık • Estambul", heading: "Reserve su mesa para la pesca del mar Negro", button: "Reservar una mesa", top: "Arriba", topLabel: "Volver arriba", directions: "Cómo llegar", newBadge: "Nuevo" },
+  it: { kicker: "Ulaş Balıkçılık • Istanbul", heading: "Prenota il tuo tavolo per il pescato del Mar Nero", button: "Prenota un tavolo", top: "Su", topLabel: "Torna su", directions: "Indicazioni", newBadge: "Nuovo" },
+  fa: { kicker: "اولاش بالیک • استانبول", heading: "میزتان را برای صید دریای سیاه رزرو کنید", button: "رزرو میز", top: "بالا", topLabel: "بازگشت به بالا", directions: "مسیریابی", newBadge: "جدید" },
+  zh: { kicker: "Ulaş Balıkçılık • 伊斯坦布尔", heading: "预订您的餐桌，品尝黑海渔获", button: "预订餐桌", top: "顶部", topLabel: "回到顶部", directions: "路线", newBadge: "新店" },
 };
 
 
