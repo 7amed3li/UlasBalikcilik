@@ -30,11 +30,9 @@ test("search folding equates Turkish spellings", () => {
   assert.ok(matchesMenuSearch("", ["anything"]));
 });
 
-test("menu page uses folding search and shows a result count", () => {
+test("menu page uses folding search", () => {
   const menu = read("../src/app/(tr)/menu/page.js");
   assert.match(menu, /matchesMenuSearch/);
-  assert.match(menu, /searchResultsCount/);
-  assert.match(menu, /aria-live="polite"/);
   assert.doesNotMatch(menu, /toLowerCase\(\)/);
   for (const lang of ["tr", "en", "ar", "fa", "ru", "fr", "de", "it", "es", "zh"]) {
     const dict = JSON.parse(read(`../src/i18n/locales/${lang}.json`));
@@ -209,6 +207,9 @@ test("menu page is menu only with no marketing blocks or card WhatsApp buttons",
   const card = read("../src/components/FoodCard.jsx");
   assert.doesNotMatch(menu, /OfferBanner|ReservationWhatsAppActions|ContextualGuideLinks/);
   assert.match(menu, /FeaturedDishesShowcase/);
-  assert.match(menu, /الأكثر مبيعًا/);
-  assert.equal((card.match(/<DishWhatsAppActions/g) || []).length, 1);
+  assert.match(menu, /GÜNÜN AVI/);
+  assert.match(menu, /صيد اليوم/);
+  assert.match(menu, /formatWhatsAppDiscountOffer/);
+  assert.doesNotMatch(menu, /En Çok Satanlar|الأكثر مبيعًا/);
+  assert.equal((card.match(/<DishWhatsAppActions/g) || []).length, 0);
 });

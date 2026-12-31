@@ -16,7 +16,6 @@ import {
 import Image from "next/image";
 import { CategoryIcon, FishLineArt } from "./BrandIcons";
 import { FaAward, FaLeaf, FaPepperHot } from "react-icons/fa6";
-import DishWhatsAppActions from "./DishWhatsAppActions";
 import menuTr from "@/i18n/menu/tr.json";
 
 function CartCounter({ item, compact = false }) {
@@ -363,7 +362,6 @@ export default function FoodCard({ item, categoryId = "izgaralar", isVertical = 
                   <CartCounter item={item} compact={false} />
                 </div>
 
-                <DishWhatsAppActions itemId={item.id} priceTRY={rawPrice} lang={lang} />
 
                 <button
                   onClick={() => setIsModalOpen(false)}
