@@ -3,234 +3,11 @@
 import React, { useState, useRef, useEffect } from "react";
 import { menuData } from "@/data/menuData";
 import FoodCard from "@/components/FoodCard";
-import Image from "next/image";
 import { useAppContext } from "@/context/AppContext";
-import dynamic from "next/dynamic";
 import SmartFilters from "@/components/SmartFilters";
-const DishModal = dynamic(() => import("@/components/DishModal"), { ssr: false });
-import { TbChevronRight as CaretRight } from "react-icons/tb";
 import { CategoryIcon } from "@/components/BrandIcons";
 import { trackViewItemList } from "@/lib/analytics";
 import { matchesMenuSearch } from "@/lib/menuSearch";
-import OfferBanner from "@/components/OfferBanner";
-import ReservationWhatsAppActions from "@/components/ReservationWhatsAppActions";
-import ContextualGuideLinks from "@/components/ContextualGuideLinks";
-
-// ─── Ulaş Balıkçılık Signature "GÜNÜN AVI" Showcase ───
-const featuredDishes = [
-  {
-    id: "levrek_izgara",
-    menuItemId: "levrek_izgara",
-    categoryId: "izgaralar",
-    image: null,
-  },
-  {
-    id: "midye_dolma",
-    menuItemId: "midye_dolma",
-    categoryId: "mezeler",
-    image: null,
-  },
-  {
-    id: "hamsili_pilav",
-    menuItemId: "hamsili_pilav",
-    categoryId: "tavalar",
-    image: null,
-  },
-  {
-    id: "cipura_izgara",
-    menuItemId: "cipura_izgara",
-    categoryId: "izgaralar",
-    image: null,
-  },
-  {
-    id: "kalamar_tava",
-    menuItemId: "kalamar_tava",
-    categoryId: "tavalar",
-    image: null,
-  },
-  {
-    id: "hamsi_tava",
-    menuItemId: "hamsi_tava",
-    categoryId: "tavalar",
-    image: null,
-  },
-  {
-    id: "fener_kavurma",
-    menuItemId: "fener_kavurma",
-    categoryId: "tavalar",
-    image: null,
-  },
-  {
-    id: "jumbo_karides",
-    menuItemId: "jumbo_karides",
-    categoryId: "izgaralar",
-    image: null,
-  },
-  {
-    id: "balik_corbasi",
-    menuItemId: "balik_corbasi",
-    categoryId: "corbalar",
-    image: null,
-  },
-  {
-    id: "kabak_tatlisi",
-    menuItemId: "kabak_tatlisi",
-    categoryId: "tatlilar",
-    image: "/images/menu_photos/tatl-lar/tatl-lar__kabak-tatl-s__3535484.webp",
-  },
-];
-
-function FeaturedDishesShowcase({ onExplore }) {
-  const { lang, menuT } = useAppContext();
-  const activeLang = lang || "tr";
-  const [selectedDish, setSelectedDish] = useState(null);
-
-  const getSectionTitle = () =>
-    ({
-      tr: "GÜNÜN AVI", en: "CATCH OF THE DAY", ar: "صيد اليوم",
-      ru: "УЛОВ ДНЯ", fa: "صید روز", fr: "PÊCHE DU JOUR",
-      de: "FANG DES TAGES", it: "PESCATO DEL GIORNO",
-      es: "PESCA DEL DÍA", zh: "今日渔获",
-    })[activeLang] || "CATCH OF THE DAY";
-
-  const getSubtitle = () =>
-    ({
-      tr: "Karadeniz'den en taze lezzetler",
-      en: "Freshest flavors from the Black Sea",
-      ar: "أشهى أطباق البحر الأسود الطازجة",
-      ru: "Свежайшие вкусы Чёрного моря",
-      fa: "تازه‌ترین طعم‌های دریای سیاه",
-      fr: "Les saveurs les plus fraîches de la mer Noire",
-      de: "Frische Aromen vom Schwarzen Meer",
-      it: "I sapori più freschi del Mar Nero",
-      es: "Los sabores más frescos del mar Negro",
-      zh: "来自黑海的最新鲜风味",
-    })[activeLang] || "Freshest flavors from the Black Sea";
-
-  return (
-    <section className="relative w-full overflow-hidden bg-[#F4F9FB] border-b border-[#D6EBF5]/70 pt-6 sm:pt-7 pb-3.5 shadow-2xs">
-      <div className="max-w-5xl mx-auto px-3 sm:px-5">
-        {/* Header Row: GÜNÜN AVI + Coral Brush Stroke on Left, Subtitle + Chevron on Right */}
-        <div className="flex items-center justify-between mb-3">
-          <div className="flex items-center gap-2.5">
-            <h2
-              className="text-base sm:text-lg font-black text-[#2E3B44] tracking-wide uppercase"
-              style={{ fontFamily: "var(--font-cairo)" }}
-            >
-              {getSectionTitle()}
-            </h2>
-            {/* Coral Red Brush Stroke SVG matching reference */}
-            <svg
-              viewBox="0 0 64 10"
-              className="w-12 sm:w-14 h-2.5 text-[#0C96DF] fill-current"
-              aria-hidden="true"
-            >
-              <path d="M2,7 C18,2 42,1 62,5 C45,8 20,9 2,7 Z" />
-            </svg>
-          </div>
-
-          <button
-            type="button"
-            onClick={onExplore}
-            className="flex items-center gap-1 text-[11px] sm:text-xs font-semibold text-[#53636E] hover:text-[#2E3B44] transition-colors cursor-pointer"
-          >
-            <span>{getSubtitle()}</span>
-            <CaretRight size={13} weight="bold" className="text-[#2E3B44]" />
-          </button>
-        </div>
-
-        {/* Circular Plates Row matching reference */}
-        <div className="flex overflow-x-auto gap-3.5 sm:gap-5 no-scrollbar pb-1 px-0.5 snap-x snap-mandatory">
-          {featuredDishes.map((dish) => {
-            const fullItem = menuData
-              .flatMap((c) => c.items || [])
-              .find((i) => i.id === dish.menuItemId);
-            const itemImage = fullItem?.image || dish.image;
-            const translatedName =
-              menuT?.items?.[dish.menuItemId]?.name ||
-              fullItem?.name?.[activeLang] ||
-              fullItem?.name?.tr ||
-              "Özel Seçim";
-            const translatedDesc =
-              menuT?.items?.[dish.menuItemId]?.desc ||
-              fullItem?.description?.[activeLang] ||
-              fullItem?.description?.tr ||
-              "";
-
-            return (
-              <button
-                type="button"
-                key={dish.id}
-                className="relative flex flex-col items-center shrink-0 cursor-pointer group w-[80px] sm:w-[92px] snap-center text-center focus:outline-none"
-                onClick={() =>
-                  setSelectedDish({
-                    ...dish,
-                    fullItem,
-                    translatedName,
-                    translatedDesc,
-                    itemImage,
-                  })
-                }
-              >
-                {/* Ceramic Plate Circle Frame */}
-                <div className="relative w-[76px] h-[76px] sm:w-[88px] sm:h-[88px] rounded-full p-1 bg-white border border-[#D6EBF5] shadow-md group-hover:border-[#0C96DF] transition-all">
-                  <div className="relative w-full h-full rounded-full overflow-hidden bg-[#06384E] border border-[#E7F3F9] flex flex-col items-center justify-center">
-                    {itemImage ? (
-                      <Image
-                        src={itemImage}
-                        alt={translatedName}
-                        fill
-                        style={{ objectFit: "cover" }}
-                        sizes="(max-width: 640px) 76px, 88px"
-                        className="transition-transform duration-500 group-hover:scale-105"
-                      />
-                    ) : (
-                      /* Ceramic Plate Rim + Coastal Icon Slot */
-                      <div className="w-[84%] h-[84%] rounded-full border border-dashed border-[#D6EBF5]/45 flex flex-col items-center justify-center text-[#F4F9FB] group-hover:scale-110 transition-transform">
-                        <CategoryIcon
-                          id={dish.categoryId}
-                          size={28}
-                          className="text-[#F4F9FB] drop-shadow-xs"
-                        />
-                        {/* Lemon slice accent dot */}
-                        <span className="w-2.5 h-1.5 rounded-full bg-[#EE7B3F] mt-0.5 opacity-90" />
-                      </div>
-                    )}
-                  </div>
-                </div>
-
-                {/* Dish Name Underneath */}
-                <span
-                  className="text-[11px] sm:text-xs text-center font-extrabold text-[#2E3B44] leading-tight mt-1.5 group-hover:text-[#0C96DF] transition-colors line-clamp-1 w-full"
-                  style={{ fontFamily: "var(--font-cairo)" }}
-                >
-                  {translatedName}
-                </span>
-              </button>
-            );
-          })}
-        </div>
-      </div>
-
-      {/* Modal for Featured Dish */}
-      {selectedDish && (
-        <DishModal
-          isOpen={true}
-          setIsOpen={() => setSelectedDish(null)}
-          item={
-            selectedDish.fullItem || {
-              id: selectedDish.menuItemId,
-              image: selectedDish.itemImage,
-            }
-          }
-          customName={selectedDish.translatedName}
-          customDesc={selectedDish.translatedDesc}
-          customImage={selectedDish.itemImage}
-        />
-      )}
-    </section>
-  );
-}
 
 /**
  * Unified Category Navigation Bar matching `media_1794142386195_ac1f9251.jpg`
@@ -428,17 +205,7 @@ export default function MenuPage() {
         >
           {menuHeadings[lang] || t?.menu || menuHeadings.tr}
         </h1>
-        <OfferBanner lang={lang} placement="menu" className="mt-4" />
-        <ReservationWhatsAppActions lang={lang} className="mt-4" />
       </div>
-      {/* ═══════════════════════════════════════════
-          GÜNÜN AVI — COMPACT HORIZONTAL STRIP
-          ═══════════════════════════════════════════ */}
-      <FeaturedDishesShowcase
-        onExplore={scrollToMenu}
-        onSelectCategory={handleCategorySelect}
-      />
-
       {/* Anchor right above sticky bar */}
       <div ref={menuSectionRef} className="h-0 w-full" />
 
@@ -482,7 +249,7 @@ export default function MenuPage() {
           )}
         </p>
       )}
-      <section className="max-w-5xl mx-auto px-3 sm:px-5 py-3.5 pb-14 min-h-[55vh]">
+      <section className="max-w-5xl mx-auto px-3 sm:px-5 py-3.5 pb-32 min-h-[55vh]">
         {menuData.map((category) => {
           if (activeCategory !== category.id && !searchQuery.trim()) return null;
 
@@ -524,9 +291,6 @@ export default function MenuPage() {
           );
         })}
       </section>
-      <div className="max-w-5xl mx-auto px-3 sm:px-5 pb-16">
-        <ContextualGuideLinks lang={lang} slugs={["fish-menu-and-prices", "whatsapp-fish-order-discount", "alcohol-free-family-fish-restaurant", "how-to-choose-fish-istanbul", "seasonal-fish-istanbul", "fish-restaurant-reservation", "fish-dinner-cost-istanbul", "first-visit-fish-restaurant-istanbul", "turkish-breakfast-maslak-1453"]} />
-      </div>
     </div>
   );
 }

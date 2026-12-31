@@ -246,9 +246,6 @@ export default function FoodCard({ item, categoryId = "izgaralar", isVertical = 
               </div>
             </div>
           </div>
-          <div className="mt-3">
-            <DishWhatsAppActions itemId={item.id} priceTRY={rawPrice} lang={lang} compact />
-          </div>
         </div>
 
         {/* Quantity Badge Overlay */}
