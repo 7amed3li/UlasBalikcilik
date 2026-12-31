@@ -213,3 +213,18 @@ test("menu page is menu only with no marketing blocks or card WhatsApp buttons",
   assert.doesNotMatch(menu, /En Çok Satanlar|الأكثر مبيعًا/);
   assert.equal((card.match(/<DishWhatsAppActions/g) || []).length, 0);
 });
+
+test("menu discount strip is the compact pill in all 10 languages", () => {
+  const menu = read("../src/app/(tr)/menu/page.js");
+  assert.match(menu, /rounded-full border-\[1\.5px\] border-\[#17809F\] bg-white/);
+  assert.match(menu, /whatsappDiscountStripTitle/);
+  assert.match(menu, /whatsappDiscountStripCondition/);
+  assert.match(menu, /whatsappDiscountStripPercent/);
+  for (const lang of ["tr", "en", "ar", "fa", "ru", "fr", "de", "it", "es", "zh"]) {
+    const locale = JSON.parse(read(`../src/i18n/locales/${lang}.json`));
+    const ui = locale.orderUi;
+    assert.ok(ui.whatsappDiscountStripTitle, lang);
+    assert.match(ui.whatsappDiscountStripCondition, /\{minimum\}/, lang);
+    assert.match(ui.whatsappDiscountStripPercent, /\{percent\}/, lang);
+  }
+});

@@ -13,6 +13,7 @@ import { CategoryIcon } from "@/components/BrandIcons";
 import { trackViewItemList } from "@/lib/analytics";
 import { formatWhatsAppDiscountOffer } from "@/lib/whatsappDiscount";
 import { matchesMenuSearch } from "@/lib/menuSearch";
+import WhatsAppIcon from "@/components/WhatsAppIcon";
 
 // ─── Ulaş Balıkçılık Signature "GÜNÜN AVI" Showcase ───
 const featuredDishes = [
@@ -395,10 +396,29 @@ export default function MenuPage() {
         >
           {menuHeadings[lang] || t?.menu || menuHeadings.tr}
         </h1>
-        {t?.orderUi?.whatsappDiscountOffer && (
-          <p className="mt-4 rounded-2xl border border-[#25D366]/50 bg-white px-4 py-3 text-sm font-extrabold leading-relaxed text-[#14532D]">
-            {formatWhatsAppDiscountOffer(t.orderUi.whatsappDiscountOffer, lang)}
-          </p>
+        {t?.orderUi?.whatsappDiscountStripTitle && (
+          <div className="mt-3.5 flex items-center gap-[11px] rounded-full border-[1.5px] border-[#17809F] bg-white py-2 pe-2.5 ps-2">
+            <span className="flex h-9 w-9 flex-none items-center justify-center rounded-full bg-[#25D366] text-white">
+              <WhatsAppIcon size={20} />
+            </span>
+            <span className="min-w-0 flex-1">
+              <span className="block text-[15px] font-extrabold leading-tight text-[#12303D]">
+                {t.orderUi.whatsappDiscountStripTitle}
+              </span>
+              <span className="block text-[10.5px] leading-snug text-[#5C737C]">
+                {formatWhatsAppDiscountOffer(
+                  t.orderUi.whatsappDiscountStripCondition,
+                  lang
+                )}
+              </span>
+            </span>
+            <span className="ms-auto flex-none rounded-full bg-[#0B3B4D] px-[13px] py-2 text-[17px] font-extrabold leading-none text-[#F5A623]">
+              {formatWhatsAppDiscountOffer(
+                t.orderUi.whatsappDiscountStripPercent,
+                lang
+              )}
+            </span>
+          </div>
         )}
       </div>
       {/* ═══════════════════════════════════════════
