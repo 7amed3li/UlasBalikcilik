@@ -15,6 +15,12 @@ export const GUIDE_DISHES = {
   "taksim-beyoglu-fish-restaurant": ["hamsi_tava", "levrek_izgara", "cipura_izgara", "kalamar_tava", "balik_corbasi", "sicak_helva"],
   "whatsapp-fish-order-discount": ["levrek_izgara", "cipura_izgara", "kalamar_tava", "karides_sis", "midye_dolma", "sicak_helva"],
   "how-to-choose-fish-istanbul": ["hamsi_tava", "levrek_izgara", "cipura_izgara", "istavrit_tava", "sardalya_tava", "balik_corbasi"],
+  "family-group-fish-dinner-istanbul": ["levrek_izgara", "hamsi_tava", "kalamar_tava", "midye_dolma", "tereyagli_pilav", "sicak_helva"],
+  "maslak-lunch-fish-restaurant": ["balik_corbasi", "cipura_izgara", "ekmek_arasi_hamsi", "menu_2", "mevsim_salata", "mercimek_corbasi"],
+  "cihangir-fish-dinner": ["levrek_deniz_izgara", "ahtapot_salatasi", "karides_sis", "fener_kavurma", "roka_salata", "kabak_tatlisi"],
+  "first-visit-fish-restaurant-istanbul": ["balik_corbasi", "midye_dolma", "hamsi_tava", "levrek_izgara", "kalamar_tava", "sicak_helva"],
+  "fish-dinner-cost-istanbul": ["menu_2", "menu_4", "ekmek_arasi_hamsi", "levrek_izgara", "cipura_izgara", "sicak_helva"],
+  "turkish-breakfast-maslak-1453": ["serpme_kahvalti_ulas", "kahvalti_tabagi", "menemen", "mihlama", "gozleme", "pisi"],
 };
 
 // Common culinary fish names per language, keyed by the Turkish name

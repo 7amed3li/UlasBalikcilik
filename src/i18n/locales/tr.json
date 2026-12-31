@@ -25,6 +25,7 @@
   "submitFeedback": "Gönder",
   "table": "Masa",
   "searchPlaceholder": "Menüde ara...",
+  "searchResultsCount": "{count} ürün listeleniyor",
   "signature": "Şefin Seçimi",
   "vegetarian": "Vejetaryen",
   "spicy": "Acılı",
@@ -185,7 +186,8 @@
     "whatsappDiscountApplied": "WhatsApp indirimi uygulandı.",
     "subtotal": "Ara Toplam",
     "whatsappDiscount": "WhatsApp İndirimi",
-    "payableTotal": "Ödenecek Toplam"
+    "payableTotal": "Ödenecek Toplam",
+    "rememberAddress": "Adresimi bu cihazda 90 gün hatırla"
   },
   "home": {
     "eyebrow": "Ulaş Balıkçılık · Cihangir ve Maslak 1453",

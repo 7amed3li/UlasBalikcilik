@@ -40,7 +40,8 @@ Current prices are published on the menu at https://www.ulasbalikcilik.com/menu
 ## Ordering and Reservations
 - **WhatsApp order:** Build a basket on the menu page and send it to the chosen branch on WhatsApp.
 - **WhatsApp discount:** 15% off WhatsApp orders at both branches when the amount payable after the discount is at least TRY 1,000. The menu page is the only ordering entry.
-- **Reservation:** Message the chosen branch on WhatsApp with date, time and party size, or use the optional reservation form. No booking conditions.
+- **Reservation:** Use the shareable reservation page https://www.ulasbalikcilik.com/reservation (also in 9 other languages, e.g. /en/reservation, /ar/reservation) or message the chosen branch on WhatsApp with date, time and party size. Every form field is optional and there are no booking conditions; the table is held once the branch confirms on WhatsApp.
+- **Privacy / KVKK:** https://www.ulasbalikcilik.com/kvkk (Turkish operative text, translations in 9 other languages at /en/kvkk, /ar/kvkk, etc.)
 
 ## Site Directory and Multilingual Support
 Available in 10 languages: Turkish (`/`), English (`/en`), Arabic (`/ar`), Russian (`/ru`), Persian (`/fa`), French (`/fr`), German (`/de`), Italian (`/it`), Spanish (`/es`), Chinese (`/zh`).
@@ -49,6 +50,8 @@ Available in 10 languages: Turkish (`/`), English (`/en`), Arabic (`/ar`), Russi
 - [About and Sourcing Story](https://www.ulasbalikcilik.com/about)
 - [Branches and Directions](https://www.ulasbalikcilik.com/branches)
 - [Contact](https://www.ulasbalikcilik.com/contact)
+- [Table Reservation](https://www.ulasbalikcilik.com/reservation)
+- [KVKK Privacy Notice](https://www.ulasbalikcilik.com/kvkk)
 
 ## Guides (each in 10 languages, replace tr with en, ar, ru, fa, fr, de, it, es or zh)
 - [Best Fish Restaurant in Istanbul](https://www.ulasbalikcilik.com/tr/guide/best-fish-restaurant-istanbul)
@@ -61,3 +64,9 @@ Available in 10 languages: Turkish (`/`), English (`/en`), Arabic (`/ar`), Russi
 - [Fish Restaurant near Taksim and Beyoğlu](https://www.ulasbalikcilik.com/tr/guide/taksim-beyoglu-fish-restaurant)
 - [WhatsApp Fish Order and 15% Discount](https://www.ulasbalikcilik.com/tr/guide/whatsapp-fish-order-discount)
 - [How to Choose Fish in Istanbul](https://www.ulasbalikcilik.com/tr/guide/how-to-choose-fish-istanbul)
+- [Family and Group Fish Dinner in Istanbul](https://www.ulasbalikcilik.com/tr/guide/family-group-fish-dinner-istanbul)
+- [Fish Lunch in Maslak](https://www.ulasbalikcilik.com/tr/guide/maslak-lunch-fish-restaurant)
+- [Fish Dinner in Cihangir](https://www.ulasbalikcilik.com/tr/guide/cihangir-fish-dinner)
+- [First Visit to a Fish Restaurant in Istanbul](https://www.ulasbalikcilik.com/tr/guide/first-visit-fish-restaurant-istanbul)
+- [How Much a Fish Dinner Costs in Istanbul](https://www.ulasbalikcilik.com/tr/guide/fish-dinner-cost-istanbul)
+- [Turkish Breakfast at Maslak 1453](https://www.ulasbalikcilik.com/tr/guide/turkish-breakfast-maslak-1453)

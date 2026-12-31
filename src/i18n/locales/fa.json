@@ -25,6 +25,7 @@
   "submitFeedback": "ارسال",
   "table": "میز",
   "searchPlaceholder": "جستجو در منو...",
+  "searchResultsCount": "{count} غذا نمایش داده می‌شود",
   "signature": "پیشنهاد سرآشپز",
   "vegetarian": "گیاهی",
   "spicy": "تند",
@@ -185,7 +186,8 @@
     "whatsappDiscountApplied": "تخفیف واتس‌اپ اعمال شد.",
     "subtotal": "جمع جزء",
     "whatsappDiscount": "تخفیف واتس‌اپ",
-    "payableTotal": "مبلغ قابل پرداخت"
+    "payableTotal": "مبلغ قابل پرداخت",
+    "rememberAddress": "نشانی من را ۹۰ روز در این دستگاه به خاطر بسپار"
   },
   "home": {
     "eyebrow": "Ulaş Balıkçılık · جیهانگیر و مسلک ۱۴۵۳",

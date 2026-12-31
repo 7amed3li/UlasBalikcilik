@@ -3,6 +3,14 @@
 import React, { createContext, useContext, useState, useEffect, useCallback, useRef, useMemo } from "react";
 import SaudiRiyalIcon from "../components/SaudiRiyalIcon";
 import { ULAS_CONFIG } from "../data/ulasConfig";
+import {
+  shouldFetchPricesImmediately,
+  shouldFetchRates,
+  FIRST_INTERACTION_EVENTS,
+} from "../lib/deferredFetch";
+import { trackEvent } from "../lib/trackingUtils";
+import { addToCartParams } from "../lib/orderAnalytics";
+import menuTr from "../i18n/menu/tr.json";
 
 // Only the active locale dictionary ships with the page (passed from the
 // server layout). Other locales load on demand when the visitor switches
@@ -66,7 +74,7 @@ function saveRatesToStorage(rates, source, lastUpdated) {
   }
 }
 
-export function AppProvider({ children, initialLang = "tr", initialDicts = null, initialPrices = null }) {
+export function AppProvider({ children, initialLang = "tr", initialDicts = null, initialPrices = null, isAdmin = false }) {
   const [lang, setLang] = useState(
     LOCALES.includes(initialLang) ? initialLang : "tr"
   );
@@ -185,10 +193,13 @@ export function AppProvider({ children, initialLang = "tr", initialDicts = null,
       });
     }
 
-    const initialFetchTimer = setTimeout(fetchRates, 2500);
-    const interval = setInterval(fetchRates, REFRESH_INTERVAL_MS);
-
-    // Fetch live prices from unified API
+    // Quota: no price/rate request for a visitor who never interacts.
+    // Server-seeded prices already render; the refresh waits for the
+    // first interaction. An empty seed fetches immediately so prices
+    // are never blank. Rates fetch only for a non-TRY currency (saved
+    // choice here, or the switch itself in changeCurrency), and the
+    // 5-minute refresh runs only while a non-TRY currency is active
+    // and the tab is visible. Admin never fetches either.
     async function fetchPrices() {
       try {
         const res = await fetch("/api/prices");
@@ -204,14 +215,47 @@ export function AppProvider({ children, initialLang = "tr", initialDicts = null,
         setPricesLoading(false);
       }
     }
-    fetchPrices();
+    let ratesInterval = null;
+    const startRatesRefresh = () => {
+      if (ratesInterval) return;
+      ratesInterval = setInterval(() => {
+        if (
+          document.visibilityState === "visible" &&
+          shouldFetchRates(localStorage.getItem("app_currency"))
+        ) {
+          fetchRates();
+        }
+      }, REFRESH_INTERVAL_MS);
+    };
+    const savedNonTry =
+      savedCurrency && savedCurrency !== "TRY" ? savedCurrency : null;
+    const onFirstInteraction = () => {
+      FIRST_INTERACTION_EVENTS.forEach((e) =>
+        window.removeEventListener(e, onFirstInteraction)
+      );
+      if (!shouldFetchPricesImmediately(initialPrices)) fetchPrices();
+      if (shouldFetchRates(savedNonTry)) {
+        fetchRates();
+        startRatesRefresh();
+      }
+    };
+    if (!isAdmin) {
+      if (shouldFetchPricesImmediately(initialPrices)) fetchPrices();
+      FIRST_INTERACTION_EVENTS.forEach((e) =>
+        window.addEventListener(e, onFirstInteraction, { passive: true })
+      );
+    }
 
     return () => {
-      clearTimeout(initialFetchTimer);
-      clearInterval(interval);
+      FIRST_INTERACTION_EVENTS.forEach((e) =>
+        window.removeEventListener(e, onFirstInteraction)
+      );
+      if (ratesInterval) clearInterval(ratesInterval);
       if (pulseTimeoutRef.current) clearTimeout(pulseTimeoutRef.current);
       if (orderTimeoutRef.current) clearTimeout(orderTimeoutRef.current);
     };
+    // initialPrices/isAdmin are server props fixed for the page life.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [fetchRates]);
 
   const changeLang = (newLang) => {
@@ -243,6 +287,9 @@ export function AppProvider({ children, initialLang = "tr", initialDicts = null,
   const changeCurrency = (newCurrency) => {
     setCurrency(newCurrency);
     localStorage.setItem("app_currency", newCurrency);
+    // The switch is the interaction that justifies a rates request;
+    // cached/hardcoded fallback rates render until it returns.
+    if (shouldFetchRates(newCurrency)) fetchRates();
   };
 
   // Database is the only price source. No static fallback: when the
@@ -333,11 +380,20 @@ export function AppProvider({ children, initialLang = "tr", initialDicts = null,
         ];
       });
 
+      trackEvent(
+        "add_to_cart",
+        addToCartParams({
+          item,
+          name: menuTr?.items?.[item.id]?.name || item.id,
+          price,
+          language: lang,
+        })
+      );
       setCartPulse(true);
       if (pulseTimeoutRef.current) clearTimeout(pulseTimeoutRef.current);
       pulseTimeoutRef.current = setTimeout(() => setCartPulse(false), 600);
     },
-    [getLivePrice]
+    [getLivePrice, lang]
   );
 
   const removeFromCart = useCallback((itemId) => {

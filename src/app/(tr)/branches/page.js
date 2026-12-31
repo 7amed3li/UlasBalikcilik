@@ -235,7 +235,7 @@ export default function BranchesPage() {
 
         {/* Branch questions, answered in the visitor's own language */}
         <div className="mt-14">
-          <ContextualGuideLinks lang={lang} slugs={["cihangir-fish-restaurant", "maslak-fish-restaurant", "taksim-beyoglu-fish-restaurant", "fish-menu-and-prices", "whatsapp-fish-order-discount", "alcohol-free-family-fish-restaurant", "fish-restaurant-reservation"]} />
+          <ContextualGuideLinks lang={lang} slugs={["cihangir-fish-restaurant", "maslak-fish-restaurant", "taksim-beyoglu-fish-restaurant", "fish-menu-and-prices", "whatsapp-fish-order-discount", "alcohol-free-family-fish-restaurant", "fish-restaurant-reservation", "maslak-lunch-fish-restaurant", "cihangir-fish-dinner", "family-group-fish-dinner-istanbul"]} />
         </div>
 
         {Array.isArray(bp.faq) && bp.faq.length > 0 && (

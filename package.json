@@ -10,8 +10,6 @@
     "test": "node --test \"tests/*.test.mjs\""
   },
   "dependencies": {
-    "@google/genai": "^2.13.0",
-    "@google/generative-ai": "^0.24.1",
     "@next/third-parties": "^16.3.3",
     "@phosphor-icons/react": "^2.1.10",
     "@supabase/ssr": "^0.12.4",

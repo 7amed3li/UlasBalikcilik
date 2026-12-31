@@ -122,3 +122,94 @@ export const ABOUT_TITLES = {
   es: "Nosotros | Ulaş Balıkçılık sin alcohol, Cihangir y Maslak 1453",
   zh: "关于我们 | 无酒精 Ulaş Balıkçılık，从 Cihangir 到 Maslak 1453",
 };
+
+// Reservation and KVKK/privacy meta, same single-source pattern. The
+// canonical slugs are /reservation and /kvkk in every language
+// (Turkish unprefixed, the rest prefixed); /rezervasyon, /privacy and
+// /gizlilik redirect to them in next.config.mjs.
+export const RESERVATION_TITLES = {
+  tr: "Masa Rezervasyonu | Ulaş Balıkçılık Cihangir ve Maslak 1453",
+  en: "Table Reservation | Ulaş Balıkçılık Cihangir and Maslak 1453",
+  ar: "حجز طاولة | أولاش باليك جيهانغير ومسلك 1453",
+  ru: "Бронирование столика | Ulaş Balıkçılık Джихангир и Маслак 1453",
+  fa: "رزرو میز | اولاش بالیک جیهانگیر و مسلک ۱۴۵۳",
+  fr: "Réservation de table | Ulaş Balıkçılık Cihangir et Maslak 1453",
+  de: "Tischreservierung | Ulaş Balıkçılık Cihangir und Maslak 1453",
+  it: "Prenotazione tavolo | Ulaş Balıkçılık Cihangir e Maslak 1453",
+  es: "Reserva de mesa | Ulaş Balıkçılık Cihangir y Maslak 1453",
+  zh: "餐位预订 | Ulaş Balıkçılık Cihangir 与 Maslak 1453",
+};
+
+export const RESERVATION_DESCRIPTIONS = {
+  tr: "Cihangir veya Maslak 1453 şubesinde masa ayırtın: şube, tarih, saat ve kişi sayısını seçin, WhatsApp ile gönderin. Şube onay verince masanız ayrılır.",
+  en: "Reserve a table at Cihangir or Maslak 1453: pick branch, date, time and party size, send it on WhatsApp. Your table is held once the branch confirms.",
+  ar: "احجز طاولة في فرع جيهانغير أو مسلك 1453: اختر الفرع والتاريخ والوقت وعدد الأشخاص وأرسل عبر واتساب. تُحجز الطاولة بعد تأكيد الفرع.",
+  ru: "Забронируйте столик в Джихангире или Маслак 1453: филиал, дата, время и число гостей, отправка в WhatsApp. Столик закреплён после подтверждения.",
+  fa: "در شعبه جیهانگیر یا مسلک ۱۴۵۳ میز رزرو کنید: شعبه، تاریخ، ساعت و تعداد نفرات را انتخاب و در واتس‌اپ بفرستید. میز پس از تأیید شعبه نگه داشته می‌شود.",
+  fr: "Réservez à Cihangir ou Maslak 1453 : succursale, date, heure et convives, envoi sur WhatsApp. La table est gardée après confirmation de la succursale.",
+  de: "Tisch in Cihangir oder Maslak 1453 reservieren: Filiale, Datum, Uhrzeit und Gäste wählen, per WhatsApp senden. Gehalten nach Bestätigung der Filiale.",
+  it: "Prenota a Cihangir o Maslak 1453: sede, data, ora e ospiti, invio su WhatsApp. Il tavolo è tenuto dopo la conferma della sede.",
+  es: "Reserva en Cihangir o Maslak 1453: sucursal, fecha, hora y personas, envío por WhatsApp. La mesa queda guardada tras la confirmación.",
+  zh: "预订 Cihangir 或 Maslak 1453 分店餐位：选择分店、日期、时间和人数，通过 WhatsApp 发送。分店确认后为您留位。",
+};
+
+export const PRIVACY_TITLES = {
+  tr: "KVKK Aydınlatma Metni ve Gizlilik | Ulaş Balıkçılık",
+  en: "KVKK Privacy Notice | Ulaş Balıkçılık",
+  ar: "إشعار الخصوصية KVKK | أولاش باليك",
+  ru: "Уведомление о конфиденциальности KVKK | Ulaş Balıkçılık",
+  fa: "اطلاعیه حریم خصوصی KVKK | اولاش بالیک",
+  fr: "Avis de confidentialité KVKK | Ulaş Balıkçılık",
+  de: "KVKK-Datenschutzhinweis | Ulaş Balıkçılık",
+  it: "Informativa privacy KVKK | Ulaş Balıkçılık",
+  es: "Aviso de privacidad KVKK | Ulaş Balıkçılık",
+  zh: "KVKK 隐私说明 | Ulaş Balıkçılık",
+};
+
+export const PRIVACY_DESCRIPTIONS = {
+  tr: "Ulaş Balıkçılık KVKK aydınlatma metni: rezervasyon, sipariş, WhatsApp, konum, çerez ve analitik verilerinin nasıl işlendiği ve haklarınız.",
+  en: "Ulaş Balıkçılık KVKK privacy notice: how reservation, order, WhatsApp, location, cookie and analytics data are processed, and your rights.",
+  ar: "إشعار خصوصية KVKK لمطعم أولاش باليك: كيفية معالجة بيانات الحجز والطلب وواتساب والموقع وملفات تعريف الارتباط والتحليلات وحقوقك.",
+  ru: "Уведомление KVKK Ulaş Balıkçılık: как обрабатываются данные брони, заказа, WhatsApp, геолокации, cookie и аналитики, и ваши права.",
+  fa: "اطلاعیه حریم خصوصی KVKK اولاش بالیک: نحوه پردازش داده‌های رزرو، سفارش، واتس‌اپ، موقعیت، کوکی و تحلیل و حقوق شما.",
+  fr: "Avis KVKK d'Ulaş Balıkçılık : traitement des données de réservation, commande, WhatsApp, position, cookies et mesure d'audience, et vos droits.",
+  de: "KVKK-Hinweis von Ulaş Balıkçılık: Verarbeitung von Reservierungs-, Bestell-, WhatsApp-, Standort-, Cookie- und Analysedaten und Ihre Rechte.",
+  it: "Informativa KVKK di Ulaş Balıkçılık: trattamento di prenotazioni, ordini, WhatsApp, posizione, cookie e analisi, e i tuoi diritti.",
+  es: "Aviso KVKK de Ulaş Balıkçılık: cómo se tratan reservas, pedidos, WhatsApp, ubicación, cookies y analítica, y tus derechos.",
+  zh: "Ulaş Balıkçılık KVKK 隐私说明：预订、订餐、WhatsApp、位置、Cookie 与分析数据的处理方式及您的权利。",
+};
+
+// One alternates builder for the new core pages so canonical and the
+// 11-link hreflang set (10 languages + x-default) cannot drift.
+export const PAGE_LOCALES = ["tr", "en", "ar", "ru", "fa", "fr", "de", "it", "es", "zh"];
+
+export function localizedAlternates(slug, lang) {
+  const base = "https://www.ulasbalikcilik.com";
+  const languages = { "x-default": `${base}/${slug}` };
+  for (const locale of PAGE_LOCALES) {
+    languages[locale] = locale === "tr" ? `${base}/${slug}` : `${base}/${locale}/${slug}`;
+  }
+  return {
+    canonical: lang === "tr" ? `${base}/${slug}` : `${base}/${lang}/${slug}`,
+    languages,
+  };
+}
+
+export function localizedPageMetadata({ slug, lang, titles, descriptions }) {
+  const title = titles[lang] || titles.en;
+  const description = descriptions[lang] || descriptions.en;
+  const alternates = localizedAlternates(slug, lang);
+  return {
+    title,
+    description,
+    alternates,
+    openGraph: {
+      title,
+      description,
+      url: alternates.canonical,
+      siteName: "Ulaş Balıkçılık",
+      type: "website",
+      images: [OG_IMAGE],
+    },
+  };
+}

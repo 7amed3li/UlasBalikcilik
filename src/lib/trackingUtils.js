@@ -1,6 +1,8 @@
 /**
- * Tracking Utilities for Google Ads / GA4 / GTM
- * Fires conversion events to dataLayer (GTM) and gtag (GA4).
+ * Tracking Utilities for Google Ads / GA4 / GTM.
+ * One event, one destination: the GTM dataLayer (GTM-5F97RSDR forwards
+ * to GA4). Direct gtag is only a fallback for a build with no GTM id,
+ * so an event can never be counted by both paths.
  */
 
 /**
@@ -35,16 +37,22 @@ export function trackEvent(eventName, params = {}) {
     timestamp: new Date().toISOString(),
   };
 
-  // One event, one destination: GTM's dataLayer when present,
-  // otherwise GA4 gtag directly. Sending to both double-counts
-  // every conversion when GTM also forwards to GA4.
-  if (window.dataLayer) {
+  // Queue into dataLayer even before GTM itself has loaded (it loads
+  // on first interaction): GTM drains the queue on start, so an early
+  // offer/dish/cart event is kept instead of dropped, and it is still
+  // sent exactly once. gtag direct is used only when a GA4 tag was
+  // loaded without GTM (see DeferredAnalytics).
+  if (typeof window.gtag === "function" && window.__ulasGa4Direct) {
+    window.gtag("event", eventName, enrichedParams);
+  } else {
+    window.dataLayer = window.dataLayer || [];
+    // Clear any previous ecommerce object so GTM/GA4 never merges
+    // stale items into this event's value.
+    if (enrichedParams.ecommerce) window.dataLayer.push({ ecommerce: null });
     window.dataLayer.push({
       event: eventName,
       ...enrichedParams,
     });
-  } else if (typeof window.gtag === "function") {
-    window.gtag("event", eventName, enrichedParams);
   }
 }
 

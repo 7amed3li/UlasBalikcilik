@@ -25,6 +25,7 @@
   "submitFeedback": "Отправить",
   "table": "Стол",
   "searchPlaceholder": "Поиск в меню...",
+  "searchResultsCount": "Показано блюд: {count}",
   "signature": "Выбор шефа",
   "vegetarian": "Вегетарианское",
   "spicy": "Острое",
@@ -185,7 +186,8 @@
     "whatsappDiscountApplied": "Скидка WhatsApp применена.",
     "subtotal": "Промежуточная сумма",
     "whatsappDiscount": "Скидка WhatsApp",
-    "payableTotal": "Итого к оплате"
+    "payableTotal": "Итого к оплате",
+    "rememberAddress": "Запомнить мой адрес на этом устройстве на 90 дней"
   },
   "home": {
     "eyebrow": "Ulaş Balıkçılık · Джихангир и Маслак 1453",

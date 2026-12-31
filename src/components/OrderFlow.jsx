@@ -29,6 +29,13 @@ import {
 } from "../lib/whatsappDiscount";
 import menuTr from "../i18n/menu/tr.json";
 import { trackEvent } from "../lib/trackingUtils";
+import { privacyCopy } from "../data/privacyCopy";
+import { orderValueParams } from "../lib/orderAnalytics";
+import {
+  ADDRESS_STORAGE_KEY,
+  parseSavedAddress,
+  serializeAddress,
+} from "../lib/addressStorage";
 
 // Accuracy-gated position capture for the "add my location" opt-in.
 // A one-shot getCurrentPosition without high accuracy is often a
@@ -220,13 +227,16 @@ export default function OrderFlow() {
 
   // Delivery address (mandatory for WhatsApp orders): free-form —
   // name, full address details, optional note. No district list and
-  // no minimum order (owner ruling 2026-12-02). The whole form is
-  // persisted next to the cart so returning customers are prefilled;
-  // every keystroke saves. No phone field: the order arrives from
+  // no minimum order (owner ruling 2026-12-02). The form is stored
+  // on the device only with the remember-address opt-in below and
+  // expires after 90 days. No phone field: the order arrives from
   // the customer's own WhatsApp, so the branch already has the number.
-  const ADDRESS_STORAGE_KEY = "ulas_balik_address";
   const EMPTY_ADDRESS = { name: "", address: "", note: "" };
   const [address, setAddressState] = useState(EMPTY_ADDRESS);
+  // Address persistence is opt-in only, with a 90-day expiry (see
+  // addressStorage). Default off; a valid saved copy turns it on.
+  const [rememberAddress, setRememberAddress] = useState(false);
+  const rememberAddressRef = useRef(false);
   const [orderAttempted, setOrderAttempted] = useState(false);
   // "Add my location to the order" opt-in: OFF by default and never
   // persisted — sharing a live pin is a per-order consent.
@@ -243,15 +253,18 @@ export default function OrderFlow() {
 
   useEffect(() => {
     try {
-      const saved = JSON.parse(localStorage.getItem(ADDRESS_STORAGE_KEY) || "null");
-      if (saved && typeof saved === "object") {
-        requestAnimationFrame(() =>
-          setAddressState({
-            name: saved.name || "",
-            address: saved.address || "",
-            note: saved.note || "",
-          })
-        );
+      const saved = parseSavedAddress(
+        localStorage.getItem(ADDRESS_STORAGE_KEY)
+      );
+      if (saved) {
+        rememberAddressRef.current = true;
+        requestAnimationFrame(() => {
+          setAddressState(saved.address);
+          setRememberAddress(true);
+        });
+      } else {
+        // Expired or pre-consent copy: delete it, never prefill.
+        localStorage.removeItem(ADDRESS_STORAGE_KEY);
       }
     } catch {}
   }, []);
@@ -269,11 +282,27 @@ export default function OrderFlow() {
   const setAddress = (patch) => {
     setAddressState((prev) => {
       const next = { ...prev, ...patch };
+      // Persist only under the explicit remember-address opt-in;
+      // typing alone never stores personal data on the device.
       try {
-        localStorage.setItem(ADDRESS_STORAGE_KEY, JSON.stringify(next));
+        const serialized = serializeAddress(next, rememberAddressRef.current);
+        if (serialized) localStorage.setItem(ADDRESS_STORAGE_KEY, serialized);
       } catch {}
       return next;
     });
+  };
+
+  const toggleRememberAddress = (checked) => {
+    rememberAddressRef.current = checked;
+    setRememberAddress(checked);
+    try {
+      if (checked) {
+        const serialized = serializeAddress(address, true);
+        if (serialized) localStorage.setItem(ADDRESS_STORAGE_KEY, serialized);
+      } else {
+        localStorage.removeItem(ADDRESS_STORAGE_KEY);
+      }
+    } catch {}
   };
 
   // "Use my location" autofill states — same pattern as Kardeşler:
@@ -344,6 +373,33 @@ export default function OrderFlow() {
     }
   };
 
+  // begin_checkout: once per drawer opening with items, carrying the
+  // same TRY order value the WhatsApp click will report. Closing the
+  // drawer re-arms it; re-renders and quantity edits never re-fire.
+  const checkoutTrackedRef = useRef(false);
+  useEffect(() => {
+    if (!isCartOpen) {
+      checkoutTrackedRef.current = false;
+      return;
+    }
+    if (checkoutTrackedRef.current || cart.length === 0) return;
+    checkoutTrackedRef.current = true;
+    trackEvent(
+      "begin_checkout",
+      orderValueParams({
+        cart,
+        discount,
+        branch: orderBranch,
+        language: lang,
+        getName: (id) =>
+          ORDER_ITEMS_BY_ID[id]?.name.tr || menuTr?.items?.[id]?.name || id,
+        getPrice: (item) => getLivePrice(ORDER_ITEMS_BY_ID[item.id] || item),
+      })
+    );
+    // discount/cart/lang are read at open time on purpose.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [isCartOpen, cart.length > 0]);
+
   const addressErrors = {
     name: !address.name.trim(),
     address: !address.address.trim(),
@@ -398,8 +454,15 @@ export default function OrderFlow() {
     trackEvent("whatsapp_order_click", {
       event_category: "order",
       event_label: "cart_drawer_checkout",
-      items_count: cartCount,
-      branch: orderBranch,
+      ...orderValueParams({
+        cart,
+        discount,
+        branch: orderBranch,
+        language: lang,
+        getName: (id) =>
+          ORDER_ITEMS_BY_ID[id]?.name.tr || menuTr?.items?.[id]?.name || id,
+        getPrice: (item) => getLivePrice(ORDER_ITEMS_BY_ID[item.id] || item),
+      }),
     });
     // Location opt-in: the position was captured in the BACKGROUND
     // when the opt-in was switched on, so sending never waits for
@@ -765,6 +828,21 @@ export default function OrderFlow() {
                     />
                   </div>
 
+                  {/* Remember-address opt-in: the only path that stores
+                      the address on this device, for 90 days. */}
+                  <label className="flex items-center gap-2.5 p-3 rounded-xl bg-[#F4F9FB] border border-[#D6EBF5] cursor-pointer">
+                    <input
+                      type="checkbox"
+                      checked={rememberAddress}
+                      onChange={(e) => toggleRememberAddress(e.target.checked)}
+                      className="w-4 h-4 accent-[#0C96DF]"
+                    />
+                    <span className="text-xs font-bold text-[#2E3B44]">
+                      {ui.rememberAddress ||
+                        "Adresimi bu cihazda 90 gün hatırla"}
+                    </span>
+                  </label>
+
                   {/* Payment Method — both options are paid at the door */}
                   <div>
                     <label className="block text-[11px] font-bold text-[#53636E] mb-1">
@@ -816,6 +894,22 @@ export default function OrderFlow() {
                       {ui.addLocation || "Konumumu siparişe ekle"}
                     </span>
                   </label>
+
+                  {/* KVKK form notice: no checkbox, the order data
+                      only leaves in the WhatsApp message the
+                      customer chooses to send. */}
+                  <p className="text-[11px] leading-relaxed text-[#53636E]">
+                    {privacyCopy(lang).formNotice}{" "}
+                    <a
+                      href={lang === "tr" ? "/kvkk" : `/${lang}/kvkk`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-bold text-[#0773AC] underline underline-offset-2 hover:text-[#06384E]"
+                    >
+                      {privacyCopy(lang).formNoticeLink}
+                    </a>
+                    .
+                  </p>
                   </div>
                 </div>
               )}

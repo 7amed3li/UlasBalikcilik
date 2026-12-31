@@ -14,6 +14,8 @@ import { BackToTopButton, FooterReserveButton, OpenNowBadge, QuickLinksToggle, L
 import { ULAS_CONFIG } from "../data/ulasConfig";
 import { buildWhatsAppContactUrl } from "../lib/whatsappOrder";
 import { GUIDE_HEADING, GUIDE_LABELS, GUIDE_SLUGS } from "../data/guideLinks";
+import { RESERVATION_NAV_LABELS } from "../data/reservationPageCopy";
+import { privacyCopy } from "../data/privacyCopy";
 
 // Reservation strip copy in every locale, authored per language.
 const RESERVE_STRIP = {
@@ -298,6 +300,24 @@ export default function Footer({ lang = "tr", t = {} }) {
                   >
                     <ArrowIcon size={13} className="text-[#0C96DF]" />
                     <span>{fc.contact || "Şubeler & İletişim"}</span>
+                  </Link>
+                </li>
+                <li>
+                  <Link prefetch={false}
+                    href={`${prefix}/reservation`}
+                    className="text-[#D6EBF5]/85 hover:text-white transition-colors inline-flex items-center gap-1.5 min-h-[40px]"
+                  >
+                    <ArrowIcon size={13} className="text-[#0C96DF]" />
+                    <span>{RESERVATION_NAV_LABELS[lang] || RESERVATION_NAV_LABELS.en}</span>
+                  </Link>
+                </li>
+                <li>
+                  <Link prefetch={false}
+                    href={`${prefix}/kvkk`}
+                    className="text-[#D6EBF5]/85 hover:text-white transition-colors inline-flex items-center gap-1.5 min-h-[40px]"
+                  >
+                    <ArrowIcon size={13} className="text-[#0C96DF]" />
+                    <span>{privacyCopy(lang).footerLabel}</span>
                   </Link>
                 </li>
               </QuickLinksToggle>

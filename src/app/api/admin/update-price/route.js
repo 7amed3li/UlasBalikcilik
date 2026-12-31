@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { createAdminClient, isAdminSupabaseConfigured } from '@/lib/supabase/admin';
 import { menuData } from '@/data/menuData';
-import { revalidatePath, revalidateTag } from 'next/cache';
+import { revalidateMenuPrices } from '@/lib/revalidateMenu';
 import { z } from 'zod';
 
 const updatePriceSchema = z.object({
@@ -146,14 +146,7 @@ export async function POST(request) {
     }
 
     // Invalidate cached prices across the entire site
-    revalidateTag('menu-prices', { expire: 0 });
-    revalidatePath('/');
-    revalidatePath('/[lang]', 'page');
-    revalidatePath('/api/prices');
-    revalidatePath('/menu');
-    revalidatePath('/[lang]/menu', 'page');
-    revalidatePath('/dish/[id]', 'page');
-    revalidatePath('/[lang]/dish/[id]', 'page');
+    revalidateMenuPrices();
 
     return NextResponse.json({ 
       success: true, 

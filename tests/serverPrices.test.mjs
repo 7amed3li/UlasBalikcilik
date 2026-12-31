@@ -74,15 +74,19 @@ test("root layouts revalidate weekly, home and menu daily", () => {
 test("price cache is a week, admin invalidation stays instant", () => {
   const service = read("../src/lib/services/priceService.js");
   assert.match(service, /tags: \["menu-prices"\], revalidate: 604800/);
+  // All three admin routes share one invalidation helper so the
+  // path list (incl. guides with DB-priced dish cards) cannot drift.
+  const helper = read("../src/lib/revalidateMenu.js");
+  assert.match(helper, /revalidateTag\("menu-prices"/);
+  assert.match(helper, /revalidatePath\("\/api\/prices"\)/);
+  assert.match(helper, /revalidatePath\("\/\[lang\]\/dish\/\[id\]", "page"\)/);
+  assert.match(helper, /revalidatePath\("\/\[lang\]\/guide\/\[slug\]", "page"\)/);
   for (const rel of [
     "../src/app/api/admin/update-price/route.js",
     "../src/app/api/admin/bulk-prices/route.js",
     "../src/app/api/admin/update-item/route.js",
   ]) {
-    const route = read(rel);
-    assert.match(route, /revalidateTag\('menu-prices'/, rel);
-    assert.match(route, /revalidatePath\('\/api\/prices'\)/, rel);
-    assert.match(route, /revalidatePath\('\/\[lang\]\/dish\/\[id\]', 'page'\)/, rel);
+    assert.match(read(rel), /revalidateMenuPrices\(\)/, rel);
   }
 });
 

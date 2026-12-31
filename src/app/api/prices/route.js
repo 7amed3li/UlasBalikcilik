@@ -10,6 +10,12 @@ export const revalidate = 3600;
 export async function GET() {
   try {
     const pricesMap = await getLivePricesMap();
+    if (!pricesMap || Object.keys(pricesMap).length === 0) {
+      return NextResponse.json(
+        { success: false, error: 'Prices unavailable' },
+        { status: 503, headers: { 'Cache-Control': 'no-store' } }
+      );
+    }
     return NextResponse.json(
       { success: true, data: pricesMap },
       {

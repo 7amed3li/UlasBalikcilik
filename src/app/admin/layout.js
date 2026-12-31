@@ -10,5 +10,5 @@ export const dynamic = "force-dynamic";
 // root layout. Owner/developer pages read the auth cookie, so they
 // stay dynamic; only the login shell prerenders.
 export default function AdminRootLayout({ children }) {
-  return <RootShell locale="tr">{children}</RootShell>;
+  return <RootShell locale="tr" isAdmin>{children}</RootShell>;
 }

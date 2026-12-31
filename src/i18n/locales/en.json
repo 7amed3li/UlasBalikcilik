@@ -25,6 +25,7 @@
   "submitFeedback": "Submit",
   "table": "Table",
   "searchPlaceholder": "Search menu...",
+  "searchResultsCount": "{count} dishes shown",
   "signature": "Chef's Pick",
   "vegetarian": "Vegetarian",
   "spicy": "Spicy",
@@ -185,7 +186,8 @@
     "whatsappDiscountApplied": "WhatsApp discount applied.",
     "subtotal": "Subtotal",
     "whatsappDiscount": "WhatsApp Discount",
-    "payableTotal": "Total to Pay"
+    "payableTotal": "Total to Pay",
+    "rememberAddress": "Remember my address on this device for 90 days"
   },
   "home": {
     "eyebrow": "Ulaş Balıkçılık · Cihangir & Maslak 1453",

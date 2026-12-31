@@ -525,7 +525,7 @@ export default function LuxuryHome({ lang = "tr", dicts, prices = {} }) {
       <Meze h={h} menuT={menuT} prices={prices} />
       <Branches h={h} lang={lang} />
       <div className="mx-auto max-w-5xl px-6 pb-4 sm:px-10">
-        <ContextualGuideLinks lang={lang} slugs={["alcohol-free-family-fish-restaurant", "fish-menu-and-prices", "cihangir-fish-restaurant", "maslak-fish-restaurant", "taksim-beyoglu-fish-restaurant", "whatsapp-fish-order-discount", "fish-restaurant-reservation"]} />
+        <ContextualGuideLinks lang={lang} slugs={["alcohol-free-family-fish-restaurant", "fish-menu-and-prices", "cihangir-fish-restaurant", "maslak-fish-restaurant", "taksim-beyoglu-fish-restaurant", "whatsapp-fish-order-discount", "fish-restaurant-reservation", "family-group-fish-dinner-istanbul", "first-visit-fish-restaurant-istanbul", "turkish-breakfast-maslak-1453"]} />
       </div>
       <Facts h={h} />
     </div>

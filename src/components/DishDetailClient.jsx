@@ -257,7 +257,7 @@ export default function DishDetailClient({ itemId, livePrice, initialName, initi
           </a>
         </section>
 
-        <ContextualGuideLinks lang={lang} slugs={["fish-menu-and-prices", "whatsapp-fish-order-discount", "how-to-choose-fish-istanbul", "seasonal-fish-istanbul", "fish-restaurant-reservation"]} />
+        <ContextualGuideLinks lang={lang} slugs={["fish-menu-and-prices", "whatsapp-fish-order-discount", "how-to-choose-fish-istanbul", "seasonal-fish-istanbul", "fish-restaurant-reservation", "fish-dinner-cost-istanbul", "first-visit-fish-restaurant-istanbul"]} />
 
         {/* Related Items in the Same Category */}
         {relatedItems.length > 0 && (

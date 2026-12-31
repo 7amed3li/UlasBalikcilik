@@ -251,7 +251,7 @@ function schemaGraphForLocale(locale) {
 // rendering (Cache-Control private, no-store on the whole site), so
 // nothing was ever served from the CDN. With the locale in the route,
 // pages prerender and revalidate on the segment schedule instead.
-export default async function RootShell({ children, locale = "tr" }) {
+export default async function RootShell({ children, locale = "tr", isAdmin = false }) {
   const dir = locale === "ar" || locale === "fa" ? "rtl" : "ltr";
 
   // Server-send the database prices with the first HTML so menu cards
@@ -261,11 +261,16 @@ export default async function RootShell({ children, locale = "tr" }) {
   // long cache window never delays a real price change.
   // On a database error, fall back to the previous browser-only fetch
   // instead of failing the whole page. No price is ever hard-coded.
+  // Admin pages never seed public prices and never load marketing
+  // analytics: they are authenticated, dynamic, and must not spend
+  // quota or send admin traffic to GTM/GA4/Vercel Analytics.
   let initialPrices = {};
-  try {
-    initialPrices = await getLivePricesMap();
-  } catch (_) {
-    initialPrices = {};
+  if (!isAdmin) {
+    try {
+      initialPrices = await getLivePricesMap();
+    } catch (_) {
+      initialPrices = {};
+    }
   }
 
   return (
@@ -288,9 +293,14 @@ export default async function RootShell({ children, locale = "tr" }) {
         className="min-h-full flex flex-col bg-[#F4F9FB] text-[#2E3B44] font-[var(--font-jakarta)]"
         suppressHydrationWarning
       >
-        <DeferredAnalytics gtmId="GTM-5F97RSDR" gaId={process.env.NEXT_PUBLIC_GA4_ID} />
-        <Analytics />
+        {!isAdmin && (
+          <>
+            <DeferredAnalytics gtmId="GTM-5F97RSDR" gaId={process.env.NEXT_PUBLIC_GA4_ID} />
+            <Analytics />
+          </>
+        )}
         <AppProvider
+          isAdmin={isAdmin}
           initialPrices={initialPrices}
           initialLang={locale}
           initialDicts={{ ui: translations[locale] || translations.tr, menu: menuTranslations[locale] || menuTranslations.tr }}

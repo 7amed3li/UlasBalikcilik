@@ -25,6 +25,7 @@
   "submitFeedback": "إرسال",
   "table": "طاولة",
   "searchPlaceholder": "ابحث في المنيو...",
+  "searchResultsCount": "يتم عرض {count} طبق",
   "signature": "توصية الشيف",
   "vegetarian": "نباتي",
   "spicy": "حار",
@@ -185,7 +186,8 @@
     "whatsappDiscountApplied": "تم تطبيق خصم واتساب.",
     "subtotal": "المجموع الفرعي",
     "whatsappDiscount": "خصم واتساب",
-    "payableTotal": "الإجمالي المستحق"
+    "payableTotal": "الإجمالي المستحق",
+    "rememberAddress": "تذكّر عنواني على هذا الجهاز لمدة 90 يوما"
   },
   "home": {
     "eyebrow": "Ulaş Balıkçılık · جيهانغير ومسلك 1453",

@@ -17,7 +17,12 @@ async function fetchPricesFromDb() {
   const supabase = createClient(supabaseUrl, supabaseAnonKey);
   const { data, error } = await supabase.from("items").select("id, price");
   if (error) throw error;
-  return (data || []).filter((item) => Number(item.price) > 0);
+  const priced = (data || []).filter((item) => Number(item.price) > 0);
+  // An empty result is a failure, not a price list: throwing keeps it
+  // out of the week-long unstable_cache below, so the next request
+  // retries the database instead of serving blank prices for 7 days.
+  if (priced.length === 0) throw new Error("No priced menu items returned");
+  return priced;
 }
 
 // One-week window: an admin price edit invalidates the menu-prices

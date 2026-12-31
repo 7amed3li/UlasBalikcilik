@@ -40,7 +40,7 @@ export const metadata = {
 export const revalidate = 86400;
 
 export default async function Home({ lang = "tr" }) {
-  const prices = await getLivePricesMap();
+  const prices = await getLivePricesMap().catch(() => ({}));
   return (
     <LuxuryHome
       lang={lang}

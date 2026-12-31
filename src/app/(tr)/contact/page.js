@@ -253,7 +253,7 @@ export default function ContactPage() {
           <RestaurantMap showDirectionsButton={true} className="mb-0" />
         </div>
 
-        <ContextualGuideLinks lang={lang} slugs={["fish-restaurant-reservation", "fish-menu-and-prices", "whatsapp-fish-order-discount", "alcohol-free-family-fish-restaurant", "cihangir-fish-restaurant", "maslak-fish-restaurant", "taksim-beyoglu-fish-restaurant"]} />
+        <ContextualGuideLinks lang={lang} slugs={["fish-restaurant-reservation", "fish-menu-and-prices", "whatsapp-fish-order-discount", "alcohol-free-family-fish-restaurant", "cihangir-fish-restaurant", "maslak-fish-restaurant", "taksim-beyoglu-fish-restaurant", "family-group-fish-dinner-istanbul", "first-visit-fish-restaurant-istanbul"]} />
       </div>
     </div>
   );

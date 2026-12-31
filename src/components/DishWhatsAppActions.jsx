@@ -47,7 +47,16 @@ export default function DishWhatsAppActions({ itemId, priceTRY, lang = "tr", com
           })}
           target="_blank"
           rel="noopener noreferrer"
-          onClick={() => trackEvent("dish_whatsapp_click", { language: lang, branch: branchId, dish: dishNameTr })}
+          onClick={() =>
+            trackEvent("dish_whatsapp_click", {
+              language: lang,
+              branch: branchId,
+              dish: dishNameTr,
+              ...(priceTRY > 0
+                ? { currency: "TRY", value: priceTRY }
+                : {}),
+            })
+          }
           aria-label={`${label} · ${dishNameTr} · ${branchName}`}
           className="inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-xl bg-[#25D366] px-3 py-2 text-center text-xs font-extrabold leading-tight text-[#06384E] transition-colors hover:bg-[#1DA851] hover:text-white"
         >

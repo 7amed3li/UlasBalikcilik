@@ -57,12 +57,13 @@ export function buildMenuSchema(lang, livePrices = {}) {
           localItem.desc || trItem.desc || item.description?.tr || itemName,
         ...(itemPrice > 0
           ? {
+              // No per-item url/availability: the Menu url above is
+              // the offer target, and repeating both fields on all
+              // 136 items cost ~11 KB of HTML per menu page.
               offers: {
                 "@type": "Offer",
                 price: itemPrice,
                 priceCurrency: "TRY",
-                availability: "https://schema.org/InStock",
-                url: `${menuUrl}#${cat.id}`,
               },
             }
           : {}),

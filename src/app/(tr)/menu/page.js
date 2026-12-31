@@ -11,6 +11,7 @@ const DishModal = dynamic(() => import("@/components/DishModal"), { ssr: false }
 import { TbChevronRight as CaretRight } from "react-icons/tb";
 import { CategoryIcon } from "@/components/BrandIcons";
 import { trackViewItemList } from "@/lib/analytics";
+import { matchesMenuSearch } from "@/lib/menuSearch";
 import OfferBanner from "@/components/OfferBanner";
 import ReservationWhatsAppActions from "@/components/ReservationWhatsAppActions";
 import ContextualGuideLinks from "@/components/ContextualGuideLinks";
@@ -300,7 +301,7 @@ export default function MenuPage() {
   const [activeCategory, setActiveCategory] = useState(menuData[0].id);
   const [activeFilter, setActiveFilter] = useState(null);
   const [searchQuery, setSearchQuery] = useState("");
-  const { t, lang, menuT } = useAppContext();
+  const { t, lang, menuT, getLivePrice } = useAppContext();
   const menuSectionRef = useRef(null);
 
   // Restore state from URL hash on first mount
@@ -363,12 +364,47 @@ export default function MenuPage() {
           return item.tags?.includes(activeFilter);
         })
         .map((item) => ({
-          ...item,
+          id: item.id,
+          name: menuT?.items?.[item.id]?.name || item.name?.tr || item.id,
           category: activeCategory,
+          price: getLivePrice(item) ?? undefined,
         }));
       trackViewItemList(itemsToTrack, activeCategory);
     }
+    // Prices/dictionary are read at category-change time on purpose:
+    // depending on them would re-fire view_item_list on price refresh.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [activeCategory, activeFilter]);
+
+  // One predicate for the rendered list and the result count, with
+  // Turkish folding (izgara / IZGARA / ızgara all match) across the
+  // Turkish name, English name, localized name/description and the
+  // category name. Search still spans every category; without a
+  // query only the active category renders, exactly as before.
+  const itemMatches = (category, item) => {
+    if (activeFilter && !item.tags?.includes(activeFilter)) return false;
+    if (!searchQuery.trim()) return true;
+    return matchesMenuSearch(searchQuery, [
+      item.name?.tr,
+      item.name?.en,
+      menuT?.items?.[item.id]?.name,
+      menuT?.items?.[item.id]?.desc,
+      menuT?.categories?.[category.id],
+      category.category?.tr,
+    ]);
+  };
+  const resultCount =
+    searchQuery.trim() || activeFilter
+      ? menuData.reduce(
+          (sum, category) =>
+            sum +
+            (searchQuery.trim() || activeCategory === category.id
+              ? category.items.filter((item) => itemMatches(category, item))
+                  .length
+              : 0),
+          0
+        )
+      : null;
 
   const menuHeadings = {
     tr: "Menü",
@@ -435,27 +471,24 @@ export default function MenuPage() {
       {/* ═══════════════════════════════════════════
           MENU ITEMS LIST (Single-Column Mobile, 2-Column Desktop)
           ═══════════════════════════════════════════ */}
+      {resultCount !== null && (
+        <p
+          aria-live="polite"
+          className="max-w-5xl mx-auto px-3 sm:px-5 pt-3 text-xs font-extrabold text-[#53636E]"
+        >
+          {(t?.searchResultsCount || "{count}").replace(
+            "{count}",
+            String(resultCount)
+          )}
+        </p>
+      )}
       <section className="max-w-5xl mx-auto px-3 sm:px-5 py-3.5 pb-14 min-h-[55vh]">
         {menuData.map((category) => {
           if (activeCategory !== category.id && !searchQuery.trim()) return null;
 
-          const filteredItems = category.items.filter((item) => {
-            if (activeFilter && !item.tags?.includes(activeFilter)) return false;
-            if (searchQuery.trim()) {
-              const q = searchQuery.trim().toLowerCase();
-              const trName = (item.name?.tr || "").toLowerCase();
-              const enName = (item.name?.en || "").toLowerCase();
-              const locName = (menuT?.items?.[item.id]?.name || "").toLowerCase();
-              const locDesc = (menuT?.items?.[item.id]?.desc || "").toLowerCase();
-              return (
-                trName.includes(q) ||
-                enName.includes(q) ||
-                locName.includes(q) ||
-                locDesc.includes(q)
-              );
-            }
-            return true;
-          });
+          const filteredItems = category.items.filter((item) =>
+            itemMatches(category, item)
+          );
 
           if (searchQuery.trim() && filteredItems.length === 0) return null;
 
@@ -492,7 +525,7 @@ export default function MenuPage() {
         })}
       </section>
       <div className="max-w-5xl mx-auto px-3 sm:px-5 pb-16">
-        <ContextualGuideLinks lang={lang} slugs={["fish-menu-and-prices", "whatsapp-fish-order-discount", "alcohol-free-family-fish-restaurant", "how-to-choose-fish-istanbul", "seasonal-fish-istanbul", "fish-restaurant-reservation"]} />
+        <ContextualGuideLinks lang={lang} slugs={["fish-menu-and-prices", "whatsapp-fish-order-discount", "alcohol-free-family-fish-restaurant", "how-to-choose-fish-istanbul", "seasonal-fish-istanbul", "fish-restaurant-reservation", "fish-dinner-cost-istanbul", "first-visit-fish-restaurant-istanbul", "turkish-breakfast-maslak-1453"]} />
       </div>
     </div>
   );

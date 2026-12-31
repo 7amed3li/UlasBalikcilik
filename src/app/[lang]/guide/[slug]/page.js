@@ -3,6 +3,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { GUIDE_CONTENT, GUIDE_IMAGES, GUIDE_UI } from "@/data/guideContent";
 import { GUIDE_EXPANSION, GUIDE_EXPANSION_IMAGES } from "@/data/guideExpansion";
+import { GUIDE_EXPANSION_2, GUIDE_EXPANSION_2_IMAGES } from "@/data/guideExpansion2";
 import OfferBanner from "@/components/OfferBanner";
 import ReservationWhatsAppActions from "@/components/ReservationWhatsAppActions";
 import { GUIDE_LABELS, GUIDE_SLUGS } from "@/data/guideLinks";
@@ -44,7 +45,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }) {
   const { lang, slug } = await params;
-  const content = GUIDE_CONTENT[slug]?.[lang] || GUIDE_EXPANSION[slug]?.[lang] || GUIDE_CONTENT[slug]?.en || GUIDE_EXPANSION[slug]?.en;
+  const content = GUIDE_CONTENT[slug]?.[lang] || GUIDE_EXPANSION[slug]?.[lang] || GUIDE_EXPANSION_2[slug]?.[lang] || GUIDE_CONTENT[slug]?.en || GUIDE_EXPANSION[slug]?.en || GUIDE_EXPANSION_2[slug]?.en;
   if (!content) return {};
   const languages = { "x-default": `${siteUrl}/tr/guide/${slug}` };
   LOCALES.forEach((loc) => {
@@ -59,7 +60,7 @@ export async function generateMetadata({ params }) {
       description: content.description,
       url: `${siteUrl}/${lang}/guide/${slug}`,
       type: "article",
-      images: [{ url: (GUIDE_IMAGES[slug] || GUIDE_EXPANSION_IMAGES[slug])[0] }],
+      images: [{ url: (GUIDE_IMAGES[slug] || GUIDE_EXPANSION_IMAGES[slug] || GUIDE_EXPANSION_2_IMAGES[slug])[0] }],
     },
   };
 }
@@ -67,7 +68,7 @@ export async function generateMetadata({ params }) {
 export default async function GuidePage({ params }) {
   const { lang, slug } = await params;
   if (!LOCALES.includes(lang) || !GUIDE_SLUGS.includes(slug)) notFound();
-  const content = GUIDE_CONTENT[slug]?.[lang] || GUIDE_EXPANSION[slug][lang];
+  const content = GUIDE_CONTENT[slug]?.[lang] || GUIDE_EXPANSION[slug]?.[lang] || GUIDE_EXPANSION_2[slug][lang];
   const rich = GUIDE_RICH_A[slug]?.[lang] || GUIDE_RICH_B[slug]?.[lang] || GUIDE_RICH_C[slug]?.[lang] || { sections: [], faq: [] };
   const richUi = GUIDE_RICH_UI[lang] || GUIDE_RICH_UI.en;
   const livePrices = await getLivePricesMap().catch(() => ({}));
@@ -79,7 +80,7 @@ export default async function GuidePage({ params }) {
   const allFaq = [...content.faq, ...rich.faq];
   const monthName = (i) => new Intl.DateTimeFormat(INTL_LOCALE[lang] || "en-GB", { month: "long" }).format(new Date(2026, i, 1));
   const ui = GUIDE_UI[lang] || GUIDE_UI.en;
-  const images = GUIDE_IMAGES[slug] || GUIDE_EXPANSION_IMAGES[slug];
+  const images = GUIDE_IMAGES[slug] || GUIDE_EXPANSION_IMAGES[slug] || GUIDE_EXPANSION_2_IMAGES[slug];
   const imageAlt = (src, fallback) =>
     src === CIHANGIR_BRANCH_PHOTO
       ? CIHANGIR_BRANCH_PHOTO_ALT[lang] || CIHANGIR_BRANCH_PHOTO_ALT.en

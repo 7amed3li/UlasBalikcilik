@@ -9,7 +9,15 @@ export const revalidate = 86400;
 
 const BASE_URL = "https://www.ulasbalikcilik.com";
 const LOCALES = ["tr", "en", "ar", "ru", "fa", "fr", "de", "it", "es", "zh"];
-const CORE_PAGES = ["", "/menu", "/about", "/contact", "/branches"];
+const CORE_PAGES = [
+  { path: "", changeFrequency: "daily", priority: 1.0 },
+  { path: "/menu", changeFrequency: "daily", priority: 0.95 },
+  { path: "/reservation", changeFrequency: "monthly", priority: 0.9 },
+  { path: "/about", changeFrequency: "monthly", priority: 0.85 },
+  { path: "/contact", changeFrequency: "monthly", priority: 0.85 },
+  { path: "/branches", changeFrequency: "monthly", priority: 0.85 },
+  { path: "/kvkk", changeFrequency: "yearly", priority: 0.5 },
+];
 
 // Only signature dishes with a real photo and a unique description
 // stay in the sitemap. Every dish route remains live and indexable;
@@ -36,9 +44,9 @@ export default async function sitemap() {
     const prefix = locale === "tr" ? "" : `/${locale}`;
     for (const page of CORE_PAGES) {
       pages.push({
-        url: `${BASE_URL}${prefix}${page}`,
-        changeFrequency: page === "" || page === "/menu" ? "daily" : "monthly",
-        priority: page === "" ? 1.0 : page === "/menu" ? 0.95 : 0.85,
+        url: `${BASE_URL}${prefix}${page.path}`,
+        changeFrequency: page.changeFrequency,
+        priority: page.priority,
       });
     }
     for (const slug of GUIDE_SLUGS) {

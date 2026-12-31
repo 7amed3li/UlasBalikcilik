@@ -25,6 +25,7 @@
   "submitFeedback": "提交",
   "table": "桌号",
   "searchPlaceholder": "搜索菜品...",
+  "searchResultsCount": "显示 {count} 道菜",
   "signature": "主厨推荐",
   "vegetarian": "素食",
   "vegan": "纯素",
@@ -185,7 +186,8 @@
     "whatsappDiscountApplied": "已应用 WhatsApp 优惠。",
     "subtotal": "小计",
     "whatsappDiscount": "WhatsApp 优惠",
-    "payableTotal": "应付总额"
+    "payableTotal": "应付总额",
+    "rememberAddress": "在此设备上记住我的地址 90 天"
   },
   "home": {
     "eyebrow": "Ulaş Balıkçılık · Cihangir 与 Maslak 1453",

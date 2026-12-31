@@ -3,7 +3,7 @@ import { createClient } from '@/lib/supabase/server';
 import { createAdminClient, isAdminSupabaseConfigured } from '@/lib/supabase/admin';
 import { menuData } from '@/data/menuData';
 import menuTr from '@/i18n/menu/tr.json';
-import { revalidatePath, revalidateTag } from 'next/cache';
+import { revalidateMenuPrices } from '@/lib/revalidateMenu';
 import { z } from 'zod';
 
 const updateItemSchema = z.object({
@@ -129,14 +129,7 @@ export async function POST(request) {
     }
 
     // 4. Refresh cached menu data across the site
-    revalidateTag('menu-prices', { expire: 0 });
-    revalidatePath('/');
-    revalidatePath('/[lang]', 'page');
-    revalidatePath('/api/prices');
-    revalidatePath('/menu');
-    revalidatePath('/[lang]/menu', 'page');
-    revalidatePath('/dish/[id]', 'page');
-    revalidatePath('/[lang]/dish/[id]', 'page');
+    revalidateMenuPrices();
 
     return NextResponse.json({
       success: true,
