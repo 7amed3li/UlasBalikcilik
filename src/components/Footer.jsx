@@ -10,7 +10,7 @@ import {
   TbNavigation as Navigation,
 } from "react-icons/tb";
 import { FaStar, FaInstagram } from "react-icons/fa6";
-import { BackToTopButton, FooterReserveButton, OpenNowBadge, QuickLinksToggle, LazyRestaurantMap } from "./FooterIslands";
+import { BackToTopButton, CurrentYear, FooterReserveButton, OpenNowBadge, QuickLinksToggle, LazyRestaurantMap } from "./FooterIslands";
 import { ULAS_CONFIG } from "../data/ulasConfig";
 import { buildWhatsAppContactUrl } from "../lib/whatsappOrder";
 import { GUIDE_HEADING, GUIDE_LABELS, GUIDE_SLUGS } from "../data/guideLinks";
@@ -31,6 +31,23 @@ const RESERVE_STRIP = {
   zh: { kicker: "Ulaş Balıkçılık • 伊斯坦布尔", heading: "预订您的餐桌，品尝黑海渔获", button: "预订餐桌", top: "顶部", topLabel: "回到顶部", directions: "路线", newBadge: "新店" },
 };
 
+
+// Payment line in every locale. Wording is taken from the KVKK notice
+// (src/data/privacyCopy.js), where this fact already lives in all ten
+// languages, and moved into the footer so it sits on the buying path
+// (home, menu, contact, reservation) instead of only on the legal page.
+const PAYMENT_LINE = {
+  tr: "Kapıda nakit ya da kartla ödeme. Sitede çevrimiçi ödeme yapılmaz.",
+  en: "Cash or card at the door. There is no online payment on the site.",
+  ar: "الدفع نقداً أو بالبطاقة عند الباب. لا يوجد دفع إلكتروني في الموقع.",
+  de: "Bar oder Karte an der Tür. Es gibt keine Online-Zahlung auf der Website.",
+  fr: "Espèces ou carte à la porte. Il n'y a pas de paiement en ligne sur le site.",
+  ru: "Оплата наличными или картой у двери. Онлайн-оплаты на сайте нет.",
+  es: "Efectivo o tarjeta en la puerta. No hay pago en línea en el sitio.",
+  it: "Contanti o carta alla porta. Non c'è pagamento online sul sito.",
+  fa: "پرداخت نقدی یا کارتی دم در. پرداخت آنلاین در سایت وجود ندارد.",
+  zh: "到付现金或刷卡。网站没有在线支付。",
+};
 
 // Branch WhatsApp chat label and greeting in every locale.
 const WHATSAPP_CHAT = {
@@ -124,6 +141,9 @@ export default function Footer({ lang = "tr", t = {} }) {
                 {t?.subtitle ||
                   "Cihangir ve Maslak 1453 şubelerimizde günlük taze Karadeniz balıkları, ızgaralar, tavalar ve deniz mezeleri."}
               </p>
+              <p className="text-[#D6EBF5]/85 text-xs leading-relaxed mb-4">
+                {PAYMENT_LINE[lang] || PAYMENT_LINE.tr}
+              </p>
               <a
                 href="https://www.instagram.com/ulasbalik_restaurant/"
                 target="_blank"
@@ -210,7 +230,12 @@ export default function Footer({ lang = "tr", t = {} }) {
                 <a href={maslak.googleMapsUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#F4F9FB] hover:text-white hover:underline underline-offset-4">
                   <FaStar size={11} className="text-[#EE7B3F]" />
                   <span>4.9 (363 Google)</span>
-                  <span className="text-[10px] text-[#90C6DF] font-medium">• {RESERVE_STRIP[lang]?.newBadge || RESERVE_STRIP.tr.newBadge}</span>
+                  {/* No badge in Turkish: the address below already starts
+                      with "Yeni Ağaoğlu", so the badge read "Yeni Yeni"
+                      on every Turkish page (cycles 313 and 322). */}
+                  {lang !== "tr" ? (
+                    <span className="text-[10px] text-[#90C6DF] font-medium">• {RESERVE_STRIP[lang]?.newBadge || RESERVE_STRIP.tr.newBadge}</span>
+                  ) : null}
                 </a>
               </div>
 
@@ -355,7 +380,7 @@ export default function Footer({ lang = "tr", t = {} }) {
           {/* Bottom Colophon Bar */}
           <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-start">
             <p className="text-[#D6EBF5]/75 text-xs">
-              &copy; {currentYear} Ulaş Balıkçılık (Cihangir &amp; Maslak 1453).{" "}
+              &copy; <CurrentYear serverYear={currentYear} /> Ulaş Balıkçılık (Cihangir &amp; Maslak 1453).{" "}
               {fc.rights || "Tüm Hakları Saklıdır."}
             </p>
             <p className="text-[#90C6DF] text-[11px] flex items-center gap-1.5">

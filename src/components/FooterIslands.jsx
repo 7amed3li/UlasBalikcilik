@@ -93,6 +93,30 @@ export function OpenNowBadge({ lang, branch = "cihangir" }) {
   );
 }
 
+export function CurrentYear({ serverYear }) {
+  // Pages are prerendered and cached, so a year computed during SSR is
+  // baked at build time and stays stale across New Year (cycle 322:
+  // static footer said 2026 on 17 of 20 pages on 1 Jan 2027). Start
+  // from the server year to avoid a hydration mismatch, then correct
+  // on mount to the current year in Istanbul time, the same pattern
+  // as OpenNowBadge above.
+  const [year, setYear] = useState(serverYear);
+  useEffect(() => {
+    const id = requestAnimationFrame(() => {
+      try {
+        const istanbulYear = Number(
+          new Intl.DateTimeFormat("en-US", { timeZone: "Europe/Istanbul", year: "numeric" }).format(new Date())
+        );
+        if (istanbulYear) setYear(istanbulYear);
+      } catch {
+        setYear(new Date().getFullYear());
+      }
+    });
+    return () => cancelAnimationFrame(id);
+  }, []);
+  return <>{year}</>;
+}
+
 export function QuickLinksToggle({ heading, children }) {
   const [linksOpen, setLinksOpen] = useState(false);
   return (
