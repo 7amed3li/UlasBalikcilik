@@ -6,11 +6,14 @@ import {
   TbPhone as Phone,
   TbClock as Clock,
   TbBook2 as BookOpen,
+  TbMessageCircle as MessageCircle,
 } from "react-icons/tb";
 import { ULAS_CONFIG } from "@/data/ulasConfig";
 import { reservationPageCopy } from "@/data/reservationPageCopy";
 import ReservationForm from "@/components/ReservationForm";
 import OfferBanner from "@/components/OfferBanner";
+import { reservationCopy, RESERVATION_LANG_LABELS_TR } from "@/data/reservationCopy";
+import { buildWhatsAppDirectReservationUrl } from "@/lib/whatsappOrder";
 
 // Shareable reservation page, server-rendered in the route language
 // (/reservation, /en/reservation, ...). The form is the same
@@ -19,6 +22,7 @@ import OfferBanner from "@/components/OfferBanner";
 // SiteChrome, like every core page.
 export default function ReservationPage({ lang = "tr" }) {
   const copy = reservationPageCopy(lang);
+  const reserveCopy = reservationCopy(lang);
   const prefix = lang === "tr" ? "" : `/${lang}`;
 
   return (
@@ -117,6 +121,16 @@ export default function ReservationPage({ lang = "tr" }) {
                   >
                     <Phone size={17} />
                     <span dir="ltr">{branch.confirmedPhoneDisplay}</span>
+                  </a>
+                  <a
+                    href={buildWhatsAppDirectReservationUrl(branch.id, RESERVATION_LANG_LABELS_TR[lang])}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${reserveCopy.whatsappReserve} · ${branch.name[lang] || branch.name.tr}`}
+                    className="flex min-h-[46px] items-center justify-center gap-2 rounded-xl bg-[#25D366] px-5 py-3 text-sm font-extrabold text-[#06384E] transition-colors hover:bg-[#1DA851] hover:text-white"
+                  >
+                    <MessageCircle size={17} />
+                    <span>{reserveCopy.whatsappReserve} · {branch.name[lang] || branch.name.tr}</span>
                   </a>
                 </article>
               );

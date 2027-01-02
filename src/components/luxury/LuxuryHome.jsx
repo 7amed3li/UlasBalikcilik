@@ -454,7 +454,6 @@ function Branches({ h, lang }) {
             <div style={{ background: C.tint2 }} className="p-10 sm:p-14">
               <p className="lux-sans mb-6 text-[11px] font-semibold uppercase tracking-[0.22em]" style={{ color: C.soft }}>Maslak 1453</p>
               <a href={masMap} target="_blank" rel="noopener noreferrer" className="lux-serif block text-6xl tabular-nums hover:underline underline-offset-8" style={{ color: C.ink }}>4.9 <span className="lux-sans align-middle text-sm font-bold">Google</span></a>
-              <p className="lux-sans mt-2 text-[11px] uppercase tracking-[0.25em]" style={{ color: C.soft }}>{h.maslakBadge || "Yeni Şube"}</p>
               <p className="lux-sans mt-8 text-[14px] leading-relaxed" style={{ color: C.ink }}>Yeni Ağaoğlu Maslak 1453, Sarıyer</p>
               <p className="lux-sans mt-2 text-[13px] leading-relaxed tabular-nums" style={{ color: C.soft }}>
                 <bdi>{h.maslakHours || "Her gün 09:00–00:00"}</bdi>
